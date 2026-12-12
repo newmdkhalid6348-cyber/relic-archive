@@ -190,10 +190,21 @@ def run_pipeline(
         # Sort back in stagger order so publishing & summary stay deterministic
         rendered.sort(key=lambda item: item["publish_at"])
 
+        from datetime import timedelta
+        first_pub_utc = rendered[0]["publish_at"] if rendered else now_utc
+        first_pub_bst = first_pub_utc + timedelta(hours=6)
+        en_item = next((r for r in rendered if r["channel"]["language"] == "en"), rendered[0] if rendered else None)
+        display_title = en_item["script_data"]["title"] if en_item else master_topic
+        display_dur = en_item["duration_seconds"] if en_item else 0
+
         summary_lines = [
-            f"🏛️ <b>Relic Archive — Run Complete</b>",
-            f"📌 <b>Topic:</b> {master_topic}",
-            f"🎬 <b>Format:</b> {format_type} | <b>Region:</b> {resolved_region}",
+            f"⏰ <b>PRE-SCHEDULED ({resolved_region.upper()}) READY!</b>",
+            f"🎯 Launch: {first_pub_bst.strftime('%I:%M %p')} BST ({first_pub_utc.strftime('%H:%M')} UTC) [+5m staggered]",
+            f"✨ {len(rendered)} Channels Locked &amp; Subtitled!",
+            "",
+            f"📌 Title: {display_title}",
+            f"⏱ Duration: {display_dur:.1f}s",
+            f"🏷 Topic: {master_topic}",
             "",
         ]
 
@@ -234,12 +245,13 @@ def run_pipeline(
                 }
             )
 
-            pub_str = item["publish_at"].strftime("%H:%M UTC")
+            pub_bst = (item["publish_at"] + timedelta(hours=6)).strftime("%I:%M %p BST")
             yt_link = yt_info.get("url") or yt_info.get("status", "n/a")
             fb_link = fb_info.get("url") or fb_info.get("status", "n/a")
             summary_lines.append(
-                f"• <b>{ch['brand_name']}</b> ({pub_str})\n"
-                f"  YT: {yt_link}\n  FB: {fb_link}"
+                f"🌐 <b>[{ch['language'].upper()}]</b> ({pub_bst}):\n"
+                f"  🔴 YouTube: {yt_link}\n"
+                f"  🔵 Facebook: {fb_link}\n"
             )
 
         send_telegram_summary("\n".join(summary_lines))

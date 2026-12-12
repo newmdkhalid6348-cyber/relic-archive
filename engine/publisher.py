@@ -101,10 +101,15 @@ class Publisher:
             except Exception:
                 pass
 
+        yt_url = (
+            f"https://www.youtube.com/shorts/{video_id}"
+            if format_type == "short"
+            else f"https://www.youtube.com/watch?v={video_id}"
+        )
         return {
             "status": "scheduled",
             "video_id": video_id,
-            "url": f"https://youtu.be/{video_id}",
+            "url": yt_url,
             "publish_at": body["status"]["publishAt"],
         }
 
@@ -231,7 +236,7 @@ class Publisher:
         return {
             "status": "scheduled",
             "video_id": video_id,
-            "url": f"https://www.facebook.com/{page_id}/videos/{video_id}",
+            "url": f"https://www.facebook.com/reel/{video_id}",
             "publish_at": datetime.fromtimestamp(sched_ts, tz=timezone.utc).isoformat(),
         }
 
@@ -301,7 +306,7 @@ class Publisher:
         return {
             "status": "scheduled",
             "video_id": video_id,
-            "url": f"https://www.facebook.com/{page_id}/videos/{video_id}",
+            "url": f"https://www.facebook.com/reel/{video_id}",
             "publish_at": datetime.fromtimestamp(sched_ts, tz=timezone.utc).isoformat(),
         }
 

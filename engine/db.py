@@ -28,13 +28,15 @@ def _normalize_topic(topic: str) -> str:
 
 
 class DatabaseClient:
-    def __init__(self, local_path: Optional[Path] = None) -> None:
+    def __init__(
+        self, local_path: Optional[Path] = None, use_supabase: bool = True
+    ) -> None:
         self.local_path = local_path or LOCAL_DB_PATH
         self.local_path.parent.mkdir(parents=True, exist_ok=True)
         self._supabase: Optional[Client] = None
         url = os.getenv("SUPABASE_URL", "").strip()
         key = os.getenv("SUPABASE_KEY", "").strip()
-        if url and key and create_client is not None:
+        if use_supabase and url and key and create_client is not None:
             try:
                 self._supabase = create_client(url, key)
             except Exception:

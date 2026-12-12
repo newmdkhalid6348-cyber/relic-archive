@@ -78,7 +78,7 @@ def test_font_resolution_and_prompt_sanitization() -> None:
 
 
 def test_offline_db_deduplication(tmp_path: Path) -> None:
-    db = DatabaseClient(local_path=tmp_path / "local_db.json")
+    db = DatabaseClient(local_path=tmp_path / "local_db.json", use_supabase=False)
     db.record_used_topic("The Antikythera Mechanism", "medium", "all")
     assert "The Antikythera Mechanism" in db.get_used_topics()
 
