@@ -140,5 +140,11 @@ jobs:
           git add data/local_db.json
           if ! git diff --staged --quiet; then
             git commit -m "chore(db): update local_db.json [skip ci]"
-            git push
+            for i in 1 2 3; do
+              git pull --rebase -X theirs origin main || { git rebase --abort || true; git pull --no-rebase -X ours origin main; }
+              if git push; then
+                break
+              fi
+              sleep 3
+            done
           fi
