@@ -232,7 +232,7 @@ def _group_boundaries(
     """Group word boundaries into punchy, safe-zone-friendly caption slices."""
     is_cjk = language in {"ja", "ko"}
     max_words = 3 if is_portrait else 7
-    max_chars = (10 if is_cjk else 18) if is_portrait else (20 if is_cjk else 42)
+    max_chars = (8 if is_cjk else 15) if is_portrait else (18 if is_cjk else 40)
     sep = "" if language == "ja" else " "
 
     groups: List[Tuple[float, float, str]] = []
@@ -243,10 +243,24 @@ def _group_boundaries(
         w = word.replace("{", "").replace("}", "").strip()
         if not w:
             continue
+        # If a single CJK token exceeds max_chars, split it cleanly
+        if is_cjk and len(w) > max_chars:
+            if cur:
+                start = cur[0][0]
+                end = max(start + 0.25, cur[-1][0] + cur[-1][1] + 0.05)
+                groups.append((start, end, sep.join(x[2] for x in cur)))
+                cur, cur_len = [], 0
+            parts = [w[i : i + max_chars] for i in range(0, len(w), max_chars)]
+            sub_dur = max(0.25, dur / len(parts))
+            for idx, part in enumerate(parts):
+                s_p = off + idx * sub_dur
+                groups.append((s_p, s_p + sub_dur, part))
+            continue
+
         add_len = len(w) + (1 if (cur and sep) else 0)
         if cur and (len(cur) >= max_words or cur_len + add_len > max_chars):
             start = cur[0][0]
-            end = max(start + 0.28, cur[-1][0] + cur[-1][1] + 0.06)
+            end = max(start + 0.25, cur[-1][0] + cur[-1][1] + 0.05)
             groups.append((start, end, sep.join(x[2] for x in cur)))
             cur = []
             cur_len = 0
@@ -255,7 +269,7 @@ def _group_boundaries(
 
     if cur:
         start = cur[0][0]
-        end = max(start + 0.28, cur[-1][0] + cur[-1][1] + 0.06)
+        end = max(start + 0.25, cur[-1][0] + cur[-1][1] + 0.05)
         groups.append((start, end, sep.join(x[2] for x in cur)))
     return groups
 
@@ -269,10 +283,11 @@ def _write_ass_subtitles(
     language: str,
 ) -> None:
     is_portrait = height > width
-    font_size = 58 if is_portrait else 50
-    margin_l = 120 if is_portrait else 140
-    margin_r = 190 if is_portrait else 140
-    margin_v = 500 if is_portrait else 72
+    is_cjk = language in {"ja", "ko"}
+    font_size = (50 if is_cjk else 54) if is_portrait else 48
+    margin_l = 110 if is_portrait else 140
+    margin_r = 220 if is_portrait else 140
+    margin_v = 580 if is_portrait else 72
     font_name = "Noto Sans CJK JP" if language == "ja" else (
         "Noto Sans CJK KR" if language == "ko" else "Montserrat"
     )
@@ -282,7 +297,7 @@ def _write_ass_subtitles(
 ScriptType: v4.00+
 PlayResX: {width}
 PlayResY: {height}
-WrapStyle: 2
+WrapStyle: 0
 ScaledBorderAndShadow: yes
 
 [V4+ Styles]
@@ -301,7 +316,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
             )
     else:
         max_words = 3 if is_portrait else 7
-        max_cjk = 10 if is_portrait else 20
+        max_cjk = 8 if is_portrait else 18
         for sc in timed_scenes:
             clean = sc.narration.replace("\n", " ").replace("{", "").replace("}", "").strip()
             if not clean:

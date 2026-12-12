@@ -6,7 +6,7 @@ import subprocess
 from pathlib import Path
 from typing import List
 
-from engine.config import FORMAT_SPECS
+from engine.config import FORMAT_SPECS, resolve_font_for_language
 from engine.voice_synthesizer import TimedScene
 
 
@@ -49,6 +49,7 @@ def compose_video(
     watermark_text: str,
     out_video: Path,
     work_dir: Path,
+    language: str = "en",
 ) -> Path:
     """Render each scene with Ken Burns motion, concat, overlay watermark & burn .ass subtitles."""
     spec = FORMAT_SPECS[format_type]
@@ -96,9 +97,14 @@ def compose_video(
     is_portrait = spec.height > spec.width
     wm_pos = "x=44:y=165" if is_portrait else "x=w-tw-42:y=36"
     wm_size = 22 if is_portrait else 26
+    resolved_font = resolve_font_for_language(language, weight="bold")
+    font_arg = ""
+    if resolved_font and Path(resolved_font).exists():
+        font_esc = Path(resolved_font).resolve().as_posix().replace(":", r"\:")
+        font_arg = f":fontfile='{font_esc}'"
     wm_filter = (
-        f"drawtext=text='{safe_wm}':fontcolor=0xD4AF37@0.55:fontsize={wm_size}:"
-        f"{wm_pos}"
+        f"drawtext=text='{safe_wm}'{font_arg}:fontcolor=0xD4AF37@0.55:"
+        f"fontsize={wm_size}:{wm_pos}"
     )
 
     out_video.parent.mkdir(parents=True, exist_ok=True)

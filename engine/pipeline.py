@@ -124,6 +124,7 @@ def _process_single_language(
         watermark_text=channel["watermark"],
         out_video=video_path,
         work_dir=work_dir,
+        language=lang,
     )
 
     publish_at = compute_publish_time_utc(slot_name, batch_index, now_utc=now_utc)
