@@ -126,6 +126,8 @@ def _process_single_language(
         work_dir=work_dir,
         language=lang,
     )
+    # Remove intermediate scenes, clips, and audio chunks immediately after MP4 render
+    shutil.rmtree(work_dir, ignore_errors=True)
 
     publish_at = compute_publish_time_utc(slot_name, batch_index, now_utc=now_utc)
     return {
@@ -226,6 +228,11 @@ def run_pipeline(
                     format_type=format_type,
                     platform_override=platform,
                 )
+                # Immediately delete rendered video & thumbnail right after upload completes
+                item["video_path"].unlink(missing_ok=True)
+                if item["thumbnail_path"]:
+                    item["thumbnail_path"].unlink(missing_ok=True)
+                shutil.rmtree(item["video_path"].parent, ignore_errors=True)
 
             yt_info = pub_res.get("youtube", {})
             fb_info = pub_res.get("facebook", {})

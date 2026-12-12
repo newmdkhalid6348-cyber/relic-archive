@@ -64,9 +64,12 @@ class ScriptGenerator:
         if forced_topic and forced_topic.strip():
             return forced_topic.strip()
 
-        used = self.db.get_used_topics(limit=150)
+        used = self.db.get_used_topics(limit=200)
+        norm_used = {
+            re.sub(r"[^a-z0-9]+", " ", t.lower()).strip() for t in used
+        }
         forbidden_block = (
-            "\n".join(f"- {t}" for t in used[:100])
+            "\n".join(f"- {t}" for t in used[:120])
             if used
             else "(none yet)"
         )
@@ -85,8 +88,13 @@ Return JSON only:
   "topic": "Short, clear English master topic title (5-10 words)",
   "angle": "One sentence explaining the core curiosity-gap mystery"
 }}"""
-        data = self._generate_json(prompt)
-        return str(data["topic"]).strip()
+        for _ in range(3):
+            data = self._generate_json(prompt)
+            candidate = str(data["topic"]).strip()
+            norm_cand = re.sub(r"[^a-z0-9]+", " ", candidate.lower()).strip()
+            if norm_cand and norm_cand not in norm_used:
+                return candidate
+        return candidate
 
     def generate_localized_script(
         self,
