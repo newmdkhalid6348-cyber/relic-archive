@@ -108,13 +108,15 @@ Niche: {NICHE_DESCRIPTION}.
 Master Topic: "{master_topic}"
 Format: {format_type} ({spec.min_words} to {spec.max_words} spoken words, {spec.min_scenes} to {spec.max_scenes} scenes).
 
-RETENTION & HOOK RULES:
-1. The VERY FIRST 5-8 seconds (first 18-28 words) MUST be a gripping Curiosity-Gap Hook that creates immediate suspense and makes viewers stay until the end.
-2. Documentary tone: authoritative, mysterious, atmospheric, zero fluff, zero greetings like "Welcome back".
-3. Write ALL narration, title, description, hashtags, tags, and thumbnail_text natively in {lang_name} ({lang}) — natural idiom, not robotic translation.
-4. Keep "visual_prompt" in English for image generation.
-5. {STYLE_RULES}
-6. "thumbnail_text" MUST be 2-3 high-CTR punchy words in {lang_name} (uppercase if Latin).
+RETENTION & VIRAL HOOK RULES (CRITICAL):
+1. SCROLL-STOPPER (FIRST 2-3 SECONDS / SCENE 1): Start immediately with a shocking archaeological contradiction, impossible date, or suppressed discovery in 8-14 punchy words that makes scrolling away impossible. NEVER use slow intros like "Welcome", "In this video", or "Have you ever wondered".
+2. CURIOSITY-GAP & OPEN LOOPS (RETENTION): Expand the suspense over the first 5-8 seconds, and every 2-3 scenes drop a fresh escalating twist or unanswered question ("But beneath the seal lay something impossible...") so viewers stay hooked all the way to the end.
+3. RE-WATCH LOOP (FOR SHORTS): If format is "short", end on a chilling revelation whose final cadence flows naturally back into Scene 1 to trigger re-watches.
+4. Documentary tone: authoritative, mysterious, atmospheric, zero fluff.
+5. Write ALL narration, title, description, hashtags, tags, and thumbnail_text natively in {lang_name} ({lang}) — natural idiom, not robotic translation.
+6. Keep "visual_prompt" in English for image generation.
+7. {STYLE_RULES}
+8. "thumbnail_text" MUST be 2-3 high-CTR punchy words in {lang_name} (uppercase if Latin).
 
 Return valid JSON only:
 {{
