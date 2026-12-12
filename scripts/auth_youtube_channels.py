@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import os
+import re
 import sys
 from pathlib import Path
 
@@ -10,7 +11,8 @@ from google_auth_oauthlib.flow import InstalledAppFlow
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-from engine.config import get_channels
+from engine.config import BASE_DIR, get_channels
+from engine.publisher import Publisher
 
 SCOPES = [
     "https://www.googleapis.com/auth/youtube.upload",
@@ -19,9 +21,28 @@ SCOPES = [
 ]
 
 
+def _upsert_env(key: str, value: str) -> None:
+    env_path = BASE_DIR / ".env"
+    if not env_path.exists():
+        return
+    text = env_path.read_text(encoding="utf-8")
+    pattern = re.compile(rf"^{re.escape(key)}=.*$", re.MULTILINE)
+    if pattern.search(text):
+        text = pattern.sub(f"{key}={value}", text, count=1)
+    else:
+        text = text.rstrip("\n") + f"\n{key}={value}\n"
+    env_path.write_text(text, encoding="utf-8")
+
+
 def main() -> None:
-    client_id = os.getenv("YOUTUBE_CLIENT_ID") or input("YOUTUBE_CLIENT_ID: ").strip()
-    client_secret = os.getenv("YOUTUBE_CLIENT_SECRET") or input("YOUTUBE_CLIENT_SECRET: ").strip()
+    client_id = os.getenv("YOUTUBE_CLIENT_ID", "").strip() or input("YOUTUBE_CLIENT_ID: ").strip()
+    client_secret = (
+        os.getenv("YOUTUBE_CLIENT_SECRET", "").strip() or input("YOUTUBE_CLIENT_SECRET: ").strip()
+    )
+    _upsert_env("YOUTUBE_CLIENT_ID", client_id)
+    _upsert_env("YOUTUBE_CLIENT_SECRET", client_secret)
+    os.environ["YOUTUBE_CLIENT_ID"] = client_id
+    os.environ["YOUTUBE_CLIENT_SECRET"] = client_secret
 
     client_config = {
         "installed": {
@@ -33,6 +54,7 @@ def main() -> None:
         }
     }
 
+    pub = Publisher()
     print("\n=== Relic Archive — 7 YouTube Channels OAuth Setup ===\n")
     for ch in get_channels("all"):
         ans = input(
@@ -42,7 +64,16 @@ def main() -> None:
             continue
         flow = InstalledAppFlow.from_client_config(client_config, SCOPES)
         creds = flow.run_local_server(port=0, prompt="consent", access_type="offline")
-        print(f"\n{ch['youtube_token_env']}={creds.refresh_token}\n")
+        rt = creds.refresh_token or ""
+        print(f"\n{ch['youtube_token_env']}={rt}\n")
+        if rt:
+            _upsert_env(ch["youtube_token_env"], rt)
+            os.environ[ch["youtube_token_env"]] = rt
+            try:
+                res = pub.configure_youtube_channel_metadata(ch)
+                print(f"Channel metadata update ({ch['language']}): {res}\n")
+            except Exception as exc:
+                print(f"Metadata update skipped ({ch['language']}): {exc}\n")
 
 
 if __name__ == "__main__":
