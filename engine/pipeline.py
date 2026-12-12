@@ -199,7 +199,7 @@ def run_pipeline(
 
         summary_lines = [
             f"⏰ <b>PRE-SCHEDULED ({resolved_region.upper()}) READY!</b>",
-            f"🎯 Launch: {first_pub_bst.strftime('%I:%M %p')} BST ({first_pub_utc.strftime('%H:%M')} UTC) [+5m staggered]",
+            f"🎯 Launch: {first_pub_bst.strftime('%I:%M %p')} BST ({first_pub_utc.strftime('%I:%M %p')} UTC) [+5m staggered]",
             f"✨ {len(rendered)} Channels Locked &amp; Subtitled!",
             "",
             f"📌 Title: {display_title}",
