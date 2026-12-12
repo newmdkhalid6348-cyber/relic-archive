@@ -1,0 +1,136 @@
+"""FFmpeg Video Composer: 4 Ken Burns motions, Relic Archive watermark, and .ass burn-in."""
+
+from __future__ import annotations
+
+import subprocess
+from pathlib import Path
+from typing import List
+
+from engine.config import FORMAT_SPECS
+from engine.voice_synthesizer import TimedScene
+
+
+def _ken_burns_expr(motion_id: int, frames: int, width: int, height: int) -> str:
+    """Return 4 distinct smooth Ken Burns zoompan filter expressions."""
+    frames = max(30, frames)
+    variant = motion_id % 4
+    if variant == 0:
+        # Slow zoom in center
+        return (
+            f"zoompan=z='min(zoom+0.0008,1.18)':x='iw/2-(iw/zoom/2)':"
+            f"y='ih/2-(ih/zoom/2)':d={frames}:s={width}x{height}:fps=30"
+        )
+    if variant == 1:
+        # Slow zoom out
+        return (
+            f"zoompan=z='if(lte(zoom,1.0),1.18,max(1.0,zoom-0.0008))':"
+            f"x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={frames}:s={width}x{height}:fps=30"
+        )
+    if variant == 2:
+        # Gentle pan left-to-right with subtle zoom
+        return (
+            f"zoompan=z='1.12':x='(iw-iw/zoom)*on/{frames}':"
+            f"y='ih/2-(ih/zoom/2)':d={frames}:s={width}x{height}:fps=30"
+        )
+    # Gentle pan right-to-left with subtle zoom
+    return (
+        f"zoompan=z='1.12':x='(iw-iw/zoom)*(1-on/{frames})':"
+        f"y='ih/2-(ih/zoom/2)':d={frames}:s={width}x{height}:fps=30"
+    )
+
+
+def compose_video(
+    scene_images: List[Path],
+    timed_scenes: List[TimedScene],
+    mixed_audio: Path,
+    ass_path: Path,
+    format_type: str,
+    language_index: int,
+    watermark_text: str,
+    out_video: Path,
+    work_dir: Path,
+) -> Path:
+    """Render each scene with Ken Burns motion, concat, overlay watermark & burn .ass subtitles."""
+    spec = FORMAT_SPECS[format_type]
+    clip_paths: List[Path] = []
+
+    for idx, (img_path, sc) in enumerate(zip(scene_images, timed_scenes)):
+        dur = max(1.0, sc.end_sec - sc.start_sec)
+        frames = int(round(dur * spec.fps))
+        zp = _ken_burns_expr(idx + language_index, frames, spec.width, spec.height)
+        clip_path = work_dir / f"clip_{idx:03d}.mp4"
+        subprocess.run(
+            [
+                "ffmpeg",
+                "-y",
+                "-loop",
+                "1",
+                "-i",
+                str(img_path),
+                "-vf",
+                f"scale={spec.width * 2}:{spec.height * 2},{zp},format=yuv420p",
+                "-t",
+                f"{dur:.3f}",
+                "-c:v",
+                "libx264",
+                "-preset",
+                spec.ffmpeg_preset,
+                "-threads",
+                "0",
+                "-an",
+                str(clip_path),
+            ],
+            capture_output=True,
+            check=True,
+        )
+        clip_paths.append(clip_path)
+
+    concat_txt = work_dir / "clips.concat.txt"
+    concat_txt.write_text(
+        "\n".join(f"file '{p.resolve().as_posix()}'" for p in clip_paths),
+        encoding="utf-8",
+    )
+
+    ass_escaped = ass_path.resolve().as_posix().replace(":", r"\:")
+    safe_wm = watermark_text.replace("'", "").replace(":", "")
+    wm_filter = (
+        f"drawtext=text='{safe_wm}':fontcolor=0xD4AF37@0.55:fontsize=26:"
+        f"x=w-tw-36:y=36"
+    )
+
+    out_video.parent.mkdir(parents=True, exist_ok=True)
+    subprocess.run(
+        [
+            "ffmpeg",
+            "-y",
+            "-f",
+            "concat",
+            "-safe",
+            "0",
+            "-i",
+            str(concat_txt),
+            "-i",
+            str(mixed_audio),
+            "-vf",
+            f"ass='{ass_escaped}',{wm_filter}",
+            "-c:v",
+            "libx264",
+            "-preset",
+            spec.ffmpeg_preset,
+            "-crf",
+            "21",
+            "-threads",
+            "0",
+            "-c:a",
+            "aac",
+            "-b:a",
+            "192k",
+            "-shortest",
+            "-movflags",
+            "+faststart",
+            str(out_video),
+        ],
+        capture_output=True,
+        check=True,
+    )
+    return out_video

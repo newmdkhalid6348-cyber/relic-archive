@@ -1,0 +1,49 @@
+# Environment & Secrets (NEVER commit)
+.env
+.env.local
+.env.*.local
+token*.json
+client_secret*.json
+credentials*.json
+*.pem
+*.key
+
+# Cloudflare Worker build artifacts
+cloudflare_worker/bundle.js
+cloudflare_worker/.wrangler/
+
+# Heavy Media & Temporary Working Directories
+temp/
+output/
+downloads/
+*.mp4
+*.mp3
+*.mkv
+*.mov
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.ass
+*.srt
+*.wav
+
+# Keep copyright-free SFX and custom fonts
+!sfx/
+!sfx/**/*.wav
+!fonts/
+!fonts/*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

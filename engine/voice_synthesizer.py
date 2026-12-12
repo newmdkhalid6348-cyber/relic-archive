@@ -1,0 +1,277 @@
+"""Voiceover synthesis with edge-tts, 2400-char chunking, auto-calibration, and .ass subtitles."""
+
+from __future__ import annotations
+
+import asyncio
+import re
+import subprocess
+from dataclasses import dataclass
+from pathlib import Path
+from typing import Dict, List, Tuple
+
+import edge_tts
+
+from engine.config import FORMAT_SPECS, THEME_GOLD_HEX
+
+
+@dataclass
+class TimedScene:
+    index: int
+    narration: str
+    visual_prompt: str
+    start_sec: float
+    end_sec: float
+
+
+def _split_text_sentence_safe(text: str, max_chars: int = 2400) -> List[str]:
+    """Split long narration into sentence-safe chunks <= max_chars to avoid edge-tts timeouts."""
+    text = re.sub(r"\s+", " ", text).strip()
+    if len(text) <= max_chars:
+        return [text] if text else []
+
+    sentences = re.split(r"(?<=[.!?。！？])\s+", text)
+    chunks: List[str] = []
+    current = ""
+    for sent in sentences:
+        if len(sent) > max_chars:
+            # Hard split very long unpunctuated segment
+            for i in range(0, len(sent), max_chars):
+                part = sent[i : i + max_chars].strip()
+                if part:
+                    if current:
+                        chunks.append(current)
+                        current = ""
+                    chunks.append(part)
+            continue
+
+        if len(current) + len(sent) + 1 <= max_chars:
+            current = f"{current} {sent}".strip() if current else sent
+        else:
+            if current:
+                chunks.append(current)
+            current = sent
+    if current:
+        chunks.append(current)
+    return chunks
+
+
+def _format_ass_time(seconds: float) -> str:
+    seconds = max(0.0, seconds)
+    hrs = int(seconds // 3600)
+    mins = int((seconds % 3600) // 60)
+    secs = int(seconds % 60)
+    cs = int(round((seconds - int(seconds)) * 100))
+    if cs >= 100:
+        secs += 1
+        cs -= 100
+    return f"{hrs}:{mins:02d}:{secs:02d}.{cs:02d}"
+
+
+def _probe_duration(audio_path: Path) -> float:
+    res = subprocess.run(
+        [
+            "ffprobe",
+            "-v",
+            "error",
+            "-show_entries",
+            "format=duration",
+            "-of",
+            "default=noprint_wrappers=1:nokey=1",
+            str(audio_path),
+        ],
+        capture_output=True,
+        text=True,
+        check=False,
+    )
+    try:
+        return float(res.stdout.strip())
+    except Exception:
+        return 0.0
+
+
+async def _synthesize_chunk(
+    text: str, voice: str, rate_str: str, out_mp3: Path
+) -> List[Tuple[float, float, str]]:
+    """Synthesize one text chunk and collect WordBoundary (offset_sec, dur_sec, word)."""
+    communicate = edge_tts.Communicate(text=text, voice=voice, rate=rate_str)
+    boundaries: List[Tuple[float, float, str]] = []
+    with out_mp3.open("wb") as f:
+        async for chunk in communicate.stream():
+            ctype = chunk.get("type")
+            if ctype == "audio":
+                f.write(chunk["data"])
+            elif ctype == "WordBoundary":
+                offset_sec = chunk["offset"] / 10_000_000.0
+                dur_sec = chunk["duration"] / 10_000_000.0
+                boundaries.append((offset_sec, dur_sec, chunk["text"]))
+    return boundaries
+
+
+def _concat_mp3_files(mp3_files: List[Path], out_mp3: Path) -> None:
+    if len(mp3_files) == 1:
+        out_mp3.write_bytes(mp3_files[0].read_bytes())
+        return
+    list_file = out_mp3.with_suffix(".concat.txt")
+    list_file.write_text(
+        "\n".join(f"file '{p.resolve().as_posix()}'" for p in mp3_files),
+        encoding="utf-8",
+    )
+    subprocess.run(
+        [
+            "ffmpeg",
+            "-y",
+            "-f",
+            "concat",
+            "-safe",
+            "0",
+            "-i",
+            str(list_file),
+            "-c:a",
+            "libmp3lame",
+            "-b:a",
+            "192k",
+            str(out_mp3),
+        ],
+        capture_output=True,
+        check=True,
+    )
+
+
+def _rate_pct_to_str(pct: int) -> str:
+    pct = max(-18, min(22, pct))
+    return f"+{pct}%" if pct >= 0 else f"{pct}%"
+
+
+def synthesize_voice_and_subtitles(
+    scenes: List[Dict[str, str]],
+    voice: str,
+    format_type: str,
+    language: str,
+    work_dir: Path,
+) -> Tuple[Path, Path, List[TimedScene], float]:
+    """
+    Synthesize full narration with sentence-safe chunking, calibrate speed (-18% to +22%)
+    to stay within format target bounds, and build .ass subtitles + TimedScene timeline.
+    """
+    work_dir.mkdir(parents=True, exist_ok=True)
+    spec = FORMAT_SPECS[format_type]
+    full_text = " ".join(s["narration"].strip() for s in scenes if s.get("narration"))
+    chunks = _split_text_sentence_safe(full_text, max_chars=2400)
+
+    rate_pct = 0
+    best_audio = work_dir / "voice_raw.mp3"
+    all_boundaries: List[Tuple[float, float, str]] = []
+    total_duration = 0.0
+
+    for attempt in range(2):
+        rate_str = _rate_pct_to_str(rate_pct)
+        chunk_paths: List[Path] = []
+        combined_boundaries: List[Tuple[float, float, str]] = []
+        running_offset = 0.0
+
+        for idx, chunk_text in enumerate(chunks):
+            c_path = work_dir / f"chunk_{attempt}_{idx}.mp3"
+            bounds = asyncio.run(_synthesize_chunk(chunk_text, voice, rate_str, c_path))
+            c_dur = _probe_duration(c_path)
+            for off, dur, word in bounds:
+                combined_boundaries.append((running_offset + off, dur, word))
+            running_offset += c_dur
+            chunk_paths.append(c_path)
+
+        _concat_mp3_files(chunk_paths, best_audio)
+        total_duration = _probe_duration(best_audio) or running_offset
+        all_boundaries = combined_boundaries
+
+        if spec.min_duration <= total_duration <= spec.max_duration:
+            break
+        if attempt == 0 and total_duration > 0:
+            ratio = total_duration / spec.target_duration
+            needed_pct = int(round((ratio - 1.0) * 100))
+            rate_pct = max(-18, min(22, needed_pct))
+            if rate_pct == 0:
+                break
+
+    # Map TimedScenes proportionally by character/word length
+    timed_scenes: List[TimedScene] = []
+    total_chars = max(1, sum(len(s["narration"]) for s in scenes))
+    cursor = 0.0
+    for idx, s in enumerate(scenes):
+        share = len(s["narration"]) / total_chars
+        dur = total_duration * share
+        end = total_duration if idx == len(scenes) - 1 else cursor + dur
+        timed_scenes.append(
+            TimedScene(
+                index=idx,
+                narration=s["narration"],
+                visual_prompt=s["visual_prompt"],
+                start_sec=cursor,
+                end_sec=end,
+            )
+        )
+        cursor = end
+
+    ass_path = work_dir / "subtitles.ass"
+    _write_ass_subtitles(
+        ass_path=ass_path,
+        boundaries=all_boundaries,
+        timed_scenes=timed_scenes,
+        width=spec.width,
+        height=spec.height,
+        language=language,
+    )
+    return best_audio, ass_path, timed_scenes, total_duration
+
+
+def _write_ass_subtitles(
+    ass_path: Path,
+    boundaries: List[Tuple[float, float, str]],
+    timed_scenes: List[TimedScene],
+    width: int,
+    height: int,
+    language: str,
+) -> None:
+    is_portrait = height > width
+    font_size = 64 if is_portrait else 48
+    margin_v = 260 if is_portrait else 70
+    font_name = "Noto Sans CJK JP" if language == "ja" else (
+        "Noto Sans CJK KR" if language == "ko" else "Montserrat"
+    )
+    # ASS uses &HBBGGRR format; Antique Gold (#D4AF37) -> &H0037AFD4
+    gold_ass = "&H0037AFD4"
+    header = f"""[Script Info]
+ScriptType: v4.00+
+PlayResX: {width}
+PlayResY: {height}
+WrapStyle: 1
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,{font_name},{font_size},&H00F5F2EB,{gold_ass},&H000B0C10,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,2,60,60,{margin_v},1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+"""
+    lines: List[str] = [header]
+
+    if boundaries:
+        group_size = 4 if is_portrait else 8
+        for i in range(0, len(boundaries), group_size):
+            grp = boundaries[i : i + group_size]
+            start = grp[0][0]
+            end = max(start + 0.35, grp[-1][0] + grp[-1][1] + 0.08)
+            txt = " ".join(w for _, _, w in grp).strip()
+            if language in {"ja", "ko"}:
+                txt = "".join(w for _, _, w in grp).strip()
+            txt = txt.replace("{", "").replace("}", "")
+            lines.append(
+                f"Dialogue: 0,{_format_ass_time(start)},{_format_ass_time(end)},Default,,0,0,0,,{txt}\n"
+            )
+    else:
+        for sc in timed_scenes:
+            txt = sc.narration.replace("\n", " ").replace("{", "").replace("}", "")
+            lines.append(
+                f"Dialogue: 0,{_format_ass_time(sc.start_sec)},{_format_ass_time(sc.end_sec)},Default,,0,0,0,,{txt}\n"
+            )
+
+    ass_path.write_text("".join(lines), encoding="utf-8")

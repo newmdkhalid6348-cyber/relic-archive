@@ -1,0 +1,178 @@
+"""Visual fetcher: Cloudflare Workers AI Flux-1-Schnell primary + Pixabay HD photo fallback."""
+
+from __future__ import annotations
+
+import base64
+import os
+import re
+from pathlib import Path
+from typing import Optional
+
+import requests
+from PIL import Image, ImageDraw
+
+from engine.config import THEME_GOLD_RGB, THEME_OBSIDIAN_RGB
+from engine.db import DatabaseClient
+
+FORBIDDEN_TERMS_RE = re.compile(
+    r"\b(watermark|logo|text|signature|brand|copyright|face|portrait|selfie|"
+    r"close-?up\s+face|photorealistic\s+human|person\s+looking\s+at\s+camera)\b",
+    re.IGNORECASE,
+)
+
+
+def sanitize_flux_prompt(raw_prompt: str) -> str:
+    """Enforce Relic Archive faceless dark cinematic illustration style & strip risk terms."""
+    cleaned = FORBIDDEN_TERMS_RE.sub("", raw_prompt or "").strip()
+    cleaned = re.sub(r"\s{2,}", " ", cleaned)
+    return (
+        f"{cleaned}. Stylized dark cinematic digital illustration, ancient artwork, "
+        "dramatic silhouette, Dark Obsidian shadows, Antique Gold rim lighting, "
+        "no human faces, no text, no watermarks, ultra detailed museum atmosphere."
+    )
+
+
+class MediaFetcher:
+    def __init__(self, db: DatabaseClient) -> None:
+        self.db = db
+        self.cf_account = os.getenv("CLOUDFLARE_ACCOUNT_ID", "").strip()
+        self.cf_token = os.getenv("CLOUDFLARE_API_TOKEN", "").strip()
+        self.pixabay_key = os.getenv("PIXABAY_API_KEY", "").strip()
+        self.flux_exhausted = False
+
+    def fetch_scene_image(
+        self,
+        prompt: str,
+        out_path: Path,
+        width: int,
+        height: int,
+        language: str = "en",
+    ) -> Path:
+        out_path.parent.mkdir(parents=True, exist_ok=True)
+        safe_prompt = sanitize_flux_prompt(prompt)
+
+        # 1. Primary: Cloudflare Workers AI Flux-1-Schnell
+        if not self.flux_exhausted and self.cf_account and self.cf_token:
+            if self._try_cloudflare_flux(safe_prompt, out_path, width, height):
+                return out_path
+
+        # 2. Secondary: Pixabay HD still photos (never video/audio, deduplicated)
+        if self.pixabay_key:
+            orientation = "vertical" if height > width else "horizontal"
+            if self._try_pixabay_photo(prompt, out_path, width, height, orientation, language):
+                return out_path
+
+        # 3. Emergency atmospheric Obsidian & Gold fallback plate
+        return self._generate_fallback_plate(out_path, width, height)
+
+    def _try_cloudflare_flux(
+        self, prompt: str, out_path: Path, width: int, height: int
+    ) -> bool:
+        url = (
+            f"https://api.cloudflare.com/client/v4/accounts/{self.cf_account}"
+            "/ai/run/@cf/black-forest-labs/flux-1-schnell"
+        )
+        headers = {
+            "Authorization": f"Bearer {self.cf_token}",
+            "Content-Type": "application/json",
+        }
+        payload = {"prompt": prompt, "num_steps": 4}
+        try:
+            resp = requests.post(url, headers=headers, json=payload, timeout=90)
+            if resp.status_code == 429:
+                self.flux_exhausted = True
+                return False
+            data = resp.json()
+            errors = data.get("errors") or []
+            if any(e.get("code") == 4006 for e in errors) or resp.status_code == 429:
+                self.flux_exhausted = True
+                return False
+            if not resp.ok or not data.get("success", True):
+                return False
+
+            b64_img = (data.get("result") or {}).get("image")
+            if not b64_img:
+                return False
+            raw_bytes = base64.b64decode(b64_img)
+            tmp_raw = out_path.with_suffix(".raw.png")
+            tmp_raw.write_bytes(raw_bytes)
+            self._crop_resize(tmp_raw, out_path, width, height)
+            tmp_raw.unlink(missing_ok=True)
+            return True
+        except Exception:
+            return False
+
+    def _try_pixabay_photo(
+        self,
+        prompt: str,
+        out_path: Path,
+        width: int,
+        height: int,
+        orientation: str,
+        language: str,
+    ) -> bool:
+        query_words = [w for w in re.findall(r"[a-zA-Z]{4,}", prompt)][:4]
+        query = " ".join(query_words) if query_words else "ancient temple ruins"
+        params = {
+            "key": self.pixabay_key,
+            "q": query,
+            "image_type": "photo",
+            "orientation": orientation,
+            "safesearch": "true",
+            "per_page": 25,
+        }
+        try:
+            resp = requests.get("https://pixabay.com/api/", params=params, timeout=30)
+            if not resp.ok:
+                return False
+            hits = resp.json().get("hits") or []
+            for hit in hits:
+                mid = str(hit.get("id", ""))
+                if not mid or self.db.is_media_used(mid, "pixabay"):
+                    continue
+                img_url = hit.get("largeImageURL") or hit.get("webformatURL")
+                if not img_url:
+                    continue
+                img_resp = requests.get(img_url, timeout=45)
+                if img_resp.ok:
+                    tmp_raw = out_path.with_suffix(".px.jpg")
+                    tmp_raw.write_bytes(img_resp.content)
+                    self._crop_resize(tmp_raw, out_path, width, height)
+                    tmp_raw.unlink(missing_ok=True)
+                    self.db.record_used_media(mid, "pixabay", language)
+                    return True
+        except Exception:
+            return False
+        return False
+
+    @staticmethod
+    def _crop_resize(src: Path, dst: Path, width: int, height: int) -> None:
+        with Image.open(src) as img:
+            img = img.convert("RGB")
+            sw, sh = img.size
+            target_ratio = width / height
+            src_ratio = sw / sh
+            if src_ratio > target_ratio:
+                new_w = int(sh * target_ratio)
+                left = (sw - new_w) // 2
+                img = img.crop((left, 0, left + new_w, sh))
+            else:
+                new_h = int(sw / target_ratio)
+                top = (sh - new_h) // 2
+                img = img.crop((0, top, sw, top + new_h))
+            img = img.resize((width, height), Image.Resampling.LANCZOS)
+            img.save(dst, format="PNG", optimize=True)
+
+    @staticmethod
+    def _generate_fallback_plate(out_path: Path, width: int, height: int) -> Path:
+        img = Image.new("RGB", (width, height), THEME_OBSIDIAN_RGB)
+        draw = ImageDraw.Draw(img)
+        cx, cy = width // 2, height // 2
+        for r in range(min(width, height) // 2, 20, -40):
+            draw.ellipse(
+                (cx - r, cy - r, cx + r, cy + r),
+                outline=THEME_GOLD_RGB,
+                width=2,
+            )
+        img.save(out_path, format="PNG")
+        return out_path

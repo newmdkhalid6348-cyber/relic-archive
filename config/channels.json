@@ -1,0 +1,182 @@
+{
+  "brand": {
+    "name": "Relic Archive",
+    "niche": "Ancient History, Lost Civilizations, Archaeological Mysteries, Forbidden History, Hidden Artifacts, Unexplained Ancient Engineering",
+    "theme": {
+      "primary": "#0B0C10",
+      "accent": "#D4AF37",
+      "text": "#F5F2EB"
+    },
+    "stagger_minutes": 5
+  },
+  "channels": [
+    {
+      "language": "en",
+      "language_name": "English",
+      "region": "west",
+      "stagger_index": 0,
+      "brand_name": "Relic Archive",
+      "target_country": "US",
+      "youtube_language": "en",
+      "youtube_token_env": "YOUTUBE_REFRESH_TOKEN",
+      "fb_page_id_env": "FB_PAGE_ID",
+      "fb_token_env": "FB_PAGE_ACCESS_TOKEN",
+      "voice": "en-US-ChristopherNeural",
+      "watermark": "RELIC ARCHIVE",
+      "youtube_keywords": [
+        "ancient history",
+        "lost civilizations",
+        "archaeological mysteries",
+        "forbidden history",
+        "hidden artifacts",
+        "unexplained ancient engineering",
+        "Relic Archive"
+      ],
+      "channel_description": "Relic Archive uncovers ancient history, lost civilizations, hidden artifacts, and unexplained ancient engineering mysteries."
+    },
+    {
+      "language": "es",
+      "language_name": "Spanish",
+      "region": "west",
+      "stagger_index": 1,
+      "brand_name": "Relic Archive Español",
+      "target_country": "ES",
+      "youtube_language": "es",
+      "youtube_token_env": "YOUTUBE_REFRESH_TOKEN_ES",
+      "fb_page_id_env": "FB_PAGE_ID_ES",
+      "fb_token_env": "FB_PAGE_ACCESS_TOKEN_ES",
+      "voice": "es-ES-AlvaroNeural",
+      "watermark": "RELIC ARCHIVE ESPAÑOL",
+      "youtube_keywords": [
+        "historia antigua",
+        "civilizaciones perdidas",
+        "misterios arqueológicos",
+        "historia prohibida",
+        "artefactos ocultos",
+        "ingeniería antigua inexplicable",
+        "Relic Archive Español"
+      ],
+      "channel_description": "Relic Archive Español explora la historia antigua, civilizaciones perdidas, artefactos ocultos y misterios arqueológicos."
+    },
+    {
+      "language": "de",
+      "language_name": "German",
+      "region": "west",
+      "stagger_index": 2,
+      "brand_name": "Relic Archive Deutsch",
+      "target_country": "DE",
+      "youtube_language": "de",
+      "youtube_token_env": "YOUTUBE_REFRESH_TOKEN_DE",
+      "fb_page_id_env": "FB_PAGE_ID_DE",
+      "fb_token_env": "FB_PAGE_ACCESS_TOKEN_DE",
+      "voice": "de-DE-ConradNeural",
+      "watermark": "RELIC ARCHIVE DEUTSCH",
+      "youtube_keywords": [
+        "alte Geschichte",
+        "verlorene Zivilisationen",
+        "archäologische Rätsel",
+        "verbotene Geschichte",
+        "verborgene Artefakte",
+        "unerklärliche antike Technik",
+        "Relic Archive Deutsch"
+      ],
+      "channel_description": "Relic Archive Deutsch enthüllt alte Geschichte, verlorene Zivilisationen, verborgene Artefakte und archäologische Geheimnisse."
+    },
+    {
+      "language": "fr",
+      "language_name": "French",
+      "region": "west",
+      "stagger_index": 3,
+      "brand_name": "Relic Archive Français",
+      "target_country": "FR",
+      "youtube_language": "fr",
+      "youtube_token_env": "YOUTUBE_REFRESH_TOKEN_FR",
+      "fb_page_id_env": "FB_PAGE_ID_FR",
+      "fb_token_env": "FB_PAGE_ACCESS_TOKEN_FR",
+      "voice": "fr-FR-HenriNeural",
+      "watermark": "RELIC ARCHIVE FRANÇAIS",
+      "youtube_keywords": [
+        "histoire ancienne",
+        "civilisations perdues",
+        "mystères archéologiques",
+        "histoire interdite",
+        "artefacts cachés",
+        "ingénierie antique inexpliquée",
+        "Relic Archive Français"
+      ],
+      "channel_description": "Relic Archive Français révèle l'histoire ancienne, les civilisations perdues, les artefacts cachés et les mystères archéologiques."
+    },
+    {
+      "language": "pt",
+      "language_name": "Portuguese",
+      "region": "west",
+      "stagger_index": 4,
+      "brand_name": "Relic Archive Português",
+      "target_country": "BR",
+      "youtube_language": "pt",
+      "youtube_token_env": "YOUTUBE_REFRESH_TOKEN_PT",
+      "fb_page_id_env": "FB_PAGE_ID_PT",
+      "fb_token_env": "FB_PAGE_ACCESS_TOKEN_PT",
+      "voice": "pt-BR-AntonioNeural",
+      "watermark": "RELIC ARCHIVE PORTUGUÊS",
+      "youtube_keywords": [
+        "história antiga",
+        "civilizações perdidas",
+        "mistérios arqueológicos",
+        "história proibida",
+        "artefatos ocultos",
+        "engenharia antiga inexplicável",
+        "Relic Archive Português"
+      ],
+      "channel_description": "Relic Archive Português revela a história antiga, civilizações perdidas, artefatos ocultos e mistérios arqueológicos."
+    },
+    {
+      "language": "ja",
+      "language_name": "Japanese",
+      "region": "asia",
+      "stagger_index": 5,
+      "brand_name": "Relic Archive 日本語",
+      "target_country": "JP",
+      "youtube_language": "ja",
+      "youtube_token_env": "YOUTUBE_REFRESH_TOKEN_JA",
+      "fb_page_id_env": "FB_PAGE_ID_JA",
+      "fb_token_env": "FB_PAGE_ACCESS_TOKEN_JA",
+      "voice": "ja-JP-KeitaNeural",
+      "watermark": "RELIC ARCHIVE 日本語",
+      "youtube_keywords": [
+        "古代史",
+        "失われた文明",
+        "考古学の謎",
+        "禁断の歴史",
+        "隠された遺物",
+        "オーパーツ",
+        "Relic Archive 日本語"
+      ],
+      "channel_description": "Relic Archive 日本語は、古代史、失われた文明、隠された遺物、そして現代科学でも解明できない古代技術の謎に迫ります。"
+    },
+    {
+      "language": "ko",
+      "language_name": "Korean",
+      "region": "asia",
+      "stagger_index": 6,
+      "brand_name": "Relic Archive 한국어",
+      "target_country": "KR",
+      "youtube_language": "ko",
+      "youtube_token_env": "YOUTUBE_REFRESH_TOKEN_KO",
+      "fb_page_id_env": "FB_PAGE_ID_KO",
+      "fb_token_env": "FB_PAGE_ACCESS_TOKEN_KO",
+      "voice": "ko-KR-InJoonNeural",
+      "watermark": "RELIC ARCHIVE 한국어",
+      "youtube_keywords": [
+        "고대사",
+        "잃어버린 문명",
+        "고고학 미스터리",
+        "금지된 역사",
+        "숨겨진 유물",
+        "오파츠",
+        "Relic Archive 한국어"
+      ],
+      "channel_description": "Relic Archive 한국어는 고대 역사, 잃어버린 문명, 숨겨진 유물과 설명할 수 없는 고대 공학의 미스터리를 탐구합니다."
+    }
+  ]
+}

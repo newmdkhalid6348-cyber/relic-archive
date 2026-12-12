@@ -1,0 +1,38 @@
+name: Relic Archive — Publish YouTube Only
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'Video format'
+        required: true
+        default: 'short'
+        type: choice
+        options:
+          - short
+          - medium
+          - deep_dive
+      region:
+        description: 'Target region'
+        required: true
+        default: 'all'
+        type: choice
+        options:
+          - all
+          - west
+          - asia
+      topic:
+        description: 'Optional custom topic'
+        required: false
+        default: ''
+        type: string
+
+jobs:
+  publish-youtube:
+    uses: ./.github/workflows/generate_video.yml
+    with:
+      mode: ${{ inputs.mode }}
+      region: ${{ inputs.region }}
+      topic: ${{ inputs.topic }}
+      platform: youtube
+    secrets: inherit
