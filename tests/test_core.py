@@ -13,7 +13,12 @@ from engine.config import (
 )
 from engine.db import DatabaseClient
 from engine.media_fetcher import sanitize_flux_prompt
-from engine.voice_synthesizer import _split_text_sentence_safe
+from engine.voice_synthesizer import (
+    TimedScene,
+    _group_boundaries,
+    _split_text_sentence_safe,
+    _write_ass_subtitles,
+)
 
 
 def test_seven_channels_configured() -> None:
@@ -97,3 +102,22 @@ def test_sentence_safe_chunking() -> None:
     chunks = _split_text_sentence_safe(long_text, max_chars=2400)
     assert len(chunks) >= 3
     assert all(len(c) <= 2400 for c in chunks)
+
+
+def test_shorts_subtitles_safe_zone_and_grouping(tmp_path: Path) -> None:
+    bounds = [
+        (0.0, 0.3, "Vinte"),
+        (0.3, 0.2, "e"),
+        (0.5, 0.4, "quatro"),
+        (0.9, 0.5, "cavernas"),
+        (1.4, 0.6, "gigantescas"),
+    ]
+    groups = _group_boundaries(bounds, is_portrait=True, language="pt")
+    assert all(len(txt) <= 18 for _, _, txt in groups)
+
+    ass_file = tmp_path / "test.ass"
+    scenes = [TimedScene(0, "Vinte e quatro cavernas gigantescas", "temple", 0.0, 2.2)]
+    _write_ass_subtitles(ass_file, bounds, scenes, 1080, 1920, "pt")
+    content = ass_file.read_text(encoding="utf-8")
+    assert ",120,190,500,1" in content
+

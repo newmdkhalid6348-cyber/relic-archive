@@ -93,9 +93,12 @@ def compose_video(
 
     ass_escaped = ass_path.resolve().as_posix().replace(":", r"\:")
     safe_wm = watermark_text.replace("'", "").replace(":", "")
+    is_portrait = spec.height > spec.width
+    wm_pos = "x=44:y=165" if is_portrait else "x=w-tw-42:y=36"
+    wm_size = 22 if is_portrait else 26
     wm_filter = (
-        f"drawtext=text='{safe_wm}':fontcolor=0xD4AF37@0.55:fontsize=26:"
-        f"x=w-tw-36:y=36"
+        f"drawtext=text='{safe_wm}':fontcolor=0xD4AF37@0.55:fontsize={wm_size}:"
+        f"{wm_pos}"
     )
 
     out_video.parent.mkdir(parents=True, exist_ok=True)

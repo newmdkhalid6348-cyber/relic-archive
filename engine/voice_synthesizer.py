@@ -93,7 +93,9 @@ async def _synthesize_chunk(
     text: str, voice: str, rate_str: str, out_mp3: Path
 ) -> List[Tuple[float, float, str]]:
     """Synthesize one text chunk and collect WordBoundary (offset_sec, dur_sec, word)."""
-    communicate = edge_tts.Communicate(text=text, voice=voice, rate=rate_str)
+    communicate = edge_tts.Communicate(
+        text=text, voice=voice, rate=rate_str, boundary="WordBoundary"
+    )
     boundaries: List[Tuple[float, float, str]] = []
     with out_mp3.open("wb") as f:
         async for chunk in communicate.stream():
@@ -222,6 +224,42 @@ def synthesize_voice_and_subtitles(
     return best_audio, ass_path, timed_scenes, total_duration
 
 
+def _group_boundaries(
+    boundaries: List[Tuple[float, float, str]],
+    is_portrait: bool,
+    language: str,
+) -> List[Tuple[float, float, str]]:
+    """Group word boundaries into punchy, safe-zone-friendly caption slices."""
+    is_cjk = language in {"ja", "ko"}
+    max_words = 3 if is_portrait else 7
+    max_chars = (10 if is_cjk else 18) if is_portrait else (20 if is_cjk else 42)
+    sep = "" if language == "ja" else " "
+
+    groups: List[Tuple[float, float, str]] = []
+    cur: List[Tuple[float, float, str]] = []
+    cur_len = 0
+
+    for off, dur, word in boundaries:
+        w = word.replace("{", "").replace("}", "").strip()
+        if not w:
+            continue
+        add_len = len(w) + (1 if (cur and sep) else 0)
+        if cur and (len(cur) >= max_words or cur_len + add_len > max_chars):
+            start = cur[0][0]
+            end = max(start + 0.28, cur[-1][0] + cur[-1][1] + 0.06)
+            groups.append((start, end, sep.join(x[2] for x in cur)))
+            cur = []
+            cur_len = 0
+        cur.append((off, dur, w))
+        cur_len += add_len
+
+    if cur:
+        start = cur[0][0]
+        end = max(start + 0.28, cur[-1][0] + cur[-1][1] + 0.06)
+        groups.append((start, end, sep.join(x[2] for x in cur)))
+    return groups
+
+
 def _write_ass_subtitles(
     ass_path: Path,
     boundaries: List[Tuple[float, float, str]],
@@ -231,8 +269,10 @@ def _write_ass_subtitles(
     language: str,
 ) -> None:
     is_portrait = height > width
-    font_size = 64 if is_portrait else 48
-    margin_v = 260 if is_portrait else 70
+    font_size = 58 if is_portrait else 50
+    margin_l = 120 if is_portrait else 140
+    margin_r = 190 if is_portrait else 140
+    margin_v = 500 if is_portrait else 72
     font_name = "Noto Sans CJK JP" if language == "ja" else (
         "Noto Sans CJK KR" if language == "ko" else "Montserrat"
     )
@@ -242,12 +282,12 @@ def _write_ass_subtitles(
 ScriptType: v4.00+
 PlayResX: {width}
 PlayResY: {height}
-WrapStyle: 1
+WrapStyle: 2
 ScaledBorderAndShadow: yes
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Default,{font_name},{font_size},&H00F5F2EB,{gold_ass},&H000B0C10,&H80000000,-1,0,0,0,100,100,0,0,1,4,2,2,60,60,{margin_v},1
+Style: Default,{font_name},{font_size},&H00FFFFFF,{gold_ass},&H000B0C10,&H90000000,-1,0,0,0,100,100,0,0,1,5,2,2,{margin_l},{margin_r},{margin_v},1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -255,23 +295,28 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     lines: List[str] = [header]
 
     if boundaries:
-        group_size = 4 if is_portrait else 8
-        for i in range(0, len(boundaries), group_size):
-            grp = boundaries[i : i + group_size]
-            start = grp[0][0]
-            end = max(start + 0.35, grp[-1][0] + grp[-1][1] + 0.08)
-            txt = " ".join(w for _, _, w in grp).strip()
-            if language in {"ja", "ko"}:
-                txt = "".join(w for _, _, w in grp).strip()
-            txt = txt.replace("{", "").replace("}", "")
+        for start, end, txt in _group_boundaries(boundaries, is_portrait, language):
             lines.append(
                 f"Dialogue: 0,{_format_ass_time(start)},{_format_ass_time(end)},Default,,0,0,0,,{txt}\n"
             )
     else:
+        max_words = 3 if is_portrait else 7
+        max_cjk = 10 if is_portrait else 20
         for sc in timed_scenes:
-            txt = sc.narration.replace("\n", " ").replace("{", "").replace("}", "")
-            lines.append(
-                f"Dialogue: 0,{_format_ass_time(sc.start_sec)},{_format_ass_time(sc.end_sec)},Default,,0,0,0,,{txt}\n"
-            )
+            clean = sc.narration.replace("\n", " ").replace("{", "").replace("}", "").strip()
+            if not clean:
+                continue
+            if language == "ja" and " " not in clean:
+                slices = [clean[i : i + max_cjk] for i in range(0, len(clean), max_cjk)]
+            else:
+                words = clean.split()
+                slices = [" ".join(words[i : i + max_words]) for i in range(0, len(words), max_words)]
+            step = max(0.3, (sc.end_sec - sc.start_sec) / len(slices))
+            for idx, txt in enumerate(slices):
+                s_t = sc.start_sec + idx * step
+                e_t = sc.end_sec if idx == len(slices) - 1 else s_t + step
+                lines.append(
+                    f"Dialogue: 0,{_format_ass_time(s_t)},{_format_ass_time(e_t)},Default,,0,0,0,,{txt}\n"
+                )
 
     ass_path.write_text("".join(lines), encoding="utf-8")
