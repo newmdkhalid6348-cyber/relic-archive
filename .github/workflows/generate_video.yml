@@ -73,8 +73,11 @@ jobs:
       - name: Install FFmpeg and multilingual fonts
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq ffmpeg fonts-montserrat fonts-noto-cjk fontconfig
-          fc-cache -f
+          sudo apt-get install -y -qq ffmpeg fonts-noto-cjk fontconfig curl
+          sudo mkdir -p /usr/local/share/fonts/montserrat
+          sudo curl -fsSL -o /usr/local/share/fonts/montserrat/Montserrat-Bold.ttf "https://raw.githubusercontent.com/JulietaUla/Montserrat/master/fonts/ttf/Montserrat-Bold.ttf" || true
+          sudo curl -fsSL -o /usr/local/share/fonts/montserrat/Montserrat-Black.ttf "https://raw.githubusercontent.com/JulietaUla/Montserrat/master/fonts/ttf/Montserrat-Black.ttf" || true
+          sudo fc-cache -f
 
       - name: Install Python dependencies
         run: |
