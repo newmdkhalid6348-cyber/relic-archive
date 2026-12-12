@@ -36,20 +36,27 @@ class ScriptGenerator:
         if not api_key:
             raise RuntimeError("GEMINI_API_KEY is not set.")
         self.client = genai.Client(api_key=api_key)
-        self.model = os.getenv("GEMINI_MODEL", "gemini-2.5-flash")
+        self.model = os.getenv("GEMINI_MODEL", "gemini-3.5-flash")
+        self.fallback_models = ["gemini-3.5-flash-lite", "gemini-flash-latest"]
 
     def _generate_json(self, prompt: str) -> Dict[str, Any]:
-        resp = self.client.models.generate_content(
-            model=self.model,
-            contents=prompt,
-            config=types.GenerateContentConfig(
-                response_mime_type="application/json",
-                temperature=0.85,
-            ),
-        )
-        raw = (resp.text or "").strip()
-        raw = re.sub(r"^```json\s*|\s*```$", "", raw, flags=re.IGNORECASE).strip()
-        return json.loads(raw)
+        last_err: Optional[Exception] = None
+        for model_name in [self.model] + [m for m in self.fallback_models if m != self.model]:
+            try:
+                resp = self.client.models.generate_content(
+                    model=model_name,
+                    contents=prompt,
+                    config=types.GenerateContentConfig(
+                        response_mime_type="application/json",
+                        temperature=0.85,
+                    ),
+                )
+                raw = (resp.text or "").strip()
+                raw = re.sub(r"^```json\s*|\s*```$", "", raw, flags=re.IGNORECASE).strip()
+                return json.loads(raw)
+            except Exception as exc:
+                last_err = exc
+        raise RuntimeError(f"Gemini generation failed across models: {last_err}")
 
     def pick_unique_topic(
         self, format_type: str, forced_topic: Optional[str] = None

@@ -76,7 +76,7 @@ class MediaFetcher:
             "Authorization": f"Bearer {self.cf_token}",
             "Content-Type": "application/json",
         }
-        payload = {"prompt": prompt, "num_steps": 4}
+        payload = {"prompt": prompt, "steps": 4}
         try:
             resp = requests.post(url, headers=headers, json=payload, timeout=90)
             if resp.status_code == 429:
