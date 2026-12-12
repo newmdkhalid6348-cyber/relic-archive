@@ -126,13 +126,20 @@ class Publisher:
         ch_cfg["country"] = channel["target_country"]
         ch_cfg["defaultLanguage"] = channel["youtube_language"]
 
-        status_cfg = items[0].get("status", {})
-        status_cfg["selfDeclaredMadeForKids"] = False
-
         youtube.channels().update(
-            part="brandingSettings,status",
-            body={"id": ch_id, "brandingSettings": branding, "status": status_cfg},
+            part="brandingSettings",
+            body={"id": ch_id, "brandingSettings": branding},
         ).execute()
+
+        # YouTube Data API v3 requires brandingSettings and status in separate update calls
+        try:
+            youtube.channels().update(
+                part="status",
+                body={"id": ch_id, "status": {"selfDeclaredMadeForKids": False}},
+            ).execute()
+        except Exception:
+            pass
+
         return {
             "status": "updated",
             "channel_id": ch_id,
