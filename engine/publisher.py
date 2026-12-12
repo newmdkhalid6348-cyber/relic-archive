@@ -114,7 +114,7 @@ class Publisher:
         if not refresh_token:
             return {"status": "skipped", "reason": "Missing refresh token"}
         youtube = self._build_youtube_service(refresh_token)
-        mine = youtube.channels().list(part="id,brandingSettings", mine=True).execute()
+        mine = youtube.channels().list(part="id,brandingSettings,status", mine=True).execute()
         items = mine.get("items") or []
         if not items:
             return {"status": "error", "reason": "No channel found"}
@@ -126,11 +126,19 @@ class Publisher:
         ch_cfg["country"] = channel["target_country"]
         ch_cfg["defaultLanguage"] = channel["youtube_language"]
 
+        status_cfg = items[0].get("status", {})
+        status_cfg["selfDeclaredMadeForKids"] = False
+
         youtube.channels().update(
-            part="brandingSettings",
-            body={"id": ch_id, "brandingSettings": branding},
+            part="brandingSettings,status",
+            body={"id": ch_id, "brandingSettings": branding, "status": status_cfg},
         ).execute()
-        return {"status": "updated", "channel_id": ch_id}
+        return {
+            "status": "updated",
+            "channel_id": ch_id,
+            "country": channel["target_country"],
+            "language": channel["youtube_language"],
+        }
 
     def _ensure_fb_schedule_ts(self, publish_at_utc: datetime) -> int:
         now = datetime.now(timezone.utc)
