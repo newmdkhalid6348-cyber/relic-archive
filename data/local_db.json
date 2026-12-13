@@ -19,6 +19,13 @@
       "format_type": "short",
       "region": "asia",
       "created_at": "2026-12-13T02:10:00.151366+00:00"
+    },
+    {
+      "topic": "The Unexplained Vitrified Stone Forts of Prehistoric Scotland",
+      "normalized_topic": "the unexplained vitrified stone forts of prehistoric scotland",
+      "format_type": "short",
+      "region": "west",
+      "created_at": "2026-12-13T10:03:50.332675+00:00"
     }
   ],
   "videos": [
@@ -165,6 +172,86 @@
       "facebook_video_id": "2123178718880403",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-13T06:05:00+00:00"
+    },
+    {
+      "id": "6c7120f4-14ae-43b6-afd3-4a28c90a11dc",
+      "created_at": "2026-12-13T10:09:40.249305+00:00",
+      "run_id": "20261213_0959_b0b933",
+      "topic": "The Unexplained Vitrified Stone Forts of Prehistoric Scotland",
+      "language": "en",
+      "format_type": "short",
+      "title": "The Prehistoric Scottish Forts Melted into Glass",
+      "duration_seconds": 42.19,
+      "youtube_video_id": "76Rr5OAQwug",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-13T14:00:00+00:00",
+      "facebook_video_id": "1583370900233406",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-13T14:00:00+00:00"
+    },
+    {
+      "id": "9c295f7e-e03d-469e-8802-204110865f38",
+      "created_at": "2026-12-13T10:14:49.400757+00:00",
+      "run_id": "20261213_0959_b0b933",
+      "topic": "The Unexplained Vitrified Stone Forts of Prehistoric Scotland",
+      "language": "es",
+      "format_type": "short",
+      "title": "El Enigma de los Fuertes Vitrificados de Escocia | Arqueología Prohibida",
+      "duration_seconds": 39.55,
+      "youtube_video_id": "fu2qKXEvjQU",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-13T14:05:00+00:00",
+      "facebook_video_id": "1856788758983787",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-13T14:05:00+00:00"
+    },
+    {
+      "id": "210157e7-e785-44a9-89ad-1083ee742172",
+      "created_at": "2026-12-13T10:19:57.799004+00:00",
+      "run_id": "20261213_0959_b0b933",
+      "topic": "The Unexplained Vitrified Stone Forts of Prehistoric Scotland",
+      "language": "de",
+      "format_type": "short",
+      "title": "Unmögliche Hitze: Das Rätsel der verglasten Burgen Schottlands",
+      "duration_seconds": 43.9,
+      "youtube_video_id": "q6n80rMVQmo",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-13T14:10:00+00:00",
+      "facebook_video_id": "2065673054111218",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-13T14:10:00+00:00"
+    },
+    {
+      "id": "f27f97d9-40cf-4743-9161-3287572ce229",
+      "created_at": "2026-12-13T10:25:08.309418+00:00",
+      "run_id": "20261213_0959_b0b933",
+      "topic": "The Unexplained Vitrified Stone Forts of Prehistoric Scotland",
+      "language": "fr",
+      "format_type": "short",
+      "title": "Le Mystère des Forts Vitrifiés d'Écosse",
+      "duration_seconds": 38.35,
+      "youtube_video_id": "gQf25iG_cZw",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-13T14:15:00+00:00",
+      "facebook_video_id": "1181766307625932",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-13T14:15:00+00:00"
+    },
+    {
+      "id": "4dc13f4f-7ee6-490f-b4a1-bfd5cbb20fb0",
+      "created_at": "2026-12-13T10:30:18.091972+00:00",
+      "run_id": "20261213_0959_b0b933",
+      "topic": "The Unexplained Vitrified Stone Forts of Prehistoric Scotland",
+      "language": "pt",
+      "format_type": "short",
+      "title": "O Mistério Impossível dos Fortes Vitrificados da Escócia",
+      "duration_seconds": 39.17,
+      "youtube_video_id": "RzNbAPxKGgs",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-13T14:20:00+00:00",
+      "facebook_video_id": "1789079319241353",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-13T14:20:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -226,7 +313,17 @@
     "pixabay:1029360",
     "pixabay:4862707",
     "pixabay:5747420",
-    "pixabay:8402052"
+    "pixabay:8402052",
+    "pixabay:10093235",
+    "pixabay:7525194",
+    "pixabay:8380757",
+    "pixabay:5933426",
+    "pixabay:7530678",
+    "pixabay:4272058",
+    "pixabay:4872405",
+    "pixabay:5286208",
+    "pixabay:10115390",
+    "pixabay:4333722"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -245,6 +342,14 @@
       "message": "Started 20261213_0209_451d8a: The Acoustic Resonance Mystery of Malta's Prehistoric Underground Hypogeum (short/asia)",
       "metadata": {},
       "created_at": "2026-12-13T02:10:00.152012+00:00"
+    },
+    {
+      "run_id": "20261213_0959_b0b933",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261213_0959_b0b933: The Unexplained Vitrified Stone Forts of Prehistoric Scotland (short/west)",
+      "metadata": {},
+      "created_at": "2026-12-13T10:03:50.333175+00:00"
     }
   ]
 }
