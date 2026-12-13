@@ -100,6 +100,31 @@
       "youtube_video_id": "XdVGnFRwD-0",
       "facebook_video_id": "1124778623930584",
       "recorded_at": "2026-12-13T17:00:41.953059+00:00"
+    },
+    {
+      "language": "en",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The Acoustic Anomalies of Costa Rica's Mysterious Stone Spheres",
+      "normalized_title": "costa rica s singing spheres part 1 5",
+      "title": "Costa Rica's Singing Spheres Part 1/5",
+      "description": "Deep within the dense rainforests of Costa Rica lie dozens of perfectly spherical stones, carved by unknown hands with impossible precision. But their physical perfection is only the beginning—archaeologists have discovered they produce inexplicable acoustic frequencies when touched. What purpose did these giant monoliths serve in the ancient world?\n\nFollow Relic Archive as we decode the forbidden archaeology of Mesoamerica. #CostaRicaSpheres #ForbiddenArchaeology #AcousticAnomalies #AncientMysteries #LostCivilization",
+      "description_signature": "6d10680e84376962",
+      "hashtags": [
+        "#CostaRicaSpheres",
+        "#ForbiddenArchaeology",
+        "#AcousticAnomalies",
+        "#AncientMysteries",
+        "#LostCivilization"
+      ],
+      "script_hash": "83a14e8f9a5917b4125fba16e14e32f1fff161c5026ffb3c27100d7715760148",
+      "series_id": "en_20261213_1740",
+      "episode_num": 1,
+      "publish_date_bdt": "2026-12-14",
+      "publish_at_utc": "2026-12-13T22:40:00+00:00",
+      "youtube_video_id": "Blzzx2dfMio",
+      "facebook_video_id": "1680554800184599",
+      "recorded_at": "2026-12-13T17:48:09.888526+00:00"
     }
   ],
   "series_state": {
@@ -120,6 +145,12 @@
       "episode": 1,
       "theme": "The Enigmatic Piri Reis Map and Antarctic Coastline",
       "updated_at": "2026-12-13T16:50:14.281535+00:00"
+    },
+    "en": {
+      "series_id": "en_20261213_1740",
+      "episode": 1,
+      "theme": "The Acoustic Anomalies of Costa Rica's Mysterious Stone Spheres",
+      "updated_at": "2026-12-13T17:48:09.888534+00:00"
     }
   }
 }
