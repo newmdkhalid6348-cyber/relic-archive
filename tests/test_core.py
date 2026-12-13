@@ -6,6 +6,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 from engine.config import (
+    FORMAT_SPECS,
     compute_publish_time_utc,
     get_channels,
     resolve_font_for_language,
@@ -13,6 +14,7 @@ from engine.config import (
 )
 from engine.db import DatabaseClient
 from engine.media_fetcher import sanitize_flux_prompt
+from engine.script_generator import ScriptGenerator
 from engine.voice_synthesizer import (
     TimedScene,
     _group_boundaries,
@@ -121,4 +123,35 @@ def test_shorts_subtitles_safe_zone_and_grouping(tmp_path: Path) -> None:
     content = ass_file.read_text(encoding="utf-8")
     assert ",100,215,540,1" in content
     assert "WrapStyle: 0" in content
+
+
+def test_longform_chapter_expansion_guarantees_min_words(tmp_path: Path) -> None:
+    db = DatabaseClient(local_path=tmp_path / "local_db.json", use_supabase=False)
+    sg = ScriptGenerator.__new__(ScriptGenerator)
+    sg.db = db
+
+    call_count = {"n": 0}
+
+    def fake_json(prompt: str):
+        call_count["n"] += 1
+        if "chapters" in prompt and "Return JSON only" in prompt and "scenes" not in prompt:
+            return {
+                "title": "Mystery of Göbekli Tepe",
+                "thumbnail_text": "BURIED TEMPLE",
+                "description": "Deep documentary",
+                "tags": ["history"],
+                "sfx_mood": "space",
+                "chapters": [{"chapter_title": f"Ch {i}", "focus": "clues"} for i in range(1, 5)],
+            }
+        # Deliberately return ~280 words per chapter (< 350) so auto-expansion triggers
+        scene_text = " ".join(["Ancient megalithic stone pillars carved before pottery existed."] * 7)
+        return {"scenes": [{"narration": scene_text, "visual_prompt": "ancient temple"} for _ in range(5)]}
+
+    sg._generate_json = fake_json  # type: ignore[method-assign]
+    ch = get_channels("all")[0]
+    res = sg.generate_localized_script("Göbekli Tepe", ch, "medium")
+    word_count = ScriptGenerator._estimate_spoken_words(res["scenes"], "en")
+    assert word_count >= FORMAT_SPECS["medium"].min_words
+    assert call_count["n"] > 5
+
 

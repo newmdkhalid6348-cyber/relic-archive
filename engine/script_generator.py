@@ -49,6 +49,7 @@ class ScriptGenerator:
                     config=types.GenerateContentConfig(
                         response_mime_type="application/json",
                         temperature=0.85,
+                        max_output_tokens=8192,
                     ),
                 )
                 raw = (resp.text or "").strip()
@@ -108,8 +109,8 @@ Return JSON only:
         brand_name = channel["brand_name"]
         target_country = channel["target_country"]
 
-        if format_type == "deep_dive":
-            return self._generate_deep_dive_script(master_topic, channel, spec)
+        if format_type in {"medium", "deep_dive"}:
+            return self._generate_longform_script(master_topic, channel, spec)
 
         prompt = f"""You are the Head Scriptwriter for "{brand_name}" ({lang_name}, target audience: {target_country}).
 Niche: {NICHE_DESCRIPTION}.
@@ -143,25 +144,49 @@ Return valid JSON only:
         data = self._generate_json(prompt)
         return self._normalize_script_payload(data, channel, spec)
 
-    def _generate_deep_dive_script(
+    @staticmethod
+    def _estimate_spoken_words(scenes: List[Dict[str, str]], language: str) -> int:
+        """Estimate spoken word-equivalents for both spaced (Latin/KO) and non-spaced (JA) scripts."""
+        total = 0
+        for sc in scenes:
+            txt = (sc.get("narration") or "").strip()
+            if not txt:
+                continue
+            if language == "ja":
+                # Japanese averages ~2.4 characters per English-equivalent spoken word
+                total += max(1, int(round(len(re.sub(r"\s+", "", txt)) / 2.4)))
+            elif language == "ko":
+                # Korean eojeol words are slightly denser (~1.25x English word duration)
+                total += max(1, int(round(len(txt.split()) * 1.25)))
+            else:
+                total += len(txt.split())
+        return total
+
+    def _generate_longform_script(
         self,
         master_topic: str,
         channel: Dict[str, Any],
         spec: Any,
     ) -> Dict[str, Any]:
-        """Generate a 30-40 minute documentary by outlining 6 chapters and expanding each."""
+        """
+        Generate 8-12m (medium) or 30-40m (deep_dive) scripts via multi-chapter calls
+        plus automatic continuation chapters until spec.min_words is reached.
+        """
         lang = channel["language"]
         lang_name = channel["language_name"]
         brand_name = channel["brand_name"]
+        num_chapters = 4 if spec.name == "medium" else 10
+        target_min_label = "10-minute" if spec.name == "medium" else "35-minute"
 
         outline_prompt = f"""You are the Executive Producer of "{brand_name}" ({lang_name}).
 Master Topic: "{master_topic}"
 Niche: {NICHE_DESCRIPTION}.
 
-Create a 6-chapter documentary outline for a 35-minute deep-dive film.
+Create a {num_chapters}-chapter documentary outline for a {target_min_label} documentary film.
+Each chapter must explore a distinct historical layer, artifact analysis, ancient engineering clue, or suppressed discovery.
 Return JSON only:
 {{
-  "title": "Epic documentary title in {lang_name} (max 75 chars)",
+  "title": "High-CTR documentary title in {lang_name} (max 75 chars)",
   "thumbnail_text": "2-3 punchy words in {lang_name}",
   "description": "Detailed 2-paragraph documentary description in {lang_name} with 5 hashtags",
   "tags": ["tag1", "tag2", "tag3", "tag4", "tag5", "tag6", "tag7"],
@@ -171,24 +196,36 @@ Return JSON only:
   ]
 }}"""
         outline = self._generate_json(outline_prompt)
-        chapters = outline.get("chapters", [])[:6]
-        if not chapters:
-            chapters = [{"chapter_title": f"Part {i}", "focus": master_topic} for i in range(1, 7)]
+        chapters = outline.get("chapters", [])[:num_chapters]
+        while len(chapters) < num_chapters:
+            idx_n = len(chapters) + 1
+            chapters.append(
+                {"chapter_title": f"Part {idx_n}", "focus": f"Deeper mystery of {master_topic}"}
+            )
 
         all_scenes: List[Dict[str, str]] = []
-        scenes_per_chapter = max(9, spec.min_scenes // len(chapters))
-        words_per_chapter = max(750, spec.target_duration * 2 // len(chapters))
+        scenes_per_chapter = max(6, spec.min_scenes // num_chapters)
+        words_per_chapter = max(380, spec.target_duration * 2 // num_chapters)
 
-        for idx, ch in enumerate(chapters):
-            hook_note = (
-                "Start with an unforgettable 8-second Curiosity-Gap Hook."
-                if idx == 0
-                else "Transition seamlessly from the previous chapter with escalating mystery."
-            )
-            ch_prompt = f"""Write Chapter {idx + 1} of {len(chapters)} for "{brand_name}" in {lang_name} ({lang}).
+        def _append_chapter(ch_idx: int, ch_title: str, ch_focus: str, is_extra: bool = False) -> None:
+            if ch_idx == 0:
+                hook_note = (
+                    "Start the very first 2-3 seconds with a shocking Curiosity-Gap Scroll-Stopper hook "
+                    "and sustain deep mystery."
+                )
+            elif is_extra:
+                prev_tail = all_scenes[-1]["narration"][-140:] if all_scenes else master_topic
+                hook_note = (
+                    f'Continue seamlessly after: "...{prev_tail}" — reveal an overlooked forensic detail, '
+                    "comparative ancient site, or modern scientific anomaly without repeating earlier points."
+                )
+            else:
+                hook_note = "Transition seamlessly from the previous chapter with escalating mystery and open loops."
+
+            ch_prompt = f"""Write Chapter {ch_idx + 1} for "{brand_name}" in {lang_name} ({lang}).
 Topic: "{master_topic}"
-Chapter: "{ch.get('chapter_title')}" — {ch.get('focus')}
-Target: ~{words_per_chapter} spoken words split across {scenes_per_chapter} scenes.
+Chapter: "{ch_title}" — {ch_focus}
+Target length: at least {words_per_chapter} spoken words (rich, detailed documentary storytelling) split across {scenes_per_chapter} scenes.
 {hook_note}
 {STYLE_RULES}
 
@@ -196,7 +233,7 @@ Return JSON only:
 {{
   "scenes": [
     {{
-      "narration": "Rich documentary narration in {lang_name}",
+      "narration": "Detailed, atmospheric documentary narration in {lang_name} (never brief summaries)",
       "visual_prompt": "Stylized dark cinematic digital illustration..."
     }}
   ]
@@ -210,6 +247,21 @@ Return JSON only:
                             "visual_prompt": str(sc["visual_prompt"]).strip(),
                         }
                     )
+
+        for idx, ch in enumerate(chapters):
+            _append_chapter(idx, str(ch.get("chapter_title", f"Part {idx + 1}")), str(ch.get("focus", master_topic)))
+
+        # Guarantee minimum length for 8-12m and 30-40m by adding continuation chapters if Gemini wrote short
+        max_extra = 3 if spec.name == "medium" else 5
+        extra_i = 0
+        while self._estimate_spoken_words(all_scenes, lang) < spec.min_words and extra_i < max_extra:
+            _append_chapter(
+                len(chapters) + extra_i,
+                f"Hidden Evidence & Unanswered Anomalies ({extra_i + 1})",
+                f"Further unexplored archaeological evidence and structural paradoxes of {master_topic}",
+                is_extra=True,
+            )
+            extra_i += 1
 
         payload = {
             "title": outline.get("title", master_topic),
