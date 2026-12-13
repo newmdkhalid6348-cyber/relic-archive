@@ -243,3 +243,29 @@ def test_publisher_youtube_quota_exceeded_still_completes_facebook(tmp_path: Pat
     assert res["youtube"]["status"] == "quota_exceeded"
     assert res["facebook"]["status"] == "scheduled"
     assert mock_fb.called
+
+
+def test_gemini_fallback_on_503_recovers(tmp_path: Path, monkeypatch) -> None:
+    monkeypatch.setenv("GEMINI_API_KEY", "dummy-key")
+    db = DatabaseClient(local_path=tmp_path / "local_db.json", use_supabase=False)
+    hist = HistoryManager(history_path=tmp_path / "history.json")
+    sg = ScriptGenerator(db, history=hist)
+
+    calls = []
+
+    class FakeResp:
+        text = '{"topic": "Ancient Bagdad Battery", "angle": "electrolytic relic"}'
+
+    class FakeModels:
+        def generate_content(self, model, contents, config):
+            calls.append(model)
+            if model == "gemini-3.5-flash":
+                raise RuntimeError("503 UNAVAILABLE")
+            return FakeResp()
+
+    sg.client = type("FakeClient", (), {"models": FakeModels()})()  # type: ignore[assignment]
+    with patch("engine.script_generator.time.sleep"):
+        out = sg._generate_json("Pick topic")
+    assert out["topic"] == "Ancient Bagdad Battery"
+    assert calls == ["gemini-3.5-flash", "gemini-3.5-flash-lite"]
+

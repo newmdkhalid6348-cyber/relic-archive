@@ -5,6 +5,7 @@ from __future__ import annotations
 import json
 import os
 import re
+import time
 from typing import Any, Dict, List, Optional
 
 from google import genai
@@ -41,28 +42,45 @@ class ScriptGenerator:
         api_key = os.getenv("GEMINI_API_KEY", "").strip()
         if not api_key:
             raise RuntimeError("GEMINI_API_KEY is not set.")
-        self.client = genai.Client(api_key=api_key)
+        self.client = genai.Client(
+            api_key=api_key,
+            http_options=types.HttpOptions(api_version="v1beta"),
+        )
         self.model = os.getenv("GEMINI_MODEL", "gemini-3.5-flash")
-        self.fallback_models = ["gemini-3.5-flash-lite", "gemini-flash-latest"]
+        self.fallback_models = [
+            "gemini-3.5-flash-lite",
+            "gemini-3.8-flash",
+            "gemini-3.7-flash",
+            "gemini-3.6-flash",
+            "gemini-flash-latest",
+        ]
 
     def _generate_json(self, prompt: str) -> Dict[str, Any]:
         last_err: Optional[Exception] = None
-        for model_name in [self.model] + [m for m in self.fallback_models if m != self.model]:
-            try:
-                resp = self.client.models.generate_content(
-                    model=model_name,
-                    contents=prompt,
-                    config=types.GenerateContentConfig(
-                        response_mime_type="application/json",
-                        temperature=0.88,
-                        max_output_tokens=8192,
-                    ),
-                )
-                raw = (resp.text or "").strip()
-                raw = re.sub(r"^```json\s*|\s*```$", "", raw, flags=re.IGNORECASE).strip()
-                return json.loads(raw)
-            except Exception as exc:
-                last_err = exc
+        models_to_try = [self.model] + [m for m in self.fallback_models if m != self.model]
+        for round_idx in range(3):
+            for model_name in models_to_try:
+                try:
+                    resp = self.client.models.generate_content(
+                        model=model_name,
+                        contents=prompt,
+                        config=types.GenerateContentConfig(
+                            response_mime_type="application/json",
+                            temperature=0.88,
+                            max_output_tokens=8192,
+                        ),
+                    )
+                    raw = (resp.text or "").strip()
+                    raw = re.sub(r"^```json\s*|\s*```$", "", raw, flags=re.IGNORECASE).strip()
+                    return json.loads(raw)
+                except Exception as exc:
+                    last_err = exc
+                    err_str = str(exc)
+                    # Only sleep between transient overload/rate errors
+                    if any(k in err_str for k in ("503", "UNAVAILABLE", "429", "RESOURCE_EXHAUSTED")):
+                        time.sleep(2 * (round_idx + 1))
+            if round_idx < 2:
+                time.sleep(8 * (round_idx + 1))
         raise RuntimeError(f"Gemini generation failed across models: {last_err}")
 
     def pick_unique_topic(
