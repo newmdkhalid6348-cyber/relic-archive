@@ -33,6 +33,13 @@
       "format_type": "short",
       "region": "auto",
       "created_at": "2026-12-13T12:56:49.171051+00:00"
+    },
+    {
+      "topic": "The Ancient Magnetic Potbelly Sculptures of Monte Alto",
+      "normalized_topic": "the ancient magnetic potbelly sculptures of monte alto",
+      "format_type": "short",
+      "region": "auto",
+      "created_at": "2026-12-13T14:48:58.751302+00:00"
     }
   ],
   "videos": [
@@ -275,6 +282,22 @@
       "facebook_video_id": "1759708939063096",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-13T17:55:00+00:00"
+    },
+    {
+      "id": "4dbeaef2-f71d-40c1-8303-cd465b45596f",
+      "created_at": "2026-12-13T15:00:10.786659+00:00",
+      "run_id": "20261213_1448_0f4c87",
+      "topic": "The Ancient Magnetic Potbelly Sculptures of Monte Alto",
+      "language": "es",
+      "format_type": "short",
+      "title": "Piedras Magnéticas Imposibles de Monte Alto - Parte 1/5",
+      "duration_seconds": 38.26,
+      "youtube_video_id": "uC3TOpAIY_Y",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-13T19:40:00+00:00",
+      "facebook_video_id": "1186089157229617",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-13T19:40:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -356,7 +379,17 @@
     "pixabay:5824",
     "pixabay:7079780",
     "pixabay:2824739",
-    "pixabay:3102571"
+    "pixabay:3102571",
+    "pixabay:4303278",
+    "pixabay:8122959",
+    "pixabay:5532334",
+    "pixabay:10581596",
+    "pixabay:4301933",
+    "pixabay:4270252",
+    "pixabay:4390973",
+    "pixabay:9413772",
+    "pixabay:10285907",
+    "pixabay:7250697"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -391,6 +424,14 @@
       "message": "Started 20261213_1250_170b38: The Unexplained Cuneiform Script of the Bolivian Fuente Magna Bowl (short_2/short/fr)",
       "metadata": {},
       "created_at": "2026-12-13T12:56:49.171750+00:00"
+    },
+    {
+      "run_id": "20261213_1448_0f4c87",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261213_1448_0f4c87: The Ancient Magnetic Potbelly Sculptures of Monte Alto (short_2/short/es)",
+      "metadata": {},
+      "created_at": "2026-12-13T14:48:58.751903+00:00"
     }
   ]
 }
