@@ -296,6 +296,11 @@ def run_pipeline(
         )
         display_title = en_item["script_data"]["title"] if en_item else master_topic
         display_dur = en_item["duration_seconds"] if en_item else 0
+        dur_str = (
+            f"{int(display_dur // 60)}m {int(display_dur % 60)}s"
+            if display_dur >= 60
+            else f"{display_dur:.1f}s"
+        )
 
         summary_lines = [
             f"⏰ <b>PRE-SCHEDULED ({slot_name.upper()} / {format_type.upper()}) READY!</b>",
@@ -303,7 +308,7 @@ def run_pipeline(
             f"✨ {len(rendered)} Channel(s) Locked &amp; Subtitled!",
             "",
             f"📌 Title: {display_title}",
-            f"⏱ Duration: {display_dur:.1f}s",
+            f"⏱ Duration: {dur_str}",
             f"🏷 Topic: {master_topic}",
             "",
         ]
