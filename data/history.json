@@ -225,6 +225,31 @@
       "youtube_video_id": "d7rMZl_Uyq4",
       "facebook_video_id": "1917068292820334",
       "recorded_at": "2026-12-13T22:54:45.105963+00:00"
+    },
+    {
+      "language": "ko",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The Astronomical Calendar Secrets of Bronze Age Golden Hats",
+      "normalized_title": "3 000년 전 황금 투구에 숨겨진 천문학 비밀 1부 5부",
+      "title": "3,000년 전 황금 투구에 숨겨진 천문학 비밀 1부/5부",
+      "description": "3,000년 전 청동기 유적에서 발굴된 기묘한 황금 모자들. 단순한 권력의 상징이 아니라 태양과 달의 주기를 완벽하게 예측하던 초고대 천문 달력이었습니다.\n\n문자가 없던 시절, 고대인들은 어떻게 이 정교한 은하 주기 공식을 황금에刻인 것일까요? 2부에서 상식을 뒤흔드는 진실이 이어집니다.\n\n#청동기황금모자 #고대천문학 #미스터리유물 #고대달력 #고고학비밀",
+      "description_signature": "2585116aad92c055",
+      "hashtags": [
+        "#청동기황금모자",
+        "#고대천문학",
+        "#미스터리유물",
+        "#고대달력",
+        "#고고학비밀"
+      ],
+      "script_hash": "e6a426129b0cd03c64bad8ae5ad75d7c0e31292eb884712801ace98238009fe6",
+      "series_id": "ko_20261213_2314",
+      "episode_num": 1,
+      "publish_date_bdt": "2026-12-14",
+      "publish_at_utc": "2026-12-14T04:10:00+00:00",
+      "youtube_video_id": "oFmb7BtxLrI",
+      "facebook_video_id": "3186721245053439",
+      "recorded_at": "2026-12-13T23:24:45.869512+00:00"
     }
   ],
   "series_state": {
@@ -257,6 +282,12 @@
       "episode": 1,
       "theme": "The Acoustic Anomalies of Malta's Hal Saflieni Hypogeum",
       "updated_at": "2026-12-13T22:54:45.105968+00:00"
+    },
+    "ko": {
+      "series_id": "ko_20261213_2314",
+      "episode": 1,
+      "theme": "The Astronomical Calendar Secrets of Bronze Age Golden Hats",
+      "updated_at": "2026-12-13T23:24:45.869518+00:00"
     }
   }
 }
