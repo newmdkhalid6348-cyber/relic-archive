@@ -27,29 +27,29 @@
       "recorded_at": "2026-12-13T13:10:35.694234+00:00"
     },
     {
-      "language": "es",
-      "slot_type": "short_2",
-      "format_type": "short",
-      "topic": "The Ancient Magnetic Potbelly Sculptures of Monte Alto",
-      "normalized_title": "piedras magnéticas imposibles de monte alto parte 1 5",
-      "title": "Piedras Magnéticas Imposibles de Monte Alto - Parte 1/5",
-      "description": "Descubre el enigma de las esculturas de Monte Alto en Guatemala, artefactos monolíticos que poseen anomalías magnéticas precisas milenios antes de la invención de la brújula. ¿Cómo lograron sus creadores detectar campos magnéticos invisibles en el basalto antes de esculpirlo?\n\nEsta miniserie explora los mayores desafíos a la arqueología tradicional. Síguenos y activa las notificaciones para descubrir los enigmas sin resolver de nuestro pasado.\n\n#MonteAlto #ArqueologiaProhibida #ArtefactosImposibles #MagnetismoAncestral #MisteriosDeLaHistoria",
-      "description_signature": "8e80ada2c3f08bdb",
+      "language": "fr",
+      "slot_type": "long",
+      "format_type": "medium",
+      "topic": "The Acoustic Anomalies of Peru's Chavin de Huantar",
+      "normalized_title": "le mystère sonore de chavín de huántar les voix des dieux révélées",
+      "title": "Le Mystère Sonore de Chavín de Huántar : Les Voix des Dieux Révélées",
+      "description": "Plongez au cœur des Andes péruviennes pour percer les secrets acoustiques insaisissables du complexe pré-inca de Chavín de Huántar. Des couloirs labyrinthiques souterrains aux mystérieuses trompettes en conque appelées Strombus, cette civilisation ancienne manipulait le son pour induire des états de conscience altérés chez les pèlerins. \n\nCe documentaire explore l'archéologie interdite et les technologies sonores oubliées qui redéfinissent notre compréhension des civilisations perdues. #ChavinDeHuantar #ArcheologieInterdite #MysteresAndins #AcoustiqueAntique #CivilisationsPerdues",
+      "description_signature": "c30acba5e9b98495",
       "hashtags": [
-        "#MonteAlto",
-        "#ArqueologiaProhibida",
-        "#ArtefactosImposibles",
-        "#MagnetismoAncestral",
-        "#MisteriosDeLaHistoria"
+        "#ChavinDeHuantar",
+        "#ArcheologieInterdite",
+        "#MysteresAndins",
+        "#AcoustiqueAntique",
+        "#CivilisationsPerdues"
       ],
-      "script_hash": "49248c5cd5bbd42056ccf03f2de12ed7bf26db502de22e18fcaaebc0cff3e1d2",
-      "series_id": "es_20261213_1448",
-      "episode_num": 1,
+      "script_hash": "33791f048a28f4417cd2028f6739413161cc1adeb34d30aec52364548b0f8674",
+      "series_id": null,
+      "episode_num": null,
       "publish_date_bdt": "2026-12-14",
-      "publish_at_utc": "2026-12-13T19:40:00+00:00",
-      "youtube_video_id": "uC3TOpAIY_Y",
-      "facebook_video_id": "1186089157229617",
-      "recorded_at": "2026-12-13T15:00:10.786315+00:00"
+      "publish_at_utc": "2026-12-13T19:55:00+00:00",
+      "youtube_video_id": "mbOoDlqQKfM",
+      "facebook_video_id": "2290438955218117",
+      "recorded_at": "2026-12-13T15:15:38.295478+00:00"
     }
   ],
   "series_state": {
