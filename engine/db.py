@@ -5,6 +5,7 @@ from __future__ import annotations
 import json
 import os
 import re
+import threading
 import uuid
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -33,6 +34,7 @@ class DatabaseClient:
     ) -> None:
         self.local_path = local_path or LOCAL_DB_PATH
         self.local_path.parent.mkdir(parents=True, exist_ok=True)
+        self._local_lock = threading.Lock()
         self._supabase: Optional[Client] = None
         url = os.getenv("SUPABASE_URL", "").strip()
         key = os.getenv("SUPABASE_KEY", "").strip()
@@ -61,13 +63,15 @@ class DatabaseClient:
             self.local_path.write_text(json.dumps(initial, indent=2), encoding="utf-8")
 
     def _read_local(self) -> Dict[str, Any]:
-        self._ensure_local_file()
-        return json.loads(self.local_path.read_text(encoding="utf-8"))
+        with self._local_lock:
+            self._ensure_local_file()
+            return json.loads(self.local_path.read_text(encoding="utf-8"))
 
     def _write_local(self, data: Dict[str, Any]) -> None:
-        self.local_path.write_text(
-            json.dumps(data, indent=2, ensure_ascii=False), encoding="utf-8"
-        )
+        with self._local_lock:
+            self.local_path.write_text(
+                json.dumps(data, indent=2, ensure_ascii=False), encoding="utf-8"
+            )
 
     # ------------------------------------------------------------------
     # Anti-duplicate topics

@@ -113,12 +113,12 @@ def test_shorts_subtitles_safe_zone_and_grouping(tmp_path: Path) -> None:
         (1.4, 0.6, "gigantescas"),
     ]
     groups = _group_boundaries(bounds, is_portrait=True, language="pt")
-    assert all(len(txt) <= 15 for _, _, txt in groups)
+    assert all(len(txt) <= 32 for _, _, txt in groups)
 
     ass_file = tmp_path / "test.ass"
     scenes = [TimedScene(0, "Vinte e quatro cavernas gigantescas", "temple", 0.0, 2.2)]
     _write_ass_subtitles(ass_file, bounds, scenes, 1080, 1920, "pt")
     content = ass_file.read_text(encoding="utf-8")
-    assert ",110,220,580,1" in content
+    assert ",100,215,540,1" in content
     assert "WrapStyle: 0" in content
 

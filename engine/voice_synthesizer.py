@@ -229,10 +229,10 @@ def _group_boundaries(
     is_portrait: bool,
     language: str,
 ) -> List[Tuple[float, float, str]]:
-    """Group word boundaries into punchy, safe-zone-friendly caption slices."""
+    """Group word boundaries into bold, balanced 2-line safe-zone caption slices."""
     is_cjk = language in {"ja", "ko"}
-    max_words = 3 if is_portrait else 7
-    max_chars = (8 if is_cjk else 15) if is_portrait else (18 if is_cjk else 40)
+    max_words = 5 if is_portrait else 8
+    max_chars = (16 if is_cjk else 32) if is_portrait else (24 if is_cjk else 48)
     sep = "" if language == "ja" else " "
 
     groups: List[Tuple[float, float, str]] = []
@@ -284,10 +284,10 @@ def _write_ass_subtitles(
 ) -> None:
     is_portrait = height > width
     is_cjk = language in {"ja", "ko"}
-    font_size = (50 if is_cjk else 54) if is_portrait else 48
-    margin_l = 110 if is_portrait else 140
-    margin_r = 220 if is_portrait else 140
-    margin_v = 580 if is_portrait else 72
+    font_size = (58 if is_cjk else 66) if is_portrait else 50
+    margin_l = 100 if is_portrait else 140
+    margin_r = 215 if is_portrait else 140
+    margin_v = 540 if is_portrait else 72
     font_name = "Noto Sans CJK JP" if language == "ja" else (
         "Noto Sans CJK KR" if language == "ko" else "Montserrat"
     )
@@ -315,8 +315,8 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
                 f"Dialogue: 0,{_format_ass_time(start)},{_format_ass_time(end)},Default,,0,0,0,,{txt}\n"
             )
     else:
-        max_words = 3 if is_portrait else 7
-        max_cjk = 8 if is_portrait else 18
+        max_words = 5 if is_portrait else 8
+        max_cjk = 16 if is_portrait else 24
         for sc in timed_scenes:
             clean = sc.narration.replace("\n", " ").replace("{", "").replace("}", "").strip()
             if not clean:

@@ -112,38 +112,74 @@ class MediaFetcher:
         language: str,
     ) -> bool:
         query_words = [w for w in re.findall(r"[a-zA-Z]{4,}", prompt)][:4]
-        query = " ".join(query_words) if query_words else "ancient temple ruins"
-        params = {
-            "key": self.pixabay_key,
-            "q": query,
-            "image_type": "photo",
-            "orientation": orientation,
-            "safesearch": "true",
-            "per_page": 25,
-        }
+        candidates = []
+        if query_words:
+            candidates.append(" ".join(query_words))
+            if len(query_words) > 2:
+                candidates.append(" ".join(query_words[:2]))
+        candidates.extend(
+            [
+                "ancient ruins temple",
+                "egypt pyramid stone",
+                "archaeology monument",
+                "dark cave underground",
+                "ancient statue mystery",
+            ]
+        )
+
+        fallback_hits = []
+        for q in candidates:
+            for page in (1, 2):
+                params = {
+                    "key": self.pixabay_key,
+                    "q": q,
+                    "image_type": "photo",
+                    "orientation": orientation,
+                    "safesearch": "true",
+                    "per_page": 40,
+                    "page": page,
+                }
+                try:
+                    resp = requests.get("https://pixabay.com/api/", params=params, timeout=30)
+                    if not resp.ok:
+                        continue
+                    hits = resp.json().get("hits") or []
+                    if not hits:
+                        break
+                    for hit in hits:
+                        mid = str(hit.get("id", ""))
+                        img_url = hit.get("largeImageURL") or hit.get("webformatURL")
+                        if not mid or not img_url:
+                            continue
+                        if self.db.is_media_used(mid, "pixabay"):
+                            fallback_hits.append((mid, img_url))
+                            continue
+                        if self._download_pixabay_hit(img_url, out_path, width, height):
+                            self.db.record_used_media(mid, "pixabay", language)
+                            return True
+                except Exception:
+                    continue
+
+        # Final resort before plain geometric plate: reuse a previously vetted HD photo
+        for _, img_url in fallback_hits[:5]:
+            if self._download_pixabay_hit(img_url, out_path, width, height):
+                return True
+        return False
+
+    def _download_pixabay_hit(
+        self, img_url: str, out_path: Path, width: int, height: int
+    ) -> bool:
         try:
-            resp = requests.get("https://pixabay.com/api/", params=params, timeout=30)
-            if not resp.ok:
+            img_resp = requests.get(img_url, timeout=45)
+            if not img_resp.ok:
                 return False
-            hits = resp.json().get("hits") or []
-            for hit in hits:
-                mid = str(hit.get("id", ""))
-                if not mid or self.db.is_media_used(mid, "pixabay"):
-                    continue
-                img_url = hit.get("largeImageURL") or hit.get("webformatURL")
-                if not img_url:
-                    continue
-                img_resp = requests.get(img_url, timeout=45)
-                if img_resp.ok:
-                    tmp_raw = out_path.with_suffix(".px.jpg")
-                    tmp_raw.write_bytes(img_resp.content)
-                    self._crop_resize(tmp_raw, out_path, width, height)
-                    tmp_raw.unlink(missing_ok=True)
-                    self.db.record_used_media(mid, "pixabay", language)
-                    return True
+            tmp_raw = out_path.with_suffix(".px.jpg")
+            tmp_raw.write_bytes(img_resp.content)
+            self._crop_resize(tmp_raw, out_path, width, height)
+            tmp_raw.unlink(missing_ok=True)
+            return True
         except Exception:
             return False
-        return False
 
     @staticmethod
     def _crop_resize(src: Path, dst: Path, width: int, height: int) -> None:

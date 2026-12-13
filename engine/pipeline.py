@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import os
 import shutil
+import threading
 import uuid
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone
@@ -61,6 +62,9 @@ def _process_single_language(
     media_fetcher: MediaFetcher,
     db: DatabaseClient,
     now_utc: datetime,
+    shared_dir: Optional[Path] = None,
+    scene_locks: Optional[Dict[int, threading.Lock]] = None,
+    locks_guard: Optional[threading.Lock] = None,
 ) -> Dict[str, Any]:
     lang = channel["language"]
     spec = FORMAT_SPECS[format_type]
@@ -85,17 +89,32 @@ def _process_single_language(
     mixed_audio = work_dir / "mixed_audio.m4a"
     mix_voice_with_ambient(voice_mp3, script_data["sfx_mood"], total_dur, mixed_audio)
 
-    # 4. Scene visuals (Flux primary + Pixabay fallback)
+    # 4. Scene visuals (shared across languages in same run to preserve Flux neurons)
     scene_images: List[Path] = []
     for idx, sc in enumerate(timed_scenes):
         img_path = work_dir / f"scene_{idx:03d}.png"
-        media_fetcher.fetch_scene_image(
-            prompt=sc.visual_prompt,
-            out_path=img_path,
-            width=spec.width,
-            height=spec.height,
-            language=lang,
-        )
+        if shared_dir is not None and scene_locks is not None and locks_guard is not None:
+            with locks_guard:
+                lock = scene_locks.setdefault(idx, threading.Lock())
+            with lock:
+                shared_img = shared_dir / f"scene_{idx:03d}.png"
+                if not shared_img.exists():
+                    media_fetcher.fetch_scene_image(
+                        prompt=sc.visual_prompt,
+                        out_path=shared_img,
+                        width=spec.width,
+                        height=spec.height,
+                        language=lang,
+                    )
+            shutil.copy2(shared_img, img_path)
+        else:
+            media_fetcher.fetch_scene_image(
+                prompt=sc.visual_prompt,
+                out_path=img_path,
+                width=spec.width,
+                height=spec.height,
+                language=lang,
+            )
         scene_images.append(img_path)
 
     # 5. Thumbnail (1920x1080)
@@ -167,7 +186,11 @@ def run_pipeline(
         db.record_used_topic(master_topic, format_type=format_type, region=resolved_region)
         db.log_activity("pipeline", f"Started {run_id}: {master_topic} ({format_type}/{resolved_region})", run_id=run_id)
 
-        # Render all languages in parallel (bounded workers to keep RAM/CPU healthy)
+        # Render all languages in parallel (sharing Flux scene images across languages per run)
+        shared_dir = TEMP_DIR / run_id / "_shared_scenes"
+        shared_dir.mkdir(parents=True, exist_ok=True)
+        scene_locks: Dict[int, threading.Lock] = {}
+        locks_guard = threading.Lock()
         max_workers = 2 if format_type == "deep_dive" else 3
         rendered: List[Dict[str, Any]] = []
         with ThreadPoolExecutor(max_workers=max_workers) as pool:
@@ -184,6 +207,9 @@ def run_pipeline(
                     media_fetcher,
                     db,
                     now_utc,
+                    shared_dir,
+                    scene_locks,
+                    locks_guard,
                 ): ch["language"]
                 for idx, ch in enumerate(channels)
             }
