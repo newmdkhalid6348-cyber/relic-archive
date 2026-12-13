@@ -75,14 +75,39 @@
       "youtube_video_id": "OvhA8mssqmc",
       "facebook_video_id": "1578458747669627",
       "recorded_at": "2026-12-13T16:50:14.281527+00:00"
+    },
+    {
+      "language": "fr",
+      "slot_type": "short_3",
+      "format_type": "short",
+      "topic": "The Prehistoric Subterranean City of Derinkuyu in Cappadocia",
+      "normalized_title": "derinkuyu l ingénierie impossible sous terre partie 2 5",
+      "title": "Derinkuyu : L'Ingénierie Impossible sous Terre (Partie 2/5)",
+      "description": "Plongez dans les profondeurs de Derinkuyu et découvrez comment une civilisation antique a réussi à bâtir une cité souterraine de 18 niveaux à 85 mètres sous terre. Entre puits d'aération monumentaux et portes de pierre colossales, l'ingénierie de cette mégapole mystérieuse défie toutes les connaissances historiques actuelles.\n\nQuelle menace absolue a poussé des milliers d'hommes à s'enfermer sous la roche ? Rejoignez l'archive pour ne pas manquer la suite de cette enquête fascinante.\n\n#Derinkuyu #CiteSouterraine #ArcheologieInterdite #Cappadoce #MysteresDeLHistoire",
+      "description_signature": "81c3b7f3a97d08da",
+      "hashtags": [
+        "#Derinkuyu",
+        "#CiteSouterraine",
+        "#ArcheologieInterdite",
+        "#Cappadoce",
+        "#MysteresDeLHistoire"
+      ],
+      "script_hash": "00cce4fa3d7e26d4a37259b9bc5b2bcee887622e9069e8b6a8c7960a0cc90477",
+      "series_id": "fr_20261213_1256",
+      "episode_num": 2,
+      "publish_date_bdt": "2026-12-14",
+      "publish_at_utc": "2026-12-13T21:55:00+00:00",
+      "youtube_video_id": "XdVGnFRwD-0",
+      "facebook_video_id": "1124778623930584",
+      "recorded_at": "2026-12-13T17:00:41.953059+00:00"
     }
   ],
   "series_state": {
     "fr": {
       "series_id": "fr_20261213_1256",
-      "episode": 1,
+      "episode": 2,
       "theme": "The Unexplained Cuneiform Script of the Bolivian Fuente Magna Bowl",
-      "updated_at": "2026-12-13T13:10:35.694242+00:00"
+      "updated_at": "2026-12-13T17:00:41.953067+00:00"
     },
     "es": {
       "series_id": "es_20261213_1448",
