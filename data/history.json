@@ -1,5 +1,38 @@
 {
   "version": 1,
-  "entries": [],
-  "series_state": {}
+  "entries": [
+    {
+      "language": "de",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The Microscopic Tungsten Nanospirals of the Ural Mountains",
+      "normalized_title": "unmögliche high tech funde im ural teil 1 5",
+      "title": "Unmögliche High-Tech-Funde im Ural! Teil 1/5",
+      "description": "Im Jahr 1991 stießen Goldschürfer im Ural-Gebirge auf mikroskopisch kleine Metallspiralen, die laut Analysen bis zu 300.000 Jahre alt sind. Hergestellt aus Reinst-Wolfram und Molybdän werfen diese Artefakte Fragen auf, die unsere gesamte Geschichtsschreibung infrage stellen.\n\nWer verfügte vor Hunderttausenden von Jahren über hochpräzise Nanotechnologie? Verpasse nicht die nächste Episode dieser Serie.\n\n#UralSpiralen #VerboteneArchäologie #UralGeheimnisse #AlteHochkulturen #Nanospiralen",
+      "description_signature": "fb375b1703fbd6c5",
+      "hashtags": [
+        "#UralSpiralen",
+        "#VerboteneArchäologie",
+        "#UralGeheimnisse",
+        "#AlteHochkulturen",
+        "#Nanospiralen"
+      ],
+      "script_hash": "ec9557fb2e3075e20d05a070631f0b9d5a18b392f7dcaa76ddc49f9346a0a150",
+      "series_id": "de_20261213_1241",
+      "episode_num": 1,
+      "publish_date_bdt": "2026-12-13",
+      "publish_at_utc": "2026-12-13T17:40:00+00:00",
+      "youtube_video_id": "f_70oeKS7_s",
+      "facebook_video_id": "1112552748481297",
+      "recorded_at": "2026-12-13T12:52:28.784260+00:00"
+    }
+  ],
+  "series_state": {
+    "de": {
+      "series_id": "de_20261213_1241",
+      "episode": 1,
+      "theme": "The Microscopic Tungsten Nanospirals of the Ural Mountains",
+      "updated_at": "2026-12-13T12:52:28.784267+00:00"
+    }
+  }
 }
