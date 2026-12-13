@@ -61,6 +61,13 @@
       "format_type": "medium",
       "region": "auto",
       "created_at": "2026-12-13T17:32:41.692544+00:00"
+    },
+    {
+      "topic": "The Prehistoric Copper Mines and Advanced Metallurgy of Lake Superior",
+      "normalized_topic": "the prehistoric copper mines and advanced metallurgy of lake superior",
+      "format_type": "medium",
+      "region": "auto",
+      "created_at": "2026-12-13T18:29:22.396159+00:00"
     }
   ],
   "videos": [
@@ -367,6 +374,22 @@
       "facebook_video_id": "2155651555064038",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-13T21:40:00+00:00"
+    },
+    {
+      "id": "f016c5e9-806b-4ecd-b839-e3a0ef743b06",
+      "created_at": "2026-12-13T18:50:26.238484+00:00",
+      "run_id": "20261213_1829_165602",
+      "topic": "The Prehistoric Copper Mines and Advanced Metallurgy of Lake Superior",
+      "language": "pt",
+      "format_type": "medium",
+      "title": "O Enigma do Cobre: Quem Esvaziou as Minas Secretas de Lake Superior?",
+      "duration_seconds": 814.13,
+      "youtube_video_id": "EQgyB8MeiiM",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-13T23:40:00+00:00",
+      "facebook_video_id": "1833594427929418",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-13T23:40:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -528,7 +551,36 @@
     "pixabay:7187715",
     "pixabay:2174092",
     "pixabay:4310036",
-    "pixabay:1868697"
+    "pixabay:1868697",
+    "pixabay:3801531",
+    "pixabay:8555750",
+    "pixabay:3357150",
+    "pixabay:4402587",
+    "pixabay:4385864",
+    "pixabay:7136458",
+    "pixabay:3691313",
+    "pixabay:414199",
+    "pixabay:1914351",
+    "pixabay:8351807",
+    "pixabay:2155376",
+    "pixabay:1869790",
+    "pixabay:10386342",
+    "pixabay:2205813",
+    "pixabay:3185015",
+    "pixabay:4805922",
+    "pixabay:3292932",
+    "pixabay:1839183",
+    "pixabay:7158340",
+    "pixabay:2498605",
+    "pixabay:5118520",
+    "pixabay:1651316",
+    "pixabay:4070280",
+    "pixabay:1846807",
+    "pixabay:2433974",
+    "pixabay:7135053",
+    "pixabay:6546993",
+    "pixabay:94187",
+    "pixabay:4895998"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -595,6 +647,14 @@
       "message": "Started 20261213_1725_d30f9b: The Cryptic Bronze Roman Dodecahedra of Northern Europe (long/medium/es)",
       "metadata": {},
       "created_at": "2026-12-13T17:32:41.693382+00:00"
+    },
+    {
+      "run_id": "20261213_1829_165602",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261213_1829_165602: The Prehistoric Copper Mines and Advanced Metallurgy of Lake Superior (long/medium/pt)",
+      "metadata": {},
+      "created_at": "2026-12-13T18:29:22.396940+00:00"
     }
   ]
 }

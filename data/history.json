@@ -125,6 +125,31 @@
       "youtube_video_id": "kGTPdtzqsIQ",
       "facebook_video_id": "2155651555064038",
       "recorded_at": "2026-12-13T18:03:50.489399+00:00"
+    },
+    {
+      "language": "pt",
+      "slot_type": "long",
+      "format_type": "medium",
+      "topic": "The Prehistoric Copper Mines and Advanced Metallurgy of Lake Superior",
+      "normalized_title": "o enigma do cobre quem esvaziou as minas secretas de lake superior",
+      "title": "O Enigma do Cobre: Quem Esvaziou as Minas Secretas de Lake Superior?",
+      "description": "Nas margens gélidas de Lake Superior e na remota Isle Royale, repousa um dos maiores enigmas da história humana: milhares de poços de mineração pré-históricos de onde foram extraídos, há mais de 5.000 anos, centenas de milhões de quilos de cobre quase puro. No entanto, a arqueologia tradicional enfrenta uma contradição assombrosa: não existem registros de grandes cidades, necrópoles ou infraestruturas compatíveis com essa gigantesca indústria de extração em solo norte-americano da época.\n\nPara onde viajou essa imensa quantidade de cobre refinado? Análises isotópicas recentes e teorias controve",
+      "description_signature": "9976367139212c1e",
+      "hashtags": [
+        "#CobreDeLakeSuperior",
+        "#ArqueologiaProibida",
+        "#MinasPreHistoricas",
+        "#MisteriosDaAntiguidade",
+        "#MetalurgiaArcaica"
+      ],
+      "script_hash": "3fc8e31a5d2c2214745043591b9df49ebd685d2ce283c4109cfb9a3edff1ac39",
+      "series_id": null,
+      "episode_num": null,
+      "publish_date_bdt": "2026-12-14",
+      "publish_at_utc": "2026-12-13T23:40:00+00:00",
+      "youtube_video_id": "EQgyB8MeiiM",
+      "facebook_video_id": "1833594427929418",
+      "recorded_at": "2026-12-13T18:50:26.238045+00:00"
     }
   ],
   "series_state": {
