@@ -150,6 +150,31 @@
       "youtube_video_id": "EQgyB8MeiiM",
       "facebook_video_id": "1833594427929418",
       "recorded_at": "2026-12-13T18:50:26.238045+00:00"
+    },
+    {
+      "language": "es",
+      "slot_type": "short_3",
+      "format_type": "short",
+      "topic": "The Cryptic Bronze Roman Dodecahedra of Northern Europe",
+      "normalized_title": "objeto romano imposible parte 3 5 parte 2 5",
+      "title": "¡Objeto romano imposible! Parte 3/5 (Parte 2/5)",
+      "description": "🎬 Mira la investigación completa aquí: https://www.youtube.com/watch?v=kGTPdtzqsIQ\n\nUn enigmático objeto de bronce romano aparece en el norte de Europa desconcertando a la ciencia moderna. ¿Herramienta astronómica, arma o artefacto ritual prohibido? Mira la investigación completa en el enlace del video principal.\n\nDescubre los secretos mejor guardados de la historia antigua en Relic Archive Español.\n\n#DodecaedroRomano #ArqueologiaProhibida #MisteriosAntiguos #罗马Artifacts #HistoriaOculta",
+      "description_signature": "dfcfe20e7aa69ac2",
+      "hashtags": [
+        "#DodecaedroRomano",
+        "#ArqueologiaProhibida",
+        "#MisteriosAntiguos",
+        "#CivilizacionesPerdidas",
+        "#ArtefactosOOPArt"
+      ],
+      "script_hash": "ee36e90e0aa7ce3bacb38ef24aba7112f3541b0a6d7eaffa2611ced9a467e6ab",
+      "series_id": "es_20261213_1448",
+      "episode_num": 2,
+      "publish_date_bdt": "2026-12-14",
+      "publish_at_utc": "2026-12-14T00:40:00+00:00",
+      "youtube_video_id": "2IlN3r43vSw",
+      "facebook_video_id": "1645016040009090",
+      "recorded_at": "2026-12-13T20:06:34.061453+00:00"
     }
   ],
   "series_state": {
@@ -161,9 +186,9 @@
     },
     "es": {
       "series_id": "es_20261213_1448",
-      "episode": 1,
+      "episode": 2,
       "theme": "The Ancient Magnetic Potbelly Sculptures of Monte Alto",
-      "updated_at": "2026-12-13T15:00:10.786322+00:00"
+      "updated_at": "2026-12-13T20:06:34.061461+00:00"
     },
     "pt": {
       "series_id": "pt_20261213_1639",
