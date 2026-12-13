@@ -35,11 +35,11 @@
       "created_at": "2026-12-13T12:56:49.171051+00:00"
     },
     {
-      "topic": "The Acoustic Anomalies of Peru's Chavin de Huantar",
-      "normalized_topic": "the acoustic anomalies of peru s chavin de huantar",
+      "topic": "The Unexplained Bronze Artifacts of the Vanished Sanxingdui Culture",
+      "normalized_topic": "the unexplained bronze artifacts of the vanished sanxingdui culture",
       "format_type": "medium",
       "region": "auto",
-      "created_at": "2026-12-13T14:56:02.606749+00:00"
+      "created_at": "2026-12-13T14:49:59.997606+00:00"
     }
   ],
   "videos": [
@@ -284,20 +284,20 @@
       "facebook_publish_at": "2026-12-13T17:55:00+00:00"
     },
     {
-      "id": "ce1aaf9c-257b-4fa9-af03-040ba2a6879b",
-      "created_at": "2026-12-13T15:15:38.295769+00:00",
-      "run_id": "20261213_1455_a1f2a5",
-      "topic": "The Acoustic Anomalies of Peru's Chavin de Huantar",
-      "language": "fr",
+      "id": "0c7f4e64-8e35-49ff-b678-0c4d8c4ae5e2",
+      "created_at": "2026-12-13T15:23:41.415175+00:00",
+      "run_id": "20261213_1449_2bfa39",
+      "topic": "The Unexplained Bronze Artifacts of the Vanished Sanxingdui Culture",
+      "language": "de",
       "format_type": "medium",
-      "title": "Le Mystère Sonore de Chavín de Huántar : Les Voix des Dieux Révélées",
-      "duration_seconds": 710.06,
-      "youtube_video_id": "mbOoDlqQKfM",
+      "title": "Vor 3000 Jahren ausgelöscht: Das Rätsel der Alien-Masken von Sanxingdui",
+      "duration_seconds": 773.71,
+      "youtube_video_id": "PdC0Wo2xIkU",
       "youtube_status": "scheduled",
-      "youtube_publish_at": "2026-12-13T19:55:00+00:00",
-      "facebook_video_id": "2290438955218117",
+      "youtube_publish_at": "2026-12-13T19:40:00+00:00",
+      "facebook_video_id": "30664002303190001",
       "facebook_status": "scheduled",
-      "facebook_publish_at": "2026-12-13T19:55:00+00:00"
+      "facebook_publish_at": "2026-12-13T19:40:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -380,35 +380,35 @@
     "pixabay:7079780",
     "pixabay:2824739",
     "pixabay:3102571",
-    "pixabay:2156209",
-    "pixabay:9872761",
-    "pixabay:10099707",
-    "pixabay:9856362",
-    "pixabay:21156",
-    "pixabay:10560478",
-    "pixabay:2667930",
-    "pixabay:7469725",
-    "pixabay:3213159",
-    "pixabay:9767673",
-    "pixabay:9360000",
-    "pixabay:1857175",
-    "pixabay:9936816",
-    "pixabay:5818033",
-    "pixabay:6742784",
-    "pixabay:1684902",
-    "pixabay:2904536",
-    "pixabay:10156348",
-    "pixabay:8028981",
-    "pixabay:7291755",
-    "pixabay:9869855",
-    "pixabay:2933991",
-    "pixabay:2933984",
-    "pixabay:8673795",
-    "pixabay:3335585",
-    "pixabay:71282",
-    "pixabay:2165756",
-    "pixabay:1786430",
-    "pixabay:7453815"
+    "pixabay:9929755",
+    "pixabay:10307168",
+    "pixabay:10240510",
+    "pixabay:4215608",
+    "pixabay:167089",
+    "pixabay:824194",
+    "pixabay:7520627",
+    "pixabay:4669471",
+    "pixabay:1588167",
+    "pixabay:2506830",
+    "pixabay:10202801",
+    "pixabay:326923",
+    "pixabay:6767623",
+    "pixabay:3588618",
+    "pixabay:2730034",
+    "pixabay:4040132",
+    "pixabay:7136446",
+    "pixabay:1872196",
+    "pixabay:5017973",
+    "pixabay:371238",
+    "pixabay:6047465",
+    "pixabay:2180346",
+    "pixabay:409258",
+    "pixabay:10584355",
+    "pixabay:3024434",
+    "pixabay:7504891",
+    "pixabay:7817145",
+    "pixabay:315913",
+    "pixabay:1282314"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -445,12 +445,12 @@
       "created_at": "2026-12-13T12:56:49.171750+00:00"
     },
     {
-      "run_id": "20261213_1455_a1f2a5",
+      "run_id": "20261213_1449_2bfa39",
       "level": "INFO",
       "component": "pipeline",
-      "message": "Started 20261213_1455_a1f2a5: The Acoustic Anomalies of Peru's Chavin de Huantar (long/medium/fr)",
+      "message": "Started 20261213_1449_2bfa39: The Unexplained Bronze Artifacts of the Vanished Sanxingdui Culture (long/medium/de)",
       "metadata": {},
-      "created_at": "2026-12-13T14:56:02.607610+00:00"
+      "created_at": "2026-12-13T14:49:59.998473+00:00"
     }
   ]
 }
