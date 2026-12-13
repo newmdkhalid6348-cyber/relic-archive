@@ -200,6 +200,31 @@
       "youtube_video_id": "KUs0EoOgBiM",
       "facebook_video_id": "1552045606978225",
       "recorded_at": "2026-12-13T20:48:42.387954+00:00"
+    },
+    {
+      "language": "ja",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The Acoustic Anomalies of Malta's Hal Saflieni Hypogeum",
+      "normalized_title": "地底の周波数は人間を操るか マルタの謎 第1話 全5回",
+      "title": "地底の周波数は人間を操るか？マルタの謎 第1話/全5回",
+      "description": "地中深くに眠るマルタ島のハイ・サフリエニ・ハイポジェウム。そこには、特定の声の波長だけで人間の脳を異常覚醒させる禁断の音響空間が存在していました。古代人は何のためにこの音響装置を建造したのでしょうか。\n\n失われた文明の謎に迫る全5回シリーズの第1話。チャンネルをフォローして、次回の驚愕の真実をお見逃しなく。\n\n#ハイサフリエニ #マルタの地下神殿 #古代音響技術 #オーパーツ #禁断の考古学",
+      "description_signature": "a562ce0495c08a96",
+      "hashtags": [
+        "#ハイサフリエニ",
+        "#マルタの地下神殿",
+        "#古代音響技術",
+        "#オーパーツ",
+        "#禁断の考古学"
+      ],
+      "script_hash": "ac4df50df3ce60611192e90e84a1ca0a0dd2ab350c700c46e97afcd029cd0c71",
+      "series_id": "ja_20261213_2243",
+      "episode_num": 1,
+      "publish_date_bdt": "2026-12-14",
+      "publish_at_utc": "2026-12-14T03:40:00+00:00",
+      "youtube_video_id": "d7rMZl_Uyq4",
+      "facebook_video_id": "1917068292820334",
+      "recorded_at": "2026-12-13T22:54:45.105963+00:00"
     }
   ],
   "series_state": {
@@ -226,6 +251,12 @@
       "episode": 1,
       "theme": "The Acoustic Anomalies of Costa Rica's Mysterious Stone Spheres",
       "updated_at": "2026-12-13T17:48:09.888534+00:00"
+    },
+    "ja": {
+      "series_id": "ja_20261213_2243",
+      "episode": 1,
+      "theme": "The Acoustic Anomalies of Malta's Hal Saflieni Hypogeum",
+      "updated_at": "2026-12-13T22:54:45.105968+00:00"
     }
   }
 }
