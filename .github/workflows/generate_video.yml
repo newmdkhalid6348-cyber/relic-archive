@@ -1,13 +1,21 @@
 name: Relic Archive — Automated Video Factory
 
 on:
-  schedule:
-    # Slot 1: Asia Shorts (00:23 UTC = 06:23 BST) -> Publish 06:00 UTC (+5m stagger)
-    - cron: '23 0 * * *'
-    # Slot 2: West Shorts (08:23 UTC = 14:23 BST) -> Publish 14:00 UTC (+5m stagger)
-    - cron: '23 8 * * *'
-    # Slot 3: Night Mega (19:23 UTC = 01:23 BST) -> Publish 01:00 UTC (+5m stagger)
-    - cron: '23 19 * * *'
+  workflow_call:
+    inputs:
+      mode:
+        required: true
+        type: string
+      region:
+        required: true
+        type: string
+      topic:
+        required: false
+        default: ''
+        type: string
+      platform:
+        required: true
+        type: string
   workflow_dispatch:
     inputs:
       mode:
@@ -133,18 +141,18 @@ jobs:
         if: always()
         run: rm -rf temp output downloads
 
-      - name: Commit and push local_db.json
+      - name: Commit and push history and local_db
         run: |
           git config user.name "Relic Archive Bot"
           git config user.email "bot@relic-archive.local"
-          git add data/local_db.json
+          git add data/local_db.json data/history.json
           if ! git diff --staged --quiet; then
-            git commit -m "chore(db): update local_db.json [skip ci]"
-            for i in 1 2 3; do
+            git commit -m "chore(db): update history & local_db [skip ci]"
+            for i in 1 2 3 4; do
               git pull --rebase -X theirs origin main || { git rebase --abort || true; git pull --no-rebase -X ours origin main; }
               if git push; then
                 break
               fi
-              sleep 3
+              sleep 4
             done
           fi

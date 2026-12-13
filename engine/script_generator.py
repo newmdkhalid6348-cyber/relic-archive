@@ -1,4 +1,4 @@
-"""Gemini-powered script & metadata generator tailored for Relic Archive."""
+"""Gemini-powered script & metadata generator with >65% uniqueness & 5-part series funnel."""
 
 from __future__ import annotations
 
@@ -12,26 +12,32 @@ from google.genai import types
 
 from engine.config import FORMAT_SPECS
 from engine.db import DatabaseClient
+from engine.history import HistoryManager
 
 NICHE_DESCRIPTION = (
-    "Ancient History, Lost Civilizations, Archaeological Mysteries, "
-    "Forbidden History, Hidden Artifacts, and Unexplained Ancient Engineering"
+    "Lost Civilizations, Forbidden Archaeology, Unsolved Historical Artifacts, "
+    "and Ancient Mysteries"
 )
 
 STYLE_RULES = (
     "VISUAL & POLICY RULES (STRICT): "
-    "Every visual_prompt must describe a stylized dark cinematic digital illustration, "
-    "ancient artwork, or dramatic silhouette with Dark Obsidian (#0B0C10) shadows and "
-    "Antique Gold (#D4AF37) rim lighting. "
+    "Every visual_prompt must describe a bright, high-contrast stylized cinematic digital illustration, "
+    "ancient artwork, or dramatic silhouette with Dark Obsidian (#0B0C10) depth and glowing "
+    "Antique Gold (#D4AF37) focal highlights (NEVER pure black empty darkness on frame 1). "
     "NEVER include real human faces, closeups of people, living animals, or photorealistic humans. "
     "Focus on monolithic ruins, subterranean chambers, glowing engraved stone tablets, "
-    "forgotten brass/gold mechanisms, sunken temples, and cosmic star maps."
+    "forgotten brass/gold mechanisms, sunken temples, and ancient star maps."
 )
 
 
 class ScriptGenerator:
-    def __init__(self, db: DatabaseClient) -> None:
+    def __init__(
+        self,
+        db: DatabaseClient,
+        history: Optional[HistoryManager] = None,
+    ) -> None:
         self.db = db
+        self.history = history or HistoryManager()
         api_key = os.getenv("GEMINI_API_KEY", "").strip()
         if not api_key:
             raise RuntimeError("GEMINI_API_KEY is not set.")
@@ -48,7 +54,7 @@ class ScriptGenerator:
                     contents=prompt,
                     config=types.GenerateContentConfig(
                         response_mime_type="application/json",
-                        temperature=0.85,
+                        temperature=0.88,
                         max_output_tokens=8192,
                     ),
                 )
@@ -60,26 +66,29 @@ class ScriptGenerator:
         raise RuntimeError(f"Gemini generation failed across models: {last_err}")
 
     def pick_unique_topic(
-        self, format_type: str, forced_topic: Optional[str] = None
+        self,
+        format_type: str,
+        forced_topic: Optional[str] = None,
+        series_context: Optional[str] = None,
     ) -> str:
         if forced_topic and forced_topic.strip():
             return forced_topic.strip()
 
         used = self.db.get_used_topics(limit=200)
-        norm_used = {
-            re.sub(r"[^a-z0-9]+", " ", t.lower()).strip() for t in used
-        }
-        forbidden_block = (
-            "\n".join(f"- {t}" for t in used[:120])
-            if used
-            else "(none yet)"
+        norm_used = {re.sub(r"[^a-z0-9]+", " ", t.lower()).strip() for t in used}
+        forbidden_block = "\n".join(f"- {t}" for t in used[:120]) if used else "(none yet)"
+        series_hint = (
+            f"\nSeries theme context (pick a fresh distinct sub-mystery/artifact angle): {series_context}"
+            if series_context
+            else ""
         )
+
         prompt = f"""You are the Lead Historical Researcher for "Relic Archive".
 Niche: {NICHE_DESCRIPTION}.
-Format: {format_type}.
+Format: {format_type}.{series_hint}
 
-Pick ONE specific, hyper-intriguing, lesser-known or deeply mysterious archaeological topic,
-lost civilization, or unexplained ancient engineering artifact that has NOT been covered yet.
+Pick ONE specific, hyper-intriguing, lesser-known or deeply mysterious archaeological artifact,
+lost civilization, or forbidden history discovery that has NOT been covered yet.
 
 FORBIDDEN TOPICS (never repeat or closely paraphrase these):
 {forbidden_block}
@@ -89,11 +98,13 @@ Return JSON only:
   "topic": "Short, clear English master topic title (5-10 words)",
   "angle": "One sentence explaining the core curiosity-gap mystery"
 }}"""
-        for _ in range(3):
+        candidate = "Unexplained Megalithic Chambers of Ancient Times"
+        for _ in range(4):
             data = self._generate_json(prompt)
             candidate = str(data["topic"]).strip()
             norm_cand = re.sub(r"[^a-z0-9]+", " ", candidate.lower()).strip()
-            if norm_cand and norm_cand not in norm_used:
+            is_hist_unique, _ = self.history.is_topic_unique(candidate)
+            if norm_cand and norm_cand not in norm_used and is_hist_unique:
                 return candidate
         return candidate
 
@@ -102,47 +113,81 @@ Return JSON only:
         master_topic: str,
         channel: Dict[str, Any],
         format_type: str,
+        slot_type: str = "short_1",
+        episode_num: int = 1,
+        linked_long_video: Optional[Dict[str, Any]] = None,
     ) -> Dict[str, Any]:
         spec = FORMAT_SPECS[format_type]
+        if format_type in {"medium", "deep_dive"}:
+            return self._generate_longform_script(master_topic, channel, spec)
+
         lang = channel["language"]
         lang_name = channel["language_name"]
         brand_name = channel["brand_name"]
         target_country = channel["target_country"]
+        series_badge = channel.get("series_badge_template", "Part {ep}/5").format(ep=episode_num)
 
-        if format_type in {"medium", "deep_dive"}:
-            return self._generate_longform_script(master_topic, channel, spec)
+        if slot_type == "short_3" and linked_long_video:
+            long_title = linked_long_video.get("title", master_topic)
+            funnel_rules = f"""SHORT #3 LONG-VIDEO FUNNEL RULES:
+- This Short is an UNSOLVED CLIFFHANGER TEASER tied directly to today's full investigation: "{long_title}" (Topic: "{master_topic}").
+- Reveal the most shocking anomaly in the first 3 seconds, build unbearable suspense across 10-12 fast scenes (2.5-3.5s each), and end with a 2-second cliffhanger directing viewers to the full video linked right below / in the description.
+- NEVER say generic "like and subscribe"."""
+        else:
+            next_ep = (episode_num % 5) + 1
+            funnel_rules = f"""5-PART MINI-SERIES & CONVERSION RULES:
+- Episode label: "{series_badge}" (include this exact episode tag cleanly in the title).
+- FIRST 3 SECONDS: Open immediately with a shocking historical anomaly or contradiction (ZERO greetings, ZERO slow intro).
+- VISUAL PACING: Write 10-12 concise scenes so visuals cut every 2.5-3.5 seconds.
+- ENDING CLIFFHANGER CTA (LAST 2 SECONDS): End on an unsolved twist teasing Part {next_ep}/5 so viewers follow/subscribe to catch the next episode.
+- STRICTLY BAN generic phrases like "like and subscribe", "smash the like button", or "follow for more"."""
 
-        prompt = f"""You are the Head Scriptwriter for "{brand_name}" ({lang_name}, target audience: {target_country}).
+        extra_avoid = ""
+        for attempt in range(3):
+            prompt = f"""You are the Head Scriptwriter for "{brand_name}" ({lang_name}, target audience: {target_country}).
 Niche: {NICHE_DESCRIPTION}.
 Master Topic: "{master_topic}"
-Format: {format_type} ({spec.min_words} to {spec.max_words} spoken words, {spec.min_scenes} to {spec.max_scenes} scenes).
+Format: short ({spec.min_words} to {spec.max_words} spoken words, {spec.min_scenes} to {spec.max_scenes} scenes).
+{funnel_rules}
+{extra_avoid}
 
-RETENTION & VIRAL HOOK RULES (CRITICAL):
-1. SCROLL-STOPPER (FIRST 2-3 SECONDS / SCENE 1): Start immediately with a shocking archaeological contradiction, impossible date, or suppressed discovery in 8-14 punchy words that makes scrolling away impossible. NEVER use slow intros like "Welcome", "In this video", or "Have you ever wondered".
-2. CURIOSITY-GAP & OPEN LOOPS (RETENTION): Expand the suspense over the first 5-8 seconds, and every 2-3 scenes drop a fresh escalating twist or unanswered question ("But beneath the seal lay something impossible...") so viewers stay hooked all the way to the end.
-3. RE-WATCH LOOP (FOR SHORTS): If format is "short", end on a chilling revelation whose final cadence flows naturally back into Scene 1 to trigger re-watches.
-4. Documentary tone: authoritative, mysterious, atmospheric, zero fluff.
-5. Write ALL narration, title, description, hashtags, tags, and thumbnail_text natively in {lang_name} ({lang}) — natural idiom, not robotic translation.
-6. Keep "visual_prompt" in English for image generation.
-7. {STYLE_RULES}
-8. "thumbnail_text" MUST be 2-3 high-CTR punchy words in {lang_name} (uppercase if Latin).
+LANGUAGE & HASHTAG RULES:
+1. Write ALL narration, title, description, hashtags, tags, and thumbnail_text natively in {lang_name} ({lang}) — idiomatic, gripping storytelling.
+2. Generate 5 FRESH, topic-specific hashtags in {lang_name} tailored strictly to "{master_topic}" (DO NOT reuse generic static templates).
+3. Keep "visual_prompt" in English.
+4. {STYLE_RULES}
+5. "thumbnail_text" MUST be 2-3 punchy words in {lang_name}.
 
 Return valid JSON only:
 {{
-  "title": "High-CTR localized title (max 75 chars)",
+  "title": "High-CTR localized title including '{series_badge}' (max 78 chars)",
   "thumbnail_text": "2-3 word high-CTR hook",
-  "description": "Engaging 2-paragraph localized description + 5 relevant hashtags",
+  "description": "Engaging 2-paragraph localized description + 5 topic-specific hashtags",
+  "hashtags": ["#TopicTag1", "#TopicTag2", "#TopicTag3", "#TopicTag4", "#TopicTag5"],
   "tags": ["tag1", "tag2", "tag3", "tag4", "tag5", "tag6", "tag7"],
   "sfx_mood": "space | wind | ocean | rain",
   "scenes": [
     {{
       "narration": "Spoken narration for this scene in {lang_name}",
-      "visual_prompt": "Stylized dark cinematic digital illustration..."
+      "visual_prompt": "Bright high-contrast stylized dark cinematic digital illustration..."
     }}
   ]
 }}"""
-        data = self._generate_json(prompt)
-        return self._normalize_script_payload(data, channel, spec)
+            data = self._generate_json(prompt)
+            payload = self._normalize_script_payload(
+                data, channel, spec, series_badge=series_badge
+            )
+            ok, reason = self.history.check_content_uniqueness(
+                language=lang,
+                title=payload["title"],
+                description=payload["description"],
+                hashtags=payload["hashtags"],
+                scenes=payload["scenes"],
+            )
+            if ok:
+                return payload
+            extra_avoid = f"\nPREVIOUS ATTEMPT REJECTED ({reason}) — write completely different angle, title, description, and hashtags! (Attempt {attempt + 2})"
+        return payload
 
     @staticmethod
     def _estimate_spoken_words(scenes: List[Dict[str, str]], language: str) -> int:
@@ -153,10 +198,8 @@ Return valid JSON only:
             if not txt:
                 continue
             if language == "ja":
-                # Japanese averages ~2.4 characters per English-equivalent spoken word
                 total += max(1, int(round(len(re.sub(r"\s+", "", txt)) / 2.4)))
             elif language == "ko":
-                # Korean eojeol words are slightly denser (~1.25x English word duration)
                 total += max(1, int(round(len(txt.split()) * 1.25)))
             else:
                 total += len(txt.split())
@@ -170,7 +213,7 @@ Return valid JSON only:
     ) -> Dict[str, Any]:
         """
         Generate 8-12m (medium) or 30-40m (deep_dive) scripts via multi-chapter calls
-        plus automatic continuation chapters until spec.min_words is reached.
+        with re-hooks every 4-5 minutes and automatic expansion until min_words is met.
         """
         lang = channel["language"]
         lang_name = channel["language_name"]
@@ -182,13 +225,16 @@ Return valid JSON only:
 Master Topic: "{master_topic}"
 Niche: {NICHE_DESCRIPTION}.
 
-Create a {num_chapters}-chapter documentary outline for a {target_min_label} documentary film.
-Each chapter must explore a distinct historical layer, artifact analysis, ancient engineering clue, or suppressed discovery.
+Create a {num_chapters}-chapter documentary outline for a {target_min_label} archaeological mystery film.
+For a 30-40 minute film, plant escalating narrative twists and curiosity re-hooks at every chapter boundary (every ~4-5 minutes).
+Generate 5 fresh topic-specific hashtags in {lang_name} (not static generic templates).
 Return JSON only:
 {{
-  "title": "High-CTR documentary title in {lang_name} (max 75 chars)",
-  "thumbnail_text": "2-3 punchy words in {lang_name}",
-  "description": "Detailed 2-paragraph documentary description in {lang_name} with 5 hashtags",
+  "title": "High-CTR curiosity-gap documentary title in {lang_name} (max 78 chars)",
+  "thumbnail_text": "2-3 punchy curiosity-gap words in {lang_name}",
+  "thumbnail_prompt": "Bright high-contrast stylized dark cinematic digital illustration for 16:9 thumbnail showing {master_topic}",
+  "description": "Detailed 2-paragraph documentary description in {lang_name} with 5 topic-specific hashtags",
+  "hashtags": ["#Tag1", "#Tag2", "#Tag3", "#Tag4", "#Tag5"],
   "tags": ["tag1", "tag2", "tag3", "tag4", "tag5", "tag6", "tag7"],
   "sfx_mood": "space",
   "chapters": [
@@ -210,17 +256,20 @@ Return JSON only:
         def _append_chapter(ch_idx: int, ch_title: str, ch_focus: str, is_extra: bool = False) -> None:
             if ch_idx == 0:
                 hook_note = (
-                    "Start the very first 2-3 seconds with a shocking Curiosity-Gap Scroll-Stopper hook "
-                    "and sustain deep mystery."
+                    "Start the very first 3 seconds with a shocking archaeological anomaly hook "
+                    "and open a major unsolved question."
                 )
             elif is_extra:
                 prev_tail = all_scenes[-1]["narration"][-140:] if all_scenes else master_topic
                 hook_note = (
-                    f'Continue seamlessly after: "...{prev_tail}" — reveal an overlooked forensic detail, '
-                    "comparative ancient site, or modern scientific anomaly without repeating earlier points."
+                    f'Continue seamlessly after: "...{prev_tail}" — introduce a new narrative twist, '
+                    "forensic scan anomaly, or comparative ancient site without repeating earlier facts."
                 )
             else:
-                hook_note = "Transition seamlessly from the previous chapter with escalating mystery and open loops."
+                hook_note = (
+                    "Open this chapter with a fresh 4-5 minute re-hook twist that deepens the mystery "
+                    "and makes leaving impossible. Never use generic 'like and subscribe' filler."
+                )
 
             ch_prompt = f"""Write Chapter {ch_idx + 1} for "{brand_name}" in {lang_name} ({lang}).
 Topic: "{master_topic}"
@@ -233,8 +282,8 @@ Return JSON only:
 {{
   "scenes": [
     {{
-      "narration": "Detailed, atmospheric documentary narration in {lang_name} (never brief summaries)",
-      "visual_prompt": "Stylized dark cinematic digital illustration..."
+      "narration": "Detailed, atmospheric documentary narration in {lang_name}",
+      "visual_prompt": "Bright high-contrast stylized dark cinematic digital illustration..."
     }}
   ]
 }}"""
@@ -249,9 +298,12 @@ Return JSON only:
                     )
 
         for idx, ch in enumerate(chapters):
-            _append_chapter(idx, str(ch.get("chapter_title", f"Part {idx + 1}")), str(ch.get("focus", master_topic)))
+            _append_chapter(
+                idx,
+                str(ch.get("chapter_title", f"Part {idx + 1}")),
+                str(ch.get("focus", master_topic)),
+            )
 
-        # Guarantee minimum length for 8-12m and 30-40m by adding continuation chapters if Gemini wrote short
         max_extra = 3 if spec.name == "medium" else 5
         extra_i = 0
         while self._estimate_spoken_words(all_scenes, lang) < spec.min_words and extra_i < max_extra:
@@ -266,7 +318,9 @@ Return JSON only:
         payload = {
             "title": outline.get("title", master_topic),
             "thumbnail_text": outline.get("thumbnail_text", "HIDDEN RELIC"),
+            "thumbnail_prompt": outline.get("thumbnail_prompt", master_topic),
             "description": outline.get("description", channel["channel_description"]),
+            "hashtags": outline.get("hashtags", []),
             "tags": outline.get("tags", channel["youtube_keywords"]),
             "sfx_mood": outline.get("sfx_mood", "space"),
             "scenes": all_scenes,
@@ -274,7 +328,11 @@ Return JSON only:
         return self._normalize_script_payload(payload, channel, spec)
 
     def _normalize_script_payload(
-        self, data: Dict[str, Any], channel: Dict[str, Any], spec: Any
+        self,
+        data: Dict[str, Any],
+        channel: Dict[str, Any],
+        spec: Any,
+        series_badge: Optional[str] = None,
     ) -> Dict[str, Any]:
         scenes = [
             {
@@ -284,14 +342,31 @@ Return JSON only:
             for s in data.get("scenes", [])
             if str(s.get("narration", "")).strip()
         ]
+        raw_title = str(data.get("title", "Ancient Mystery")).strip()
+        if series_badge and series_badge.lower() not in raw_title.lower():
+            raw_title = f"{raw_title[:68]} ({series_badge})"
+
+        raw_hashtags = [
+            (h if str(h).startswith("#") else f"#{str(h).strip()}")
+            for h in (data.get("hashtags") or [])
+            if str(h).strip()
+        ]
+        if not raw_hashtags:
+            raw_hashtags = re.findall(r"#\S+", str(data.get("description", "")))
+
+        desc = str(data.get("description", channel.get("channel_description", ""))).strip()
+        if raw_hashtags and not any(h.lower() in desc.lower() for h in raw_hashtags):
+            desc = f"{desc}\n\n{' '.join(raw_hashtags[:5])}"
+
         tags = list(dict.fromkeys((data.get("tags") or []) + channel.get("youtube_keywords", [])))
         return {
             "language": channel["language"],
-            "title": str(data.get("title", "Ancient Mystery")).strip()[:95],
+            "title": raw_title[:95],
+            "series_badge": series_badge or "",
             "thumbnail_text": str(data.get("thumbnail_text", "LOST RELIC")).strip()[:36],
-            "description": str(
-                data.get("description", channel.get("channel_description", ""))
-            ).strip(),
+            "thumbnail_prompt": str(data.get("thumbnail_prompt", "")).strip(),
+            "description": desc,
+            "hashtags": raw_hashtags[:8],
             "tags": tags[:15],
             "sfx_mood": str(data.get("sfx_mood", "space")).strip().lower(),
             "scenes": scenes,

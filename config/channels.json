@@ -1,13 +1,14 @@
 {
   "brand": {
     "name": "Relic Archive",
-    "niche": "Ancient History, Lost Civilizations, Archaeological Mysteries, Forbidden History, Hidden Artifacts, Unexplained Ancient Engineering",
+    "niche": "Lost Civilizations, Forbidden Archaeology, Unsolved Historical Artifacts, Ancient Mysteries",
     "theme": {
       "primary": "#0B0C10",
       "accent": "#D4AF37",
       "text": "#F5F2EB"
     },
-    "stagger_minutes": 5
+    "stagger_minutes": 5,
+    "render_lead_hours": 6
   },
   "channels": [
     {
@@ -23,16 +24,23 @@
       "fb_token_env": "FB_PAGE_ACCESS_TOKEN",
       "voice": "en-US-ChristopherNeural",
       "watermark": "RELIC ARCHIVE",
+      "series_badge_template": "Part {ep}/5",
+      "long_cta_prefix": "Watch the full investigation here:",
+      "prime_schedule_bdt": {
+        "short_1": "23:40",
+        "short_2": "04:40",
+        "long": "07:10",
+        "short_3": "09:10"
+      },
       "youtube_keywords": [
-        "ancient history",
         "lost civilizations",
-        "archaeological mysteries",
-        "forbidden history",
-        "hidden artifacts",
+        "forbidden archaeology",
+        "unsolved historical artifacts",
+        "ancient mysteries",
         "unexplained ancient engineering",
         "Relic Archive"
       ],
-      "channel_description": "Relic Archive uncovers ancient history, lost civilizations, hidden artifacts, and unexplained ancient engineering mysteries."
+      "channel_description": "Relic Archive investigates lost civilizations, forbidden archaeology, and unsolved historical artifacts. Follow our 5-part mystery series every day leading into full 8-12 min investigations and 30-40 min deep-dive documentaries."
     },
     {
       "language": "es",
@@ -47,16 +55,23 @@
       "fb_token_env": "FB_PAGE_ACCESS_TOKEN_ES",
       "voice": "es-ES-AlvaroNeural",
       "watermark": "RELIC ARCHIVE ESPAÑOL",
+      "series_badge_template": "Parte {ep}/5",
+      "long_cta_prefix": "Mira la investigación completa aquí:",
+      "prime_schedule_bdt": {
+        "short_1": "19:10",
+        "short_2": "01:40",
+        "long": "03:40",
+        "short_3": "06:40"
+      },
       "youtube_keywords": [
-        "historia antigua",
         "civilizaciones perdidas",
-        "misterios arqueológicos",
-        "historia prohibida",
-        "artefactos ocultos",
+        "arqueología prohibida",
+        "artefactos históricos sin resolver",
+        "misterios antiguos",
         "ingeniería antigua inexplicable",
         "Relic Archive Español"
       ],
-      "channel_description": "Relic Archive Español explora la historia antigua, civilizaciones perdidas, artefactos ocultos y misterios arqueológicos."
+      "channel_description": "Relic Archive Español investiga civilizaciones perdidas, arqueología prohibida y artefactos imposibles. Sigue nuestra serie diaria de 5 partes y nuestros documentales completos de investigación."
     },
     {
       "language": "de",
@@ -71,16 +86,23 @@
       "fb_token_env": "FB_PAGE_ACCESS_TOKEN_DE",
       "voice": "de-DE-ConradNeural",
       "watermark": "RELIC ARCHIVE DEUTSCH",
+      "series_badge_template": "Teil {ep}/5",
+      "long_cta_prefix": "Sieh dir hier die vollständige Analyse an:",
+      "prime_schedule_bdt": {
+        "short_1": "18:40",
+        "short_2": "23:40",
+        "long": "01:40",
+        "short_3": "03:40"
+      },
       "youtube_keywords": [
-        "alte Geschichte",
         "verlorene Zivilisationen",
-        "archäologische Rätsel",
-        "verbotene Geschichte",
-        "verborgene Artefakte",
+        "verbotene Archäologie",
+        "ungelöste historische Artefakte",
+        "antike Rätsel",
         "unerklärliche antike Technik",
         "Relic Archive Deutsch"
       ],
-      "channel_description": "Relic Archive Deutsch enthüllt alte Geschichte, verlorene Zivilisationen, verborgene Artefakte und archäologische Geheimnisse."
+      "channel_description": "Relic Archive Deutsch enthüllt verlorene Zivilisationen, verbotene Archäologie und ungelöste Artefakte. Folge täglich unserer 5-teiligen Mystery-Serie und den ausführlichen Dokumentationen."
     },
     {
       "language": "fr",
@@ -95,16 +117,23 @@
       "fb_token_env": "FB_PAGE_ACCESS_TOKEN_FR",
       "voice": "fr-FR-HenriNeural",
       "watermark": "RELIC ARCHIVE FRANÇAIS",
+      "series_badge_template": "Partie {ep}/5",
+      "long_cta_prefix": "Regardez l'enquête complète ici :",
+      "prime_schedule_bdt": {
+        "short_1": "18:55",
+        "short_2": "23:55",
+        "long": "01:55",
+        "short_3": "03:55"
+      },
       "youtube_keywords": [
-        "histoire ancienne",
         "civilisations perdues",
-        "mystères archéologiques",
-        "histoire interdite",
-        "artefacts cachés",
+        "archéologie interdite",
+        "artefacts historiques inexpliqués",
+        "mystères antiques",
         "ingénierie antique inexpliquée",
         "Relic Archive Français"
       ],
-      "channel_description": "Relic Archive Français révèle l'histoire ancienne, les civilisations perdues, les artefacts cachés et les mystères archéologiques."
+      "channel_description": "Relic Archive Français explore les civilisations perdues, l'archéologie interdite et les artefacts inexpliqués. Suivez chaque jour notre série en 5 parties et nos grands documentaires d'enquête."
     },
     {
       "language": "pt",
@@ -119,16 +148,23 @@
       "fb_token_env": "FB_PAGE_ACCESS_TOKEN_PT",
       "voice": "pt-BR-AntonioNeural",
       "watermark": "RELIC ARCHIVE PORTUGUÊS",
+      "series_badge_template": "Parte {ep}/5",
+      "long_cta_prefix": "Assista à investigação completa aqui:",
+      "prime_schedule_bdt": {
+        "short_1": "21:40",
+        "short_2": "03:40",
+        "long": "05:40",
+        "short_3": "07:40"
+      },
       "youtube_keywords": [
-        "história antiga",
         "civilizações perdidas",
-        "mistérios arqueológicos",
-        "história proibida",
-        "artefatos ocultos",
+        "arqueologia proibida",
+        "artefatos históricos sem explicação",
+        "mistérios antigos",
         "engenharia antiga inexplicável",
         "Relic Archive Português"
       ],
-      "channel_description": "Relic Archive Português revela a história antiga, civilizações perdidas, artefatos ocultos e mistérios arqueológicos."
+      "channel_description": "Relic Archive Português revela civilizações perdidas, arqueologia proibida e artefatos sem explicação. Acompanhe diariamente nossa série de 5 partes e documentários completos de investigação."
     },
     {
       "language": "ja",
@@ -143,16 +179,23 @@
       "fb_token_env": "FB_PAGE_ACCESS_TOKEN_JA",
       "voice": "ja-JP-KeitaNeural",
       "watermark": "RELIC ARCHIVE 日本語",
+      "series_badge_template": "第{ep}話/全5回",
+      "long_cta_prefix": "本編の完全調査動画はこちら:",
+      "prime_schedule_bdt": {
+        "short_1": "09:40",
+        "short_2": "15:40",
+        "long": "17:40",
+        "short_3": "19:40"
+      },
       "youtube_keywords": [
-        "古代史",
         "失われた文明",
-        "考古学の謎",
-        "禁断の歴史",
-        "隠された遺物",
+        "禁断の考古学",
         "オーパーツ",
+        "古代ミステリー",
+        "古代の超技術",
         "Relic Archive 日本語"
       ],
-      "channel_description": "Relic Archive 日本語は、古代史、失われた文明、隠された遺物、そして現代科学でも解明できない古代技術の謎に迫ります。"
+      "channel_description": "Relic Archive 日本語は、失われた文明、禁断の考古学、解明不能なオーパーツを追う5部作ミステリーシリーズ＆長編調査ドキュメンタリーを毎日公開しています。"
     },
     {
       "language": "ko",
@@ -167,16 +210,23 @@
       "fb_token_env": "FB_PAGE_ACCESS_TOKEN_KO",
       "voice": "ko-KR-InJoonNeural",
       "watermark": "RELIC ARCHIVE 한국어",
+      "series_badge_template": "{ep}부/5부",
+      "long_cta_prefix": "전체 심층 다큐멘터리 보기:",
+      "prime_schedule_bdt": {
+        "short_1": "10:10",
+        "short_2": "16:10",
+        "long": "18:10",
+        "short_3": "20:10"
+      },
       "youtube_keywords": [
-        "고대사",
         "잃어버린 문명",
-        "고고학 미스터리",
-        "금지된 역사",
-        "숨겨진 유물",
+        "금지된 고고학",
         "오파츠",
+        "고대 미스터리",
+        "고대 공학의 비밀",
         "Relic Archive 한국어"
       ],
-      "channel_description": "Relic Archive 한국어는 고대 역사, 잃어버린 문명, 숨겨진 유물과 설명할 수 없는 고대 공학의 미스터리를 탐구합니다."
+      "channel_description": "Relic Archive 한국어는 잃어버린 문명, 금지된 고고학, 설명할 수 없는 고대 유물을 5부작 미스터리 시리즈와 심층 다큐멘터리로 매일 추적합니다."
     }
   ]
 }

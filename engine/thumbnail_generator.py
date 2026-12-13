@@ -1,11 +1,11 @@
-"""High-CTR Thumbnail Generator (1920x1080) in Dark Obsidian & Antique Gold."""
+"""High-CTR Thumbnail Generator (1920x1080) with dynamic safe-zone typography."""
 
 from __future__ import annotations
 
 from pathlib import Path
 from typing import Tuple
 
-from PIL import Image, ImageDraw, ImageFilter, ImageFont
+from PIL import Image, ImageDraw, ImageFont
 
 from engine.config import (
     THEME_GOLD_RGB,
@@ -14,6 +14,7 @@ from engine.config import (
     resolve_font_for_language,
 )
 from engine.media_fetcher import MediaFetcher
+from engine.voice_synthesizer import fit_text_to_safe_box
 
 
 def generate_thumbnail(
@@ -24,25 +25,23 @@ def generate_thumbnail(
     language: str,
     out_path: Path,
 ) -> Path:
-    """Create a 1920x1080 high-CTR Relic Archive thumbnail."""
+    """Create a 1920x1080 high-CTR Relic Archive thumbnail with safe-zone down-scaling."""
     width, height = 1920, 1080
     bg_path = out_path.with_suffix(".bg.png")
     thumb_prompt = (
         f"{visual_prompt}, epic mysterious ancient artifact focal point on the right, "
-        "high contrast dark obsidian shadows on the left, antique gold glow"
+        "high contrast dark obsidian shadows on the left, bright antique gold rim glow"
     )
     fetcher.fetch_scene_image(thumb_prompt, bg_path, width, height, language=language)
 
     with Image.open(bg_path) as base:
         img = base.convert("RGBA")
 
-    # Dark vignette & left-side gradient for crisp text readability
     overlay = Image.new("RGBA", (width, height), (0, 0, 0, 0))
     draw_ov = ImageDraw.Draw(overlay)
     for x in range(width):
         alpha = int(215 * max(0.0, 1.0 - (x / (width * 0.72))))
         draw_ov.line([(x, 0), (x, height)], fill=(*THEME_OBSIDIAN_RGB, alpha))
-    # Subtle top/bottom vignette
     for y in range(180):
         a = int(160 * (1 - y / 180))
         draw_ov.line([(0, y), (width, y)], fill=(*THEME_OBSIDIAN_RGB, a))
@@ -51,36 +50,42 @@ def generate_thumbnail(
     img = Image.alpha_composite(img, overlay)
     draw = ImageDraw.Draw(img)
 
-    # Antique Gold frame accent
     draw.rectangle((28, 28, width - 28, height - 28), outline=(*THEME_GOLD_RGB, 210), width=6)
 
     font_path = resolve_font_for_language(language, weight="black")
-    try:
-        main_font = ImageFont.truetype(font_path, 138)
-        badge_font = ImageFont.truetype(font_path, 42)
-    except Exception:
-        main_font = ImageFont.load_default()
-        badge_font = ImageFont.load_default()
 
-    # Brand badge
-    draw.rectangle((86, 86, 86 + 520, 154), fill=(*THEME_GOLD_RGB, 240))
-    draw.text((110, 96), brand_name.upper(), font=badge_font, fill=(*THEME_OBSIDIAN_RGB, 255))
+    def _font(sz: int):
+        try:
+            return ImageFont.truetype(font_path, sz)
+        except Exception:
+            return ImageFont.load_default()
 
-    # 2-3 word high-CTR title on the left
-    words = (thumbnail_text or "LOST RELIC").strip().split()
-    lines = [" ".join(words[:2])]
-    if len(words) > 2:
-        lines.append(" ".join(words[2:4]))
+    # Brand badge auto-sized inside left panel
+    badge_text = brand_name.upper() if language not in {"ja", "ko"} else brand_name
+    badge_wrapped, badge_fs = fit_text_to_safe_box(badge_text, language, 40, 620, max_lines=1)
+    badge_font = _font(badge_fs)
+    draw.rectangle((86, 86, 86 + 640, 156), fill=(*THEME_GOLD_RGB, 240))
+    draw.text((110, 98), badge_wrapped, font=badge_font, fill=(*THEME_OBSIDIAN_RGB, 255))
 
-    y_cursor = 320
-    for idx, line in enumerate(lines):
+    # Dynamic safe-zone down-scaled 2-line curiosity-gap headline (max 58% width = 1110px)
+    wrapped, main_fs = fit_text_to_safe_box(
+        (thumbnail_text or "LOST RELIC").strip(),
+        language,
+        base_font_size=136,
+        max_box_px=1100,
+        max_lines=2,
+    )
+    main_font = _font(main_fs)
+    lines = wrapped.split("\\N")
+
+    y_cursor = 310
+    for idx, line in enumerate(lines[:2]):
         color: Tuple[int, int, int, int] = (
             (*THEME_GOLD_RGB, 255) if idx == 0 else (*THEME_TEXT_RGB, 255)
         )
-        # Drop shadow
         draw.text((98, y_cursor + 8), line, font=main_font, fill=(0, 0, 0, 235))
         draw.text((90, y_cursor), line, font=main_font, fill=color)
-        y_cursor += 165
+        y_cursor += int(main_fs * 1.28)
 
     out_path.parent.mkdir(parents=True, exist_ok=True)
     img.convert("RGB").save(out_path, format="JPEG", quality=93, optimize=True)

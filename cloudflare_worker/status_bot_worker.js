@@ -1,7 +1,7 @@
 /**
  * Relic Archive — Serverless Cloudflare Worker Telegram Status Bot
  * Supports: /check, /chack, /status, check, chack
- * Matches live status format with long-form YouTube watch hours (monetization tracking).
+ * Displays 7 YouTube channels, 7 Facebook pages, and today's 3 Shorts + Alternating Long Video status.
  */
 
 const CHANNELS = [
@@ -15,11 +15,58 @@ const CHANNELS = [
 ];
 
 const TRIGGERS = new Set(["/check", "/chack", "/status", "check", "chack"]);
+const HISTORY_RAW_URL = "https://raw.githubusercontent.com/newmdkhalid6348-cyber/relic-archive/main/data/history.json";
 
 function parseIsoDuration(iso) {
   const m = /^PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?$/.exec(iso || "");
   if (!m) return 0;
   return (parseInt(m[1] || "0", 10) * 3600) + (parseInt(m[2] || "0", 10) * 60) + parseInt(m[3] || "0", 10);
+}
+
+function getBdtNow() {
+  return new Date(Date.now() + 6 * 3600 * 1000);
+}
+
+function getTodayBdtDateStr() {
+  return getBdtNow().toISOString().slice(0, 10);
+}
+
+function getTodayLongLabel() {
+  const day = getBdtNow().getUTCDay(); // 0=Sun..6=Sat in shifted BDT
+  return [6, 1, 3, 5].includes(day) ? "8-12m" : "30-40m";
+}
+
+async function fetchTodayHistoryMap() {
+  const map = {};
+  try {
+    const resp = await fetch(`${HISTORY_RAW_URL}?t=${Date.now()}`, { cf: { cacheTtl: 0 } });
+    if (!resp.ok) return map;
+    const data = await resp.json();
+    const todayBdt = getTodayBdtDateStr();
+    for (const entry of (data.entries || [])) {
+      if (entry.publish_date_bdt !== todayBdt) continue;
+      if (!map[entry.language]) map[entry.language] = {};
+      map[entry.language][entry.slot_type] = entry;
+    }
+  } catch (_) {}
+  return map;
+}
+
+function formatSlotBadges(langSlots, longLabel) {
+  const nowMs = Date.now();
+  const defs = [
+    ["short_1", "S1"],
+    ["short_2", "S2"],
+    ["long", `L(${longLabel})`],
+    ["short_3", "S3"]
+  ];
+  return defs.map(([slotKey, tag]) => {
+    const entry = langSlots && langSlots[slotKey];
+    if (!entry) return `⚪${tag}`;
+    const pubMs = Date.parse(entry.publish_at_utc || "");
+    const icon = (!Number.isNaN(pubMs) && pubMs <= nowMs) ? "🟢" : "🟡";
+    return `${icon}${tag}`;
+  }).join(" ");
 }
 
 async function refreshYouTubeAccessToken(refreshToken, env) {
@@ -81,7 +128,6 @@ async function checkYouTube(idx, ch, env) {
             if (((v.status || {}).rejectionReason) === "copyright") {
               hasCopyright = true;
             }
-            // Only count long-form videos (> 60s) toward monetization watch hours
             if (durSec > 60) {
               longWatchSec += views * durSec * 0.45;
             }
@@ -136,8 +182,17 @@ export default {
       return new Response("OK", { status: 200 });
     }
 
-    const ytLines = await Promise.all(CHANNELS.map((ch, i) => checkYouTube(i + 1, ch, env)));
-    const fbLines = await Promise.all(CHANNELS.map((ch, i) => checkFacebook(i + 1, ch, env)));
+    const [ytLines, fbLines, histMap] = await Promise.all([
+      Promise.all(CHANNELS.map((ch, i) => checkYouTube(i + 1, ch, env))),
+      Promise.all(CHANNELS.map((ch, i) => checkFacebook(i + 1, ch, env))),
+      fetchTodayHistoryMap()
+    ]);
+
+    const todayBdt = getTodayBdtDateStr();
+    const longLabel = getTodayLongLabel();
+    const slotLines = CHANNELS.map((ch, i) =>
+      `${i + 1}. ${ch.flag} ${ch.label}: ${formatSlotBadges(histMap[ch.lang], longLabel)}`
+    );
 
     const lines = [
       "📊 <b>RELIC ARCHIVE — LIVE STATUS</b>",
@@ -146,7 +201,10 @@ export default {
       ...ytLines,
       "",
       "📘 <b>FACEBOOK (7 PAGES)</b>",
-      ...fbLines
+      ...fbLines,
+      "",
+      `📅 <b>TODAY SLOTS (${todayBdt} BDT | 🟢Live 🟡Sched ⚪Wait)</b>`,
+      ...slotLines
     ];
 
     await sendTelegram(chatId, lines.join("\n"), env);

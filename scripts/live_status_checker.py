@@ -1,10 +1,11 @@
-"""Live 14-Platform Status Checker (7 YouTube Channels + 7 Facebook Pages)."""
+"""Live 14-Platform Status Checker (7 YouTube + 7 Facebook + Today's 3 Shorts & Alternating Long)."""
 
 from __future__ import annotations
 
 import os
 import re
 import sys
+from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Dict, List
 
@@ -15,7 +16,8 @@ from googleapiclient.discovery import build
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-from engine.config import get_channels
+from engine.config import BDT_TZ, get_channels, resolve_alternating_long_format
+from engine.history import HistoryManager
 
 GRAPH_URL = "https://graph.facebook.com/v21.0"
 
@@ -104,7 +106,6 @@ def check_youtube_channel(idx: int, ch: Dict[str, Any]) -> str:
                     rej = v.get("status", {}).get("rejectionReason", "")
                     if rej == "copyright":
                         has_copyright_issue = True
-                    # Count ONLY long-form videos (> 60s) toward monetization watch hours
                     if dur_s > 60:
                         long_watch_sec += views * dur_s * 0.45
 
@@ -138,8 +139,39 @@ def check_facebook_page(idx: int, ch: Dict[str, Any]) -> str:
         return f"{idx}. {flag} {label}: Error ({str(exc)[:45]})"
 
 
+def _format_today_slots_line(
+    idx: int, ch: Dict[str, Any], history: HistoryManager, today_bdt: str, long_label: str
+) -> str:
+    lang = ch["language"]
+    flag = FLAGS.get(lang, "🌐")
+    label = SHORT_LABELS.get(lang, ch["brand_name"])
+    slots = history.get_today_slot_statuses(lang, today_bdt)
+    now_utc = datetime.now(timezone.utc)
+
+    badges: List[str] = []
+    for key, tag in [("short_1", "S1"), ("short_2", "S2"), ("long", f"L({long_label})"), ("short_3", "S3")]:
+        entry = slots.get(key)
+        if not entry:
+            badges.append(f"⚪{tag}")
+            continue
+        pub_str = entry.get("publish_at_utc", "")
+        try:
+            pub_dt = datetime.fromisoformat(pub_str.replace("Z", "+00:00"))
+            icon = "🟢" if pub_dt <= now_utc else "🟡"
+        except Exception:
+            icon = "🟡"
+        badges.append(f"{icon}{tag}")
+    return f"{idx}. {flag} {label}: {' '.join(badges)}"
+
+
 def build_live_status_report() -> str:
     channels = get_channels("all")
+    history = HistoryManager()
+    now_utc = datetime.now(timezone.utc)
+    today_bdt = now_utc.astimezone(BDT_TZ).strftime("%Y-%m-%d")
+    long_fmt = resolve_alternating_long_format(now_utc)
+    long_label = "8-12m" if long_fmt == "medium" else "30-40m"
+
     lines: List[str] = [
         "📊 <b>RELIC ARCHIVE — LIVE STATUS</b>",
         "",
@@ -151,6 +183,10 @@ def build_live_status_report() -> str:
     lines.extend(["", "📘 <b>FACEBOOK (7 PAGES)</b>"])
     for idx, ch in enumerate(channels, start=1):
         lines.append(check_facebook_page(idx, ch))
+
+    lines.extend(["", f"📅 <b>TODAY SLOTS ({today_bdt} BDT | 🟢Live 🟡Sched ⚪Wait)</b>"])
+    for idx, ch in enumerate(channels, start=1):
+        lines.append(_format_today_slots_line(idx, ch, history, today_bdt, long_label))
 
     return "\n".join(lines)
 

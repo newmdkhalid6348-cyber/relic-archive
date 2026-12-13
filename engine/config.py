@@ -99,9 +99,12 @@ def load_channels_config() -> Dict[str, Any]:
         return json.load(f)
 
 
-def get_channels(region: str = "all") -> List[Dict[str, Any]]:
+def get_channels(region: str = "all", language: Optional[str] = None) -> List[Dict[str, Any]]:
     cfg = load_channels_config()
     channels = cfg["channels"]
+    if language and language.lower() != "all":
+        langs = {x.strip().lower() for x in language.split(",") if x.strip()}
+        return [c for c in channels if c["language"] in langs]
     if region == "all":
         return channels
     return [c for c in channels if c["region"] == region]
@@ -205,19 +208,57 @@ def resolve_font_for_language(language: str, weight: str = "bold") -> str:
     return "Arial"
 
 
+BDT_TZ = timezone(timedelta(hours=6))
+
+
+def resolve_alternating_long_format(target_publish_utc: datetime) -> str:
+    """
+    Determine Long Video format by BDT target publish weekday:
+      - Saturday (5), Monday (0), Wednesday (2), Friday (4) -> medium (8-12 min)
+      - Sunday (6), Tuesday (1), Thursday (3) -> deep_dive (30-40 min)
+    """
+    bdt_dt = target_publish_utc.astimezone(BDT_TZ)
+    if bdt_dt.weekday() in (5, 0, 2, 4):
+        return "medium"
+    return "deep_dive"
+
+
+def compute_prime_publish_time_utc(
+    channel: Dict[str, Any],
+    slot_type: str,
+    now_utc: Optional[datetime] = None,
+) -> datetime:
+    """
+    Compute the exact country prime-time UTC publish timestamp for (channel, slot_type)
+    from `prime_schedule_bdt` (rendered ~6 hours early).
+    """
+    now = (now_utc or datetime.now(timezone.utc)).astimezone(timezone.utc)
+    now_bdt = now.astimezone(BDT_TZ)
+    bdt_hhmm = (channel.get("prime_schedule_bdt") or {}).get(slot_type)
+    if not bdt_hhmm:
+        return now + timedelta(minutes=30)
+
+    hh, mm = (int(p) for p in bdt_hhmm.split(":"))
+    target_bdt = now_bdt.replace(hour=hh, minute=mm, second=0, microsecond=0)
+    if target_bdt <= now_bdt + timedelta(minutes=30):
+        target_bdt += timedelta(days=1)
+    return target_bdt.astimezone(timezone.utc)
+
+
 def compute_publish_time_utc(
     slot_name: str,
     batch_index: int,
     now_utc: Optional[datetime] = None,
+    channel: Optional[Dict[str, Any]] = None,
 ) -> datetime:
     """
-    Compute the exact staggered UTC publish timestamp (+5 minutes per language).
-
-    Slots (with >=5h37m buffer from cron start):
-      - asia_shorts: run 00:23 UTC -> publish 06:00 UTC (+ batch_index * 5m)
-      - west_shorts: run 08:23 UTC -> publish 14:00 UTC (+ batch_index * 5m)
-      - night_mega:  run 19:23 UTC -> publish 01:00 UTC next day (+ batch_index * 5m)
+    Compute the exact UTC publish timestamp.
+    Uses country prime-time BDT schedule when `slot_name` is one of
+    `short_1`, `short_2`, `long`, `short_3` and `channel` is provided.
     """
+    if channel and slot_name in {"short_1", "short_2", "long", "short_3"}:
+        return compute_prime_publish_time_utc(channel, slot_name, now_utc=now_utc)
+
     now = now_utc or datetime.now(timezone.utc)
     stagger = get_stagger_minutes() * max(0, batch_index)
 
@@ -234,7 +275,6 @@ def compute_publish_time_utc(
         if now.hour < 1:
             base = now.replace(hour=1, minute=0, second=0, microsecond=0)
     else:
-        # Manual / ad-hoc run: schedule 30m from now + stagger
         base = now + timedelta(minutes=30)
 
     return base + timedelta(minutes=stagger)
@@ -244,24 +284,39 @@ def resolve_slot_and_mode(
     mode_arg: str = "auto",
     region_arg: str = "auto",
     now_utc: Optional[datetime] = None,
+    slot_arg: str = "auto",
+    channel: Optional[Dict[str, Any]] = None,
 ) -> tuple[str, str, str]:
     """
     Resolve (slot_name, mode, region) for cron or manual dispatch.
-    Cron schedule (UTC):
-      - 00:23 UTC: asia_shorts -> short, asia
-      - 08:23 UTC: west_shorts -> short, west
-      - 19:23 UTC: night_mega  -> Mon/Wed=medium, Fri=deep_dive, other=short, all
+    When `slot_arg` is `short_1`/`short_2`/`short_3`, resolves `short`.
+    When `slot_arg` is `long`, uses `resolve_alternating_long_format` on the BDT target publish day.
     """
     now = now_utc or datetime.now(timezone.utc)
-    hour = now.hour
+    if slot_arg in {"short_1", "short_2", "short_3"}:
+        mode = "short" if mode_arg == "auto" else mode_arg
+        return slot_arg, mode, region_arg
 
+    if slot_arg == "long":
+        if mode_arg == "auto":
+            target_pub = (
+                compute_prime_publish_time_utc(channel, "long", now)
+                if channel
+                else (now + timedelta(hours=6))
+            )
+            mode = resolve_alternating_long_format(target_pub)
+        else:
+            mode = mode_arg
+        return "long", mode, region_arg
+
+    hour = now.hour
     if hour < 5:
         default_slot, default_region, default_mode = "asia_shorts", "asia", "short"
     elif hour < 15:
         default_slot, default_region, default_mode = "west_shorts", "west", "short"
     else:
         default_slot, default_region = "night_mega", "all"
-        weekday = now.weekday()  # Mon=0, Tue=1, Wed=2, Thu=3, Fri=4, Sat=5, Sun=6
+        weekday = now.weekday()
         if weekday in (0, 2):
             default_mode = "medium"
         elif weekday == 4:

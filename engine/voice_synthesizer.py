@@ -1,4 +1,4 @@
-"""Voiceover synthesis with edge-tts, 2400-char chunking, auto-calibration, and .ass subtitles."""
+"""Voiceover synthesis with edge-tts, 2400-char chunking, auto-calibration, and 80%-safe-zone .ass subtitles."""
 
 from __future__ import annotations
 
@@ -10,8 +10,9 @@ from pathlib import Path
 from typing import Dict, List, Tuple
 
 import edge_tts
+from PIL import ImageFont
 
-from engine.config import FORMAT_SPECS, THEME_GOLD_HEX
+from engine.config import FORMAT_SPECS, resolve_font_for_language
 
 
 @dataclass
@@ -34,7 +35,6 @@ def _split_text_sentence_safe(text: str, max_chars: int = 2400) -> List[str]:
     current = ""
     for sent in sentences:
         if len(sent) > max_chars:
-            # Hard split very long unpunctuated segment
             for i in range(0, len(sent), max_chars):
                 part = sent[i : i + max_chars].strip()
                 if part:
@@ -144,6 +144,79 @@ def _rate_pct_to_str(pct: int) -> str:
     return f"+{pct}%" if pct >= 0 else f"{pct}%"
 
 
+def _load_pil_font(language: str, size: int):
+    font_path = resolve_font_for_language(language, weight="bold")
+    try:
+        if font_path and Path(font_path).exists():
+            return ImageFont.truetype(font_path, size)
+    except Exception:
+        pass
+    return None
+
+
+def _measure_px(text: str, font_obj, font_size: int) -> float:
+    if font_obj is not None:
+        try:
+            return float(font_obj.getlength(text))
+        except Exception:
+            pass
+    # Conservative fallback estimate
+    return len(text) * font_size * 0.65
+
+
+def fit_text_to_safe_box(
+    text: str,
+    language: str,
+    base_font_size: int,
+    max_box_px: int,
+    max_lines: int = 2,
+) -> Tuple[str, int]:
+    """
+    Wrap text into <= max_lines within max_box_px (<= 80% frame width),
+    dynamically down-scaling font size if any line still exceeds max_box_px.
+    Returns (ass_wrapped_text_with_\\N, effective_font_size).
+    """
+    clean = re.sub(r"\s+", " ", (text or "").replace("{", "").replace("}", "")).strip()
+    if not clean:
+        return "", base_font_size
+
+    is_cjk_no_space = language == "ja" and " " not in clean
+    for fs in range(base_font_size, 26, -4):
+        font_obj = _load_pil_font(language, fs)
+        if _measure_px(clean, font_obj, fs) <= max_box_px:
+            return clean, fs
+
+        if max_lines >= 2:
+            if is_cjk_no_space:
+                mid = max(1, len(clean) // 2)
+                l1, l2 = clean[:mid], clean[mid:]
+            else:
+                words = clean.split()
+                if len(words) >= 2:
+                    best_split = 1
+                    best_diff = float("inf")
+                    for idx in range(1, len(words)):
+                        a = " ".join(words[:idx])
+                        b = " ".join(words[idx:])
+                        diff = abs(_measure_px(a, font_obj, fs) - _measure_px(b, font_obj, fs))
+                        if diff < best_diff:
+                            best_diff = diff
+                            best_split = idx
+                    l1 = " ".join(words[:best_split])
+                    l2 = " ".join(words[best_split:])
+                else:
+                    l1, l2 = clean, ""
+
+            if (
+                _measure_px(l1, font_obj, fs) <= max_box_px
+                and _measure_px(l2, font_obj, fs) <= max_box_px
+            ):
+                return (f"{l1}\\N{l2}" if l2 else l1), fs
+
+    # Final safety downscale
+    return clean, 28
+
+
 def synthesize_voice_and_subtitles(
     scenes: List[Dict[str, str]],
     voice: str,
@@ -153,7 +226,7 @@ def synthesize_voice_and_subtitles(
 ) -> Tuple[Path, Path, List[TimedScene], float]:
     """
     Synthesize full narration with sentence-safe chunking, calibrate speed (-18% to +22%)
-    to stay within format target bounds, and build .ass subtitles + TimedScene timeline.
+    to stay within format target bounds, and build safe-zone .ass subtitles.
     """
     work_dir.mkdir(parents=True, exist_ok=True)
     spec = FORMAT_SPECS[format_type]
@@ -193,7 +266,6 @@ def synthesize_voice_and_subtitles(
             if rate_pct == 0:
                 break
 
-    # Map TimedScenes proportionally by character/word length
     timed_scenes: List[TimedScene] = []
     total_chars = max(1, sum(len(s["narration"]) for s in scenes))
     cursor = 0.0
@@ -232,7 +304,7 @@ def _group_boundaries(
     """Group word boundaries into bold, balanced 2-line safe-zone caption slices."""
     is_cjk = language in {"ja", "ko"}
     max_words = 5 if is_portrait else 8
-    max_chars = (16 if is_cjk else 32) if is_portrait else (24 if is_cjk else 48)
+    max_chars = (16 if is_cjk else 30) if is_portrait else (24 if is_cjk else 48)
     sep = "" if language == "ja" else " "
 
     groups: List[Tuple[float, float, str]] = []
@@ -243,7 +315,6 @@ def _group_boundaries(
         w = word.replace("{", "").replace("}", "").strip()
         if not w:
             continue
-        # If a single CJK token exceeds max_chars, split it cleanly
         if is_cjk and len(w) > max_chars:
             if cur:
                 start = cur[0][0]
@@ -284,14 +355,16 @@ def _write_ass_subtitles(
 ) -> None:
     is_portrait = height > width
     is_cjk = language in {"ja", "ko"}
-    font_size = (58 if is_cjk else 66) if is_portrait else 50
-    margin_l = 100 if is_portrait else 140
-    margin_r = 215 if is_portrait else 140
+    base_font_size = (58 if is_cjk else 66) if is_portrait else 50
+    margin_l = 100 if is_portrait else 192
+    margin_r = 215 if is_portrait else 192
     margin_v = 540 if is_portrait else 72
+    # Strictly cap bounding box to min(80% of frame width, width - margin_l - margin_r)
+    safe_box_px = min(int(width * 0.80), width - margin_l - margin_r)
+
     font_name = "Noto Sans CJK JP" if language == "ja" else (
         "Noto Sans CJK KR" if language == "ko" else "Montserrat"
     )
-    # ASS uses &HBBGGRR format; Antique Gold (#D4AF37) -> &H0037AFD4
     gold_ass = "&H0037AFD4"
     header = f"""[Script Info]
 ScriptType: v4.00+
@@ -302,18 +375,27 @@ ScaledBorderAndShadow: yes
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Default,{font_name},{font_size},&H00FFFFFF,{gold_ass},&H000B0C10,&H90000000,-1,0,0,0,100,100,0,0,1,5,2,2,{margin_l},{margin_r},{margin_v},1
+Style: Default,{font_name},{base_font_size},&H00FFFFFF,{gold_ass},&H000B0C10,&H90000000,-1,0,0,0,100,100,0,0,1,5,2,2,{margin_l},{margin_r},{margin_v},1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """
     lines: List[str] = [header]
 
+    def _emit_dialogue(s_t: float, e_t: float, raw_txt: str) -> None:
+        wrapped, eff_fs = fit_text_to_safe_box(
+            raw_txt, language, base_font_size, safe_box_px, max_lines=2
+        )
+        if not wrapped:
+            return
+        prefix = f"{{\\fs{eff_fs}}}" if eff_fs != base_font_size else ""
+        lines.append(
+            f"Dialogue: 0,{_format_ass_time(s_t)},{_format_ass_time(e_t)},Default,,0,0,0,,{prefix}{wrapped}\n"
+        )
+
     if boundaries:
         for start, end, txt in _group_boundaries(boundaries, is_portrait, language):
-            lines.append(
-                f"Dialogue: 0,{_format_ass_time(start)},{_format_ass_time(end)},Default,,0,0,0,,{txt}\n"
-            )
+            _emit_dialogue(start, end, txt)
     else:
         max_words = 5 if is_portrait else 8
         max_cjk = 16 if is_portrait else 24
@@ -330,8 +412,6 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
             for idx, txt in enumerate(slices):
                 s_t = sc.start_sec + idx * step
                 e_t = sc.end_sec if idx == len(slices) - 1 else s_t + step
-                lines.append(
-                    f"Dialogue: 0,{_format_ass_time(s_t)},{_format_ass_time(e_t)},Default,,0,0,0,,{txt}\n"
-                )
+                _emit_dialogue(s_t, e_t, txt)
 
     ass_path.write_text("".join(lines), encoding="utf-8")

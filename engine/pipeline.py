@@ -1,4 +1,4 @@
-"""End-to-end multi-threaded video factory pipeline for Relic Archive."""
+"""End-to-end video factory pipeline with 6h pre-rendering, 5-part series, and Long-Video funnel."""
 
 from __future__ import annotations
 
@@ -7,7 +7,7 @@ import shutil
 import threading
 import uuid
 from concurrent.futures import ThreadPoolExecutor, as_completed
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any, Dict, List, Optional
 
@@ -15,6 +15,7 @@ import requests
 
 from engine.audio_mixer import mix_voice_with_ambient
 from engine.config import (
+    BDT_TZ,
     FORMAT_SPECS,
     OUTPUT_DIR,
     TEMP_DIR,
@@ -23,6 +24,7 @@ from engine.config import (
     resolve_slot_and_mode,
 )
 from engine.db import DatabaseClient
+from engine.history import HistoryManager
 from engine.media_fetcher import MediaFetcher
 from engine.publisher import Publisher
 from engine.script_generator import ScriptGenerator
@@ -60,7 +62,7 @@ def _process_single_language(
     format_type: str,
     script_gen: ScriptGenerator,
     media_fetcher: MediaFetcher,
-    db: DatabaseClient,
+    history: HistoryManager,
     now_utc: datetime,
     shared_dir: Optional[Path] = None,
     scene_locks: Optional[Dict[int, threading.Lock]] = None,
@@ -73,10 +75,50 @@ def _process_single_language(
     out_dir = OUTPUT_DIR / run_id / lang
     out_dir.mkdir(parents=True, exist_ok=True)
 
-    # 1. Localized script & metadata
-    script_data = script_gen.generate_localized_script(master_topic, channel, format_type)
+    publish_at = compute_publish_time_utc(
+        slot_name, batch_index, now_utc=now_utc, channel=channel
+    )
+    publish_date_bdt = publish_at.astimezone(BDT_TZ).strftime("%Y-%m-%d")
 
-    # 2. Voiceover + WordBoundary .ass subtitles
+    series_id: Optional[str] = None
+    episode_num = 1
+    series_theme: Optional[str] = None
+    linked_long: Optional[Dict[str, Any]] = None
+    lang_topic = master_topic
+
+    if format_type == "short":
+        series_id, episode_num, series_theme = history.get_next_series_episode(
+            lang, topic_hint=master_topic
+        )
+        if slot_name == "short_3":
+            linked_long = history.get_long_video_for_date(lang, publish_date_bdt)
+            if linked_long and linked_long.get("topic"):
+                lang_topic = linked_long["topic"]
+
+    # 1. Localized script & metadata
+    script_data = script_gen.generate_localized_script(
+        master_topic=lang_topic,
+        channel=channel,
+        format_type=format_type,
+        slot_type=slot_name,
+        episode_num=episode_num,
+        linked_long_video=linked_long,
+    )
+
+    # Inject top-of-description Long Video CTA for Short #3 funnel
+    yt_desc = script_data["description"]
+    fb_desc = script_data["description"]
+    if slot_name == "short_3" and linked_long:
+        prefix = channel.get("long_cta_prefix", "Watch the full investigation here:")
+        if linked_long.get("youtube_video_id"):
+            yt_long_url = f"https://www.youtube.com/watch?v={linked_long['youtube_video_id']}"
+            yt_desc = f"🎬 {prefix} {yt_long_url}\n\n{yt_desc}"
+        if linked_long.get("facebook_video_id"):
+            page_id = os.getenv(channel["fb_page_id_env"], "").strip()
+            fb_long_url = f"https://www.facebook.com/{page_id}/videos/{linked_long['facebook_video_id']}"
+            fb_desc = f"🎬 {prefix} {fb_long_url}\n\n{fb_desc}"
+
+    # 2. Voiceover + WordBoundary safe-zone .ass subtitles
     voice_mp3, ass_path, timed_scenes, total_dur = synthesize_voice_and_subtitles(
         scenes=script_data["scenes"],
         voice=channel["voice"],
@@ -93,7 +135,12 @@ def _process_single_language(
     scene_images: List[Path] = []
     for idx, sc in enumerate(timed_scenes):
         img_path = work_dir / f"scene_{idx:03d}.png"
-        if shared_dir is not None and scene_locks is not None and locks_guard is not None:
+        if (
+            shared_dir is not None
+            and scene_locks is not None
+            and locks_guard is not None
+            and slot_name != "short_3"
+        ):
             with locks_guard:
                 lock = scene_locks.setdefault(idx, threading.Lock())
             with lock:
@@ -117,11 +164,14 @@ def _process_single_language(
             )
         scene_images.append(img_path)
 
-    # 5. Thumbnail (1920x1080)
+    # 5. High-CTR Thumbnail (1920x1080) for medium & deep_dive
     thumb_path: Optional[Path] = None
     if format_type != "short":
         thumb_path = out_dir / "thumbnail.jpg"
-        thumb_prompt = timed_scenes[0].visual_prompt if timed_scenes else master_topic
+        thumb_prompt = (
+            script_data.get("thumbnail_prompt")
+            or (timed_scenes[0].visual_prompt if timed_scenes else lang_topic)
+        )
         generate_thumbnail(
             fetcher=media_fetcher,
             visual_prompt=thumb_prompt,
@@ -131,7 +181,7 @@ def _process_single_language(
             out_path=thumb_path,
         )
 
-    # 6. Compose final MP4
+    # 6. Compose final MP4 (frame 0.0s bright, opening series badge on Shorts)
     video_path = out_dir / f"{lang}_{format_type}.mp4"
     compose_video(
         scene_images=scene_images,
@@ -144,19 +194,25 @@ def _process_single_language(
         out_video=video_path,
         work_dir=work_dir,
         language=lang,
+        series_badge=script_data.get("series_badge") if format_type == "short" else None,
     )
-    # Remove intermediate scenes, clips, and audio chunks immediately after MP4 render
     shutil.rmtree(work_dir, ignore_errors=True)
 
-    publish_at = compute_publish_time_utc(slot_name, batch_index, now_utc=now_utc)
     return {
         "channel": channel,
+        "topic": lang_topic,
         "script_data": script_data,
+        "yt_description": yt_desc,
+        "fb_description": fb_desc,
         "video_path": video_path,
         "thumbnail_path": thumb_path,
         "duration_seconds": round(total_dur, 2),
         "publish_at": publish_at,
-        "work_dir": work_dir,
+        "publish_date_bdt": publish_date_bdt,
+        "series_id": series_id,
+        "episode_num": episode_num if format_type == "short" else None,
+        "series_theme": series_theme,
+        "linked_long": linked_long,
     }
 
 
@@ -166,32 +222,46 @@ def run_pipeline(
     topic: Optional[str] = None,
     platform: str = "all",
     dry_run: bool = False,
+    slot: str = "auto",
+    language: str = "all",
 ) -> Dict[str, Any]:
     now_utc = datetime.now(timezone.utc)
-    slot_name, format_type, resolved_region = resolve_slot_and_mode(mode, region, now_utc)
+    channels = get_channels(region=region if region != "auto" else "all", language=language)
+    first_ch = channels[0] if channels else None
+    slot_name, format_type, resolved_region = resolve_slot_and_mode(
+        mode_arg=mode,
+        region_arg=region,
+        now_utc=now_utc,
+        slot_arg=slot,
+        channel=first_ch,
+    )
     run_id = f"{now_utc.strftime('%Y%m%d_%H%M')}_{uuid.uuid4().hex[:6]}"
 
     db = DatabaseClient()
-    lock_key = f"relic_{slot_name}_{resolved_region}"
+    history = HistoryManager()
+    lock_key = f"relic_{slot_name}_{language}_{resolved_region}"
     if not db.acquire_job_lock(lock_key, owner=run_id, ttl_minutes=350):
         return {"status": "locked", "run_id": run_id}
 
     try:
-        channels = get_channels(resolved_region)
-        script_gen = ScriptGenerator(db)
+        script_gen = ScriptGenerator(db, history=history)
         media_fetcher = MediaFetcher(db)
         publisher = Publisher()
 
         master_topic = script_gen.pick_unique_topic(format_type, forced_topic=topic)
         db.record_used_topic(master_topic, format_type=format_type, region=resolved_region)
-        db.log_activity("pipeline", f"Started {run_id}: {master_topic} ({format_type}/{resolved_region})", run_id=run_id)
+        db.log_activity(
+            "pipeline",
+            f"Started {run_id}: {master_topic} ({slot_name}/{format_type}/{language})",
+            run_id=run_id,
+        )
 
-        # Render all languages in parallel (sharing Flux scene images across languages per run)
         shared_dir = TEMP_DIR / run_id / "_shared_scenes"
         shared_dir.mkdir(parents=True, exist_ok=True)
         scene_locks: Dict[int, threading.Lock] = {}
         locks_guard = threading.Lock()
-        max_workers = 2 if format_type == "deep_dive" else 3
+        max_workers = 1 if len(channels) == 1 else (2 if format_type == "deep_dive" else 3)
+
         rendered: List[Dict[str, Any]] = []
         with ThreadPoolExecutor(max_workers=max_workers) as pool:
             futures = {
@@ -205,7 +275,7 @@ def run_pipeline(
                     format_type,
                     script_gen,
                     media_fetcher,
-                    db,
+                    history,
                     now_utc,
                     shared_dir,
                     scene_locks,
@@ -216,20 +286,21 @@ def run_pipeline(
             for fut in as_completed(futures):
                 rendered.append(fut.result())
 
-        # Sort back in stagger order so publishing & summary stay deterministic
         rendered.sort(key=lambda item: item["publish_at"])
 
-        from datetime import timedelta
         first_pub_utc = rendered[0]["publish_at"] if rendered else now_utc
         first_pub_bst = first_pub_utc + timedelta(hours=6)
-        en_item = next((r for r in rendered if r["channel"]["language"] == "en"), rendered[0] if rendered else None)
+        en_item = next(
+            (r for r in rendered if r["channel"]["language"] == "en"),
+            rendered[0] if rendered else None,
+        )
         display_title = en_item["script_data"]["title"] if en_item else master_topic
         display_dur = en_item["duration_seconds"] if en_item else 0
 
         summary_lines = [
-            f"⏰ <b>PRE-SCHEDULED ({resolved_region.upper()}) READY!</b>",
-            f"🎯 Launch: {first_pub_bst.strftime('%I:%M %p')} BST ({first_pub_utc.strftime('%I:%M %p')} UTC) [+5m staggered]",
-            f"✨ {len(rendered)} Channels Locked &amp; Subtitled!",
+            f"⏰ <b>PRE-SCHEDULED ({slot_name.upper()} / {format_type.upper()}) READY!</b>",
+            f"🎯 Launch: {first_pub_bst.strftime('%I:%M %p')} BST ({first_pub_utc.strftime('%I:%M %p')} UTC)",
+            f"✨ {len(rendered)} Channel(s) Locked &amp; Subtitled!",
             "",
             f"📌 Title: {display_title}",
             f"⏱ Duration: {display_dur:.1f}s",
@@ -248,13 +319,13 @@ def run_pipeline(
                     video_path=item["video_path"],
                     thumbnail_path=item["thumbnail_path"],
                     title=sd["title"],
-                    description=sd["description"],
+                    description=item["yt_description"],
                     tags=sd["tags"],
                     publish_at_utc=item["publish_at"],
                     format_type=format_type,
                     platform_override=platform,
+                    fb_description=item["fb_description"],
                 )
-                # Immediately delete rendered video & thumbnail right after upload completes
                 item["video_path"].unlink(missing_ok=True)
                 if item["thumbnail_path"]:
                     item["thumbnail_path"].unlink(missing_ok=True)
@@ -262,10 +333,29 @@ def run_pipeline(
 
             yt_info = pub_res.get("youtube", {})
             fb_info = pub_res.get("facebook", {})
+
+            history.record_entry(
+                language=ch["language"],
+                slot_type=slot_name,
+                format_type=format_type,
+                topic=item["topic"],
+                title=sd["title"],
+                description=item["yt_description"],
+                hashtags=sd["hashtags"],
+                scenes=sd["scenes"],
+                publish_date_bdt=item["publish_date_bdt"],
+                publish_at_utc=item["publish_at"].isoformat(),
+                youtube_video_id=yt_info.get("video_id"),
+                facebook_video_id=fb_info.get("video_id"),
+                series_id=item["series_id"],
+                episode_num=item["episode_num"],
+                series_theme=item["series_theme"],
+            )
+
             db.record_video(
                 {
                     "run_id": run_id,
-                    "topic": master_topic,
+                    "topic": item["topic"],
                     "language": ch["language"],
                     "format_type": format_type,
                     "title": sd["title"],
@@ -279,20 +369,29 @@ def run_pipeline(
                 }
             )
 
-            pub_bst = (item["publish_at"] + timedelta(hours=6)).strftime("%I:%M %p BST")
+            pub_bst = item["publish_at"].astimezone(BDT_TZ).strftime("%I:%M %p BST")
             yt_link = yt_info.get("url") or yt_info.get("status", "n/a")
             fb_link = fb_info.get("url") or fb_info.get("status", "n/a")
+            funnel_note = ""
+            if slot_name == "short_3" and item["linked_long"] and item["linked_long"].get("youtube_video_id"):
+                funnel_note = f"\n  🔗 Funnel Long: https://www.youtube.com/watch?v={item['linked_long']['youtube_video_id']}"
             summary_lines.append(
                 f"🌐 <b>[{ch['language'].upper()}]</b> ({pub_bst}):\n"
                 f"  🔴 YouTube: {yt_link}\n"
-                f"  🔵 Facebook: {fb_link}\n"
+                f"  🔵 Facebook: {fb_link}{funnel_note}\n"
             )
 
         send_telegram_summary("\n".join(summary_lines))
-        return {"status": "ok", "run_id": run_id, "topic": master_topic, "count": len(rendered)}
+        return {
+            "status": "ok",
+            "run_id": run_id,
+            "slot": slot_name,
+            "format": format_type,
+            "topic": master_topic,
+            "count": len(rendered),
+        }
     finally:
         db.release_job_lock(lock_key)
-        # Cleanup temp and output files to keep disk clean
         shutil.rmtree(TEMP_DIR / run_id, ignore_errors=True)
         if not dry_run:
             shutil.rmtree(OUTPUT_DIR / run_id, ignore_errors=True)

@@ -1,38 +1,34 @@
-"""FFmpeg Video Composer: 4 Ken Burns motions, Relic Archive watermark, and .ass burn-in."""
+"""FFmpeg Video Composer: bright frame-0 opening, Ken Burns cuts, series badge, and .ass burn-in."""
 
 from __future__ import annotations
 
 import subprocess
 from pathlib import Path
-from typing import List
+from typing import List, Optional
 
 from engine.config import FORMAT_SPECS, resolve_font_for_language
-from engine.voice_synthesizer import TimedScene
+from engine.voice_synthesizer import TimedScene, fit_text_to_safe_box
 
 
 def _ken_burns_expr(motion_id: int, frames: int, width: int, height: int) -> str:
-    """Return 4 distinct smooth Ken Burns zoompan filter expressions."""
+    """Return 4 distinct smooth Ken Burns zoompan filter expressions (no black fade-in)."""
     frames = max(30, frames)
     variant = motion_id % 4
     if variant == 0:
-        # Slow zoom in center
         return (
             f"zoompan=z='min(zoom+0.0008,1.18)':x='iw/2-(iw/zoom/2)':"
             f"y='ih/2-(ih/zoom/2)':d={frames}:s={width}x{height}:fps=30"
         )
     if variant == 1:
-        # Slow zoom out
         return (
             f"zoompan=z='if(lte(zoom,1.0),1.18,max(1.0,zoom-0.0008))':"
             f"x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={frames}:s={width}x{height}:fps=30"
         )
     if variant == 2:
-        # Gentle pan left-to-right with subtle zoom
         return (
             f"zoompan=z='1.12':x='(iw-iw/zoom)*on/{frames}':"
             f"y='ih/2-(ih/zoom/2)':d={frames}:s={width}x{height}:fps=30"
         )
-    # Gentle pan right-to-left with subtle zoom
     return (
         f"zoompan=z='1.12':x='(iw-iw/zoom)*(1-on/{frames})':"
         f"y='ih/2-(ih/zoom/2)':d={frames}:s={width}x{height}:fps=30"
@@ -50,8 +46,12 @@ def compose_video(
     out_video: Path,
     work_dir: Path,
     language: str = "en",
+    series_badge: Optional[str] = None,
 ) -> Path:
-    """Render each scene with Ken Burns motion, concat, overlay watermark & burn .ass subtitles."""
+    """
+    Render each scene with Ken Burns motion (frame 0.0s bright, zero fade-from-black),
+    overlay safe-zone watermark & optional opening series badge, and burn .ass subtitles.
+    """
     spec = FORMAT_SPECS[format_type]
     clip_paths: List[Path] = []
 
@@ -95,17 +95,35 @@ def compose_video(
     ass_escaped = ass_path.resolve().as_posix().replace(":", r"\:")
     safe_wm = watermark_text.replace("'", "").replace(":", "")
     is_portrait = spec.height > spec.width
-    wm_pos = "x=44:y=165" if is_portrait else "x=w-tw-42:y=36"
+    wm_pos = "x=48:y=165" if is_portrait else "x=w-tw-48:y=36"
     wm_size = 22 if is_portrait else 26
     resolved_font = resolve_font_for_language(language, weight="bold")
     font_arg = ""
     if resolved_font and Path(resolved_font).exists():
         font_esc = Path(resolved_font).resolve().as_posix().replace(":", r"\:")
         font_arg = f":fontfile='{font_esc}'"
+
     wm_filter = (
-        f"drawtext=text='{safe_wm}'{font_arg}:fontcolor=0xD4AF37@0.55:"
+        f"drawtext=text='{safe_wm}'{font_arg}:fontcolor=0xD4AF37@0.58:"
         f"fontsize={wm_size}:{wm_pos}"
     )
+
+    vf_parts = [f"ass='{ass_escaped}'", wm_filter]
+
+    # Opening on-screen 5-part series badge (0.0s to 3.5s) strictly inside safe-zone
+    if series_badge and is_portrait:
+        badge_txt, badge_fs = fit_text_to_safe_box(
+            series_badge.upper() if language not in {"ja", "ko"} else series_badge,
+            language,
+            base_font_size=32,
+            max_box_px=int(spec.width * 0.65),
+            max_lines=1,
+        )
+        safe_badge = badge_txt.replace("'", "").replace(":", "").replace("\\N", " ")
+        vf_parts.append(
+            f"drawtext=text='{safe_badge}'{font_arg}:fontcolor=0x0B0C10:fontsize={badge_fs}:"
+            f"box=1:boxcolor=0xD4AF37@0.94:boxborderw=14:x=48:y=215:enable='between(t,0,3.5)'"
+        )
 
     out_video.parent.mkdir(parents=True, exist_ok=True)
     subprocess.run(
@@ -121,7 +139,7 @@ def compose_video(
             "-i",
             str(mixed_audio),
             "-vf",
-            f"ass='{ass_escaped}',{wm_filter}",
+            ",".join(vf_parts),
             "-c:v",
             "libx264",
             "-preset",

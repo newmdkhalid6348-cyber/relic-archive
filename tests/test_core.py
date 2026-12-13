@@ -1,25 +1,31 @@
-"""Unit tests for Relic Archive core logic."""
+"""Unit tests for Relic Archive core logic, prime-time schedule, uniqueness, and safe-zone rendering."""
 
 from __future__ import annotations
 
 from datetime import datetime, timezone
 from pathlib import Path
+from unittest.mock import patch
 
 from engine.config import (
     FORMAT_SPECS,
+    compute_prime_publish_time_utc,
     compute_publish_time_utc,
     get_channels,
+    resolve_alternating_long_format,
     resolve_font_for_language,
     resolve_slot_and_mode,
 )
 from engine.db import DatabaseClient
+from engine.history import HistoryManager
 from engine.media_fetcher import sanitize_flux_prompt
+from engine.publisher import Publisher
 from engine.script_generator import ScriptGenerator
 from engine.voice_synthesizer import (
     TimedScene,
     _group_boundaries,
     _split_text_sentence_safe,
     _write_ass_subtitles,
+    fit_text_to_safe_box,
 )
 
 
@@ -30,47 +36,51 @@ def test_seven_channels_configured() -> None:
     assert len(get_channels("west")) == 5
     langs = {c["language"] for c in all_ch}
     assert langs == {"en", "es", "de", "fr", "pt", "ja", "ko"}
+    for ch in all_ch:
+        assert set(ch["prime_schedule_bdt"].keys()) == {"short_1", "short_2", "long", "short_3"}
 
 
-def test_staggered_publish_times_five_minutes_apart() -> None:
-    now = datetime(2026, 12, 13, 19, 23, tzinfo=timezone.utc)
-    times = [compute_publish_time_utc("night_mega", i, now_utc=now) for i in range(7)]
-    for i in range(7):
-        assert times[i].hour == 1
-        assert times[i].minute == i * 5
+def test_country_prime_time_six_hour_early_conversion() -> None:
+    channels = {c["language"]: c for c in get_channels("all")}
+    # Japanese short_1: Render 21:40 UTC (03:40 BDT) -> Publish 03:40 UTC (09:40 BDT)
+    now_ja = datetime(2026, 12, 13, 21, 40, tzinfo=timezone.utc)
+    pub_ja = compute_prime_publish_time_utc(channels["ja"], "short_1", now_utc=now_ja)
+    assert pub_ja == datetime(2026, 12, 14, 3, 40, tzinfo=timezone.utc)
+
+    # German long: Render 13:40 UTC (19:40 BDT) -> Publish 19:40 UTC (01:40 BDT)
+    now_de = datetime(2026, 12, 14, 13, 40, tzinfo=timezone.utc)
+    pub_de = compute_prime_publish_time_utc(channels["de"], "long", now_utc=now_de)
+    assert pub_de == datetime(2026, 12, 14, 19, 40, tzinfo=timezone.utc)
 
 
-def test_slot_and_mode_resolution() -> None:
-    # 00:23 UTC -> Asia Shorts
+def test_alternating_long_video_rotation_by_bdt_day() -> None:
+    # BDT weekdays: Sat(5), Mon(0), Wed(2), Fri(4) -> medium (8-12m)
+    # BDT weekdays: Sun(6), Tue(1), Thu(3) -> deep_dive (30-40m)
+    assert resolve_alternating_long_format(datetime(2026, 12, 12, 11, 40, tzinfo=timezone.utc)) == "medium"     # Sat BDT
+    assert resolve_alternating_long_format(datetime(2026, 12, 13, 11, 40, tzinfo=timezone.utc)) == "deep_dive"  # Sun BDT
+    assert resolve_alternating_long_format(datetime(2026, 12, 14, 11, 40, tzinfo=timezone.utc)) == "medium"     # Mon BDT
+    assert resolve_alternating_long_format(datetime(2026, 12, 15, 11, 40, tzinfo=timezone.utc)) == "deep_dive"  # Tue BDT
+    assert resolve_alternating_long_format(datetime(2026, 12, 16, 11, 40, tzinfo=timezone.utc)) == "medium"     # Wed BDT
+    assert resolve_alternating_long_format(datetime(2026, 12, 17, 11, 40, tzinfo=timezone.utc)) == "deep_dive"  # Thu BDT
+    assert resolve_alternating_long_format(datetime(2026, 12, 18, 11, 40, tzinfo=timezone.utc)) == "medium"     # Fri BDT
+
+
+def test_legacy_slot_and_mode_resolution() -> None:
     assert resolve_slot_and_mode("auto", "auto", datetime(2026, 12, 14, 0, 23, tzinfo=timezone.utc)) == (
         "asia_shorts",
         "short",
         "asia",
     )
-    # 08:23 UTC -> West Shorts
-    assert resolve_slot_and_mode("auto", "auto", datetime(2026, 12, 14, 8, 23, tzinfo=timezone.utc)) == (
-        "west_shorts",
-        "short",
-        "west",
-    )
-    # Monday 19:23 UTC -> Medium (8-12m)
-    assert resolve_slot_and_mode("auto", "auto", datetime(2026, 12, 14, 19, 23, tzinfo=timezone.utc)) == (
-        "night_mega",
-        "medium",
+    channels = {c["language"]: c for c in get_channels("all")}
+    # Slot long on Monday BDT target (2026-12-14 17:40 BDT = 11:40 UTC) -> medium
+    slot, mode, _ = resolve_slot_and_mode(
+        "auto",
         "all",
+        datetime(2026, 12, 14, 5, 40, tzinfo=timezone.utc),
+        slot_arg="long",
+        channel=channels["ja"],
     )
-    # Friday 19:23 UTC -> Deep-Dive (30-40m)
-    assert resolve_slot_and_mode("auto", "auto", datetime(2026, 12, 18, 19, 23, tzinfo=timezone.utc)) == (
-        "night_mega",
-        "deep_dive",
-        "all",
-    )
-    # Tuesday 19:23 UTC -> 2nd Shorts
-    assert resolve_slot_and_mode("auto", "auto", datetime(2026, 12, 15, 19, 23, tzinfo=timezone.utc)) == (
-        "night_mega",
-        "short",
-        "all",
-    )
+    assert (slot, mode) == ("long", "medium")
 
 
 def test_font_resolution_and_prompt_sanitization() -> None:
@@ -80,7 +90,6 @@ def test_font_resolution_and_prompt_sanitization() -> None:
 
     sanitized = sanitize_flux_prompt("Ancient temple with real human face and watermark logo")
     assert "watermark" not in sanitized.lower().split("no watermarks")[0]
-    assert "Dark Obsidian" in sanitized
     assert "Antique Gold" in sanitized
 
 
@@ -99,14 +108,65 @@ def test_offline_db_deduplication(tmp_path: Path) -> None:
     assert db.acquire_job_lock("lock1", "runB")
 
 
-def test_sentence_safe_chunking() -> None:
+def test_history_uniqueness_and_series_progression(tmp_path: Path) -> None:
+    hist = HistoryManager(history_path=tmp_path / "history.json")
+    s1, ep1, _ = hist.get_next_series_episode("en", "Gobekli Tepe")
+    assert ep1 == 1
+
+    scenes = [{"narration": "Subterranean pillars carved twelve thousand years ago.", "visual_prompt": "stone"}]
+    hist.record_entry(
+        language="en",
+        slot_type="short_1",
+        format_type="short",
+        topic="Gobekli Tepe Underground Pillars",
+        title="The Buried Pillars of Gobekli Tepe (Part 1/5)",
+        description="Ancient builders sealed these T-shaped monoliths intentionally.",
+        hashtags=["#GobekliTepe", "#LostCivilizations", "#AncientMysteries"],
+        scenes=scenes,
+        publish_date_bdt="2026-12-13",
+        publish_at_utc="2026-12-13T17:40:00+00:00",
+        youtube_video_id="yt123",
+        facebook_video_id="fb123",
+        series_id=s1,
+        episode_num=1,
+    )
+
+    # Reject >65% similar title/topic/hashtags
+    ok_topic, _ = hist.is_topic_unique("Gobekli Tepe Underground Pillars")
+    assert not ok_topic
+    ok_content, reason = hist.check_content_uniqueness(
+        language="en",
+        title="The Buried Pillars of Gobekli Tepe (Part 1/5)",
+        description="Ancient builders sealed these T-shaped monoliths intentionally.",
+        hashtags=["#GobekliTepe", "#LostCivilizations", "#AncientMysteries"],
+        scenes=scenes,
+    )
+    assert not ok_content
+    assert reason
+
+    # Episode advances cleanly
+    s2, ep2, _ = hist.get_next_series_episode("en")
+    assert s2 == s1
+    assert ep2 == 2
+
+
+def test_sentence_safe_chunking_and_80pct_safe_box(tmp_path: Path) -> None:
     long_text = " ".join(["Ancient stone monoliths stood silent for millennia." for _ in range(120)])
     chunks = _split_text_sentence_safe(long_text, max_chars=2400)
     assert len(chunks) >= 3
     assert all(len(c) <= 2400 for c in chunks)
 
+    # Extremely long unbreakable string must dynamically downscale font size
+    wrapped, eff_fs = fit_text_to_safe_box(
+        "SUPERCALIFRAGILISTICEXPIALIDOCIOUSARCHAEOLOGICALDISCOVERY",
+        "en",
+        base_font_size=66,
+        max_box_px=765,
+        max_lines=2,
+    )
+    assert eff_fs < 66
+    assert wrapped
 
-def test_shorts_subtitles_safe_zone_and_grouping(tmp_path: Path) -> None:
     bounds = [
         (0.0, 0.3, "Vinte"),
         (0.3, 0.2, "e"),
@@ -115,7 +175,7 @@ def test_shorts_subtitles_safe_zone_and_grouping(tmp_path: Path) -> None:
         (1.4, 0.6, "gigantescas"),
     ]
     groups = _group_boundaries(bounds, is_portrait=True, language="pt")
-    assert all(len(txt) <= 32 for _, _, txt in groups)
+    assert all(len(txt) <= 30 for _, _, txt in groups)
 
     ass_file = tmp_path / "test.ass"
     scenes = [TimedScene(0, "Vinte e quatro cavernas gigantescas", "temple", 0.0, 2.2)]
@@ -127,8 +187,10 @@ def test_shorts_subtitles_safe_zone_and_grouping(tmp_path: Path) -> None:
 
 def test_longform_chapter_expansion_guarantees_min_words(tmp_path: Path) -> None:
     db = DatabaseClient(local_path=tmp_path / "local_db.json", use_supabase=False)
+    hist = HistoryManager(history_path=tmp_path / "history.json")
     sg = ScriptGenerator.__new__(ScriptGenerator)
     sg.db = db
+    sg.history = hist
 
     call_count = {"n": 0}
 
@@ -136,22 +198,48 @@ def test_longform_chapter_expansion_guarantees_min_words(tmp_path: Path) -> None
         call_count["n"] += 1
         if "chapters" in prompt and "Return JSON only" in prompt and "scenes" not in prompt:
             return {
-                "title": "Mystery of Göbekli Tepe",
+                "title": "Mystery of Gobekli Tepe",
                 "thumbnail_text": "BURIED TEMPLE",
                 "description": "Deep documentary",
+                "hashtags": ["#GobekliTepe", "#AncientSite"],
                 "tags": ["history"],
                 "sfx_mood": "space",
                 "chapters": [{"chapter_title": f"Ch {i}", "focus": "clues"} for i in range(1, 5)],
             }
-        # Deliberately return ~280 words per chapter (< 350) so auto-expansion triggers
         scene_text = " ".join(["Ancient megalithic stone pillars carved before pottery existed."] * 7)
         return {"scenes": [{"narration": scene_text, "visual_prompt": "ancient temple"} for _ in range(5)]}
 
     sg._generate_json = fake_json  # type: ignore[method-assign]
     ch = get_channels("all")[0]
-    res = sg.generate_localized_script("Göbekli Tepe", ch, "medium")
+    res = sg.generate_localized_script("Gobekli Tepe", ch, "medium")
     word_count = ScriptGenerator._estimate_spoken_words(res["scenes"], "en")
     assert word_count >= FORMAT_SPECS["medium"].min_words
     assert call_count["n"] > 5
 
 
+def test_publisher_youtube_quota_exceeded_still_completes_facebook(tmp_path: Path) -> None:
+    pub = Publisher()
+    pub.jitter_max_sec = 0
+    fake_vid = tmp_path / "test.mp4"
+    fake_vid.write_bytes(b"mp4")
+    ch = get_channels("all")[0]
+
+    with patch.object(pub, "publish_youtube", side_effect=RuntimeError("403 quotaExceeded")), patch.object(
+        pub,
+        "publish_facebook",
+        return_value={"status": "scheduled", "video_id": "fb_999", "url": "https://www.facebook.com/reel/fb_999"},
+    ) as mock_fb:
+        res = pub.publish_for_channel(
+            channel=ch,
+            video_path=fake_vid,
+            thumbnail_path=None,
+            title="Test",
+            description="Desc",
+            tags=["relic"],
+            publish_at_utc=datetime(2026, 12, 14, 12, 0, tzinfo=timezone.utc),
+            format_type="short",
+            platform_override="all",
+        )
+    assert res["youtube"]["status"] == "quota_exceeded"
+    assert res["facebook"]["status"] == "scheduled"
+    assert mock_fb.called

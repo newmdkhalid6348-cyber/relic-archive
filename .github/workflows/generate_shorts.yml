@@ -1,0 +1,208 @@
+name: Relic Archive — Shorts & Reels Factory
+
+on:
+  schedule:
+    # 6h early pre-rendering (UTC) for BDT country prime-time Shorts #1, #2, #3
+    - cron: '40 21 * * *' # ja short_1 (03:40 BDT render -> 09:40 BDT pub)
+    - cron: '10 22 * * *' # ko short_1 (04:10 BDT render -> 10:10 BDT pub)
+    - cron: '40 3 * * *'  # ja short_2 (09:40 BDT render -> 15:40 BDT pub)
+    - cron: '10 4 * * *'  # ko short_2 (10:10 BDT render -> 16:10 BDT pub)
+    - cron: '40 6 * * *'  # de short_1 (12:40 BDT render -> 18:40 BDT pub)
+    - cron: '55 6 * * *'  # fr short_1 (12:55 BDT render -> 18:55 BDT pub)
+    - cron: '10 7 * * *'  # es short_1 (13:10 BDT render -> 19:10 BDT pub)
+    - cron: '40 7 * * *'  # ja short_3 (13:40 BDT render -> 19:40 BDT pub)
+    - cron: '10 8 * * *'  # ko short_3 (14:10 BDT render -> 20:10 BDT pub)
+    - cron: '40 9 * * *'  # pt short_1 (15:40 BDT render -> 21:40 BDT pub)
+    - cron: '40 11 * * *' # de short_2 + en short_1 (17:40 BDT render -> 23:40 BDT pub)
+    - cron: '55 11 * * *' # fr short_2 (17:55 BDT render -> 23:55 BDT pub)
+    - cron: '40 13 * * *' # es short_2 (19:40 BDT render -> 01:40 BDT pub)
+    - cron: '40 15 * * *' # de short_3 + pt short_2 (21:40 BDT render -> 03:40 BDT pub)
+    - cron: '55 15 * * *' # fr short_3 (21:55 BDT render -> 03:55 BDT pub)
+    - cron: '40 16 * * *' # en short_2 (22:40 BDT render -> 04:40 BDT pub)
+    - cron: '40 18 * * *' # es short_3 (00:40 BDT render -> 06:40 BDT pub)
+    - cron: '40 19 * * *' # pt short_3 (01:40 BDT render -> 07:40 BDT pub)
+    - cron: '10 21 * * *' # en short_3 (03:10 BDT render -> 09:10 BDT pub)
+  workflow_dispatch:
+    inputs:
+      slot:
+        description: 'Short slot'
+        required: true
+        default: 'short_1'
+        type: choice
+        options:
+          - short_1
+          - short_2
+          - short_3
+      language:
+        description: 'Language (or all)'
+        required: true
+        default: 'en'
+        type: choice
+        options:
+          - all
+          - en
+          - es
+          - de
+          - fr
+          - pt
+          - ja
+          - ko
+      topic:
+        description: 'Optional custom topic'
+        required: false
+        default: ''
+        type: string
+      platform:
+        description: 'Target platform'
+        required: true
+        default: 'all'
+        type: choice
+        options:
+          - all
+          - youtube
+          - facebook
+
+permissions:
+  contents: write
+
+jobs:
+  resolve-targets:
+    runs-on: ubuntu-latest
+    outputs:
+      targets: ${{ steps.map.outputs.targets }}
+    steps:
+      - id: map
+        run: |
+          python3 - << 'EOF'
+          import json, os
+          cron = "${{ github.event.schedule }}"
+          manual_lang = "${{ github.event.inputs.language }}"
+          manual_slot = "${{ github.event.inputs.slot }}"
+          CRON_MAP = {
+            "40 21 * * *": [{"language": "ja", "slot": "short_1"}],
+            "10 22 * * *": [{"language": "ko", "slot": "short_1"}],
+            "40 3 * * *":  [{"language": "ja", "slot": "short_2"}],
+            "10 4 * * *":  [{"language": "ko", "slot": "short_2"}],
+            "40 6 * * *":  [{"language": "de", "slot": "short_1"}],
+            "55 6 * * *":  [{"language": "fr", "slot": "short_1"}],
+            "10 7 * * *":  [{"language": "es", "slot": "short_1"}],
+            "40 7 * * *":  [{"language": "ja", "slot": "short_3"}],
+            "10 8 * * *":  [{"language": "ko", "slot": "short_3"}],
+            "40 9 * * *":  [{"language": "pt", "slot": "short_1"}],
+            "40 11 * * *": [{"language": "de", "slot": "short_2"}, {"language": "en", "slot": "short_1"}],
+            "55 11 * * *": [{"language": "fr", "slot": "short_2"}],
+            "40 13 * * *": [{"language": "es", "slot": "short_2"}],
+            "40 15 * * *": [{"language": "de", "slot": "short_3"}, {"language": "pt", "slot": "short_2"}],
+            "55 15 * * *": [{"language": "fr", "slot": "short_3"}],
+            "40 16 * * *": [{"language": "en", "slot": "short_2"}],
+            "40 18 * * *": [{"language": "es", "slot": "short_3"}],
+            "40 19 * * *": [{"language": "pt", "slot": "short_3"}],
+            "10 21 * * *": [{"language": "en", "slot": "short_3"}],
+          }
+          if cron in CRON_MAP:
+            targets = CRON_MAP[cron]
+          else:
+            targets = [{"language": manual_lang or "en", "slot": manual_slot or "short_1"}]
+          with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+            f.write(f"targets={json.dumps(targets)}\n")
+          EOF
+
+  render-and-schedule-shorts:
+    needs: resolve-targets
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      matrix:
+        target: ${{ fromJson(needs.resolve-targets.outputs.targets) }}
+    steps:
+      - name: Free disk space if under 18GB
+        run: |
+          AVAIL_GB=$(df -BG / | awk 'NR==2 {gsub("G","",$4); print $4}')
+          if [ "$AVAIL_GB" -lt 18 ]; then
+            sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL || true
+          fi
+
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+
+      - name: Install FFmpeg and multilingual fonts
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-noto-cjk fontconfig curl
+          sudo mkdir -p /usr/local/share/fonts/montserrat
+          sudo curl -fsSL -o /usr/local/share/fonts/montserrat/Montserrat-Bold.ttf "https://raw.githubusercontent.com/JulietaUla/Montserrat/master/fonts/ttf/Montserrat-Bold.ttf" || true
+          sudo curl -fsSL -o /usr/local/share/fonts/montserrat/Montserrat-Black.ttf "https://raw.githubusercontent.com/JulietaUla/Montserrat/master/fonts/ttf/Montserrat-Black.ttf" || true
+          sudo fc-cache -f
+
+      - name: Install Python dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Run Shorts & Reels Factory (${{ matrix.target.language }} / ${{ matrix.target.slot }})
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_KEY: ${{ secrets.SUPABASE_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TARGET_PLATFORM: ${{ github.event.inputs.platform || 'all' }}
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+          YOUTUBE_REFRESH_TOKEN_ES: ${{ secrets.YOUTUBE_REFRESH_TOKEN_ES }}
+          YOUTUBE_REFRESH_TOKEN_DE: ${{ secrets.YOUTUBE_REFRESH_TOKEN_DE }}
+          YOUTUBE_REFRESH_TOKEN_FR: ${{ secrets.YOUTUBE_REFRESH_TOKEN_FR }}
+          YOUTUBE_REFRESH_TOKEN_PT: ${{ secrets.YOUTUBE_REFRESH_TOKEN_PT }}
+          YOUTUBE_REFRESH_TOKEN_JA: ${{ secrets.YOUTUBE_REFRESH_TOKEN_JA }}
+          YOUTUBE_REFRESH_TOKEN_KO: ${{ secrets.YOUTUBE_REFRESH_TOKEN_KO }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
+          FB_PAGE_ID_ES: ${{ secrets.FB_PAGE_ID_ES }}
+          FB_PAGE_ACCESS_TOKEN_ES: ${{ secrets.FB_PAGE_ACCESS_TOKEN_ES }}
+          FB_PAGE_ID_DE: ${{ secrets.FB_PAGE_ID_DE }}
+          FB_PAGE_ACCESS_TOKEN_DE: ${{ secrets.FB_PAGE_ACCESS_TOKEN_DE }}
+          FB_PAGE_ID_FR: ${{ secrets.FB_PAGE_ID_FR }}
+          FB_PAGE_ACCESS_TOKEN_FR: ${{ secrets.FB_PAGE_ACCESS_TOKEN_FR }}
+          FB_PAGE_ID_PT: ${{ secrets.FB_PAGE_ID_PT }}
+          FB_PAGE_ACCESS_TOKEN_PT: ${{ secrets.FB_PAGE_ACCESS_TOKEN_PT }}
+          FB_PAGE_ID_JA: ${{ secrets.FB_PAGE_ID_JA }}
+          FB_PAGE_ACCESS_TOKEN_JA: ${{ secrets.FB_PAGE_ACCESS_TOKEN_JA }}
+          FB_PAGE_ID_KO: ${{ secrets.FB_PAGE_ID_KO }}
+          FB_PAGE_ACCESS_TOKEN_KO: ${{ secrets.FB_PAGE_ACCESS_TOKEN_KO }}
+        run: |
+          TOPIC="${{ github.event.inputs.topic || '' }}"
+          PLATFORM="${{ github.event.inputs.platform || 'all' }}"
+          if [ -n "$TOPIC" ]; then
+            python scripts/run_factory.py --mode short --slot "${{ matrix.target.slot }}" --language "${{ matrix.target.language }}" --platform "$PLATFORM" --topic "$TOPIC"
+          else
+            python scripts/run_factory.py --mode short --slot "${{ matrix.target.slot }}" --language "${{ matrix.target.language }}" --platform "$PLATFORM"
+          fi
+
+      - name: Cleanup temp and output media
+        if: always()
+        run: rm -rf temp output downloads
+
+      - name: Commit and push history and local_db
+        run: |
+          git config user.name "Relic Archive Bot"
+          git config user.email "bot@relic-archive.local"
+          git add data/local_db.json data/history.json
+          if ! git diff --staged --quiet; then
+            git commit -m "chore(db): update history & local_db [skip ci]"
+            for i in 1 2 3 4; do
+              git pull --rebase -X theirs origin main || { git rebase --abort || true; git pull --no-rebase -X ours origin main; }
+              if git push; then
+                break
+              fi
+              sleep 4
+            done
+          fi

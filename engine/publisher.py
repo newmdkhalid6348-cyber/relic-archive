@@ -1,8 +1,10 @@
-"""14-Platform Publisher: YouTube Data API v3 + Facebook Graph API v21.0."""
+"""14-Platform Publisher: YouTube Data API v3 + Facebook Graph API v21.0 with quota handling & jitter."""
 
 from __future__ import annotations
 
+import logging
 import os
+import random
 import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -12,9 +14,12 @@ import requests
 from google.auth.transport.requests import Request
 from google.oauth2.credentials import Credentials
 from googleapiclient.discovery import build
+from googleapiclient.errors import HttpError
 from googleapiclient.http import MediaFileUpload
 
 from engine.config import get_target_platform
+
+logger = logging.getLogger(__name__)
 
 GRAPH_VERSION = "v21.0"
 GRAPH_URL = f"https://graph.facebook.com/{GRAPH_VERSION}"
@@ -25,8 +30,18 @@ class Publisher:
     def __init__(self) -> None:
         self.yt_client_id = os.getenv("YOUTUBE_CLIENT_ID", "").strip()
         self.yt_client_secret = os.getenv("YOUTUBE_CLIENT_SECRET", "").strip()
-        self.fb_stagger_sec = int(os.getenv("FB_STAGGER_DELAY_SEC", "300"))
-        self._fb_uploads_done = 0
+        self.jitter_min_sec = int(os.getenv("API_JITTER_MIN_SEC", "180"))  # 3 min
+        self.jitter_max_sec = int(os.getenv("API_JITTER_MAX_SEC", "720"))  # 12 min
+        self._api_calls_done = 0
+
+    def _apply_api_jitter(self) -> None:
+        """Apply randomized 3-12 min jitter between platform API upload calls."""
+        if self._api_calls_done > 0 and self.jitter_max_sec > 0:
+            low = min(self.jitter_min_sec, self.jitter_max_sec)
+            high = max(self.jitter_min_sec, self.jitter_max_sec)
+            delay = random.randint(low, high)
+            logger.info("Applying %ds randomized API jitter before next upload.", delay)
+            time.sleep(delay)
 
     def _build_youtube_service(self, refresh_token: str):
         creds = Credentials(
@@ -44,6 +59,17 @@ class Publisher:
         creds.refresh(Request())
         return build("youtube", "v3", credentials=creds, cache_discovery=False)
 
+    @staticmethod
+    def _is_youtube_quota_error(exc: Exception) -> bool:
+        msg = str(exc)
+        if isinstance(exc, HttpError):
+            status = getattr(exc.resp, "status", None)
+            if status == 403 and any(
+                k in msg for k in ("quotaExceeded", "uploadLimitExceeded", "rateLimitExceeded")
+            ):
+                return True
+        return any(k in msg for k in ("quotaExceeded", "uploadLimitExceeded"))
+
     def publish_youtube(
         self,
         channel: Dict[str, Any],
@@ -59,6 +85,7 @@ class Publisher:
         if not refresh_token or not self.yt_client_id or not self.yt_client_secret:
             return {"status": "skipped", "reason": "Missing YouTube credentials"}
 
+        self._apply_api_jitter()
         youtube = self._build_youtube_service(refresh_token)
         if format_type == "short" and "#shorts" not in title.lower():
             yt_title = f"{title[:88]} #Shorts"
@@ -70,7 +97,7 @@ class Publisher:
                 "title": yt_title,
                 "description": description,
                 "tags": tags[:15],
-                "categoryId": "27",  # Education / Documentary
+                "categoryId": "27",
                 "defaultLanguage": channel["youtube_language"],
                 "defaultAudioLanguage": channel["youtube_language"],
             },
@@ -91,6 +118,7 @@ class Publisher:
         while response is None:
             _, response = req.next_chunk()
 
+        self._api_calls_done += 1
         video_id = response["id"]
         if thumbnail_path and thumbnail_path.exists() and format_type != "short":
             try:
@@ -98,8 +126,8 @@ class Publisher:
                     videoId=video_id,
                     media_body=MediaFileUpload(str(thumbnail_path), mimetype="image/jpeg"),
                 ).execute()
-            except Exception:
-                pass
+            except Exception as thumb_exc:
+                logger.warning("Thumbnail upload skipped for %s: %s", video_id, thumb_exc)
 
         yt_url = (
             f"https://www.youtube.com/shorts/{video_id}"
@@ -114,7 +142,7 @@ class Publisher:
         }
 
     def configure_youtube_channel_metadata(self, channel: Dict[str, Any]) -> Dict[str, Any]:
-        """Set target country, description, and channel keywords via YouTube Data API v3."""
+        """Set target country, localized series description, and keywords via YouTube Data API v3."""
         refresh_token = os.getenv(channel["youtube_token_env"], "").strip()
         if not refresh_token:
             return {"status": "skipped", "reason": "Missing refresh token"}
@@ -136,7 +164,6 @@ class Publisher:
             body={"id": ch_id, "brandingSettings": branding},
         ).execute()
 
-        # YouTube Data API v3 requires brandingSettings and status in separate update calls
         try:
             youtube.channels().update(
                 part="status",
@@ -151,6 +178,25 @@ class Publisher:
             "country": channel["target_country"],
             "language": channel["youtube_language"],
         }
+
+    def configure_facebook_page_bio(self, channel: Dict[str, Any]) -> Dict[str, Any]:
+        """Update Facebook Page about/description bio via Graph API v21.0."""
+        page_id = os.getenv(channel["fb_page_id_env"], "").strip()
+        token = os.getenv(channel["fb_token_env"], "").strip()
+        if not page_id or not token:
+            return {"status": "skipped", "reason": "Missing FB credentials"}
+        resp = requests.post(
+            f"{GRAPH_URL}/{page_id}",
+            data={
+                "about": channel["channel_description"][:255],
+                "description": channel["channel_description"],
+                "access_token": token,
+            },
+            timeout=20,
+        )
+        if not resp.ok:
+            return {"status": "error", "http": resp.status_code, "detail": resp.text[:200]}
+        return {"status": "updated", "page_id": page_id}
 
     def _ensure_fb_schedule_ts(self, publish_at_utc: datetime) -> int:
         now = datetime.now(timezone.utc)
@@ -172,20 +218,18 @@ class Publisher:
         if not page_id or not page_token:
             return {"status": "skipped", "reason": "Missing Facebook Page ID or Token"}
 
-        # 5-minute staggered delay between Facebook page uploads
-        if self._fb_uploads_done > 0 and self.fb_stagger_sec > 0:
-            time.sleep(self.fb_stagger_sec)
-
+        self._apply_api_jitter()
         sched_ts = self._ensure_fb_schedule_ts(publish_at_utc)
         if format_type == "short":
             result = self._publish_fb_reel(
                 page_id, page_token, video_path, f"{title}\n\n{description}", sched_ts
             )
         else:
+            # 16:9 horizontal videos strictly use standard horizontal /videos endpoint
             result = self._publish_fb_resumable_video(
                 page_id, page_token, video_path, title, description, sched_ts
             )
-        self._fb_uploads_done += 1
+        self._api_calls_done += 1
         return result
 
     def _publish_fb_reel(
@@ -306,7 +350,7 @@ class Publisher:
         return {
             "status": "scheduled",
             "video_id": video_id,
-            "url": f"https://www.facebook.com/reel/{video_id}",
+            "url": f"https://www.facebook.com/{page_id}/videos/{video_id}",
             "publish_at": datetime.fromtimestamp(sched_ts, tz=timezone.utc).isoformat(),
         }
 
@@ -321,6 +365,7 @@ class Publisher:
         publish_at_utc: datetime,
         format_type: str,
         platform_override: Optional[str] = None,
+        fb_description: Optional[str] = None,
     ) -> Dict[str, Any]:
         target = (platform_override or get_target_platform()).lower()
         results: Dict[str, Any] = {}
@@ -330,12 +375,27 @@ class Publisher:
                     channel, video_path, thumbnail_path, title, description, tags, publish_at_utc, format_type
                 )
             except Exception as exc:
-                results["youtube"] = {"status": "error", "error": str(exc)}
+                if self._is_youtube_quota_error(exc):
+                    logger.warning(
+                        "YouTube quota/upload limit exceeded for %s — continuing to Facebook: %s",
+                        channel["language"],
+                        exc,
+                    )
+                    results["youtube"] = {"status": "quota_exceeded", "error": str(exc)}
+                else:
+                    logger.warning("YouTube upload error for %s: %s", channel["language"], exc)
+                    results["youtube"] = {"status": "error", "error": str(exc)}
         if target in {"all", "facebook"}:
             try:
                 results["facebook"] = self.publish_facebook(
-                    channel, video_path, title, description, publish_at_utc, format_type
+                    channel,
+                    video_path,
+                    title,
+                    fb_description or description,
+                    publish_at_utc,
+                    format_type,
                 )
             except Exception as exc:
+                logger.warning("Facebook upload error for %s: %s", channel["language"], exc)
                 results["facebook"] = {"status": "error", "error": str(exc)}
         return results
