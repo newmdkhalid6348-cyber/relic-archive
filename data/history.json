@@ -177,29 +177,29 @@
       "recorded_at": "2026-12-13T20:06:34.061453+00:00"
     },
     {
-      "language": "en",
-      "slot_type": "long",
-      "format_type": "medium",
-      "topic": "The Enigmatic Strata and Metal Implants of the Dasht-e Lut Desert",
-      "normalized_title": "forbidden strata metal implants what is buried under dasht e lut",
-      "title": "Forbidden Strata & Metal Implants: What Is Buried Under Dasht-e Lut?",
-      "description": "Venture deep into the scorching expanse of Iran's Dasht-e Lut Desert, one of the hottest places on Earth, where anomalous geological strata and inexplicable metal implants are rewriting human history. Mainstream archaeology dismisses these finds, but forbidden archaeology points to an advanced lost civilization that utilized metallurgy and terraforming techniques far beyond our current understanding. Join us as we uncover the unsettling truth buried beneath the desert sands.\n\n#DashtELutMystery #ForbiddenArchaeology #AncientMetalImplants #LostCivilizations #UnsolvedArtifacts",
-      "description_signature": "4481dbb7979f9fe7",
+      "language": "pt",
+      "slot_type": "short_3",
+      "format_type": "short",
+      "topic": "The Prehistoric Copper Mines and Advanced Metallurgy of Lake Superior",
+      "normalized_title": "minas secretas de lake superior o cobre sumiu parte 2 5",
+      "title": "Minas Secretas de Lake Superior: O Cobre Sumiu! Parte 2/5",
+      "description": "🎬 Assista à investigação completa aqui: https://www.youtube.com/watch?v=EQgyB8MeiiM\n\nMilhões de toneladas de cobre de altíssima pureza foram extraídas das minas pré-históricas de Lake Superior e desapareceram sem deixar vestígios arqueológicos convencionais. Quem dominava essa tecnologia de mineração avançada milhares de anos atrás?\n\nAssista ao documentário investigativo completo 'O Enigma do Cobre: Quem Esvaziou as Minas Secretas de Lake Superior?' no link fixado nos comentários!\n\n#LakeSuperior #MinasDeCobre #ArqueologiaProibida #CivilizacoesPerdidas #MisteriosDaHistoria",
+      "description_signature": "5c00852f7fa91689",
       "hashtags": [
-        "#DashtELutMystery",
-        "#ForbiddenArchaeology",
-        "#AncientMetalImplants",
-        "#LostCivilizations",
-        "#UnsolvedArtifacts"
+        "#LakeSuperior",
+        "#MinasDeCobre",
+        "#ArqueologiaProibida",
+        "#CivilizacoesPerdidas",
+        "#MisteriosDaHistoria"
       ],
-      "script_hash": "7a57a2cb0bbc8397d13e50f55b2e810ee5ee058ba6cdff674a89b60944595f8a",
-      "series_id": null,
-      "episode_num": null,
+      "script_hash": "fd9ace37b5f5b2bda1104904cb258047a63d080d34841cf5bb7be04bdb523ffc",
+      "series_id": "pt_20261213_1639",
+      "episode_num": 2,
       "publish_date_bdt": "2026-12-14",
-      "publish_at_utc": "2026-12-14T01:10:00+00:00",
-      "youtube_video_id": "vJSlCGJz6TU",
-      "facebook_video_id": "1151880127844795",
-      "recorded_at": "2026-12-13T20:46:26.248859+00:00"
+      "publish_at_utc": "2026-12-14T01:40:00+00:00",
+      "youtube_video_id": "KUs0EoOgBiM",
+      "facebook_video_id": "1552045606978225",
+      "recorded_at": "2026-12-13T20:48:42.387954+00:00"
     }
   ],
   "series_state": {
@@ -217,9 +217,9 @@
     },
     "pt": {
       "series_id": "pt_20261213_1639",
-      "episode": 1,
+      "episode": 2,
       "theme": "The Enigmatic Piri Reis Map and Antarctic Coastline",
-      "updated_at": "2026-12-13T16:50:14.281535+00:00"
+      "updated_at": "2026-12-13T20:48:42.387961+00:00"
     },
     "en": {
       "series_id": "en_20261213_1740",

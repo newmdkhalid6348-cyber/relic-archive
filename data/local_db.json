@@ -77,11 +77,11 @@
       "created_at": "2026-12-13T19:57:10.908107+00:00"
     },
     {
-      "topic": "The Enigmatic Strata and Metal Implants of the Dasht-e Lut Desert",
-      "normalized_topic": "the enigmatic strata and metal implants of the dasht e lut desert",
-      "format_type": "medium",
+      "topic": "The Advanced Nanotechnology of the Ancient Roman Lycurgus Cup",
+      "normalized_topic": "the advanced nanotechnology of the ancient roman lycurgus cup",
+      "format_type": "short",
       "region": "auto",
-      "created_at": "2026-12-13T20:22:12.466325+00:00"
+      "created_at": "2026-12-13T20:36:37.050762+00:00"
     }
   ],
   "videos": [
@@ -422,20 +422,20 @@
       "facebook_publish_at": "2026-12-14T00:40:00+00:00"
     },
     {
-      "id": "1f9daa8b-d130-4c26-ad9d-41cc41bf5993",
-      "created_at": "2026-12-13T20:46:26.249936+00:00",
-      "run_id": "20261213_2022_a32961",
-      "topic": "The Enigmatic Strata and Metal Implants of the Dasht-e Lut Desert",
-      "language": "en",
-      "format_type": "medium",
-      "title": "Forbidden Strata & Metal Implants: What Is Buried Under Dasht-e Lut?",
-      "duration_seconds": 732.6,
-      "youtube_video_id": "vJSlCGJz6TU",
+      "id": "c3a3778e-7809-482a-bb18-b5ae84524ffc",
+      "created_at": "2026-12-13T20:48:42.388528+00:00",
+      "run_id": "20261213_2036_1b3503",
+      "topic": "The Prehistoric Copper Mines and Advanced Metallurgy of Lake Superior",
+      "language": "pt",
+      "format_type": "short",
+      "title": "Minas Secretas de Lake Superior: O Cobre Sumiu! Parte 2/5",
+      "duration_seconds": 40.54,
+      "youtube_video_id": "KUs0EoOgBiM",
       "youtube_status": "scheduled",
-      "youtube_publish_at": "2026-12-14T01:10:00+00:00",
-      "facebook_video_id": "1151880127844795",
+      "youtube_publish_at": "2026-12-14T01:40:00+00:00",
+      "facebook_video_id": "1552045606978225",
       "facebook_status": "scheduled",
-      "facebook_publish_at": "2026-12-14T01:10:00+00:00"
+      "facebook_publish_at": "2026-12-14T01:40:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -639,35 +639,16 @@
     "pixabay:1518030",
     "pixabay:9726180",
     "pixabay:9689443",
-    "pixabay:1622401",
-    "pixabay:3133501",
-    "pixabay:2181960",
-    "pixabay:7435850",
-    "pixabay:1846400",
-    "pixabay:10172916",
-    "pixabay:7583585",
-    "pixabay:4720210",
-    "pixabay:10520926",
-    "pixabay:4557996",
-    "pixabay:5064623",
-    "pixabay:4420540",
-    "pixabay:5173401",
-    "pixabay:5237841",
-    "pixabay:2669312",
-    "pixabay:3499675",
-    "pixabay:102971",
-    "pixabay:2181994",
-    "pixabay:2181947",
-    "pixabay:5395120",
-    "pixabay:9183358",
-    "pixabay:1336160",
-    "pixabay:6365467",
-    "pixabay:4298808",
-    "pixabay:7136828",
-    "pixabay:2576906",
-    "pixabay:5902188",
-    "pixabay:4629347",
-    "pixabay:50838"
+    "pixabay:4820225",
+    "pixabay:559641",
+    "pixabay:7320516",
+    "pixabay:9776420",
+    "pixabay:10359150",
+    "pixabay:4704072",
+    "pixabay:9505446",
+    "pixabay:6583471",
+    "pixabay:8143169",
+    "pixabay:9297612"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -752,12 +733,12 @@
       "created_at": "2026-12-13T19:57:10.908937+00:00"
     },
     {
-      "run_id": "20261213_2022_a32961",
+      "run_id": "20261213_2036_1b3503",
       "level": "INFO",
       "component": "pipeline",
-      "message": "Started 20261213_2022_a32961: The Enigmatic Strata and Metal Implants of the Dasht-e Lut Desert (long/medium/en)",
+      "message": "Started 20261213_2036_1b3503: The Advanced Nanotechnology of the Ancient Roman Lycurgus Cup (short_3/short/pt)",
       "metadata": {},
-      "created_at": "2026-12-13T20:22:12.467316+00:00"
+      "created_at": "2026-12-13T20:36:37.051626+00:00"
     }
   ]
 }
