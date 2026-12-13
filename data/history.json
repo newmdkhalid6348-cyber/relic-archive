@@ -102,29 +102,29 @@
       "recorded_at": "2026-12-13T17:00:41.953059+00:00"
     },
     {
-      "language": "en",
-      "slot_type": "short_2",
-      "format_type": "short",
-      "topic": "The Acoustic Anomalies of Costa Rica's Mysterious Stone Spheres",
-      "normalized_title": "costa rica s singing spheres part 1 5",
-      "title": "Costa Rica's Singing Spheres Part 1/5",
-      "description": "Deep within the dense rainforests of Costa Rica lie dozens of perfectly spherical stones, carved by unknown hands with impossible precision. But their physical perfection is only the beginning—archaeologists have discovered they produce inexplicable acoustic frequencies when touched. What purpose did these giant monoliths serve in the ancient world?\n\nFollow Relic Archive as we decode the forbidden archaeology of Mesoamerica. #CostaRicaSpheres #ForbiddenArchaeology #AcousticAnomalies #AncientMysteries #LostCivilization",
-      "description_signature": "6d10680e84376962",
+      "language": "es",
+      "slot_type": "long",
+      "format_type": "medium",
+      "topic": "The Cryptic Bronze Roman Dodecahedra of Northern Europe",
+      "normalized_title": "el misterioso objeto romano que la ciencia aún no puede explicar",
+      "title": "El Misterioso Objeto Romano Que La Ciencia Aún No Puede Explicar",
+      "description": "Sumérgete en uno de los mayores enigmas de la arqueología prohibida: los dodecaedros de bronce romanos hallados en el norte de Europa. Durante siglos, estos intrincados objetos metálicos con esferas en las esquinas han desconcertado a los expertos, ya que no encajan en ninguna categoría conocida de herramientas militares, domésticas o rituales. Acompáñanos a desenterrar las teorías más oscuras sobre su verdadero propósito y por qué Roma intentó borrar su existencia de los registros oficiales.\n\nEn este viaje al corazón de civilizaciones perdidas, analizaremos los patrones geométricos imposibles",
+      "description_signature": "c5b4f67e4dd20fed",
       "hashtags": [
-        "#CostaRicaSpheres",
-        "#ForbiddenArchaeology",
-        "#AcousticAnomalies",
-        "#AncientMysteries",
-        "#LostCivilization"
+        "#DodecaedroRomano",
+        "#ArqueologiaProhibida",
+        "#MisteriosDeEuropa",
+        "#CivilizacionesPerdidas",
+        "#RelicArchiveEspañol"
       ],
-      "script_hash": "83a14e8f9a5917b4125fba16e14e32f1fff161c5026ffb3c27100d7715760148",
-      "series_id": "en_20261213_1740",
-      "episode_num": 1,
+      "script_hash": "8740d9b4790456dd2814463840d35e6448c2704f7e7b5f8f52a4a56f54ded243",
+      "series_id": null,
+      "episode_num": null,
       "publish_date_bdt": "2026-12-14",
-      "publish_at_utc": "2026-12-13T22:40:00+00:00",
-      "youtube_video_id": "Blzzx2dfMio",
-      "facebook_video_id": "1680554800184599",
-      "recorded_at": "2026-12-13T17:48:09.888526+00:00"
+      "publish_at_utc": "2026-12-13T21:40:00+00:00",
+      "youtube_video_id": "kGTPdtzqsIQ",
+      "facebook_video_id": "2155651555064038",
+      "recorded_at": "2026-12-13T18:03:50.489399+00:00"
     }
   ],
   "series_state": {
