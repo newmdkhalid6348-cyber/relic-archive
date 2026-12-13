@@ -52,29 +52,29 @@
       "recorded_at": "2026-12-13T15:23:41.414714+00:00"
     },
     {
-      "language": "de",
-      "slot_type": "short_3",
+      "language": "pt",
+      "slot_type": "short_2",
       "format_type": "short",
-      "topic": "The Unexplained Bronze Artifacts of the Vanished Sanxingdui Culture",
-      "normalized_title": "die alien masken von sanxingdui teil 1 5",
-      "title": "Die Alien-Masken von Sanxingdui Teil 1/5",
-      "description": "🎬 Sieh dir hier die vollständige Analyse an: https://www.youtube.com/watch?v=PdC0Wo2xIkU\n\nVor über 3000 Jahren verschwand eine hoch entwickelte Zivilisation spurlos aus China und hinterließ gigantische Bronzemasken mit fremdartigen, mandelförmigen Augen, die bis heute jedes archäologische Gesetz brechen. Gehören diese Artefakte wirklich zu einer vergessten irdischen Hochkultur oder weisen sie auf einen unbekannten Ursprung hin?\n\nErfahre die gesamte Wahrheit im verlinkten Hauptvideo! #Sanxingdui #VerloreneKulturen #VerboteneArchäologie #AlteMysterien #ArchäologieRätsel",
-      "description_signature": "52cd803fb487e918",
+      "topic": "The Enigmatic Piri Reis Map and Antarctic Coastline",
+      "normalized_title": "o mapa que mostrava a antártica sem gelo parte 1 5",
+      "title": "O Mapa que Mostrava a Antártica Sem Gelo - Parte 1/5",
+      "description": "Como um almirante otomano desenhou a costa antártica séculos antes de ser descoberta, detalhando montanhas sob quilômetros de gelo? Descubra o mistério por trás do Mapa de Piri Reis, um artefato que desafia a cronologia oficial da exploração terrestre e esconde segredos cartográficos inexplicáveis.\n\nExplore os enigmas da cartografia antiga e continue acompanhando esta investigação histórica fascinante.\n\n#PiriReis #AntarticaAntiga #CartografiaProibida #MisteriosDaHistoria #ArqueologiaProibida",
+      "description_signature": "cd0acb0fdecfaacf",
       "hashtags": [
-        "#Sanxingdui",
-        "#VerloreneKulturen",
-        "#VerboteneArchäologie",
-        "#AlteMysterien",
-        "#ArchäologieRätsel"
+        "#PiriReis",
+        "#AntarticaAntiga",
+        "#CartografiaProibida",
+        "#MisteriosDaHistoria",
+        "#ArqueologiaProibida"
       ],
-      "script_hash": "593bae31dd0f7bbb0ade89bf25ae1d6d6994b5abea32b4c3bfbd63ea40c9611e",
-      "series_id": "de_20261213_1639",
+      "script_hash": "ea1442273da37a455876b049d5c1aae711e0dda48c318e2a4808e18bbd5ca9fe",
+      "series_id": "pt_20261213_1639",
       "episode_num": 1,
       "publish_date_bdt": "2026-12-14",
       "publish_at_utc": "2026-12-13T21:40:00+00:00",
-      "youtube_video_id": "93DueV5F9gs",
-      "facebook_video_id": "1953487318951923",
-      "recorded_at": "2026-12-13T16:48:44.233058+00:00"
+      "youtube_video_id": "OvhA8mssqmc",
+      "facebook_video_id": "1578458747669627",
+      "recorded_at": "2026-12-13T16:50:14.281527+00:00"
     }
   ],
   "series_state": {
@@ -90,11 +90,11 @@
       "theme": "The Ancient Magnetic Potbelly Sculptures of Monte Alto",
       "updated_at": "2026-12-13T15:00:10.786322+00:00"
     },
-    "de": {
-      "series_id": "de_20261213_1639",
+    "pt": {
+      "series_id": "pt_20261213_1639",
       "episode": 1,
-      "theme": "The Acoustic Resonance and Vitrified Secrets of Sardinia's Nuragic Tombs",
-      "updated_at": "2026-12-13T16:48:44.233065+00:00"
+      "theme": "The Enigmatic Piri Reis Map and Antarctic Coastline",
+      "updated_at": "2026-12-13T16:50:14.281535+00:00"
     }
   }
 }
