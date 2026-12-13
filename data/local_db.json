@@ -28,11 +28,11 @@
       "created_at": "2026-12-13T10:03:50.332675+00:00"
     },
     {
-      "topic": "The Microscopic Tungsten Nanospirals of the Ural Mountains",
-      "normalized_topic": "the microscopic tungsten nanospirals of the ural mountains",
+      "topic": "The Unexplained Engineering of Egypt's Ancient Sabu Disk",
+      "normalized_topic": "the unexplained engineering of egypt s ancient sabu disk",
       "format_type": "short",
       "region": "auto",
-      "created_at": "2026-12-13T12:41:12.414100+00:00"
+      "created_at": "2026-12-13T12:42:10.154137+00:00"
     }
   ],
   "videos": [
@@ -261,18 +261,18 @@
       "facebook_publish_at": "2026-12-13T14:20:00+00:00"
     },
     {
-      "id": "0b522fbb-7360-4302-8054-7711e6844d8c",
-      "created_at": "2026-12-13T12:52:28.784563+00:00",
-      "run_id": "20261213_1240_9201ba",
-      "topic": "The Microscopic Tungsten Nanospirals of the Ural Mountains",
-      "language": "de",
+      "id": "39ced18b-7926-47f5-ba52-24f4bd4dff0d",
+      "created_at": "2026-12-13T12:56:18.281548+00:00",
+      "run_id": "20261213_1240_992860",
+      "topic": "The Unexplained Engineering of Egypt's Ancient Sabu Disk",
+      "language": "en",
       "format_type": "short",
-      "title": "Unmögliche High-Tech-Funde im Ural! Teil 1/5",
-      "duration_seconds": 45.94,
-      "youtube_video_id": "f_70oeKS7_s",
+      "title": "Impossible 5,000-Year-Old Sabu Disk Engineering | Part 1/5",
+      "duration_seconds": 45.72,
+      "youtube_video_id": "sH5vcKJhf8E",
       "youtube_status": "scheduled",
       "youtube_publish_at": "2026-12-13T17:40:00+00:00",
-      "facebook_video_id": "1112552748481297",
+      "facebook_video_id": "1538171708127432",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-13T17:40:00+00:00"
     }
@@ -347,18 +347,16 @@
     "pixabay:5286208",
     "pixabay:10115390",
     "pixabay:4333722",
-    "pixabay:8853093",
-    "pixabay:186199",
-    "pixabay:5000915",
-    "pixabay:220005",
-    "pixabay:4535320",
-    "pixabay:3385957",
-    "pixabay:5970626",
-    "pixabay:1859774",
-    "pixabay:9178026",
-    "pixabay:8259351",
-    "pixabay:4900643",
-    "pixabay:4960440"
+    "pixabay:5073265",
+    "pixabay:10096754",
+    "pixabay:2657140",
+    "pixabay:7092736",
+    "pixabay:5146216",
+    "pixabay:472144",
+    "pixabay:1850677",
+    "pixabay:7663940",
+    "pixabay:479270",
+    "pixabay:933726"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -387,12 +385,12 @@
       "created_at": "2026-12-13T10:03:50.333175+00:00"
     },
     {
-      "run_id": "20261213_1240_9201ba",
+      "run_id": "20261213_1240_992860",
       "level": "INFO",
       "component": "pipeline",
-      "message": "Started 20261213_1240_9201ba: The Microscopic Tungsten Nanospirals of the Ural Mountains (short_2/short/de)",
+      "message": "Started 20261213_1240_992860: The Unexplained Engineering of Egypt's Ancient Sabu Disk (short_1/short/en)",
       "metadata": {},
-      "created_at": "2026-12-13T12:41:12.414730+00:00"
+      "created_at": "2026-12-13T12:42:10.154769+00:00"
     }
   ]
 }
