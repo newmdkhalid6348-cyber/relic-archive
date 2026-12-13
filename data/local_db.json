@@ -28,11 +28,11 @@
       "created_at": "2026-12-13T10:03:50.332675+00:00"
     },
     {
-      "topic": "The Unexplained Engineering of Egypt's Ancient Sabu Disk",
-      "normalized_topic": "the unexplained engineering of egypt s ancient sabu disk",
+      "topic": "The Unexplained Cuneiform Script of the Bolivian Fuente Magna Bowl",
+      "normalized_topic": "the unexplained cuneiform script of the bolivian fuente magna bowl",
       "format_type": "short",
       "region": "auto",
-      "created_at": "2026-12-13T12:42:10.154137+00:00"
+      "created_at": "2026-12-13T12:56:49.171051+00:00"
     }
   ],
   "videos": [
@@ -261,20 +261,20 @@
       "facebook_publish_at": "2026-12-13T14:20:00+00:00"
     },
     {
-      "id": "39ced18b-7926-47f5-ba52-24f4bd4dff0d",
-      "created_at": "2026-12-13T12:56:18.281548+00:00",
-      "run_id": "20261213_1240_992860",
-      "topic": "The Unexplained Engineering of Egypt's Ancient Sabu Disk",
-      "language": "en",
+      "id": "ba39ea1c-2eb0-467b-bc37-38a99e66e434",
+      "created_at": "2026-12-13T13:10:35.694543+00:00",
+      "run_id": "20261213_1250_170b38",
+      "topic": "The Unexplained Cuneiform Script of the Bolivian Fuente Magna Bowl",
+      "language": "fr",
       "format_type": "short",
-      "title": "Impossible 5,000-Year-Old Sabu Disk Engineering | Part 1/5",
-      "duration_seconds": 45.72,
-      "youtube_video_id": "sH5vcKJhf8E",
+      "title": "L'Énigme de la Fuente Magna : Écriture Sumérienne en Bolivie ? (Partie 1/5)",
+      "duration_seconds": 37.27,
+      "youtube_video_id": "_XaAGHm1J-I",
       "youtube_status": "scheduled",
-      "youtube_publish_at": "2026-12-13T17:40:00+00:00",
-      "facebook_video_id": "1538171708127432",
+      "youtube_publish_at": "2026-12-13T17:55:00+00:00",
+      "facebook_video_id": "1759708939063096",
       "facebook_status": "scheduled",
-      "facebook_publish_at": "2026-12-13T17:40:00+00:00"
+      "facebook_publish_at": "2026-12-13T17:55:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -347,16 +347,16 @@
     "pixabay:5286208",
     "pixabay:10115390",
     "pixabay:4333722",
-    "pixabay:5073265",
-    "pixabay:10096754",
-    "pixabay:2657140",
-    "pixabay:7092736",
-    "pixabay:5146216",
-    "pixabay:472144",
-    "pixabay:1850677",
-    "pixabay:7663940",
-    "pixabay:479270",
-    "pixabay:933726"
+    "pixabay:2864760",
+    "pixabay:2665521",
+    "pixabay:2635820",
+    "pixabay:6767787",
+    "pixabay:225690",
+    "pixabay:5823",
+    "pixabay:5824",
+    "pixabay:7079780",
+    "pixabay:2824739",
+    "pixabay:3102571"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -385,12 +385,12 @@
       "created_at": "2026-12-13T10:03:50.333175+00:00"
     },
     {
-      "run_id": "20261213_1240_992860",
+      "run_id": "20261213_1250_170b38",
       "level": "INFO",
       "component": "pipeline",
-      "message": "Started 20261213_1240_992860: The Unexplained Engineering of Egypt's Ancient Sabu Disk (short_1/short/en)",
+      "message": "Started 20261213_1250_170b38: The Unexplained Cuneiform Script of the Bolivian Fuente Magna Bowl (short_2/short/fr)",
       "metadata": {},
-      "created_at": "2026-12-13T12:42:10.154769+00:00"
+      "created_at": "2026-12-13T12:56:49.171750+00:00"
     }
   ]
 }

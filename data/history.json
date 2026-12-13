@@ -2,37 +2,37 @@
   "version": 1,
   "entries": [
     {
-      "language": "en",
-      "slot_type": "short_1",
+      "language": "fr",
+      "slot_type": "short_2",
       "format_type": "short",
-      "topic": "The Unexplained Engineering of Egypt's Ancient Sabu Disk",
-      "normalized_title": "impossible 5 000 year old sabu disk engineering part 1 5",
-      "title": "Impossible 5,000-Year-Old Sabu Disk Engineering | Part 1/5",
-      "description": "In 1936, archaeologists in Saqqara discovered an artifact that defies the official timeline of human history: the Sabu Disk. Carved from fragile schist stone over 5,000 years ago, its complex tri-blade design mirrors modern fluid dynamics components.\n\nHow could an ancient civilization using basic chisels craft thin, intricate rock geometry without shattering the stone? Join Relic Archive as we analyze the shocking engineering behind Egypt's most guarded riddle.\n\n#SabuDisk #ForbiddenArchaeology #AncientEgypt #LostTechnology #OutofplaceArtifact",
-      "description_signature": "8c6110dc828996ee",
+      "topic": "The Unexplained Cuneiform Script of the Bolivian Fuente Magna Bowl",
+      "normalized_title": "l énigme de la fuente magna écriture sumérienne en bolivie partie 1 5",
+      "title": "L'Énigme de la Fuente Magna : Écriture Sumérienne en Bolivie ? (Partie 1/5)",
+      "description": "Découvrez l'un des plus grands mystères de l'archéologie interdite : la Fuente Magna, un bol cérémoniel en pierre découvert en Bolivie et gravé d'écriture cunéiforme sumérienne. Comment ces caractères mésopotamiens se retrouvent-ils près du lac Titicaca ?\n\nDans cette Partie 1/5, nous explorons l'anomalie géographique et l'authenticité troublante de cet artefact impossible. Suivez l'Archive pour ne pas manquer la suite du déchiffrement.\n\n#FuenteMagna #ArcheologieInterdite #Cuneiforme #MysteresAnciens #CivilisationsDisparues",
+      "description_signature": "f009149e4ad3d4cd",
       "hashtags": [
-        "#SabuDisk",
-        "#ForbiddenArchaeology",
-        "#AncientEgypt",
-        "#LostTechnology",
-        "#OutofplaceArtifact"
+        "#FuenteMagna",
+        "#ArcheologieInterdite",
+        "#Cuneiforme",
+        "#MysteresAnciens",
+        "#CivilisationsDisparues"
       ],
-      "script_hash": "e5db5524291709c753ccfd39a21c7416e92f94f2065c0fe19185de388ce9c4b3",
-      "series_id": "en_20261213_1242",
+      "script_hash": "8d13905fb633474a0414a398603f900d8f8b41ae9e8d271bdfcdd15d54c00533",
+      "series_id": "fr_20261213_1256",
       "episode_num": 1,
       "publish_date_bdt": "2026-12-13",
-      "publish_at_utc": "2026-12-13T17:40:00+00:00",
-      "youtube_video_id": "sH5vcKJhf8E",
-      "facebook_video_id": "1538171708127432",
-      "recorded_at": "2026-12-13T12:56:18.281264+00:00"
+      "publish_at_utc": "2026-12-13T17:55:00+00:00",
+      "youtube_video_id": "_XaAGHm1J-I",
+      "facebook_video_id": "1759708939063096",
+      "recorded_at": "2026-12-13T13:10:35.694234+00:00"
     }
   ],
   "series_state": {
-    "en": {
-      "series_id": "en_20261213_1242",
+    "fr": {
+      "series_id": "fr_20261213_1256",
       "episode": 1,
-      "theme": "The Unexplained Engineering of Egypt's Ancient Sabu Disk",
-      "updated_at": "2026-12-13T12:56:18.281271+00:00"
+      "theme": "The Unexplained Cuneiform Script of the Bolivian Fuente Magna Bowl",
+      "updated_at": "2026-12-13T13:10:35.694242+00:00"
     }
   }
 }
