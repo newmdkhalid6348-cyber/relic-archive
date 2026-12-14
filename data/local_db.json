@@ -103,6 +103,13 @@
       "format_type": "short",
       "region": "auto",
       "created_at": "2026-12-14T05:28:42.131868+00:00"
+    },
+    {
+      "topic": "The Acoustic Resonance and Astronomical Alignments of the Göbekli Tepe Megaliths",
+      "normalized_topic": "the acoustic resonance and astronomical alignments of the g bekli tepe megaliths",
+      "format_type": "short",
+      "region": "auto",
+      "created_at": "2026-12-14T05:54:33.587370+00:00"
     }
   ],
   "videos": [
@@ -505,6 +512,22 @@
       "facebook_video_id": null,
       "facebook_status": "error",
       "facebook_publish_at": null
+    },
+    {
+      "id": "88f2027a-4e56-48a2-b68c-dd0130969375",
+      "created_at": "2026-12-14T06:02:51.037379+00:00",
+      "run_id": "20261214_0554_b31584",
+      "topic": "The Acoustic Resonance and Astronomical Alignments of the Göbekli Tepe Megaliths",
+      "language": "ko",
+      "format_type": "short",
+      "title": "기원전 1만 년 거석이 숨긴 우주 주파수 2부/5부",
+      "duration_seconds": 61.39,
+      "youtube_video_id": "T8CqGmiNocs",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-14T10:10:00+00:00",
+      "facebook_video_id": null,
+      "facebook_status": "error",
+      "facebook_publish_at": null
     }
   ],
   "used_media_ids": [
@@ -832,6 +855,14 @@
       "message": "Started 20261214_0528_8fdfab: The Prehistoric Glass Bridges of East Asia's Mysterious Qiang Towers (short_2/short/ja)",
       "metadata": {},
       "created_at": "2026-12-14T05:28:42.132993+00:00"
+    },
+    {
+      "run_id": "20261214_0554_b31584",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261214_0554_b31584: The Acoustic Resonance and Astronomical Alignments of the Göbekli Tepe Megaliths (short_2/short/ko)",
+      "metadata": {},
+      "created_at": "2026-12-14T05:54:33.588241+00:00"
     }
   ]
 }

@@ -275,6 +275,31 @@
       "youtube_video_id": "mvUog0fyU0w",
       "facebook_video_id": null,
       "recorded_at": "2026-12-14T05:41:25.735021+00:00"
+    },
+    {
+      "language": "ko",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The Acoustic Resonance and Astronomical Alignments of the Göbekli Tepe Megaliths",
+      "normalized_title": "기원전 1만 년 거석이 숨긴 우주 주파수 2부 5부",
+      "title": "기원전 1만 년 거석이 숨긴 우주 주파수 2부/5부",
+      "description": "인류 문명사 최악의 미스터리, 괴베클리 테페의 거석들이 품은 소름 돋는 음향 공조 현상과 고대 천문학적 배치 비율을 추적합니다. 과학으로는 설명할 수 없는 이 고대 유적의 비밀 속으로 깊이 파고듭니다.\n\n#괴베클리테페 #고대거석 #음향공조 #미스터리유적 #고대천문학",
+      "description_signature": "25c6209c8f69be48",
+      "hashtags": [
+        "#괴베클리테페",
+        "#고대거석",
+        "#음향공조",
+        "#미스터리유적",
+        "#고대천문학"
+      ],
+      "script_hash": "b6bd4dd60a7090b3a20f1d23933c60f46a54143d0c561558cac70077c87e7ae0",
+      "series_id": "ko_20261213_2314",
+      "episode_num": 2,
+      "publish_date_bdt": "2026-12-14",
+      "publish_at_utc": "2026-12-14T10:10:00+00:00",
+      "youtube_video_id": "T8CqGmiNocs",
+      "facebook_video_id": null,
+      "recorded_at": "2026-12-14T06:02:51.036768+00:00"
     }
   ],
   "series_state": {
@@ -310,9 +335,9 @@
     },
     "ko": {
       "series_id": "ko_20261213_2314",
-      "episode": 1,
+      "episode": 2,
       "theme": "The Astronomical Calendar Secrets of Bronze Age Golden Hats",
-      "updated_at": "2026-12-13T23:24:45.869518+00:00"
+      "updated_at": "2026-12-14T06:02:51.036776+00:00"
     }
   }
 }
