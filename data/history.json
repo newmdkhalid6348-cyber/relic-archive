@@ -375,14 +375,39 @@
       "youtube_video_id": "x7zqPJJJCmI",
       "facebook_video_id": "1182767297577616",
       "recorded_at": "2026-12-14T09:20:58.454202+00:00"
+    },
+    {
+      "language": "fr",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The Acoustic Anomalies of Ireland's Newgrange Megalithic Passage Tomb",
+      "normalized_title": "l anomalie acoustique de newgrange partie 3 5",
+      "title": "L'Anomalie Acoustique de Newgrange (Partie 3/5)",
+      "description": "Plongez au cœur du tombeau mégalithique de Newgrange en Irlande, où les pierres vieilles de 5000 ans génèrent une fréquence acoustique capable de modifier l'activité cérébrale. Un mystère d'ingénierie néolithique que la science moderne peine encore à expliquer.\n\nRejoignez l'archive pour percer les secrets cachés des civilisations disparues et ne rien manquer de nos enquêtes. #Newgrange #ArcheologieInterdite #Megalithes #AcoustiqueAncienne #MysteresDeLHistoire",
+      "description_signature": "4385dce389592992",
+      "hashtags": [
+        "#Newgrange",
+        "#ArcheologieInterdite",
+        "#Megalithes",
+        "#AcoustiqueAncienne",
+        "#MysteresDeLHistoire"
+      ],
+      "script_hash": "0acd626b962cf588a7ae2ed5452bfb30186b5d5b3f2b1dc78454d03184fe04e7",
+      "series_id": "fr_20261213_1256",
+      "episode_num": 3,
+      "publish_date_bdt": "2026-12-14",
+      "publish_at_utc": "2026-12-14T12:55:00+00:00",
+      "youtube_video_id": "OfIgHNvpl5s",
+      "facebook_video_id": "2232214890690551",
+      "recorded_at": "2026-12-14T09:40:10.376697+00:00"
     }
   ],
   "series_state": {
     "fr": {
       "series_id": "fr_20261213_1256",
-      "episode": 2,
+      "episode": 3,
       "theme": "The Unexplained Cuneiform Script of the Bolivian Fuente Magna Bowl",
-      "updated_at": "2026-12-13T17:00:41.953067+00:00"
+      "updated_at": "2026-12-14T09:40:10.376705+00:00"
     },
     "es": {
       "series_id": "es_20261213_1448",
