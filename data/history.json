@@ -675,6 +675,31 @@
       "youtube_video_id": "pC5--ZRNQmQ",
       "facebook_video_id": "29120875937614608",
       "recorded_at": "2026-12-14T23:02:34.405588+00:00"
+    },
+    {
+      "language": "ko",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The Enigmatic Strata and Advanced Geometry of the Yonaguni Monument",
+      "normalized_title": "요나구니의 비밀 자연인가 인공물인가 4부 5부",
+      "title": "요나구니의 비밀: 자연인가 인공물인가? (4부/5부)",
+      "description": "요나구니 해저 유적의 직각 모서리와 정교한 기하학적 구조가 자연 침식의 결과물이라는 주장은 과연 사실일까요? 현대 기술로도 설명하기 어려운 수중 계단식 구조의 미스터리를 파헤칩니다. \n\n단순한 암반 층리인가, 아니면 잊혀진 고대 문명의 흔적인가? 5부에서 드러날 최종 결론을 놓치지 마세요.\n\n#요나구니유적 #해저고고학 #고대문명 #오버아웃 #수중미스터리",
+      "description_signature": "e63238ce6c37e7cb",
+      "hashtags": [
+        "#요나구니유적",
+        "#해저고고학",
+        "#고대문명",
+        "#오버아웃",
+        "#수중미스터리"
+      ],
+      "script_hash": "f2be922b69052bad6e68a7df392088656c078d56822056eb1a859265c145dde1",
+      "series_id": "ko_20261213_2314",
+      "episode_num": 4,
+      "publish_date_bdt": "2026-12-15",
+      "publish_at_utc": "2026-12-15T04:10:00+00:00",
+      "youtube_video_id": "TAN3mXXTf0k",
+      "facebook_video_id": "1199684122534524",
+      "recorded_at": "2026-12-14T23:41:02.165972+00:00"
     }
   ],
   "series_state": {
@@ -710,9 +735,9 @@
     },
     "ko": {
       "series_id": "ko_20261213_2314",
-      "episode": 3,
+      "episode": 4,
       "theme": "The Astronomical Calendar Secrets of Bronze Age Golden Hats",
-      "updated_at": "2026-12-14T10:42:25.039664+00:00"
+      "updated_at": "2026-12-14T23:41:02.165980+00:00"
     },
     "de": {
       "series_id": "de_20261214_0914",

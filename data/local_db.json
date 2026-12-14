@@ -215,6 +215,13 @@
       "format_type": "short",
       "region": "auto",
       "created_at": "2026-12-14T22:54:25.393234+00:00"
+    },
+    {
+      "topic": "The Enigmatic Strata and Advanced Geometry of the Yonaguni Monument",
+      "normalized_topic": "the enigmatic strata and advanced geometry of the yonaguni monument",
+      "format_type": "short",
+      "region": "auto",
+      "created_at": "2026-12-14T23:31:46.424141+00:00"
     }
   ],
   "videos": [
@@ -873,6 +880,22 @@
       "facebook_video_id": "29120875937614608",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-15T03:40:00+00:00"
+    },
+    {
+      "id": "42c4937e-8880-4cdc-bc1c-66c8ae86889a",
+      "created_at": "2026-12-14T23:41:02.167024+00:00",
+      "run_id": "20261214_2331_aa0795",
+      "topic": "The Enigmatic Strata and Advanced Geometry of the Yonaguni Monument",
+      "language": "ko",
+      "format_type": "short",
+      "title": "요나구니의 비밀: 자연인가 인공물인가? (4부/5부)",
+      "duration_seconds": 41.3,
+      "youtube_video_id": "TAN3mXXTf0k",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-15T04:10:00+00:00",
+      "facebook_video_id": "1199684122534524",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-15T04:10:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -1349,7 +1372,18 @@
     "pixabay:10530994",
     "pixabay:10424088",
     "pixabay:8907389",
-    "pixabay:4472313"
+    "pixabay:4472313",
+    "pixabay:6075106",
+    "pixabay:2251571",
+    "pixabay:1415723",
+    "pixabay:3755884",
+    "pixabay:7005939",
+    "pixabay:1125335",
+    "pixabay:3846403",
+    "pixabay:85916",
+    "pixabay:4720090",
+    "pixabay:10129034",
+    "pixabay:8031914"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -1592,6 +1626,14 @@
       "message": "Started 20261214_2254_18a4a4: The Enigmatic Acoustic Properties of the Bolivian Samaipata Stone (short_1/short/ja)",
       "metadata": {},
       "created_at": "2026-12-14T22:54:25.394380+00:00"
+    },
+    {
+      "run_id": "20261214_2331_aa0795",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261214_2331_aa0795: The Enigmatic Strata and Advanced Geometry of the Yonaguni Monument (short_1/short/ko)",
+      "metadata": {},
+      "created_at": "2026-12-14T23:31:46.425635+00:00"
     }
   ]
 }
