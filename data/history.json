@@ -577,29 +577,29 @@
       "recorded_at": "2026-12-14T18:06:48.711889+00:00"
     },
     {
-      "language": "pt",
-      "slot_type": "long",
-      "format_type": "deep_dive",
-      "topic": "The Acoustic Anomalies and Subterranean Chambers of the Hypogeum of Tas-Silġ",
-      "normalized_title": "o segredo acústico que malta escondeu por milénios",
-      "title": "O Segredo Acústico Que Malta Escondeu Por Milénios",
-      "description": "Mergulhe nos mistérios mais profundos do Hypogeum de Tas-Silġ, um complexo subterrâneo em Malta onde frequências acústicas bizarras desafiam a nossa compreensão da tecnologia ancestral. Neste documentário, investigamos câmaras ocultas que ecoam em comprimentos de onda específicos, sugerindo rituais esquecidos ou uma ciência perdida de civilizações antigas. #TasSilgMisterio #ArqueologiaProibida #AcusticaAncestral #MaltaSubterranea #CivilizacoesPerdidas",
-      "description_signature": "3fcf2d8c322acd29",
+      "language": "es",
+      "slot_type": "short_3",
+      "format_type": "short",
+      "topic": "The Acoustic Anomalies and Subterranean Secrets of the Chavín de Huántar Labyrinths",
+      "normalized_title": "sonidos que desintegran la piedra en chavín parte 5 5",
+      "title": "Sonidos que desintegran la piedra en Chavín Parte 5/5",
+      "description": "🎬 Mira la investigación completa aquí: https://www.youtube.com/watch?v=TvwQTABRIkY\n\nExploramos los pasadizos secretos de Chavín de Huántar donde extrañas frecuencias hacían vibrar los cráneos de los sacerdotes. ¿Es posible que usaran ingeniería acústica prohibida para alterar la conciencia?\n\nMira la investigación completa en el enlace de abajo.\n\n#ChavinDeHuantar #ArqueologiaProhibida #MisteriosSubterraneos #CivilizacionesPerdidas #AnomaliasAcusticas",
+      "description_signature": "c13649a6e36eadfb",
       "hashtags": [
-        "#TasSilgMisterio",
-        "#ArqueologiaProibida",
-        "#AcusticaAncestral",
-        "#MaltaSubterranea",
-        "#CivilizacoesPerdidas"
+        "#ChavinDeHuantar",
+        "#ArqueologiaProhibida",
+        "#MisteriosSubterraneos",
+        "#CivilizacionesPerdidas",
+        "#AnomaliasAcusticas"
       ],
-      "script_hash": "ceb67f009a53adf0936ce984c1da7f1a89965cfcafb2ebc786f50b82b7caea66",
-      "series_id": null,
-      "episode_num": null,
+      "script_hash": "5cdf63a0baaf7f65b59dc32d2b0d5e2d33a8d0f193220cfeaa7915865c3aa2fb",
+      "series_id": "es_20261213_1448",
+      "episode_num": 5,
       "publish_date_bdt": "2026-12-15",
-      "publish_at_utc": "2026-12-14T23:40:00+00:00",
-      "youtube_video_id": "kNEwjfB9sHs",
-      "facebook_video_id": "1717524990026368",
-      "recorded_at": "2026-12-14T20:06:49.839923+00:00"
+      "publish_at_utc": "2026-12-15T00:40:00+00:00",
+      "youtube_video_id": "5gp8OmaoMf0",
+      "facebook_video_id": "1140128842385831",
+      "recorded_at": "2026-12-14T20:14:46.453958+00:00"
     }
   ],
   "series_state": {
@@ -611,9 +611,9 @@
     },
     "es": {
       "series_id": "es_20261213_1448",
-      "episode": 4,
+      "episode": 5,
       "theme": "The Ancient Magnetic Potbelly Sculptures of Monte Alto",
-      "updated_at": "2026-12-14T15:44:55.503928+00:00"
+      "updated_at": "2026-12-14T20:14:46.453965+00:00"
     },
     "pt": {
       "series_id": "pt_20261213_1639",
