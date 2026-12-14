@@ -546,10 +546,35 @@
       "series_id": null,
       "episode_num": null,
       "publish_date_bdt": "2026-12-15",
-      "publish_at_utc": "2026-12-14T21:40:00+00:00",
-      "youtube_video_id": "v2SgHvRB_PI",
-      "facebook_video_id": "1486418446241348",
-      "recorded_at": "2026-12-14T18:00:54.545528+00:00"
+      "publish_at_utc": "2026-12-14T19:40:00+00:00",
+      "youtube_video_id": "TvwQTABRIkY",
+      "facebook_video_id": "2623759958102497",
+      "recorded_at": "2026-12-14T17:45:18.479483+00:00"
+    },
+    {
+      "language": "en",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The Enigmatic Acoustic Anomalies of Peru's Chachapoyas Cloud Forest Sarcophagi",
+      "normalized_title": "chachapoyas sarcophagi the sounding tombs part 3 5",
+      "title": "Chachapoyas Sarcophagi: The Sounding Tombs Part 3/5",
+      "description": "Deep inside Peru's mist-shrouded cloud forests, the ancient Chachapoyas sarcophagi are not just silent tombs. Independent researchers have recorded bizarre, low-frequency acoustic anomalies echoing directly from inside the clay-and-stone burial capsules. As we decode these impossible resonance patterns, a chilling acoustic fingerprint emerges from the past.\n\nFollow the archive to uncover how these ancient builders engineered sound across mountain cliffs, and watch the next episode to hear the forbidden frequency.\n\n#ChachapoyasAcoustics #CloudForestMysteries #AncientSound #ForbiddenArchaeology ",
+      "description_signature": "22f5906d5363180b",
+      "hashtags": [
+        "#ChachapoyasAcoustics",
+        "#CloudForestMysteries",
+        "#AncientSound",
+        "#ForbiddenArchaeology",
+        "#PeruvianRuins"
+      ],
+      "script_hash": "1c8c25345a9f06b665e6254d5903b661db67b9ca1361972c552b18cfa4135f5e",
+      "series_id": "en_20261213_1740",
+      "episode_num": 3,
+      "publish_date_bdt": "2026-12-15",
+      "publish_at_utc": "2026-12-14T22:40:00+00:00",
+      "youtube_video_id": "6FCRtsfafpQ",
+      "facebook_video_id": "1625822249583106",
+      "recorded_at": "2026-12-14T18:06:48.711889+00:00"
     }
   ],
   "series_state": {
@@ -573,9 +598,9 @@
     },
     "en": {
       "series_id": "en_20261213_1740",
-      "episode": 2,
+      "episode": 3,
       "theme": "The Acoustic Anomalies of Costa Rica's Mysterious Stone Spheres",
-      "updated_at": "2026-12-14T13:32:14.588142+00:00"
+      "updated_at": "2026-12-14T18:06:48.711897+00:00"
     },
     "ja": {
       "series_id": "ja_20261213_2243",
