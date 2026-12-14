@@ -625,6 +625,31 @@
       "youtube_video_id": "xnGoqTp9AnM",
       "facebook_video_id": "1705802567867415",
       "recorded_at": "2026-12-14T21:15:12.271285+00:00"
+    },
+    {
+      "language": "en",
+      "slot_type": "short_3",
+      "format_type": "short",
+      "topic": "The Anomalous Lead Codices of the Jordan River Valley",
+      "normalized_title": "forbidden lead codices rewrite history part 3 5 part 4 5",
+      "title": "Forbidden Lead Codices Rewrite History Part 3/5 (Part 4/5)",
+      "description": "🎬 Watch the full investigation here: https://www.youtube.com/watch?v=xnGoqTp9AnM\n\nDeep in a Jordanian cave, seventy sealed metal books were discovered, featuring cryptic metallurgy and forbidden ancient symbols that challenge established history. Are these anomalous artifacts genuine relics of early Christianity, or an elaborate ancient forgery?\n\nWatch the full investigation linked below to uncover the shocking truth.\n\n#LeadCodices #ForbiddenHistory #AncientArtifacts #LostCivilizations #JordanValley",
+      "description_signature": "c8ce682639589557",
+      "hashtags": [
+        "#LeadCodices",
+        "#ForbiddenHistory",
+        "#AncientArtifacts",
+        "#LostCivilizations",
+        "#JordanValley"
+      ],
+      "script_hash": "7b0e460f27f2140999a22f758535b72e3039397696e240dadd16e9caa48ad908",
+      "series_id": "en_20261213_1740",
+      "episode_num": 4,
+      "publish_date_bdt": "2026-12-15",
+      "publish_at_utc": "2026-12-15T03:10:00+00:00",
+      "youtube_video_id": "QEK7CFGhTtk",
+      "facebook_video_id": "1518445283534614",
+      "recorded_at": "2026-12-14T22:24:38.011548+00:00"
     }
   ],
   "series_state": {
@@ -648,9 +673,9 @@
     },
     "en": {
       "series_id": "en_20261213_1740",
-      "episode": 3,
+      "episode": 4,
       "theme": "The Acoustic Anomalies of Costa Rica's Mysterious Stone Spheres",
-      "updated_at": "2026-12-14T18:06:48.711897+00:00"
+      "updated_at": "2026-12-14T22:24:38.011556+00:00"
     },
     "ja": {
       "series_id": "ja_20261213_2243",
