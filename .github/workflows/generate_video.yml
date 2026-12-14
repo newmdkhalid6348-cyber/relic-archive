@@ -80,6 +80,7 @@ jobs:
 
       - name: Install FFmpeg and multilingual fonts
         run: |
+          sudo find /etc/apt/sources.list.d/ -maxdepth 1 -type f ! -name 'ubuntu*' -delete || true
           sudo apt-get update -qq
           sudo apt-get install -y -qq ffmpeg fonts-noto-cjk fontconfig curl
           sudo mkdir -p /usr/local/share/fonts/montserrat
