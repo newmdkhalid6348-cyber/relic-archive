@@ -161,11 +161,11 @@
       "created_at": "2026-12-14T10:31:41.289948+00:00"
     },
     {
-      "topic": "The Subterranean Anomalies of Indonesia's Megalithic Gunung Padang",
-      "normalized_topic": "the subterranean anomalies of indonesia s megalithic gunung padang",
+      "topic": "The Precision Mirror-Polished Granite of India's Barabar Caves",
+      "normalized_topic": "the precision mirror polished granite of india s barabar caves",
       "format_type": "short",
       "region": "auto",
-      "created_at": "2026-12-14T13:22:24.615966+00:00"
+      "created_at": "2026-12-14T13:31:17.254974+00:00"
     }
   ],
   "videos": [
@@ -698,20 +698,20 @@
       "facebook_publish_at": "2026-12-14T14:10:00+00:00"
     },
     {
-      "id": "da8f4a9a-2b77-4723-8735-d438657c6ed0",
-      "created_at": "2026-12-14T13:32:14.588844+00:00",
-      "run_id": "20261214_1319_a19d74",
-      "topic": "The Subterranean Anomalies of Indonesia's Megalithic Gunung Padang",
-      "language": "en",
+      "id": "967fd19f-b3fc-4e8d-9bcb-d144f7dc15b5",
+      "created_at": "2026-12-14T13:37:51.624194+00:00",
+      "run_id": "20261214_1328_b309f0",
+      "topic": "The Precision Mirror-Polished Granite of India's Barabar Caves",
+      "language": "fr",
       "format_type": "short",
-      "title": "Gunung Padang: The Buried Vaults | Part 2/5",
-      "duration_seconds": 36.34,
-      "youtube_video_id": "xqkQTJbKidM",
+      "title": "Le Miroir de Granit de Barabar | Partie 4/5",
+      "duration_seconds": 39.53,
+      "youtube_video_id": "AyElHo2zBLU",
       "youtube_status": "scheduled",
-      "youtube_publish_at": "2026-12-14T17:40:00+00:00",
-      "facebook_video_id": "1001982485938709",
+      "youtube_publish_at": "2026-12-14T17:55:00+00:00",
+      "facebook_video_id": "3041802549506943",
       "facebook_status": "scheduled",
-      "facebook_publish_at": "2026-12-14T17:40:00+00:00"
+      "facebook_publish_at": "2026-12-14T17:55:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -1006,16 +1006,16 @@
     "pixabay:10500993",
     "pixabay:2475685",
     "pixabay:1961947",
-    "pixabay:7333073",
-    "pixabay:6742800",
-    "pixabay:2506322",
-    "pixabay:1819586",
-    "pixabay:4957736",
-    "pixabay:5969455",
-    "pixabay:6588614",
-    "pixabay:7537223",
-    "pixabay:9913930",
-    "pixabay:9272627"
+    "pixabay:8678967",
+    "pixabay:4248008",
+    "pixabay:4052203",
+    "pixabay:8459167",
+    "pixabay:7683520",
+    "pixabay:4749814",
+    "pixabay:4163935",
+    "pixabay:5971598",
+    "pixabay:1626815",
+    "pixabay:923853"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -1196,12 +1196,12 @@
       "created_at": "2026-12-14T10:31:41.291433+00:00"
     },
     {
-      "run_id": "20261214_1319_a19d74",
+      "run_id": "20261214_1328_b309f0",
       "level": "INFO",
       "component": "pipeline",
-      "message": "Started 20261214_1319_a19d74: The Subterranean Anomalies of Indonesia's Megalithic Gunung Padang (short_1/short/en)",
+      "message": "Started 20261214_1328_b309f0: The Precision Mirror-Polished Granite of India's Barabar Caves (short_2/short/fr)",
       "metadata": {},
-      "created_at": "2026-12-14T13:22:24.617018+00:00"
+      "created_at": "2026-12-14T13:31:17.256110+00:00"
     }
   ]
 }

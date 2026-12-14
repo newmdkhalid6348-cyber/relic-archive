@@ -477,37 +477,37 @@
       "recorded_at": "2026-12-14T10:42:25.039657+00:00"
     },
     {
-      "language": "en",
-      "slot_type": "short_1",
+      "language": "fr",
+      "slot_type": "short_2",
       "format_type": "short",
-      "topic": "The Subterranean Anomalies of Indonesia's Megalithic Gunung Padang",
-      "normalized_title": "gunung padang the buried vaults part 2 5",
-      "title": "Gunung Padang: The Buried Vaults | Part 2/5",
-      "description": "Ground-penetrating radar beneath Indonesia's Gunung Padang revealed massive subterranean chambers hidden deep within the megalithic site. Core samples exposed engineered mortar and an impossible subterranean layout dating back over sixteen millennia.\n\nWhat was sealed inside this artificial mountain before recorded history? Join Relic Archive as we uncover the lost architecture buried beneath the earth.\n\n#GunungPadang #SubterraneanAnomalies #AncientEngineering #ForbiddenArchaeology #MegalithicMystery",
-      "description_signature": "0c3fbd1ccd4bf429",
+      "topic": "The Precision Mirror-Polished Granite of India's Barabar Caves",
+      "normalized_title": "le miroir de granit de barabar partie 4 5",
+      "title": "Le Miroir de Granit de Barabar | Partie 4/5",
+      "description": "Les grottes de Barabar en Inde abritent des parois de granit poli d'une précision inégalée pour le IIIe siècle avant notre ère. Comment une telle finition miroir et une acoustique si parfaite ont-elles pu être conçues sans technologie moderne ?\n\nDécouvrez la quatrième partie de notre enquête sur ce chef-d'œuvre de l'archéologie interdite et préparez-vous pour la révélation finale.\n\n#GrottesDeBarabar #ArcheologieInterdite #IndeAncienne #GranitPoli #MysteresDeLHistoire",
+      "description_signature": "c88986275fc2e56e",
       "hashtags": [
-        "#GunungPadang",
-        "#SubterraneanAnomalies",
-        "#AncientEngineering",
-        "#ForbiddenArchaeology",
-        "#MegalithicMystery"
+        "#GrottesDeBarabar",
+        "#ArcheologieInterdite",
+        "#IndeAncienne",
+        "#GranitPoli",
+        "#MysteresDeLHistoire"
       ],
-      "script_hash": "741136fcdedb09480c00ec6b3c74f037fbeebe132b3736f1656cd4d949271d13",
-      "series_id": "en_20261213_1740",
-      "episode_num": 2,
+      "script_hash": "b22d76bb2c599bdd4bdd8ca45cba6a193bca0448cf3176c76063f66eae09b836",
+      "series_id": "fr_20261213_1256",
+      "episode_num": 4,
       "publish_date_bdt": "2026-12-14",
-      "publish_at_utc": "2026-12-14T17:40:00+00:00",
-      "youtube_video_id": "xqkQTJbKidM",
-      "facebook_video_id": "1001982485938709",
-      "recorded_at": "2026-12-14T13:32:14.588134+00:00"
+      "publish_at_utc": "2026-12-14T17:55:00+00:00",
+      "youtube_video_id": "AyElHo2zBLU",
+      "facebook_video_id": "3041802549506943",
+      "recorded_at": "2026-12-14T13:37:51.623017+00:00"
     }
   ],
   "series_state": {
     "fr": {
       "series_id": "fr_20261213_1256",
-      "episode": 3,
+      "episode": 4,
       "theme": "The Unexplained Cuneiform Script of the Bolivian Fuente Magna Bowl",
-      "updated_at": "2026-12-14T09:40:10.376705+00:00"
+      "updated_at": "2026-12-14T13:37:51.623024+00:00"
     },
     "es": {
       "series_id": "es_20261213_1448",
