@@ -521,35 +521,35 @@
       "series_id": null,
       "episode_num": null,
       "publish_date_bdt": "2026-12-15",
-      "publish_at_utc": "2026-12-14T19:40:00+00:00",
-      "youtube_video_id": "yARz6G51GEY",
-      "facebook_video_id": "2211409026135242",
-      "recorded_at": "2026-12-14T15:44:55.503920+00:00"
+      "publish_at_utc": "2026-12-14T19:55:00+00:00",
+      "youtube_video_id": "XcpSWzK7JP4",
+      "facebook_video_id": "1974257970606526",
+      "recorded_at": "2026-12-14T17:05:47.593992+00:00"
     },
     {
-      "language": "de",
+      "language": "es",
       "slot_type": "long",
       "format_type": "deep_dive",
-      "topic": "The Enigmatic Acoustic Resonance and Subterranean Acoustics of the Underground Hypogeum of Cuccuru s'Iroda",
-      "normalized_title": "das vergessene geheimnis von cuccuru s iroda unerklärliche resonanzen",
-      "title": "Das vergessene Geheimnis von Cuccuru s'Iroda: Unerklärliche Resonanzen",
-      "description": "Tief unter der Oberfläche Sardiniens verbirgt das unterirdische Hypogäum von Cuccuru s'Iroda rätselhafte akustische Phänomene, die moderne Physiker und Archäologen vor ungelöste Rätsel stellen. Warum wurden diese megalithischen Kammern so präzise konstruiert, dass sie bestimmte Frequenzen verstärken und menschliche Gehirnwellen manipulieren können? Begleiten Sie uns auf eine faszinierende Reise in die verbotene Archäologie einer vergessenen Zivilisation, deren hochentwickeltes Klangwissen der modernen Wissenschaft bis heute den Atem raubt. #CuccuruSIroda #VerboteneArchäologie #SardinienMysteri",
-      "description_signature": "4e93c30653e06451",
+      "topic": "The Acoustic Anomalies and Subterranean Secrets of the Chavín de Huántar Labyrinths",
+      "normalized_title": "chavín de huántar qué tecnología ocultan sus túneles subterráneos prohibidos",
+      "title": "Chavín de Huántar: ¿Qué tecnología ocultan sus túneles subterráneos prohibidos?",
+      "description": "Adéntrate en las profundidades de los Andes peruanos para desentrañar el enigma de Chavín de Huántar, un centro ceremonial cuya arquitectura desafía nuestra comprensión de la ingeniería antigua. Exploraremos cómo sus laberintos diseñados con precisión milimétrica no solo servían para el culto, sino que funcionaban como un instrumento acústico capaz de inducir estados alterados de conciencia en los iniciados.\n\nEn este documental, analizamos los susurros de piedra que aún resuenan en las galerías subterráneas y las evidencias de una tecnología hidráulica que convertía al templo en un gigante rug",
+      "description_signature": "439cd1f758083588",
       "hashtags": [
-        "#CuccuruSIroda",
-        "#VerboteneArchäologie",
-        "#SardinienMysterium",
-        "#AlteAkustik",
-        "#LostCivilization"
+        "#ChavinDeHuantar",
+        "#ArqueologiaProhibida",
+        "#MisteriosAndinos",
+        "#EnigmasDelPasado",
+        "#SonidosAncestrales"
       ],
-      "script_hash": "e4496654bd674c127c9a86616c784858ba60342392e66ab23158c73fc54537dc",
+      "script_hash": "ea1f1a1bc37b321669c8a7b6dae84523b6a609b7d8e43d009cade9a6dcf38901",
       "series_id": null,
       "episode_num": null,
       "publish_date_bdt": "2026-12-15",
-      "publish_at_utc": "2026-12-14T19:40:00+00:00",
-      "youtube_video_id": "TvwQTABRIkY",
-      "facebook_video_id": "2623759958102497",
-      "recorded_at": "2026-12-14T17:45:18.479483+00:00"
+      "publish_at_utc": "2026-12-14T21:40:00+00:00",
+      "youtube_video_id": "v2SgHvRB_PI",
+      "facebook_video_id": "1486418446241348",
+      "recorded_at": "2026-12-14T18:00:54.545528+00:00"
     }
   ],
   "series_state": {
