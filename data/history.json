@@ -527,29 +527,29 @@
       "recorded_at": "2026-12-14T17:05:47.593992+00:00"
     },
     {
-      "language": "fr",
+      "language": "de",
       "slot_type": "short_3",
       "format_type": "short",
-      "topic": "The Prehistoric Glass-Fused Vitrified Walls of the Heuneburg",
-      "normalized_title": "heuneburg des murs de verre impossibles partie 5 5",
-      "title": "Heuneburg : Des murs de verre impossibles ? (Partie 5/5)",
-      "description": "🎬 Regardez l'enquête complète ici : https://www.youtube.com/watch?v=XcpSWzK7JP4\n\nLa colline de Heuneburg dissimule un secret archéologique brûlant. Des remparts entiers ont été vitrifiés par une chaleur dépassant les 1000 degrés, une technologie pourtant inexistante à l'Âge du Fer.\n\nQuelle force oubliée a pu transformer la pierre en verre pur ? Découvrez l'enquête complète sur cette anomalie thermique inexplicable qui défie les lois de l'histoire conventionnelle.\n\n#Heuneburg #ArcheologieInterdite #CivilisationsPerdues #MysteresAntiques #Vitrification",
-      "description_signature": "42b6e46bf81b1dd5",
+      "topic": "The Unexplained Bronze Artifacts of the Vanished Sanxingdui Culture",
+      "normalized_title": "die aliens von sanxingdui teil 3 5",
+      "title": "Die Aliens von Sanxingdui? Teil 3/5",
+      "description": "🎬 Sieh dir hier die vollständige Analyse an: https://www.youtube.com/watch?v=PdC0Wo2xIkU\n\nVor über dreitausend Jahren verschwand eine hoch entwickelte Zivilisation spurlos aus China und hinterließ gigantische Bronzemasken mit raumschiffähnlichen Augen. Wer waren diese Wesen und woher hatten sie diese Technologie? Erfahre die ganze unglaubliche Wahrheit im verlinkten Hauptvideo.\n\n#Sanxingdui #VerloreneKultur #VerboteneArchäologie #AlteMysterien #Bronzemasken",
+      "description_signature": "5b78114a4cbf10a2",
       "hashtags": [
-        "#Heuneburg",
-        "#ArcheologieInterdite",
-        "#CivilisationsPerdues",
-        "#MysteresAntiques",
-        "#Vitrification"
+        "#Sanxingdui",
+        "#VerloreneKultur",
+        "#VerboteneArchäologie",
+        "#AlteMysterien",
+        "#Bronzemasken"
       ],
-      "script_hash": "ce47e568b771a9a6d74c6b696f67d4668701fde471bbbd2b1c772f01fcb46199",
-      "series_id": "fr_20261213_1256",
-      "episode_num": 5,
+      "script_hash": "05061e13e5e533f2c84206fa1ef0055da62770d2330a0857148619e1d1f744fa",
+      "series_id": "de_20261214_0914",
+      "episode_num": 3,
       "publish_date_bdt": "2026-12-15",
-      "publish_at_utc": "2026-12-14T21:55:00+00:00",
-      "youtube_video_id": "EPKOfscYQmw",
-      "facebook_video_id": "30317045861221807",
-      "recorded_at": "2026-12-14T17:28:03.972219+00:00"
+      "publish_at_utc": "2026-12-14T21:40:00+00:00",
+      "youtube_video_id": "5kJuwTJRSrU",
+      "facebook_video_id": "1721734166249593",
+      "recorded_at": "2026-12-14T17:30:14.298997+00:00"
     }
   ],
   "series_state": {
@@ -591,9 +591,9 @@
     },
     "de": {
       "series_id": "de_20261214_0914",
-      "episode": 2,
+      "episode": 3,
       "theme": "The Cryptic Encrypted Carvings of the Ancient Shigir Idol",
-      "updated_at": "2026-12-14T13:39:51.559553+00:00"
+      "updated_at": "2026-12-14T17:30:14.299003+00:00"
     }
   }
 }

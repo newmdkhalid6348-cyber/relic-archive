@@ -175,11 +175,11 @@
       "created_at": "2026-12-14T15:42:40.840424+00:00"
     },
     {
-      "topic": "The Acoustic Anomalies of the Subterranean Hypogeum of Sant'Iroxi",
-      "normalized_topic": "the acoustic anomalies of the subterranean hypogeum of sant iroxi",
+      "topic": "The Acoustic Anomalies of the Hypogeum of Santa Maria di Gesù",
+      "normalized_topic": "the acoustic anomalies of the hypogeum of santa maria di ges",
       "format_type": "short",
       "region": "auto",
-      "created_at": "2026-12-14T17:21:38.345439+00:00"
+      "created_at": "2026-12-14T17:16:18.214900+00:00"
     }
   ],
   "videos": [
@@ -744,20 +744,20 @@
       "facebook_publish_at": "2026-12-14T19:55:00+00:00"
     },
     {
-      "id": "e6acf941-a936-4d25-9da9-be80b7b7cd05",
-      "created_at": "2026-12-14T17:28:03.972961+00:00",
-      "run_id": "20261214_1721_3a4d9c",
-      "topic": "The Prehistoric Glass-Fused Vitrified Walls of the Heuneburg",
-      "language": "fr",
+      "id": "59da1dfb-23fe-44ad-a18c-916636524b09",
+      "created_at": "2026-12-14T17:30:14.299850+00:00",
+      "run_id": "20261214_1715_fc7402",
+      "topic": "The Unexplained Bronze Artifacts of the Vanished Sanxingdui Culture",
+      "language": "de",
       "format_type": "short",
-      "title": "Heuneburg : Des murs de verre impossibles ? (Partie 5/5)",
-      "duration_seconds": 30.98,
-      "youtube_video_id": "EPKOfscYQmw",
+      "title": "Die Aliens von Sanxingdui? Teil 3/5",
+      "duration_seconds": 39.02,
+      "youtube_video_id": "5kJuwTJRSrU",
       "youtube_status": "scheduled",
-      "youtube_publish_at": "2026-12-14T21:55:00+00:00",
-      "facebook_video_id": "30317045861221807",
+      "youtube_publish_at": "2026-12-14T21:40:00+00:00",
+      "facebook_video_id": "1721734166249593",
       "facebook_status": "scheduled",
-      "facebook_publish_at": "2026-12-14T21:55:00+00:00"
+      "facebook_publish_at": "2026-12-14T21:40:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -1123,18 +1123,17 @@
     "pixabay:7245459",
     "pixabay:3616095",
     "pixabay:7516319",
-    "pixabay:4989538",
-    "pixabay:3812867",
-    "pixabay:657869",
-    "pixabay:1287222",
-    "pixabay:2475718",
-    "pixabay:3914892",
-    "pixabay:1283576",
-    "pixabay:7403551",
-    "pixabay:5998400",
-    "pixabay:10274718",
-    "pixabay:5252859",
-    "pixabay:63747"
+    "pixabay:7607770",
+    "pixabay:10590352",
+    "pixabay:5078450",
+    "pixabay:6644667",
+    "pixabay:4473115",
+    "pixabay:9344943",
+    "pixabay:8026820",
+    "pixabay:7570921",
+    "pixabay:8180044",
+    "pixabay:7771736",
+    "pixabay:6819622"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -1331,12 +1330,12 @@
       "created_at": "2026-12-14T15:42:40.842123+00:00"
     },
     {
-      "run_id": "20261214_1721_3a4d9c",
+      "run_id": "20261214_1715_fc7402",
       "level": "INFO",
       "component": "pipeline",
-      "message": "Started 20261214_1721_3a4d9c: The Acoustic Anomalies of the Subterranean Hypogeum of Sant'Iroxi (short_3/short/fr)",
+      "message": "Started 20261214_1715_fc7402: The Acoustic Anomalies of the Hypogeum of Santa Maria di Gesù (short_3/short/de)",
       "metadata": {},
-      "created_at": "2026-12-14T17:21:38.347908+00:00"
+      "created_at": "2026-12-14T17:16:18.216018+00:00"
     }
   ]
 }
