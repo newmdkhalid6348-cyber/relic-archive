@@ -250,6 +250,31 @@
       "youtube_video_id": "oFmb7BtxLrI",
       "facebook_video_id": "3186721245053439",
       "recorded_at": "2026-12-13T23:24:45.869512+00:00"
+    },
+    {
+      "language": "ja",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The Prehistoric Glass Bridges of East Asia's Mysterious Qiang Towers",
+      "normalized_title": "失われた古代ガラス回廊の謎 第2話 全5回",
+      "title": "失われた古代ガラス回廊の謎 第2話/全5回",
+      "description": "現代の科学技術をも凌駕する、東アジアの神秘的な羌族の塔。そこには数千年前のものとされる、信じられないほど高精度なガラス状の橋が架けられていました。誰が、何のためにこの超技術をもたらしたのでしょうか。\n\n失われた超古代文明の謎に迫るレリック・アーカイブ。歴史の闇に隠された真実を解き明かします。\n\n#羌族の塔 #古代ガラス橋 #オーパーツの謎 #超古代文明 #禁断の歴史",
+      "description_signature": "f4fd0ffe7f0ccbaa",
+      "hashtags": [
+        "#羌族の塔",
+        "#古代ガラス橋",
+        "#オーパーツの謎",
+        "#超古代文明",
+        "#禁断の歴史"
+      ],
+      "script_hash": "b89b30f7f4ff4511da8afb546c81c2db0ef80c0d01f25fb57ee3cbf8716d5440",
+      "series_id": "ja_20261213_2243",
+      "episode_num": 2,
+      "publish_date_bdt": "2026-12-14",
+      "publish_at_utc": "2026-12-14T09:40:00+00:00",
+      "youtube_video_id": "mvUog0fyU0w",
+      "facebook_video_id": null,
+      "recorded_at": "2026-12-14T05:41:25.735021+00:00"
     }
   ],
   "series_state": {
@@ -279,9 +304,9 @@
     },
     "ja": {
       "series_id": "ja_20261213_2243",
-      "episode": 1,
+      "episode": 2,
       "theme": "The Acoustic Anomalies of Malta's Hal Saflieni Hypogeum",
-      "updated_at": "2026-12-13T22:54:45.105968+00:00"
+      "updated_at": "2026-12-14T05:41:25.735031+00:00"
     },
     "ko": {
       "series_id": "ko_20261213_2314",
