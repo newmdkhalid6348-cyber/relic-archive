@@ -300,6 +300,31 @@
       "youtube_video_id": "T8CqGmiNocs",
       "facebook_video_id": null,
       "recorded_at": "2026-12-14T06:02:51.036768+00:00"
+    },
+    {
+      "language": "ja",
+      "slot_type": "long",
+      "format_type": "medium",
+      "topic": "The Acoustic Anomalies and Iron Age Metallurgy of France's Bibracte",
+      "normalized_title": "仏ビブラクテの謎 地中に響く怪音とケルト失われた超製鉄技術の正体",
+      "title": "仏ビブラクテの謎：地中に響く怪音とケルト失われた超製鉄技術の正体",
+      "description": "フランス・モルヴァン山地の深奥に眠るガリア最大の要塞都市「ビブラクテ」。カエサルをも震撼させたこの古代ケルトの首都では、今なお説明のつかない「低周波の音響異常」が観測されています。かつて高度な冶金技術を誇った鍛冶職人集団は、山全体を巨大な共鳴装置へと変え、現代の物理学すら超越する未知の金属精錬を行っていたのか？ 地中から響く脈動音と、オーパーツ級の純度を誇る鉄器遺物が指し示す、歴史から抹殺されたケルトの真実を追跡します。\n\n発掘された不可解な地下構造と、共鳴周波数が生体や金属結晶に与える特異な現象。最新の音響工学と考古冶金学が明らかにしたのは、単なる都市防衛を超えた「音と鉄の古代テクノロジー」でした。ローマ帝国が徹底的に焼き払い、歴史の闇へと葬り去ろうとしたビブラクテの真実が、今、2000年の沈黙を破り姿を現します。\n\n#ビブラクテ #古代ケルト #音響異常 #失われた超技術 #オーパーツ",
+      "description_signature": "8c19434f714e1fe7",
+      "hashtags": [
+        "#ビブラクテ",
+        "#古代ケルト",
+        "#音響異常",
+        "#失われた超技術",
+        "#オーパーツ"
+      ],
+      "script_hash": "4eb61d0437e75df5ddeab8f41a3736dfc434300ef20239766d7cfc664ebc6808",
+      "series_id": null,
+      "episode_num": null,
+      "publish_date_bdt": "2026-12-14",
+      "publish_at_utc": "2026-12-14T11:40:00+00:00",
+      "youtube_video_id": "usSQbkY9bnA",
+      "facebook_video_id": "1682084970129609",
+      "recorded_at": "2026-12-14T07:59:08.073195+00:00"
     }
   ],
   "series_state": {

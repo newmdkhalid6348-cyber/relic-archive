@@ -110,6 +110,13 @@
       "format_type": "short",
       "region": "auto",
       "created_at": "2026-12-14T05:54:33.587370+00:00"
+    },
+    {
+      "topic": "The Acoustic Anomalies and Iron Age Metallurgy of France's Bibracte",
+      "normalized_topic": "the acoustic anomalies and iron age metallurgy of france s bibracte",
+      "format_type": "medium",
+      "region": "auto",
+      "created_at": "2026-12-14T07:40:12.478699+00:00"
     }
   ],
   "videos": [
@@ -528,6 +535,22 @@
       "facebook_video_id": null,
       "facebook_status": "error",
       "facebook_publish_at": null
+    },
+    {
+      "id": "d9ee7a2f-f549-4332-8368-780be96fc1d3",
+      "created_at": "2026-12-14T07:59:08.073847+00:00",
+      "run_id": "20261214_0740_27549b",
+      "topic": "The Acoustic Anomalies and Iron Age Metallurgy of France's Bibracte",
+      "language": "ja",
+      "format_type": "medium",
+      "title": "仏ビブラクテの謎：地中に響く怪音とケルト失われた超製鉄技術の正体",
+      "duration_seconds": 611.5,
+      "youtube_video_id": "usSQbkY9bnA",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-14T11:40:00+00:00",
+      "facebook_video_id": "1682084970129609",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-14T11:40:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -863,6 +886,14 @@
       "message": "Started 20261214_0554_b31584: The Acoustic Resonance and Astronomical Alignments of the Göbekli Tepe Megaliths (short_2/short/ko)",
       "metadata": {},
       "created_at": "2026-12-14T05:54:33.588241+00:00"
+    },
+    {
+      "run_id": "20261214_0740_27549b",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261214_0740_27549b: The Acoustic Anomalies and Iron Age Metallurgy of France's Bibracte (long/medium/ja)",
+      "metadata": {},
+      "created_at": "2026-12-14T07:40:12.479569+00:00"
     }
   ]
 }
