@@ -117,6 +117,13 @@
       "format_type": "medium",
       "region": "auto",
       "created_at": "2026-12-14T07:40:12.478699+00:00"
+    },
+    {
+      "topic": "The Undeciphered Stamped Symbols of Crete's Phaistos Disc",
+      "normalized_topic": "the undeciphered stamped symbols of crete s phaistos disc",
+      "format_type": "medium",
+      "region": "auto",
+      "created_at": "2026-12-14T08:24:14.599508+00:00"
     }
   ],
   "videos": [
@@ -551,6 +558,22 @@
       "facebook_video_id": "1682084970129609",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-14T11:40:00+00:00"
+    },
+    {
+      "id": "8b6708f0-00e3-49fd-95a4-811e61b0f07c",
+      "created_at": "2026-12-14T08:45:42.688782+00:00",
+      "run_id": "20261214_0823_2d845e",
+      "topic": "The Undeciphered Stamped Symbols of Crete's Phaistos Disc",
+      "language": "ko",
+      "format_type": "medium",
+      "title": "3,700년 전 찍힌 인류 최초의 인쇄물? 크레타 파이토스 원판의 충격적 비밀",
+      "duration_seconds": 689.86,
+      "youtube_video_id": "TcCbvHB8TPk",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-14T12:10:00+00:00",
+      "facebook_video_id": "2348826339849383",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-14T12:10:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -763,7 +786,36 @@
     "pixabay:9505446",
     "pixabay:6583471",
     "pixabay:8143169",
-    "pixabay:9297612"
+    "pixabay:9297612",
+    "pixabay:4048225",
+    "pixabay:10460078",
+    "pixabay:3555255",
+    "pixabay:1678307",
+    "pixabay:6046020",
+    "pixabay:3315991",
+    "pixabay:7558886",
+    "pixabay:2640819",
+    "pixabay:7187716",
+    "pixabay:10098584",
+    "pixabay:2660914",
+    "pixabay:5151969",
+    "pixabay:6598292",
+    "pixabay:3576045",
+    "pixabay:2565105",
+    "pixabay:4276025",
+    "pixabay:7877391",
+    "pixabay:2371501",
+    "pixabay:9827472",
+    "pixabay:1400682",
+    "pixabay:9747491",
+    "pixabay:2732939",
+    "pixabay:3097419",
+    "pixabay:6097479",
+    "pixabay:6560623",
+    "pixabay:3579922",
+    "pixabay:1205634",
+    "pixabay:10369482",
+    "pixabay:1282260"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -894,6 +946,14 @@
       "message": "Started 20261214_0740_27549b: The Acoustic Anomalies and Iron Age Metallurgy of France's Bibracte (long/medium/ja)",
       "metadata": {},
       "created_at": "2026-12-14T07:40:12.479569+00:00"
+    },
+    {
+      "run_id": "20261214_0823_2d845e",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261214_0823_2d845e: The Undeciphered Stamped Symbols of Crete's Phaistos Disc (long/medium/ko)",
+      "metadata": {},
+      "created_at": "2026-12-14T08:24:14.600389+00:00"
     }
   ]
 }
