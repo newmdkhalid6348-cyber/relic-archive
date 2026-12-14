@@ -527,37 +527,37 @@
       "recorded_at": "2026-12-14T17:05:47.593992+00:00"
     },
     {
-      "language": "pt",
-      "slot_type": "short_2",
+      "language": "fr",
+      "slot_type": "short_3",
       "format_type": "short",
-      "topic": "The Anomalous Metallurgical Composition of the Iron Man of Tibet",
-      "normalized_title": "o mistério do homem de ferro de tibet parte 3 5",
-      "title": "O Mistério do Homem de Ferro de Tibet Parte 3/5",
-      "description": "Descubra como a composição metalúrgica do Homem de Ferro de Tibet desafia a história antiga e aponta para origens extraterrestres impossíveis. A análise secreta revela segredos que a ciência moderna tenta esconder.\n\n#HomemDeFerroTibet #MetalurgiaAnômala #ArqueologiaProibida #ArtefatosAntigos #MistériosDoTibete",
-      "description_signature": "0002d6730768cb51",
+      "topic": "The Prehistoric Glass-Fused Vitrified Walls of the Heuneburg",
+      "normalized_title": "heuneburg des murs de verre impossibles partie 5 5",
+      "title": "Heuneburg : Des murs de verre impossibles ? (Partie 5/5)",
+      "description": "🎬 Regardez l'enquête complète ici : https://www.youtube.com/watch?v=XcpSWzK7JP4\n\nLa colline de Heuneburg dissimule un secret archéologique brûlant. Des remparts entiers ont été vitrifiés par une chaleur dépassant les 1000 degrés, une technologie pourtant inexistante à l'Âge du Fer.\n\nQuelle force oubliée a pu transformer la pierre en verre pur ? Découvrez l'enquête complète sur cette anomalie thermique inexplicable qui défie les lois de l'histoire conventionnelle.\n\n#Heuneburg #ArcheologieInterdite #CivilisationsPerdues #MysteresAntiques #Vitrification",
+      "description_signature": "42b6e46bf81b1dd5",
       "hashtags": [
-        "#HomemDeFerroTibet",
-        "#MetalurgiaAnômala",
-        "#ArqueologiaProibida",
-        "#ArtefatosAntigos",
-        "#MistériosDoTibete"
+        "#Heuneburg",
+        "#ArcheologieInterdite",
+        "#CivilisationsPerdues",
+        "#MysteresAntiques",
+        "#Vitrification"
       ],
-      "script_hash": "47abbf1c6ccb7a5241a98087bef42329e69b6643900460250a2c7b5dbc08f9c9",
-      "series_id": "pt_20261213_1639",
-      "episode_num": 3,
+      "script_hash": "ce47e568b771a9a6d74c6b696f67d4668701fde471bbbd2b1c772f01fcb46199",
+      "series_id": "fr_20261213_1256",
+      "episode_num": 5,
       "publish_date_bdt": "2026-12-15",
-      "publish_at_utc": "2026-12-14T21:40:00+00:00",
-      "youtube_video_id": "IjHWvNqjGVU",
-      "facebook_video_id": "3126200551065161",
-      "recorded_at": "2026-12-14T17:22:51.452140+00:00"
+      "publish_at_utc": "2026-12-14T21:55:00+00:00",
+      "youtube_video_id": "EPKOfscYQmw",
+      "facebook_video_id": "30317045861221807",
+      "recorded_at": "2026-12-14T17:28:03.972219+00:00"
     }
   ],
   "series_state": {
     "fr": {
       "series_id": "fr_20261213_1256",
-      "episode": 4,
+      "episode": 5,
       "theme": "The Unexplained Cuneiform Script of the Bolivian Fuente Magna Bowl",
-      "updated_at": "2026-12-14T13:37:51.623024+00:00"
+      "updated_at": "2026-12-14T17:28:03.972224+00:00"
     },
     "es": {
       "series_id": "es_20261213_1448",
