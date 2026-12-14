@@ -187,6 +187,13 @@
       "format_type": "short",
       "region": "auto",
       "created_at": "2026-12-14T18:01:47.291987+00:00"
+    },
+    {
+      "topic": "The Acoustic Anomalies and Subterranean Chambers of the Hypogeum of Tas-Silġ",
+      "normalized_topic": "the acoustic anomalies and subterranean chambers of the hypogeum of tas sil",
+      "format_type": "deep_dive",
+      "region": "auto",
+      "created_at": "2026-12-14T18:58:29.252922+00:00"
     }
   ],
   "videos": [
@@ -781,6 +788,22 @@
       "facebook_video_id": "1625822249583106",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-14T22:40:00+00:00"
+    },
+    {
+      "id": "0f4ef38c-62f6-418b-a70a-7638d048bfd1",
+      "created_at": "2026-12-14T20:06:49.840791+00:00",
+      "run_id": "20261214_1858_188a9f",
+      "topic": "The Acoustic Anomalies and Subterranean Chambers of the Hypogeum of Tas-Silġ",
+      "language": "pt",
+      "format_type": "deep_dive",
+      "title": "O Segredo Acústico Que Malta Escondeu Por Milénios",
+      "duration_seconds": 2187.55,
+      "youtube_video_id": "kNEwjfB9sHs",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-14T23:40:00+00:00",
+      "facebook_video_id": "1717524990026368",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-14T23:40:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -1172,7 +1195,60 @@
     "pixabay:8005043",
     "pixabay:7704817",
     "pixabay:9826071",
-    "pixabay:427233"
+    "pixabay:427233",
+    "pixabay:2549507",
+    "pixabay:4939831",
+    "pixabay:2937911",
+    "pixabay:2725917",
+    "pixabay:4954507",
+    "pixabay:4619034",
+    "pixabay:7516325",
+    "pixabay:8811728",
+    "pixabay:1069660",
+    "pixabay:6738888",
+    "pixabay:1309879",
+    "pixabay:4583598",
+    "pixabay:5164478",
+    "pixabay:3416993",
+    "pixabay:1618197",
+    "pixabay:1053030",
+    "pixabay:6818200",
+    "pixabay:1495150",
+    "pixabay:4805097",
+    "pixabay:2528477",
+    "pixabay:8317167",
+    "pixabay:1976538",
+    "pixabay:3060807",
+    "pixabay:3478575",
+    "pixabay:64836",
+    "pixabay:2181919",
+    "pixabay:2267089",
+    "pixabay:9220290",
+    "pixabay:1756946",
+    "pixabay:5744558",
+    "pixabay:2159286",
+    "pixabay:1002916",
+    "pixabay:2675466",
+    "pixabay:3847177",
+    "pixabay:2569182",
+    "pixabay:2141073",
+    "pixabay:4666137",
+    "pixabay:106313",
+    "pixabay:3779977",
+    "pixabay:7673048",
+    "pixabay:7946105",
+    "pixabay:621741",
+    "pixabay:4971106",
+    "pixabay:8563877",
+    "pixabay:10267644",
+    "pixabay:2750995",
+    "pixabay:8343019",
+    "pixabay:3260164",
+    "pixabay:3369950",
+    "pixabay:1959267",
+    "pixabay:2133951",
+    "pixabay:3639219",
+    "pixabay:798401"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -1383,6 +1459,14 @@
       "message": "Started 20261214_1801_8e4601: The Enigmatic Acoustic Anomalies of Peru's Chachapoyas Cloud Forest Sarcophagi (short_2/short/en)",
       "metadata": {},
       "created_at": "2026-12-14T18:01:47.292875+00:00"
+    },
+    {
+      "run_id": "20261214_1858_188a9f",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261214_1858_188a9f: The Acoustic Anomalies and Subterranean Chambers of the Hypogeum of Tas-Silġ (long/deep_dive/pt)",
+      "metadata": {},
+      "created_at": "2026-12-14T18:58:29.253878+00:00"
     }
   ]
 }
