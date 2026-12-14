@@ -400,6 +400,31 @@
       "youtube_video_id": "OfIgHNvpl5s",
       "facebook_video_id": "2232214890690551",
       "recorded_at": "2026-12-14T09:40:10.376697+00:00"
+    },
+    {
+      "language": "es",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The Acoustic Anomalies and Subterranean Secrets of Peru's Chavín de Huántar",
+      "normalized_title": "el rugido subterráneo de chavín de huántar parte 3 5",
+      "title": "El Rugido Subterráneo de Chavín de Huántar | Parte 3/5",
+      "description": "Los pasadizos subterráneos de Chavín de Huántar escondían un prodigio de la ingeniería hidráulica: canales diseñados para convertir el agua en rugidos aterradores e infrasonidos paralizantes.\n\nInvestigaciones acústicas demuestran cómo la arquitectura precolombina dominaba frecuencias sonoras para manipular la mente humana. Acompáñanos a descubrir la verdad oculta bajo la piedra andina.\n\n#ChavinDeHuantar #ArqueologiaProhibida #MisteriosSubterraneos #IngenieriaAncestral #EcosDelPasado",
+      "description_signature": "5a8cc714ff72b270",
+      "hashtags": [
+        "#ChavinDeHuantar",
+        "#ArqueologiaProhibida",
+        "#MisteriosSubterraneos",
+        "#IngenieriaAncestral",
+        "#EcosDelPasado"
+      ],
+      "script_hash": "058e556bdcd0447dee5730e5c58e554bbb1e382ca6859dfef8eec88a07746b11",
+      "series_id": "es_20261213_1448",
+      "episode_num": 3,
+      "publish_date_bdt": "2026-12-14",
+      "publish_at_utc": "2026-12-14T13:10:00+00:00",
+      "youtube_video_id": "R5htWWkKEG4",
+      "facebook_video_id": "1485318370433144",
+      "recorded_at": "2026-12-14T09:54:48.103616+00:00"
     }
   ],
   "series_state": {
@@ -411,9 +436,9 @@
     },
     "es": {
       "series_id": "es_20261213_1448",
-      "episode": 2,
+      "episode": 3,
       "theme": "The Ancient Magnetic Potbelly Sculptures of Monte Alto",
-      "updated_at": "2026-12-13T20:06:34.061461+00:00"
+      "updated_at": "2026-12-14T09:54:48.103624+00:00"
     },
     "pt": {
       "series_id": "pt_20261213_1639",
