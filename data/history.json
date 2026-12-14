@@ -350,6 +350,31 @@
       "youtube_video_id": "TcCbvHB8TPk",
       "facebook_video_id": "2348826339849383",
       "recorded_at": "2026-12-14T08:45:42.688141+00:00"
+    },
+    {
+      "language": "de",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The Cryptic Encrypted Carvings of the Ancient Shigir Idol",
+      "normalized_title": "shigir idol der 12 000 jahre alte code teil 1 5",
+      "title": "Shigir-Idol: Der 12.000 Jahre alte Code (Teil 1/5)",
+      "description": "Tief in den sibirischen Mooren überdauerte ein Relikt, das unsere Geschichtsschreibung erschüttert: Das Shigir-Idol ist mehr als doppelt so alt wie Stonehenge und die Großen Pyramiden von Gizeh. Doch die rätselhaften geometrischen Kerben auf dem uralten Lärchenholz sind keine bloße Zierde, sondern bergen ein ungelöstes Geheimnis aus der Eiszeit.\n\nNeue mikroskopische Analysen offenbaren Schichten kryptischer Botschaften und verborgene Gesichter, die Forschern weltweit Rätsel aufgeben. Welches uralte Wissen wurde hier für die Ewigkeit kodiert?\n\n#ShigirIdol #ArchäologieRätsel #VergesseneZivilisat",
+      "description_signature": "eec7dc450c4feed1",
+      "hashtags": [
+        "#ShigirIdol",
+        "#ArchäologieRätsel",
+        "#VergesseneZivilisation",
+        "#EiszeitFund",
+        "#UraltGeheimnis"
+      ],
+      "script_hash": "441626d4d52a16d283eae3268b60fe2f9e73fefcd391524220fecd2620823773",
+      "series_id": "de_20261214_0914",
+      "episode_num": 1,
+      "publish_date_bdt": "2026-12-14",
+      "publish_at_utc": "2026-12-14T12:40:00+00:00",
+      "youtube_video_id": "x7zqPJJJCmI",
+      "facebook_video_id": "1182767297577616",
+      "recorded_at": "2026-12-14T09:20:58.454202+00:00"
     }
   ],
   "series_state": {
@@ -388,6 +413,12 @@
       "episode": 2,
       "theme": "The Astronomical Calendar Secrets of Bronze Age Golden Hats",
       "updated_at": "2026-12-14T06:02:51.036776+00:00"
+    },
+    "de": {
+      "series_id": "de_20261214_0914",
+      "episode": 1,
+      "theme": "The Cryptic Encrypted Carvings of the Ancient Shigir Idol",
+      "updated_at": "2026-12-14T09:20:58.454208+00:00"
     }
   }
 }

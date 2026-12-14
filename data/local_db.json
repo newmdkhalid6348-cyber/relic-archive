@@ -124,6 +124,13 @@
       "format_type": "medium",
       "region": "auto",
       "created_at": "2026-12-14T08:24:14.599508+00:00"
+    },
+    {
+      "topic": "The Cryptic Encrypted Carvings of the Ancient Shigir Idol",
+      "normalized_topic": "the cryptic encrypted carvings of the ancient shigir idol",
+      "format_type": "short",
+      "region": "auto",
+      "created_at": "2026-12-14T09:14:34.585346+00:00"
     }
   ],
   "videos": [
@@ -574,6 +581,22 @@
       "facebook_video_id": "2348826339849383",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-14T12:10:00+00:00"
+    },
+    {
+      "id": "ad7ddeef-4b1d-44ff-9c49-7e1c07cf3760",
+      "created_at": "2026-12-14T09:20:58.454899+00:00",
+      "run_id": "20261214_0911_e6f203",
+      "topic": "The Cryptic Encrypted Carvings of the Ancient Shigir Idol",
+      "language": "de",
+      "format_type": "short",
+      "title": "Shigir-Idol: Der 12.000 Jahre alte Code (Teil 1/5)",
+      "duration_seconds": 36.7,
+      "youtube_video_id": "x7zqPJJJCmI",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-14T12:40:00+00:00",
+      "facebook_video_id": "1182767297577616",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-14T12:40:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -815,7 +838,18 @@
     "pixabay:3579922",
     "pixabay:1205634",
     "pixabay:10369482",
-    "pixabay:1282260"
+    "pixabay:1282260",
+    "pixabay:5241522",
+    "pixabay:9939590",
+    "pixabay:10562193",
+    "pixabay:10005337",
+    "pixabay:1179824",
+    "pixabay:2271295",
+    "pixabay:4268853",
+    "pixabay:6324364",
+    "pixabay:1839616",
+    "pixabay:4532569",
+    "pixabay:1795599"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -954,6 +988,14 @@
       "message": "Started 20261214_0823_2d845e: The Undeciphered Stamped Symbols of Crete's Phaistos Disc (long/medium/ko)",
       "metadata": {},
       "created_at": "2026-12-14T08:24:14.600389+00:00"
+    },
+    {
+      "run_id": "20261214_0911_e6f203",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261214_0911_e6f203: The Cryptic Encrypted Carvings of the Ancient Shigir Idol (short_1/short/de)",
+      "metadata": {},
+      "created_at": "2026-12-14T09:14:34.586285+00:00"
     }
   ]
 }
