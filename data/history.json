@@ -502,29 +502,29 @@
       "recorded_at": "2026-12-14T13:39:51.559544+00:00"
     },
     {
-      "language": "es",
-      "slot_type": "short_2",
-      "format_type": "short",
-      "topic": "The Acoustic Anomalies of Malta's Prehistoric Ghar Dalam Cave",
-      "normalized_title": "los misterios de ghar dalam parte 4 5",
-      "title": "Los Misterios de Ghar Dalam: Parte 4/5",
-      "description": "Descubre el secreto acústico mejor guardado de la prehistoria en Malta. ¿Qué frecuencias ocultaban las paredes de la cueva de Ghar Dalam y qué civilización antigua las diseñó?\n\nExplora los enigmas más profundos de la arqueología prohibida y prepárate para el gran cierre. #GharDalam #ArqueologiaProhibida #MisteriosDeMalta #CivilizacionesPerdidas #EcosAncestrales",
-      "description_signature": "26455ec17488829d",
+      "language": "fr",
+      "slot_type": "long",
+      "format_type": "deep_dive",
+      "topic": "The Prehistoric Glass-Fused Vitrified Walls of the Heuneburg",
+      "normalized_title": "le mystère des murailles vitrifiées de la heuneburg quel feu oublié",
+      "title": "Le Mystère des Murailles Vitrifiées de la Heuneburg : Quel Feu Oublié ?",
+      "description": "Plongez au cœur d'une énigme archéologique insoluble avec l'analyse des stupéfiantes murailles vitrifiées de la Heuneburg. Comment des populations préhistoriques ont-elles pu générer une chaleur tellurique capable de fondre littéralement la pierre pour créer un rempart de verre et de granit ? Cette investigation lève le voile sur une technologie perdue, défiant toutes nos connaissances sur le savoir-faire des anciennes civilisations celtes.\n\nEntre artéfacts impossibles et zones d'ombre de l'histoire, ce documentaire explore les théories les plus audacieuses sur ce cataclysme thermique contrôlé",
+      "description_signature": "c390982e73b4b7a4",
       "hashtags": [
-        "#GharDalam",
-        "#ArqueologiaProhibida",
-        "#MisteriosDeMalta",
-        "#CivilizacionesPerdidas",
-        "#EcosAncestrales"
+        "#HeuneburgVitrifié",
+        "#MuraillesCeltes",
+        "#ArchéologieInterdite",
+        "#MystèrePréhistorique",
+        "#FeuAncestral"
       ],
-      "script_hash": "1983aa64c665f6e6742c7b87ec6910de864b7904bdb95a209db4d7a20b320e48",
-      "series_id": "es_20261213_1448",
-      "episode_num": 4,
+      "script_hash": "1b8317558c90862d2e475201d174efabdbeb9d3f90ce44815ba5b92d02ad2b5e",
+      "series_id": null,
+      "episode_num": null,
       "publish_date_bdt": "2026-12-15",
-      "publish_at_utc": "2026-12-14T19:40:00+00:00",
-      "youtube_video_id": "yARz6G51GEY",
-      "facebook_video_id": "2211409026135242",
-      "recorded_at": "2026-12-14T15:44:55.503920+00:00"
+      "publish_at_utc": "2026-12-14T19:55:00+00:00",
+      "youtube_video_id": "XcpSWzK7JP4",
+      "facebook_video_id": "1974257970606526",
+      "recorded_at": "2026-12-14T17:05:47.593992+00:00"
     }
   ],
   "series_state": {
