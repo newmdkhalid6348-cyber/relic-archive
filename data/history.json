@@ -425,6 +425,31 @@
       "youtube_video_id": "R5htWWkKEG4",
       "facebook_video_id": "1485318370433144",
       "recorded_at": "2026-12-14T09:54:48.103616+00:00"
+    },
+    {
+      "language": "ja",
+      "slot_type": "short_3",
+      "format_type": "short",
+      "topic": "The Acoustic Anomalies and Iron Age Metallurgy of France's Bibracte",
+      "normalized_title": "仏ビブラクテの謎 地底の怪音と失われた超製鉄 第3話 全5回",
+      "title": "仏ビブラクテの謎：地底の怪音と失われた超製鉄【第3話/全5回】",
+      "description": "🎬 本編の完全調査動画はこちら: https://www.youtube.com/watch?v=usSQbkY9bnA\n\nフランス・ビブラクテの遺跡で観測された、説明不能な地底の反響音と、現代科学を凌駕するケルトの鉄器技術の謎に迫ります。石壁の奥から響く奇妙なうねりの正体とは？本編ではその驚愕の真相を完全解明。\n\n詳細な調査結果は下のリンクから本編動画をご覧ください。\n\n#ビブラクテ #ケルト遺跡 #オーパーツ #古代技術 #禁断の歴史",
+      "description_signature": "74c63a940e1cb7fc",
+      "hashtags": [
+        "#ビブラクテ",
+        "#ケルト遺跡",
+        "#オーパーツ",
+        "#古代技術",
+        "#禁断の歴史"
+      ],
+      "script_hash": "99416903266578746b38db1b79847588a324cca9cfaaee45086a42e9f89f4c53",
+      "series_id": "ja_20261213_2243",
+      "episode_num": 3,
+      "publish_date_bdt": "2026-12-14",
+      "publish_at_utc": "2026-12-14T13:40:00+00:00",
+      "youtube_video_id": "eMq_Mv814mg",
+      "facebook_video_id": "1102256622827894",
+      "recorded_at": "2026-12-14T10:17:04.520185+00:00"
     }
   ],
   "series_state": {
@@ -454,9 +479,9 @@
     },
     "ja": {
       "series_id": "ja_20261213_2243",
-      "episode": 2,
+      "episode": 3,
       "theme": "The Acoustic Anomalies of Malta's Hal Saflieni Hypogeum",
-      "updated_at": "2026-12-14T05:41:25.735031+00:00"
+      "updated_at": "2026-12-14T10:17:04.520194+00:00"
     },
     "ko": {
       "series_id": "ko_20261213_2314",
