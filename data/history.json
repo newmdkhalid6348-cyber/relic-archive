@@ -450,6 +450,31 @@
       "youtube_video_id": "eMq_Mv814mg",
       "facebook_video_id": "1102256622827894",
       "recorded_at": "2026-12-14T10:17:04.520185+00:00"
+    },
+    {
+      "language": "ko",
+      "slot_type": "short_3",
+      "format_type": "short",
+      "topic": "The Undeciphered Stamped Symbols of Crete's Phaistos Disc",
+      "normalized_title": "3 700년 전 고대 인쇄물의 미스터리 파이토스 원판 비밀 1부 3부 5부",
+      "title": "3,700년 전 고대 인쇄물의 미스터리: 파이토스 원판 비밀 1부 (3부/5부)",
+      "description": "🎬 전체 심층 다큐멘터리 보기: https://www.youtube.com/watch?v=TcCbvHB8TPk\n\n3,700년 전 크레타섬에서 발견된 파이토스 원판은 인류 역사상 최초의 '활판 인쇄' 증거일까요? 45개의 독특한 기호가 담긴 이 점토 원판의 미해독 비밀을 파헤칩니다.\n\n전체 영상에서 그 충격적인 진실을 확인하세요!\n\n#파이토스원판 #고대문자 #크레타문명 #미스터리 #오츠파이츠",
+      "description_signature": "6717277fb240fb41",
+      "hashtags": [
+        "#파이토스원판",
+        "#고대문자",
+        "#크레타문명",
+        "#미스터리",
+        "#오츠파이츠"
+      ],
+      "script_hash": "6c9e965110c230e9484dd4384b45241ccd84a668bdf1cf186ddbfe28c89b8f8d",
+      "series_id": "ko_20261213_2314",
+      "episode_num": 3,
+      "publish_date_bdt": "2026-12-14",
+      "publish_at_utc": "2026-12-14T14:10:00+00:00",
+      "youtube_video_id": "cfO2RJGUaXs",
+      "facebook_video_id": "2696230254158858",
+      "recorded_at": "2026-12-14T10:42:25.039657+00:00"
     }
   ],
   "series_state": {
@@ -485,9 +510,9 @@
     },
     "ko": {
       "series_id": "ko_20261213_2314",
-      "episode": 2,
+      "episode": 3,
       "theme": "The Astronomical Calendar Secrets of Bronze Age Golden Hats",
-      "updated_at": "2026-12-14T06:02:51.036776+00:00"
+      "updated_at": "2026-12-14T10:42:25.039664+00:00"
     },
     "de": {
       "series_id": "de_20261214_0914",

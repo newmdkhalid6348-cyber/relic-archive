@@ -152,6 +152,13 @@
       "format_type": "short",
       "region": "auto",
       "created_at": "2026-12-14T10:04:54.855752+00:00"
+    },
+    {
+      "topic": "The Enigmatic Acoustic Resonance of the White Shaman Mural",
+      "normalized_topic": "the enigmatic acoustic resonance of the white shaman mural",
+      "format_type": "short",
+      "region": "auto",
+      "created_at": "2026-12-14T10:31:41.289948+00:00"
     }
   ],
   "videos": [
@@ -666,6 +673,22 @@
       "facebook_video_id": "1102256622827894",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-14T13:40:00+00:00"
+    },
+    {
+      "id": "1147057b-3992-4242-acec-b5efb47e48cb",
+      "created_at": "2026-12-14T10:42:25.040483+00:00",
+      "run_id": "20261214_1027_e1dec8",
+      "topic": "The Undeciphered Stamped Symbols of Crete's Phaistos Disc",
+      "language": "ko",
+      "format_type": "short",
+      "title": "3,700년 전 고대 인쇄물의 미스터리: 파이토스 원판 비밀 1부 (3부/5부)",
+      "duration_seconds": 35.04,
+      "youtube_video_id": "cfO2RJGUaXs",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-14T14:10:00+00:00",
+      "facebook_video_id": "2696230254158858",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-14T14:10:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -949,7 +972,17 @@
     "pixabay:195834",
     "pixabay:10209508",
     "pixabay:9303542",
-    "pixabay:10128518"
+    "pixabay:10128518",
+    "pixabay:2681090",
+    "pixabay:5214518",
+    "pixabay:7198676",
+    "pixabay:4225949",
+    "pixabay:2935870",
+    "pixabay:1913525",
+    "pixabay:4621232",
+    "pixabay:10500993",
+    "pixabay:2475685",
+    "pixabay:1961947"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -1120,6 +1153,14 @@
       "message": "Started 20261214_1004_90d66d: The Unexplained Metallurgical Purity of Delhi's Iron Pillar (short_3/short/ja)",
       "metadata": {},
       "created_at": "2026-12-14T10:04:54.857021+00:00"
+    },
+    {
+      "run_id": "20261214_1027_e1dec8",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261214_1027_e1dec8: The Enigmatic Acoustic Resonance of the White Shaman Mural (short_3/short/ko)",
+      "metadata": {},
+      "created_at": "2026-12-14T10:31:41.291433+00:00"
     }
   ]
 }
