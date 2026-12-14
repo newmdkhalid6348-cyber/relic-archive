@@ -650,6 +650,31 @@
       "youtube_video_id": "QEK7CFGhTtk",
       "facebook_video_id": "1518445283534614",
       "recorded_at": "2026-12-14T22:24:38.011548+00:00"
+    },
+    {
+      "language": "ja",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The Enigmatic Acoustic Properties of the Bolivian Samaipata Stone",
+      "normalized_title": "サマイパタの巨石が放つ狂気の周波数 第4話 全5回",
+      "title": "サマイパタの巨石が放つ狂気の周波数【第4話/全5回】",
+      "description": "ボリビアの密林にそびえる巨大な一枚岩「サマイパタの砦」。岩肌に刻まれた無数の幾何学溝は、特定の音波を増幅させる太古の音響回路だったのか。足音すら不気味な低周波の唸りへと変える巨石の謎に迫ります。\n\n次回、ついに完結となる第5話。山全体が共鳴した時、何が呼び覚まされたのか。歴史の深淵を見逃さないようフォローしてお待ちください。\n\n#サマイパタの砦 #古代音響兵器 #オーパーツの謎 #失われた超文明 #古代アンデス",
+      "description_signature": "d8eb26622e63dff6",
+      "hashtags": [
+        "#サマイパタの砦",
+        "#古代音響兵器",
+        "#オーパーツの謎",
+        "#失われた超文明",
+        "#古代アンデス"
+      ],
+      "script_hash": "6b819f79d8640d11509e248269bd0d5f1d967b9d8dee68bb29b1d0c0a7dc9787",
+      "series_id": "ja_20261213_2243",
+      "episode_num": 4,
+      "publish_date_bdt": "2026-12-15",
+      "publish_at_utc": "2026-12-15T03:40:00+00:00",
+      "youtube_video_id": "pC5--ZRNQmQ",
+      "facebook_video_id": "29120875937614608",
+      "recorded_at": "2026-12-14T23:02:34.405588+00:00"
     }
   ],
   "series_state": {
@@ -679,9 +704,9 @@
     },
     "ja": {
       "series_id": "ja_20261213_2243",
-      "episode": 3,
+      "episode": 4,
       "theme": "The Acoustic Anomalies of Malta's Hal Saflieni Hypogeum",
-      "updated_at": "2026-12-14T10:17:04.520194+00:00"
+      "updated_at": "2026-12-14T23:02:34.405594+00:00"
     },
     "ko": {
       "series_id": "ko_20261213_2314",
