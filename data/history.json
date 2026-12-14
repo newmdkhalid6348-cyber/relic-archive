@@ -525,6 +525,31 @@
       "youtube_video_id": "XcpSWzK7JP4",
       "facebook_video_id": "1974257970606526",
       "recorded_at": "2026-12-14T17:05:47.593992+00:00"
+    },
+    {
+      "language": "pt",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The Anomalous Metallurgical Composition of the Iron Man of Tibet",
+      "normalized_title": "o mistério do homem de ferro de tibet parte 3 5",
+      "title": "O Mistério do Homem de Ferro de Tibet Parte 3/5",
+      "description": "Descubra como a composição metalúrgica do Homem de Ferro de Tibet desafia a história antiga e aponta para origens extraterrestres impossíveis. A análise secreta revela segredos que a ciência moderna tenta esconder.\n\n#HomemDeFerroTibet #MetalurgiaAnômala #ArqueologiaProibida #ArtefatosAntigos #MistériosDoTibete",
+      "description_signature": "0002d6730768cb51",
+      "hashtags": [
+        "#HomemDeFerroTibet",
+        "#MetalurgiaAnômala",
+        "#ArqueologiaProibida",
+        "#ArtefatosAntigos",
+        "#MistériosDoTibete"
+      ],
+      "script_hash": "47abbf1c6ccb7a5241a98087bef42329e69b6643900460250a2c7b5dbc08f9c9",
+      "series_id": "pt_20261213_1639",
+      "episode_num": 3,
+      "publish_date_bdt": "2026-12-15",
+      "publish_at_utc": "2026-12-14T21:40:00+00:00",
+      "youtube_video_id": "IjHWvNqjGVU",
+      "facebook_video_id": "3126200551065161",
+      "recorded_at": "2026-12-14T17:22:51.452140+00:00"
     }
   ],
   "series_state": {
@@ -542,9 +567,9 @@
     },
     "pt": {
       "series_id": "pt_20261213_1639",
-      "episode": 2,
+      "episode": 3,
       "theme": "The Enigmatic Piri Reis Map and Antarctic Coastline",
-      "updated_at": "2026-12-13T20:48:42.387961+00:00"
+      "updated_at": "2026-12-14T17:22:51.452149+00:00"
     },
     "en": {
       "series_id": "en_20261213_1740",
