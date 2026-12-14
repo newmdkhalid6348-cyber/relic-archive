@@ -8,6 +8,7 @@ import re
 import time
 from typing import Any, Dict, List, Optional
 
+import requests
 from google import genai
 from google.genai import types
 
@@ -52,8 +53,18 @@ class ScriptGenerator:
             "gemini-3.8-flash",
             "gemini-3.7-flash",
             "gemini-3.6-flash",
+            "gemini-3.1-flash-lite",
+            "gemini-3.1-flash-lite-preview",
+            "gemini-3-flash-preview",
             "gemini-flash-latest",
+            "gemini-flash-lite-latest",
+            "gemini-2.5-flash-lite",
+            "gemini-4-hydrogen",
+            "gemini-4-neon",
+            "gemini-4-argon",
+            "gemini-4-carbon",
         ]
+        self._daily_exhausted: set[str] = set()
 
     @staticmethod
     def _coerce_json_dict(parsed: Any) -> Dict[str, Any]:
@@ -68,11 +79,78 @@ class ScriptGenerator:
                 return dict_items[0]
         raise ValueError(f"Expected JSON object from Gemini, got {type(parsed).__name__}")
 
+    @staticmethod
+    def _extract_json_text(raw: str) -> Any:
+        """Strip markdown fences or surrounding prose and parse JSON cleanly."""
+        cleaned = re.sub(
+            r"^```(?:json)?\s*|\s*```$", "", (raw or "").strip(), flags=re.IGNORECASE | re.MULTILINE
+        ).strip()
+        try:
+            return json.loads(cleaned)
+        except json.JSONDecodeError:
+            m = re.search(r"(\{[\s\S]*\}|\[[\s\S]*\])", cleaned)
+            if m:
+                return json.loads(m.group(1))
+            raise
+
+    @staticmethod
+    def _is_permanent_model_error(err_str: str) -> bool:
+        """Detect daily quota exhaustion or missing model errors to skip without retrying."""
+        lower = err_str.lower()
+        if "404" in err_str or "not_found" in lower:
+            return True
+        if ("429" in err_str or "resource_exhausted" in lower) and any(
+            k in lower for k in ("perday", "generaterequestsperday", "free_tier_requests")
+        ):
+            return True
+        return False
+
+    def _generate_json_cloudflare_fallback(self, prompt: str) -> Optional[Dict[str, Any]]:
+        """Emergency Cloudflare Workers AI text LLM fallback when all Gemini models exhaust daily quota."""
+        cf_account = os.getenv("CLOUDFLARE_ACCOUNT_ID", "").strip()
+        cf_token = os.getenv("CLOUDFLARE_API_TOKEN", "").strip()
+        if not (cf_account and cf_token):
+            return None
+        url = f"https://api.cloudflare.com/client/v4/accounts/{cf_account}/ai/run/@cf/meta/llama-3.3-70b-instruct-fp8-fast"
+        headers = {
+            "Authorization": f"Bearer {cf_token}",
+            "Content-Type": "application/json",
+        }
+        payload = {
+            "messages": [
+                {
+                    "role": "system",
+                    "content": "Return ONLY a valid single JSON object matching the user's schema. No markdown fences or extra commentary.",
+                },
+                {"role": "user", "content": prompt},
+            ],
+            "max_tokens": 8192,
+            "temperature": 0.8,
+        }
+        try:
+            resp = requests.post(url, headers=headers, json=payload, timeout=90)
+            if resp.status_code != 200:
+                return None
+            result = (resp.json() or {}).get("result") or {}
+            raw = result.get("response")
+            if isinstance(raw, (dict, list)):
+                return self._coerce_json_dict(raw)
+            if isinstance(raw, str) and raw.strip():
+                return self._coerce_json_dict(self._extract_json_text(raw))
+        except Exception:
+            return None
+        return None
+
     def _generate_json(self, prompt: str) -> Dict[str, Any]:
         last_err: Optional[Exception] = None
+        if not hasattr(self, "_daily_exhausted"):
+            self._daily_exhausted = set()
         models_to_try = [self.model] + [m for m in self.fallback_models if m != self.model]
-        for round_idx in range(3):
-            for model_name in models_to_try:
+        for round_idx in range(2):
+            active_models = [m for m in models_to_try if m not in self._daily_exhausted]
+            if not active_models:
+                break
+            for model_name in active_models:
                 try:
                     resp = self.client.models.generate_content(
                         model=model_name,
@@ -80,20 +158,26 @@ class ScriptGenerator:
                         config=types.GenerateContentConfig(
                             response_mime_type="application/json",
                             temperature=0.88,
-                            max_output_tokens=8192,
+                            max_output_tokens=16384,
                         ),
                     )
-                    raw = (resp.text or "").strip()
-                    raw = re.sub(r"^```json\s*|\s*```$", "", raw, flags=re.IGNORECASE).strip()
-                    return self._coerce_json_dict(json.loads(raw))
+                    parsed = self._extract_json_text(resp.text or "")
+                    return self._coerce_json_dict(parsed)
                 except Exception as exc:
                     last_err = exc
                     err_str = str(exc)
-                    # Only sleep between transient overload/rate errors
+                    if self._is_permanent_model_error(err_str):
+                        self._daily_exhausted.add(model_name)
+                        continue
+                    # Only sleep between transient overload / per-minute rate errors
                     if any(k in err_str for k in ("503", "UNAVAILABLE", "429", "RESOURCE_EXHAUSTED")):
                         time.sleep(2 * (round_idx + 1))
-            if round_idx < 2:
-                time.sleep(8 * (round_idx + 1))
+            if round_idx < 1 and any(m not in self._daily_exhausted for m in models_to_try):
+                time.sleep(4)
+
+        cf_out = self._generate_json_cloudflare_fallback(prompt)
+        if cf_out is not None:
+            return cf_out
         raise RuntimeError(f"Gemini generation failed across models: {last_err}")
 
     def pick_unique_topic(
@@ -267,7 +351,7 @@ Return valid JSON only:
         lang = channel["language"]
         lang_name = channel["language_name"]
         brand_name = channel["brand_name"]
-        num_chapters = 4 if spec.name == "medium" else 10
+        num_chapters = 2 if spec.name == "medium" else 4
         target_min_label = "10-minute" if spec.name == "medium" else "35-minute"
 
         outline_prompt = f"""You are the Executive Producer of "{brand_name}" ({lang_name}).
@@ -299,7 +383,7 @@ Return JSON only:
             )
 
         all_scenes: List[Dict[str, str]] = []
-        scenes_per_chapter = max(6, spec.min_scenes // num_chapters)
+        scenes_per_chapter = max(8, spec.min_scenes // num_chapters)
         words_per_chapter = max(380, spec.target_duration * 2 // num_chapters)
 
         def _append_chapter(ch_idx: int, ch_title: str, ch_focus: str, is_extra: bool = False) -> None:
@@ -354,7 +438,7 @@ Return JSON only:
                 str(ch.get("focus", master_topic)),
             )
 
-        max_extra = 3 if spec.name == "medium" else 5
+        max_extra = 3 if spec.name == "medium" else 4
         extra_i = 0
         while self._estimate_spoken_words(all_scenes, lang) < spec.min_words and extra_i < max_extra:
             _append_chapter(

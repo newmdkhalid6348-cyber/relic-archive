@@ -309,3 +309,47 @@ def test_gemini_list_response_coerced_to_scenes_dict() -> None:
     assert single["topic"] == "Nan Madol"
 
 
+def test_gemini_daily_exhausted_models_skipped_and_cloudflare_fallback(tmp_path: Path, monkeypatch) -> None:
+    monkeypatch.setenv("GEMINI_API_KEY", "dummy-key")
+    monkeypatch.setenv("CLOUDFLARE_ACCOUNT_ID", "cf-acc")
+    monkeypatch.setenv("CLOUDFLARE_API_TOKEN", "cf-tok")
+    db = DatabaseClient(local_path=tmp_path / "local_db.json", use_supabase=False)
+    hist = HistoryManager(history_path=tmp_path / "history.json")
+    sg = ScriptGenerator(db, history=hist)
+
+    attempted = []
+
+    class AlwaysQuotaModels:
+        def generate_content(self, model, contents, config):
+            attempted.append(model)
+            raise RuntimeError(
+                "429 RESOURCE_EXHAUSTED metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 20 PerDay"
+            )
+
+    sg.client = type("FakeClient", (), {"models": AlwaysQuotaModels()})()  # type: ignore[assignment]
+
+    fake_cf_resp = type(
+        "Resp",
+        (),
+        {
+            "status_code": 200,
+            "json": staticmethod(
+                lambda: {"result": {"response": '{"topic": "Derinkuyu Underground City", "angle": "hidden shafts"}'}}
+            ),
+        },
+    )()
+
+    with patch("engine.script_generator.requests.post", return_value=fake_cf_resp) as mock_post:
+        out = sg._generate_json("Pick topic")
+        assert out["topic"] == "Derinkuyu Underground City"
+        assert mock_post.called
+        # Each model tried at most once (daily-exhausted skips round 2), and second call skips all cached models
+        first_call_count = len(attempted)
+        assert first_call_count == len([sg.model] + [m for m in sg.fallback_models if m != sg.model])
+        attempted.clear()
+        out2 = sg._generate_json("Pick another")
+        assert out2["topic"] == "Derinkuyu Underground City"
+        assert attempted == []
+
+
+
