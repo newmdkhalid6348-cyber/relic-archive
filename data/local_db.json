@@ -166,6 +166,13 @@
       "format_type": "short",
       "region": "auto",
       "created_at": "2026-12-14T13:28:40.456509+00:00"
+    },
+    {
+      "topic": "The Acoustic Anomalies of Malta's Prehistoric Ghar Dalam Cave",
+      "normalized_topic": "the acoustic anomalies of malta s prehistoric ghar dalam cave",
+      "format_type": "short",
+      "region": "auto",
+      "created_at": "2026-12-14T15:37:24.503335+00:00"
     }
   ],
   "videos": [
@@ -712,6 +719,22 @@
       "facebook_video_id": "1187552696995226",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-14T17:40:00+00:00"
+    },
+    {
+      "id": "3446d2c1-4c4a-4071-9f9a-8a60ad105a53",
+      "created_at": "2026-12-14T15:44:55.504650+00:00",
+      "run_id": "20261214_1534_c013b2",
+      "topic": "The Acoustic Anomalies of Malta's Prehistoric Ghar Dalam Cave",
+      "language": "es",
+      "format_type": "short",
+      "title": "Los Misterios de Ghar Dalam: Parte 4/5",
+      "duration_seconds": 36.22,
+      "youtube_video_id": "yARz6G51GEY",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-14T19:40:00+00:00",
+      "facebook_video_id": "2211409026135242",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-14T19:40:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -1015,7 +1038,18 @@
     "pixabay:767590",
     "pixabay:4901406",
     "pixabay:1868064",
-    "pixabay:4839056"
+    "pixabay:4839056",
+    "pixabay:7884753",
+    "pixabay:5206462",
+    "pixabay:5241473",
+    "pixabay:7768048",
+    "pixabay:7577721",
+    "pixabay:6783041",
+    "pixabay:7362626",
+    "pixabay:7454486",
+    "pixabay:887286",
+    "pixabay:7423725",
+    "pixabay:5028840"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -1202,6 +1236,14 @@
       "message": "Started 20261214_1319_983782: The Acoustic Anomalies of Peru's Ventanillas de Otuzco (short_2/short/de)",
       "metadata": {},
       "created_at": "2026-12-14T13:28:40.457708+00:00"
+    },
+    {
+      "run_id": "20261214_1534_c013b2",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261214_1534_c013b2: The Acoustic Anomalies of Malta's Prehistoric Ghar Dalam Cave (short_2/short/es)",
+      "metadata": {},
+      "created_at": "2026-12-14T15:37:24.504188+00:00"
     }
   ]
 }

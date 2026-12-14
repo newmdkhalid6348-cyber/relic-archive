@@ -500,6 +500,31 @@
       "youtube_video_id": "smSPd3L7X9k",
       "facebook_video_id": "1187552696995226",
       "recorded_at": "2026-12-14T13:39:51.559544+00:00"
+    },
+    {
+      "language": "es",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The Acoustic Anomalies of Malta's Prehistoric Ghar Dalam Cave",
+      "normalized_title": "los misterios de ghar dalam parte 4 5",
+      "title": "Los Misterios de Ghar Dalam: Parte 4/5",
+      "description": "Descubre el secreto acústico mejor guardado de la prehistoria en Malta. ¿Qué frecuencias ocultaban las paredes de la cueva de Ghar Dalam y qué civilización antigua las diseñó?\n\nExplora los enigmas más profundos de la arqueología prohibida y prepárate para el gran cierre. #GharDalam #ArqueologiaProhibida #MisteriosDeMalta #CivilizacionesPerdidas #EcosAncestrales",
+      "description_signature": "26455ec17488829d",
+      "hashtags": [
+        "#GharDalam",
+        "#ArqueologiaProhibida",
+        "#MisteriosDeMalta",
+        "#CivilizacionesPerdidas",
+        "#EcosAncestrales"
+      ],
+      "script_hash": "1983aa64c665f6e6742c7b87ec6910de864b7904bdb95a209db4d7a20b320e48",
+      "series_id": "es_20261213_1448",
+      "episode_num": 4,
+      "publish_date_bdt": "2026-12-15",
+      "publish_at_utc": "2026-12-14T19:40:00+00:00",
+      "youtube_video_id": "yARz6G51GEY",
+      "facebook_video_id": "2211409026135242",
+      "recorded_at": "2026-12-14T15:44:55.503920+00:00"
     }
   ],
   "series_state": {
@@ -511,9 +536,9 @@
     },
     "es": {
       "series_id": "es_20261213_1448",
-      "episode": 3,
+      "episode": 4,
       "theme": "The Ancient Magnetic Potbelly Sculptures of Monte Alto",
-      "updated_at": "2026-12-14T09:54:48.103624+00:00"
+      "updated_at": "2026-12-14T15:44:55.503928+00:00"
     },
     "pt": {
       "series_id": "pt_20261213_1639",
