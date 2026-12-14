@@ -602,29 +602,29 @@
       "recorded_at": "2026-12-14T20:14:46.453958+00:00"
     },
     {
-      "language": "pt",
-      "slot_type": "short_3",
-      "format_type": "short",
-      "topic": "The Prehistoric Copper Mines and Advanced Metallurgy of Lake Superior",
-      "normalized_title": "quem escondeu 500 milhões de toneladas de cobre parte 4 5",
-      "title": "Quem Escondeu 500 Milhões de Toneladas de Cobre? Parte 4/5",
-      "description": "🎬 Assista à investigação completa aqui: https://www.youtube.com/watch?v=EQgyB8MeiiM\n\nMilhões de toneladas de cobre puro desapareceram das profundezas de Lake Superior há milhares de anos, deixando galerias subterrâneas perfeitamente lapidadas e vazias. Que civilização esquecida possuía tecnologia para essa mineração colossal?\n\nAssista à investigação completa no link abaixo e descubra o segredo proibido da metalurgia ancestral.\n\n#MinasDeCobre #ArqueologiaProibida #CobreAntigo #MistériosDoPassado #CivilizaçõesPerdidas",
-      "description_signature": "814c23f521814de7",
+      "language": "en",
+      "slot_type": "long",
+      "format_type": "deep_dive",
+      "topic": "The Anomalous Lead Codices of the Jordan River Valley",
+      "normalized_title": "the hidden metal books that rewrite ancient biblical history",
+      "title": "The Hidden Metal Books That Rewrite Ancient Biblical History",
+      "description": "Deep within the arid caves of the Jordan River Valley, a cache of roughly seventy bound metal codices surfaced, challenging everything we know about early Christianity and ancient metallurgy. Featuring cryptic Hebrew inscriptions, star symbols, and unprecedented metallurgical analysis that suggests anomalous ancient origins, these artifacts remain one of the most fiercely debated discoveries of our century. Join us as we investigate the fierce academic controversy, the clandestine ownership battles, and the chilling secrets locked inside these forbidden lead pages.\n\n#JordanCodices #ForbiddenAr",
+      "description_signature": "67b10696a658e272",
       "hashtags": [
-        "#MinasDeCobre",
-        "#ArqueologiaProibida",
-        "#CobreAntigo",
-        "#MistériosDoPassado",
-        "#CivilizaçõesPerdidas"
+        "#JordanCodices",
+        "#ForbiddenArchaeology",
+        "#LostCivilizations",
+        "#LeadBooksMystery",
+        "#AncientArtifacts"
       ],
-      "script_hash": "66606dac69a294a5f1ea146216b9f2c5637239701fa8228cafc1b21a817cad37",
-      "series_id": "pt_20261213_1639",
-      "episode_num": 4,
+      "script_hash": "fb700d8ee389e94a59f5cd24f8e54aec777178765831c7e071e989e78cccdbe2",
+      "series_id": null,
+      "episode_num": null,
       "publish_date_bdt": "2026-12-15",
-      "publish_at_utc": "2026-12-15T01:40:00+00:00",
-      "youtube_video_id": "fHYU6pokisM",
-      "facebook_video_id": "1135411559254814",
-      "recorded_at": "2026-12-14T21:10:43.005736+00:00"
+      "publish_at_utc": "2026-12-15T01:10:00+00:00",
+      "youtube_video_id": "xnGoqTp9AnM",
+      "facebook_video_id": "1705802567867415",
+      "recorded_at": "2026-12-14T21:15:12.271285+00:00"
     }
   ],
   "series_state": {
