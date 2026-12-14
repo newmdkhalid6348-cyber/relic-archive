@@ -475,6 +475,31 @@
       "youtube_video_id": "cfO2RJGUaXs",
       "facebook_video_id": "2696230254158858",
       "recorded_at": "2026-12-14T10:42:25.039657+00:00"
+    },
+    {
+      "language": "en",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The Subterranean Anomalies of Indonesia's Megalithic Gunung Padang",
+      "normalized_title": "gunung padang the buried vaults part 2 5",
+      "title": "Gunung Padang: The Buried Vaults | Part 2/5",
+      "description": "Ground-penetrating radar beneath Indonesia's Gunung Padang revealed massive subterranean chambers hidden deep within the megalithic site. Core samples exposed engineered mortar and an impossible subterranean layout dating back over sixteen millennia.\n\nWhat was sealed inside this artificial mountain before recorded history? Join Relic Archive as we uncover the lost architecture buried beneath the earth.\n\n#GunungPadang #SubterraneanAnomalies #AncientEngineering #ForbiddenArchaeology #MegalithicMystery",
+      "description_signature": "0c3fbd1ccd4bf429",
+      "hashtags": [
+        "#GunungPadang",
+        "#SubterraneanAnomalies",
+        "#AncientEngineering",
+        "#ForbiddenArchaeology",
+        "#MegalithicMystery"
+      ],
+      "script_hash": "741136fcdedb09480c00ec6b3c74f037fbeebe132b3736f1656cd4d949271d13",
+      "series_id": "en_20261213_1740",
+      "episode_num": 2,
+      "publish_date_bdt": "2026-12-14",
+      "publish_at_utc": "2026-12-14T17:40:00+00:00",
+      "youtube_video_id": "xqkQTJbKidM",
+      "facebook_video_id": "1001982485938709",
+      "recorded_at": "2026-12-14T13:32:14.588134+00:00"
     }
   ],
   "series_state": {
@@ -498,9 +523,9 @@
     },
     "en": {
       "series_id": "en_20261213_1740",
-      "episode": 1,
+      "episode": 2,
       "theme": "The Acoustic Anomalies of Costa Rica's Mysterious Stone Spheres",
-      "updated_at": "2026-12-13T17:48:09.888534+00:00"
+      "updated_at": "2026-12-14T13:32:14.588142+00:00"
     },
     "ja": {
       "series_id": "ja_20261213_2243",
