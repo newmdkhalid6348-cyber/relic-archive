@@ -600,6 +600,31 @@
       "youtube_video_id": "5gp8OmaoMf0",
       "facebook_video_id": "1140128842385831",
       "recorded_at": "2026-12-14T20:14:46.453958+00:00"
+    },
+    {
+      "language": "pt",
+      "slot_type": "short_3",
+      "format_type": "short",
+      "topic": "The Prehistoric Copper Mines and Advanced Metallurgy of Lake Superior",
+      "normalized_title": "quem escondeu 500 milhões de toneladas de cobre parte 4 5",
+      "title": "Quem Escondeu 500 Milhões de Toneladas de Cobre? Parte 4/5",
+      "description": "🎬 Assista à investigação completa aqui: https://www.youtube.com/watch?v=EQgyB8MeiiM\n\nMilhões de toneladas de cobre puro desapareceram das profundezas de Lake Superior há milhares de anos, deixando galerias subterrâneas perfeitamente lapidadas e vazias. Que civilização esquecida possuía tecnologia para essa mineração colossal?\n\nAssista à investigação completa no link abaixo e descubra o segredo proibido da metalurgia ancestral.\n\n#MinasDeCobre #ArqueologiaProibida #CobreAntigo #MistériosDoPassado #CivilizaçõesPerdidas",
+      "description_signature": "814c23f521814de7",
+      "hashtags": [
+        "#MinasDeCobre",
+        "#ArqueologiaProibida",
+        "#CobreAntigo",
+        "#MistériosDoPassado",
+        "#CivilizaçõesPerdidas"
+      ],
+      "script_hash": "66606dac69a294a5f1ea146216b9f2c5637239701fa8228cafc1b21a817cad37",
+      "series_id": "pt_20261213_1639",
+      "episode_num": 4,
+      "publish_date_bdt": "2026-12-15",
+      "publish_at_utc": "2026-12-15T01:40:00+00:00",
+      "youtube_video_id": "fHYU6pokisM",
+      "facebook_video_id": "1135411559254814",
+      "recorded_at": "2026-12-14T21:10:43.005736+00:00"
     }
   ],
   "series_state": {
@@ -617,9 +642,9 @@
     },
     "pt": {
       "series_id": "pt_20261213_1639",
-      "episode": 3,
+      "episode": 4,
       "theme": "The Enigmatic Piri Reis Map and Antarctic Coastline",
-      "updated_at": "2026-12-14T17:22:51.452149+00:00"
+      "updated_at": "2026-12-14T21:10:43.005746+00:00"
     },
     "en": {
       "series_id": "en_20261213_1740",

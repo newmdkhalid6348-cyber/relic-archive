@@ -194,6 +194,13 @@
       "format_type": "short",
       "region": "auto",
       "created_at": "2026-12-14T19:58:58.830943+00:00"
+    },
+    {
+      "topic": "The Pre-Columbian Platinum Metallurgy of Ecuador's Ancient La Tolita Culture",
+      "normalized_topic": "the pre columbian platinum metallurgy of ecuador s ancient la tolita culture",
+      "format_type": "short",
+      "region": "auto",
+      "created_at": "2026-12-14T20:58:55.146607+00:00"
     }
   ],
   "videos": [
@@ -804,6 +811,22 @@
       "facebook_video_id": "1140128842385831",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-15T00:40:00+00:00"
+    },
+    {
+      "id": "646cb416-c747-4a57-ab11-1ad9fd368f13",
+      "created_at": "2026-12-14T21:10:43.006735+00:00",
+      "run_id": "20261214_2058_973ba8",
+      "topic": "The Prehistoric Copper Mines and Advanced Metallurgy of Lake Superior",
+      "language": "pt",
+      "format_type": "short",
+      "title": "Quem Escondeu 500 Milhões de Toneladas de Cobre? Parte 4/5",
+      "duration_seconds": 34.97,
+      "youtube_video_id": "fHYU6pokisM",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-15T01:40:00+00:00",
+      "facebook_video_id": "1135411559254814",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-15T01:40:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -1206,7 +1229,17 @@
     "pixabay:9192241",
     "pixabay:7359472",
     "pixabay:9246082",
-    "pixabay:6792168"
+    "pixabay:6792168",
+    "pixabay:6011756",
+    "pixabay:4335215",
+    "pixabay:5676506",
+    "pixabay:8030987",
+    "pixabay:410266",
+    "pixabay:5644601",
+    "pixabay:8373617",
+    "pixabay:9962135",
+    "pixabay:4433572",
+    "pixabay:4119806"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -1425,6 +1458,14 @@
       "message": "Started 20261214_1958_b53cc6: The Enigmatic Acoustic Resonance of the Hypogeum of Ħal-Saflieni (short_3/short/es)",
       "metadata": {},
       "created_at": "2026-12-14T19:58:58.831860+00:00"
+    },
+    {
+      "run_id": "20261214_2058_973ba8",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261214_2058_973ba8: The Pre-Columbian Platinum Metallurgy of Ecuador's Ancient La Tolita Culture (short_3/short/pt)",
+      "metadata": {},
+      "created_at": "2026-12-14T20:58:55.147870+00:00"
     }
   ]
 }
