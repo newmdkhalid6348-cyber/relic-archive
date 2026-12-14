@@ -44,7 +44,7 @@ class ScriptGenerator:
             raise RuntimeError("GEMINI_API_KEY is not set.")
         self.client = genai.Client(
             api_key=api_key,
-            http_options=types.HttpOptions(api_version="v1beta"),
+            http_options=types.HttpOptions(api_version="v1beta", timeout=60000),
         )
         self.model = os.getenv("GEMINI_MODEL", "gemini-3.5-flash")
         self.fallback_models = [
@@ -54,6 +54,19 @@ class ScriptGenerator:
             "gemini-3.6-flash",
             "gemini-flash-latest",
         ]
+
+    @staticmethod
+    def _coerce_json_dict(parsed: Any) -> Dict[str, Any]:
+        """Coerce Gemini JSON output into a dict (handling array-wrapped scenes or objects)."""
+        if isinstance(parsed, dict):
+            return parsed
+        if isinstance(parsed, list):
+            dict_items = [x for x in parsed if isinstance(x, dict)]
+            if dict_items and any("narration" in x for x in dict_items):
+                return {"scenes": dict_items}
+            if len(dict_items) == 1:
+                return dict_items[0]
+        raise ValueError(f"Expected JSON object from Gemini, got {type(parsed).__name__}")
 
     def _generate_json(self, prompt: str) -> Dict[str, Any]:
         last_err: Optional[Exception] = None
@@ -72,7 +85,7 @@ class ScriptGenerator:
                     )
                     raw = (resp.text or "").strip()
                     raw = re.sub(r"^```json\s*|\s*```$", "", raw, flags=re.IGNORECASE).strip()
-                    return json.loads(raw)
+                    return self._coerce_json_dict(json.loads(raw))
                 except Exception as exc:
                     last_err = exc
                     err_str = str(exc)
@@ -324,8 +337,9 @@ Return JSON only:
   ]
 }}"""
             ch_data = self._generate_json(ch_prompt)
-            for sc in ch_data.get("scenes", []):
-                if sc.get("narration") and sc.get("visual_prompt"):
+            scenes_list = ch_data if isinstance(ch_data, list) else ch_data.get("scenes", [])
+            for sc in scenes_list:
+                if isinstance(sc, dict) and sc.get("narration") and sc.get("visual_prompt"):
                     all_scenes.append(
                         {
                             "narration": str(sc["narration"]).strip(),

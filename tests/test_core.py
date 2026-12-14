@@ -297,3 +297,15 @@ def test_facebook_reel_fallback_to_resumable_video(tmp_path: Path, monkeypatch) 
     assert mock_resumable.called
 
 
+def test_gemini_list_response_coerced_to_scenes_dict() -> None:
+    arr = [
+        {"narration": "Scene one narration.", "visual_prompt": "ancient stone"},
+        {"narration": "Scene two narration.", "visual_prompt": "golden seal"},
+    ]
+    coerced = ScriptGenerator._coerce_json_dict(arr)
+    assert isinstance(coerced, dict)
+    assert len(coerced["scenes"]) == 2
+    single = ScriptGenerator._coerce_json_dict([{"topic": "Nan Madol", "angle": "basalt city"}])
+    assert single["topic"] == "Nan Madol"
+
+

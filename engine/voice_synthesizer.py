@@ -82,6 +82,7 @@ def _probe_duration(audio_path: Path) -> float:
         capture_output=True,
         text=True,
         check=False,
+        timeout=30,
     )
     try:
         return float(res.stdout.strip())
@@ -93,20 +94,31 @@ async def _synthesize_chunk(
     text: str, voice: str, rate_str: str, out_mp3: Path
 ) -> List[Tuple[float, float, str]]:
     """Synthesize one text chunk and collect WordBoundary (offset_sec, dur_sec, word)."""
-    communicate = edge_tts.Communicate(
-        text=text, voice=voice, rate=rate_str, boundary="WordBoundary"
-    )
-    boundaries: List[Tuple[float, float, str]] = []
-    with out_mp3.open("wb") as f:
-        async for chunk in communicate.stream():
-            ctype = chunk.get("type")
-            if ctype == "audio":
-                f.write(chunk["data"])
-            elif ctype == "WordBoundary":
-                offset_sec = chunk["offset"] / 10_000_000.0
-                dur_sec = chunk["duration"] / 10_000_000.0
-                boundaries.append((offset_sec, dur_sec, chunk["text"]))
-    return boundaries
+    last_err: Exception | None = None
+    for attempt in range(3):
+        try:
+            async def _run() -> List[Tuple[float, float, str]]:
+                communicate = edge_tts.Communicate(
+                    text=text, voice=voice, rate=rate_str, boundary="WordBoundary"
+                )
+                boundaries: List[Tuple[float, float, str]] = []
+                with out_mp3.open("wb") as f:
+                    async for chunk in communicate.stream():
+                        ctype = chunk.get("type")
+                        if ctype == "audio":
+                            f.write(chunk["data"])
+                        elif ctype == "WordBoundary":
+                            offset_sec = chunk["offset"] / 10_000_000.0
+                            dur_sec = chunk["duration"] / 10_000_000.0
+                            boundaries.append((offset_sec, dur_sec, chunk["text"]))
+                return boundaries
+
+            return await asyncio.wait_for(_run(), timeout=90)
+        except Exception as exc:
+            last_err = exc
+            if attempt < 2:
+                await asyncio.sleep(2 * (attempt + 1))
+    raise RuntimeError(f"edge-tts failed after 3 attempts: {last_err}")
 
 
 def _concat_mp3_files(mp3_files: List[Path], out_mp3: Path) -> None:
@@ -136,6 +148,7 @@ def _concat_mp3_files(mp3_files: List[Path], out_mp3: Path) -> None:
         ],
         capture_output=True,
         check=True,
+        timeout=300,
     )
 
 

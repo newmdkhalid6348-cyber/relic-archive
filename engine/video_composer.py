@@ -83,6 +83,7 @@ def compose_video(
             ],
             capture_output=True,
             check=True,
+            timeout=600,
         )
         clip_paths.append(clip_path)
 
@@ -159,5 +160,6 @@ def compose_video(
         ],
         capture_output=True,
         check=True,
+        timeout=1800,
     )
     return out_video

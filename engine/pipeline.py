@@ -239,8 +239,9 @@ def run_pipeline(
 
     db = DatabaseClient()
     history = HistoryManager()
+    lock_ttl = 90 if format_type == "short" else 350
     lock_key = f"relic_{slot_name}_{language}_{resolved_region}"
-    if not db.acquire_job_lock(lock_key, owner=run_id, ttl_minutes=350):
+    if not db.acquire_job_lock(lock_key, owner=run_id, ttl_minutes=lock_ttl):
         return {"status": "locked", "run_id": run_id}
 
     try:
