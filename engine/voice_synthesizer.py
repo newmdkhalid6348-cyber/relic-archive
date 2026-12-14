@@ -139,8 +139,8 @@ def _concat_mp3_files(mp3_files: List[Path], out_mp3: Path) -> None:
     )
 
 
-def _rate_pct_to_str(pct: int) -> str:
-    pct = max(-18, min(22, pct))
+def _rate_pct_to_str(pct: int, max_up: int = 32) -> str:
+    pct = max(-18, min(max_up, pct))
     return f"+{pct}%" if pct >= 0 else f"{pct}%"
 
 
@@ -234,12 +234,13 @@ def synthesize_voice_and_subtitles(
     chunks = _split_text_sentence_safe(full_text, max_chars=2400)
 
     rate_pct = 0
+    max_up = 35 if format_type == "short" else 22
     best_audio = work_dir / "voice_raw.mp3"
     all_boundaries: List[Tuple[float, float, str]] = []
     total_duration = 0.0
 
-    for attempt in range(2):
-        rate_str = _rate_pct_to_str(rate_pct)
+    for attempt in range(3):
+        rate_str = _rate_pct_to_str(rate_pct, max_up=max_up)
         chunk_paths: List[Path] = []
         combined_boundaries: List[Tuple[float, float, str]] = []
         running_offset = 0.0
@@ -259,12 +260,14 @@ def synthesize_voice_and_subtitles(
 
         if spec.min_duration <= total_duration <= spec.max_duration:
             break
-        if attempt == 0 and total_duration > 0:
+        if attempt < 2 and total_duration > 0:
             ratio = total_duration / spec.target_duration
-            needed_pct = int(round((ratio - 1.0) * 100))
-            rate_pct = max(-18, min(22, needed_pct))
-            if rate_pct == 0:
+            # Combine previous rate adjustment with remaining ratio
+            needed_pct = int(round(((1.0 + rate_pct / 100.0) * ratio - 1.0) * 100))
+            new_rate = max(-18, min(max_up, needed_pct))
+            if new_rate == rate_pct:
                 break
+            rate_pct = new_rate
 
     timed_scenes: List[TimedScene] = []
     total_chars = max(1, sum(len(s["narration"]) for s in scenes))

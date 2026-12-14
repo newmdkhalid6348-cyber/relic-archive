@@ -269,3 +269,31 @@ def test_gemini_fallback_on_503_recovers(tmp_path: Path, monkeypatch) -> None:
     assert out["topic"] == "Ancient Bagdad Battery"
     assert calls == ["gemini-3.5-flash", "gemini-3.5-flash-lite"]
 
+
+def test_facebook_reel_fallback_to_resumable_video(tmp_path: Path, monkeypatch) -> None:
+    monkeypatch.setenv("FB_PAGE_ID", "123456")
+    monkeypatch.setenv("FB_PAGE_ACCESS_TOKEN", "fb-tok")
+    pub = Publisher()
+    pub.jitter_max_sec = 0
+    fake_vid = tmp_path / "short.mp4"
+    fake_vid.write_bytes(b"mp4bytes")
+    ch = get_channels("all")[0]
+
+    with patch.object(pub, "_publish_fb_reel", side_effect=RuntimeError("FB rupload 400")), patch.object(
+        pub,
+        "_publish_fb_resumable_video",
+        return_value={"status": "scheduled", "video_id": "fb_fallback_1", "url": "https://www.facebook.com/123456/videos/fb_fallback_1"},
+    ) as mock_resumable:
+        res = pub.publish_facebook(
+            channel=ch,
+            video_path=fake_vid,
+            title="Test Short",
+            description="Desc",
+            publish_at_utc=datetime(2026, 12, 15, 12, 0, tzinfo=timezone.utc),
+            format_type="short",
+        )
+    assert res["status"] == "scheduled"
+    assert res["video_id"] == "fb_fallback_1"
+    assert mock_resumable.called
+
+

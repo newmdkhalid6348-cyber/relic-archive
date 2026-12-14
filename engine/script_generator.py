@@ -160,21 +160,32 @@ Return JSON only:
 - ENDING CLIFFHANGER CTA (LAST 2 SECONDS): End on an unsolved twist teasing Part {next_ep}/5 so viewers follow/subscribe to catch the next episode.
 - STRICTLY BAN generic phrases like "like and subscribe", "smash the like button", or "follow for more"."""
 
+        length_guidance = (
+            f"150 to 185 Japanese characters TOTAL across {spec.min_scenes}-{spec.max_scenes} scenes (strictly 32-38 seconds spoken)"
+            if lang == "ja"
+            else (
+                f"55 to 68 Korean words (145 to 175 Hangul chars) TOTAL across {spec.min_scenes}-{spec.max_scenes} scenes (strictly 32-38 seconds spoken)"
+                if lang == "ko"
+                else f"75 to 92 spoken words TOTAL across {spec.min_scenes}-{spec.max_scenes} scenes (strictly 32-38 seconds spoken)"
+            )
+        )
+
         extra_avoid = ""
         for attempt in range(3):
             prompt = f"""You are the Head Scriptwriter for "{brand_name}" ({lang_name}, target audience: {target_country}).
 Niche: {NICHE_DESCRIPTION}.
 Master Topic: "{master_topic}"
-Format: short ({spec.min_words} to {spec.max_words} spoken words, {spec.min_scenes} to {spec.max_scenes} scenes).
+Format: short ({length_guidance}).
 {funnel_rules}
 {extra_avoid}
 
 LANGUAGE & HASHTAG RULES:
 1. Write ALL narration, title, description, hashtags, tags, and thumbnail_text natively in {lang_name} ({lang}) — idiomatic, gripping storytelling.
-2. Generate 5 FRESH, topic-specific hashtags in {lang_name} tailored strictly to "{master_topic}" (DO NOT reuse generic static templates).
-3. Keep "visual_prompt" in English.
-4. {STYLE_RULES}
-5. "thumbnail_text" MUST be 2-3 punchy words in {lang_name}.
+2. STRICT DURATION CAP: Keep each scene narration crisp (1 short punchy sentence) so total spoken audio stays strictly 30-40 seconds (NEVER exceed 42 seconds!).
+3. Generate 5 FRESH, topic-specific hashtags in {lang_name} tailored strictly to "{master_topic}" (DO NOT reuse generic static templates).
+4. Keep "visual_prompt" in English.
+5. {STYLE_RULES}
+6. "thumbnail_text" MUST be 2-3 punchy words in {lang_name}.
 
 Return valid JSON only:
 {{
@@ -195,6 +206,13 @@ Return valid JSON only:
             payload = self._normalize_script_payload(
                 data, channel, spec, series_badge=series_badge
             )
+            spoken_units = self._estimate_spoken_words(payload["scenes"], lang)
+            if spoken_units > spec.max_words:
+                extra_avoid = (
+                    f"\nPREVIOUS DRAFT WAS TOO LONG ({spoken_units} words > {spec.max_words}). "
+                    f"Shorten every scene narration to 5-8 words so total fits {length_guidance}."
+                )
+                continue
             ok, reason = self.history.check_content_uniqueness(
                 language=lang,
                 title=payload["title"],
