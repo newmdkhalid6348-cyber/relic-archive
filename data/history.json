@@ -950,6 +950,31 @@
       "youtube_video_id": "QPzDnn3TKws",
       "facebook_video_id": "4749881148623848",
       "recorded_at": "2026-12-15T16:36:32.811836+00:00"
+    },
+    {
+      "language": "pt",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The Enigmatic Ice Age Voyagers of Europe's Glozel Artifacts",
+      "normalized_title": "o mistério proibido de glozel parte 1 5",
+      "title": "O Mistério Proibido de Glozel: Parte 1/5",
+      "description": "Milhares de artefatos encontrados na França desafiam tudo o que sabemos sobre a história da escrita e da humanidade. Seriam evidências de uma civilização perdida da Era Glacial ou a maior fraude da arqueologia moderna?\n\nDescubra o segredo enterrado nos tabletes de Glozel e a verdade que os historiadores tentaram esconder por décadas. O enigma apenas começou.\n\n#Glozel #ArqueologiaProibida #MistériosAntigos #CivilizaçõesPerdidas #HistóriaOculta",
+      "description_signature": "cf0193411b751262",
+      "hashtags": [
+        "#Glozel",
+        "#ArqueologiaProibida",
+        "#MistériosAntigos",
+        "#CivilizaçõesPerdidas",
+        "#HistóriaOculta"
+      ],
+      "script_hash": "3b009e7b70071f74304c94b5668b28a086c3a63fc561a882c537816e3bd78156",
+      "series_id": "pt_20261215_1703",
+      "episode_num": 1,
+      "publish_date_bdt": "2026-12-16",
+      "publish_at_utc": "2026-12-15T21:40:00+00:00",
+      "youtube_video_id": "SzYKYHbx3J0",
+      "facebook_video_id": "2428674227883509",
+      "recorded_at": "2026-12-15T17:10:21.771875+00:00"
     }
   ],
   "series_state": {
@@ -966,10 +991,10 @@
       "updated_at": "2026-12-15T15:27:19.771333+00:00"
     },
     "pt": {
-      "series_id": "pt_20261213_1639",
-      "episode": 5,
-      "theme": "The Enigmatic Piri Reis Map and Antarctic Coastline",
-      "updated_at": "2026-12-15T11:30:14.778253+00:00"
+      "series_id": "pt_20261215_1703",
+      "episode": 1,
+      "theme": "The Enigmatic Ice Age Voyagers of Europe's Glozel Artifacts",
+      "updated_at": "2026-12-15T17:10:21.771883+00:00"
     },
     "en": {
       "series_id": "en_20261213_1740",
