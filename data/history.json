@@ -952,37 +952,37 @@
       "recorded_at": "2026-12-15T16:36:32.811836+00:00"
     },
     {
-      "language": "pt",
-      "slot_type": "short_2",
+      "language": "fr",
+      "slot_type": "short_3",
       "format_type": "short",
-      "topic": "The Enigmatic Ice Age Voyagers of Europe's Glozel Artifacts",
-      "normalized_title": "o mistério proibido de glozel parte 1 5",
-      "title": "O Mistério Proibido de Glozel: Parte 1/5",
-      "description": "Milhares de artefatos encontrados na França desafiam tudo o que sabemos sobre a história da escrita e da humanidade. Seriam evidências de uma civilização perdida da Era Glacial ou a maior fraude da arqueologia moderna?\n\nDescubra o segredo enterrado nos tabletes de Glozel e a verdade que os historiadores tentaram esconder por décadas. O enigma apenas começou.\n\n#Glozel #ArqueologiaProibida #MistériosAntigos #CivilizaçõesPerdidas #HistóriaOculta",
-      "description_signature": "cf0193411b751262",
+      "topic": "The Prehistoric Glass-Fused Vitrified Walls of the Heuneburg",
+      "normalized_title": "le mystère des murailles de verre partie 3 5",
+      "title": "Le Mystère des Murailles de Verre - Partie 3/5",
+      "description": "🎬 Regardez l'enquête complète ici : https://www.youtube.com/watch?v=XcpSWzK7JP4\n\nComment des murs de pierre massifs ont-ils pu être transformés en verre liquide il y a des millénaires ? L'énigme de la Heuneburg défie toute explication conventionnelle sur les capacités techniques de nos ancêtres.\n\nPlongez dans une enquête où la science frôle l'impossible et découvrez quel feu oublié a pu liquéfier le granit. Regardez la vidéo complète pour percer le secret de cette technologie thermique perdue.\n\n#Heuneburg #ArchéologieInterdite #MuraillesVitrifiées #MystèresAntiques #HistoireInconnue",
+      "description_signature": "f7198ac1197359ee",
       "hashtags": [
-        "#Glozel",
-        "#ArqueologiaProibida",
-        "#MistériosAntigos",
-        "#CivilizaçõesPerdidas",
-        "#HistóriaOculta"
+        "#Heuneburg",
+        "#ArchéologieInterdite",
+        "#MuraillesVitrifiées",
+        "#MystèresAntiques",
+        "#HistoireInconnue"
       ],
-      "script_hash": "3b009e7b70071f74304c94b5668b28a086c3a63fc561a882c537816e3bd78156",
-      "series_id": "pt_20261215_1703",
-      "episode_num": 1,
+      "script_hash": "a3f68d7f7333ce7670971c6ef0212d91196f7e5c11faf93e4432f2aede81456f",
+      "series_id": "fr_20261215_0855",
+      "episode_num": 3,
       "publish_date_bdt": "2026-12-16",
-      "publish_at_utc": "2026-12-15T21:40:00+00:00",
-      "youtube_video_id": "SzYKYHbx3J0",
-      "facebook_video_id": "2428674227883509",
-      "recorded_at": "2026-12-15T17:10:21.771875+00:00"
+      "publish_at_utc": "2026-12-15T21:55:00+00:00",
+      "youtube_video_id": "nFHq3d9AHw8",
+      "facebook_video_id": "1338711315051251",
+      "recorded_at": "2026-12-15T17:20:56.992602+00:00"
     }
   ],
   "series_state": {
     "fr": {
       "series_id": "fr_20261215_0855",
-      "episode": 2,
+      "episode": 3,
       "theme": "The Prehistoric Metallic Pipe Structures of Mount Baigong",
-      "updated_at": "2026-12-15T13:21:46.713745+00:00"
+      "updated_at": "2026-12-15T17:20:56.992609+00:00"
     },
     "es": {
       "series_id": "es_20261215_0914",

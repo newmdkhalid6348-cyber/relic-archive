@@ -294,11 +294,11 @@
       "created_at": "2026-12-15T16:08:08.924436+00:00"
     },
     {
-      "topic": "The Enigmatic Ice Age Voyagers of Europe's Glozel Artifacts",
-      "normalized_topic": "the enigmatic ice age voyagers of europe s glozel artifacts",
+      "topic": "The Anomalous 2,500-Year-Old Electrum Ziwiye Hoard",
+      "normalized_topic": "the anomalous 2 500 year old electrum ziwiye hoard",
       "format_type": "short",
       "region": "auto",
-      "created_at": "2026-12-15T17:03:20.790766+00:00"
+      "created_at": "2026-12-15T17:10:11.598873+00:00"
     }
   ],
   "videos": [
@@ -1135,20 +1135,20 @@
       "facebook_publish_at": "2026-12-15T19:40:00+00:00"
     },
     {
-      "id": "eb843227-d9c7-4711-9419-6bb8b1aa3c92",
-      "created_at": "2026-12-15T17:10:21.773200+00:00",
-      "run_id": "20261215_1703_ff1883",
-      "topic": "The Enigmatic Ice Age Voyagers of Europe's Glozel Artifacts",
-      "language": "pt",
+      "id": "48912639-a43a-4887-8828-a1cd8d9e5686",
+      "created_at": "2026-12-15T17:20:56.993876+00:00",
+      "run_id": "20261215_1709_6130cb",
+      "topic": "The Prehistoric Glass-Fused Vitrified Walls of the Heuneburg",
+      "language": "fr",
       "format_type": "short",
-      "title": "O Mistério Proibido de Glozel: Parte 1/5",
-      "duration_seconds": 37.03,
-      "youtube_video_id": "SzYKYHbx3J0",
+      "title": "Le Mystère des Murailles de Verre - Partie 3/5",
+      "duration_seconds": 38.81,
+      "youtube_video_id": "nFHq3d9AHw8",
       "youtube_status": "scheduled",
-      "youtube_publish_at": "2026-12-15T21:40:00+00:00",
-      "facebook_video_id": "2428674227883509",
+      "youtube_publish_at": "2026-12-15T21:55:00+00:00",
+      "facebook_video_id": "1338711315051251",
       "facebook_status": "scheduled",
-      "facebook_publish_at": "2026-12-15T21:40:00+00:00"
+      "facebook_publish_at": "2026-12-15T21:55:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -1748,18 +1748,18 @@
     "pixabay:3346064",
     "pixabay:4657813",
     "pixabay:3550739",
-    "pixabay:10204551",
-    "pixabay:7899206",
-    "pixabay:143277",
-    "pixabay:7118381",
-    "pixabay:8324499",
-    "pixabay:2505307",
-    "pixabay:5547415",
-    "pixabay:4524980",
-    "pixabay:7035917",
-    "pixabay:4620919",
-    "pixabay:517550",
-    "pixabay:9799036"
+    "pixabay:3609068",
+    "pixabay:4423660",
+    "pixabay:4930330",
+    "pixabay:10435875",
+    "pixabay:1648618",
+    "pixabay:2745257",
+    "pixabay:2636828",
+    "pixabay:9864294",
+    "pixabay:6491591",
+    "pixabay:4651185",
+    "pixabay:10484019",
+    "pixabay:2239728"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -2092,12 +2092,12 @@
       "created_at": "2026-12-15T16:08:08.925923+00:00"
     },
     {
-      "run_id": "20261215_1703_ff1883",
+      "run_id": "20261215_1709_6130cb",
       "level": "INFO",
       "component": "pipeline",
-      "message": "Started 20261215_1703_ff1883: The Enigmatic Ice Age Voyagers of Europe's Glozel Artifacts (short_2/short/pt)",
+      "message": "Started 20261215_1709_6130cb: The Anomalous 2,500-Year-Old Electrum Ziwiye Hoard (short_3/short/fr)",
       "metadata": {},
-      "created_at": "2026-12-15T17:03:20.792504+00:00"
+      "created_at": "2026-12-15T17:10:11.600618+00:00"
     }
   ]
 }
