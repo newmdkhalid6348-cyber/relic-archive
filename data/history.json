@@ -900,6 +900,31 @@
       "youtube_video_id": "Oj-AEly-iyE",
       "facebook_video_id": "1112253861841610",
       "recorded_at": "2026-12-15T11:30:14.778246+00:00"
+    },
+    {
+      "language": "en",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 3,000-Year-Old Assyrian Rock Crystal Nimrud Lens",
+      "normalized_title": "the assyrian lens ancient tech or alien sight part 5 5",
+      "title": "The Assyrian Lens: Ancient Tech or Alien Sight? Part 5/5",
+      "description": "Did the Assyrians possess advanced optics 3,000 years ago? This rock crystal lens challenges everything we know about history. We analyze the mysterious origins of this relic and why mainstream science remains baffled by its craftsmanship.\n\nCould this be proof of forgotten technology lost to time? Revisit the beginning of our investigation to uncover the full scope of this historical anomaly.\n\n#NimrudLens #ForbiddenArchaeology #AncientTechnology #AssyrianEmpire #RelicArchive",
+      "description_signature": "d96bbf82aa711938",
+      "hashtags": [
+        "#NimrudLens",
+        "#ForbiddenArchaeology",
+        "#AncientTechnology",
+        "#AssyrianEmpire",
+        "#RelicArchive"
+      ],
+      "script_hash": "2c4b3ce9a79b3a557f5412c6a510b14dfc7734ef98c5dc6b2babac86927c27b3",
+      "series_id": "en_20261213_1740",
+      "episode_num": 5,
+      "publish_date_bdt": "2026-12-15",
+      "publish_at_utc": "2026-12-15T17:40:00+00:00",
+      "youtube_video_id": "Q4gAlCM1OWk",
+      "facebook_video_id": "1825079591877394",
+      "recorded_at": "2026-12-15T13:19:58.619777+00:00"
     }
   ],
   "series_state": {
@@ -923,9 +948,9 @@
     },
     "en": {
       "series_id": "en_20261213_1740",
-      "episode": 4,
+      "episode": 5,
       "theme": "The Acoustic Anomalies of Costa Rica's Mysterious Stone Spheres",
-      "updated_at": "2026-12-14T22:24:38.011556+00:00"
+      "updated_at": "2026-12-15T13:19:58.619785+00:00"
     },
     "ja": {
       "series_id": "ja_20261215_0942",
