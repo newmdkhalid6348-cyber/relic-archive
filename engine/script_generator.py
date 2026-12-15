@@ -5,6 +5,7 @@ from __future__ import annotations
 import json
 import os
 import re
+import threading
 import time
 from typing import Any, Dict, List, Optional
 
@@ -67,26 +68,32 @@ class ScriptGenerator:
             raise RuntimeError("GEMINI_API_KEY is not set.")
         self.client = genai.Client(
             api_key=api_key,
-            http_options=types.HttpOptions(api_version="v1beta", timeout=60000),
+            http_options=types.HttpOptions(
+                api_version="v1beta",
+                timeout=35000,
+                retry_options=types.HttpRetryOptions(attempts=1),
+            ),
         )
         self.model = os.getenv("GEMINI_MODEL", "gemini-3.5-flash")
+        # Live-tested active Gemini Flash/Lite round-robin pool (dead 404 models removed)
         self.fallback_models = [
             "gemini-3.5-flash-lite",
+            "gemini-3.1-flash-lite",
+            "gemini-flash-lite-latest",
+            "gemini-3-flash-preview",
+            "gemini-flash-latest",
             "gemini-3.8-flash",
             "gemini-3.7-flash",
             "gemini-3.6-flash",
-            "gemini-3.1-flash-lite",
             "gemini-3.1-flash-lite-preview",
-            "gemini-3-flash-preview",
-            "gemini-flash-latest",
-            "gemini-flash-lite-latest",
-            "gemini-2.5-flash-lite",
             "gemini-4-hydrogen",
             "gemini-4-neon",
-            "gemini-4-argon",
             "gemini-4-carbon",
         ]
         self._daily_exhausted: set[str] = set()
+        self._cooldown_until: Dict[str, float] = {}
+        self._rr_index: int = 0
+        self._rr_lock = threading.Lock()
 
     @staticmethod
     def _coerce_json_dict(parsed: Any) -> Dict[str, Any]:
@@ -167,11 +174,34 @@ class ScriptGenerator:
         last_err: Optional[Exception] = None
         if not hasattr(self, "_daily_exhausted"):
             self._daily_exhausted = set()
+        if not hasattr(self, "_cooldown_until"):
+            self._cooldown_until = {}
+        if not hasattr(self, "_rr_index"):
+            self._rr_index = 0
+        if not hasattr(self, "_rr_lock"):
+            self._rr_lock = threading.Lock()
+
         models_to_try = [self.model] + [m for m in self.fallback_models if m != self.model]
+
         for round_idx in range(2):
-            active_models = [m for m in models_to_try if m not in self._daily_exhausted]
+            now_ts = time.time()
+            with self._rr_lock:
+                start_idx = self._rr_index % len(models_to_try)
+                rotated = models_to_try[start_idx:] + models_to_try[:start_idx]
+                if round_idx == 0:
+                    active_models = [
+                        m for m in rotated
+                        if m not in self._daily_exhausted and now_ts >= self._cooldown_until.get(m, 0.0)
+                    ]
+                    # If all models are on temporary cooldown, still try non-exhausted rotated models
+                    if not active_models:
+                        active_models = [m for m in rotated if m not in self._daily_exhausted]
+                else:
+                    active_models = [m for m in rotated if m not in self._daily_exhausted]
+
             if not active_models:
                 break
+
             for model_name in active_models:
                 try:
                     resp = self.client.models.generate_content(
@@ -184,18 +214,32 @@ class ScriptGenerator:
                         ),
                     )
                     parsed = self._extract_json_text(resp.text or "")
-                    return self._coerce_json_dict(parsed)
+                    result = self._coerce_json_dict(parsed)
+                    with self._rr_lock:
+                        self._cooldown_until.pop(model_name, None)
+                        self._rr_index = (models_to_try.index(model_name) + 1) % len(models_to_try)
+                    return result
                 except Exception as exc:
                     last_err = exc
                     err_str = str(exc)
                     if self._is_permanent_model_error(err_str):
-                        self._daily_exhausted.add(model_name)
+                        with self._rr_lock:
+                            self._daily_exhausted.add(model_name)
                         continue
-                    # Only sleep between transient overload / per-minute rate errors
-                    if any(k in err_str for k in ("503", "UNAVAILABLE", "429", "RESOURCE_EXHAUSTED")):
-                        time.sleep(2 * (round_idx + 1))
-            if round_idx < 1 and any(m not in self._daily_exhausted for m in models_to_try):
-                time.sleep(4)
+                    # Switch to next healthy model in 2s on 503/504/429 spikes + short 120s cooldown
+                    if any(
+                        k in err_str
+                        for k in ("503", "504", "UNAVAILABLE", "DEADLINE_EXCEEDED", "429", "RESOURCE_EXHAUSTED")
+                    ):
+                        with self._rr_lock:
+                            self._cooldown_until[model_name] = time.time() + 120.0
+                        time.sleep(2)
+            if round_idx < 1:
+                with self._rr_lock:
+                    has_active = any(m not in self._daily_exhausted for m in models_to_try)
+                    self._rr_index = (self._rr_index + 1) % len(models_to_try)
+                if has_active:
+                    time.sleep(2)
 
         cf_out = self._generate_json_cloudflare_fallback(prompt)
         if cf_out is not None:
