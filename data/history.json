@@ -1025,6 +1025,31 @@
       "youtube_video_id": "ACiiC_Stlh4",
       "facebook_video_id": "1003893635749854",
       "recorded_at": "2026-12-15T19:21:08.623610+00:00"
+    },
+    {
+      "language": "es",
+      "slot_type": "short_3",
+      "format_type": "short",
+      "topic": "The Acoustic Anomalies and Subterranean Secrets of the Chavín de Huántar Labyrinths",
+      "normalized_title": "el rugido de chavín tecnología acústica parte 3 5",
+      "title": "El Rugido de Chavín: ¿Tecnología Acústica? Parte 3/5",
+      "description": "🎬 Mira la investigación completa aquí: https://www.youtube.com/watch?v=TvwQTABRIkY\n\nExploramos los pasadizos secretos de Chavín de Huántar, donde el sonido se convierte en un arma psicológica. ¿Qué tecnología permitió a los antiguos peruanos manipular la frecuencia del sonido de esta manera?\n\n#ChavinDeHuantar #ArqueologiaProhibida #MisteriosAncestrales #PeruAntiguo #TecnologiaPerdida",
+      "description_signature": "66d5caf34b278c88",
+      "hashtags": [
+        "#ChavinDeHuantar",
+        "#ArqueologiaProhibida",
+        "#MisteriosAncestrales",
+        "#PeruAntiguo",
+        "#TecnologiaPerdida"
+      ],
+      "script_hash": "1552e82fa38f851f17696025f1c2eea35e0e26476164410033c15f9539688ebc",
+      "series_id": "es_20261215_0914",
+      "episode_num": 3,
+      "publish_date_bdt": "2026-12-16",
+      "publish_at_utc": "2026-12-16T00:40:00+00:00",
+      "youtube_video_id": "BtTCU5mI0zU",
+      "facebook_video_id": "1019285904590153",
+      "recorded_at": "2026-12-15T20:06:46.668347+00:00"
     }
   ],
   "series_state": {
@@ -1036,9 +1061,9 @@
     },
     "es": {
       "series_id": "es_20261215_0914",
-      "episode": 2,
+      "episode": 3,
       "theme": "The Acoustic Anomalies of Malta's Prehistoric Ħal-Saflieni Hypogeum",
-      "updated_at": "2026-12-15T15:27:19.771333+00:00"
+      "updated_at": "2026-12-15T20:06:46.668354+00:00"
     },
     "pt": {
       "series_id": "pt_20261215_1703",
