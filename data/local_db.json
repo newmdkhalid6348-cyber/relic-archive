@@ -320,6 +320,13 @@
       "format_type": "short",
       "region": "auto",
       "created_at": "2026-12-15T20:00:53.029843+00:00"
+    },
+    {
+      "topic": "The 9,000-Year-Old Optical Mirror-Polished Obsidian of Çatalhöyük",
+      "normalized_topic": "the 9 000 year old optical mirror polished obsidian of atalh y k",
+      "format_type": "medium",
+      "region": "auto",
+      "created_at": "2026-12-15T20:21:54.978222+00:00"
     }
   ],
   "videos": [
@@ -1218,6 +1225,22 @@
       "facebook_video_id": "1019285904590153",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-16T00:40:00+00:00"
+    },
+    {
+      "id": "203774d1-7536-4e5c-9076-54010d69a3e3",
+      "created_at": "2026-12-15T20:40:50.018207+00:00",
+      "run_id": "20261215_2021_d91321",
+      "topic": "The 9,000-Year-Old Optical Mirror-Polished Obsidian of Çatalhöyük",
+      "language": "en",
+      "format_type": "medium",
+      "title": "The Impossible 9,000-Year-Old Mirror That Defies History",
+      "duration_seconds": 638.76,
+      "youtube_video_id": "NX36rmtyZqI",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-16T01:10:00+00:00",
+      "facebook_video_id": "1710104480810391",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-16T01:10:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -1892,7 +1915,36 @@
     "pixabay:4700977",
     "pixabay:7986771",
     "pixabay:2746846",
-    "pixabay:3097485"
+    "pixabay:3097485",
+    "pixabay:2134902",
+    "pixabay:4788749",
+    "pixabay:2427191",
+    "pixabay:2320819",
+    "pixabay:3658992",
+    "pixabay:202005",
+    "pixabay:3625405",
+    "pixabay:3946227",
+    "pixabay:4549896",
+    "pixabay:431488",
+    "pixabay:3197611",
+    "pixabay:6213537",
+    "pixabay:1497298",
+    "pixabay:235366",
+    "pixabay:8296",
+    "pixabay:9360784",
+    "pixabay:6219425",
+    "pixabay:5310589",
+    "pixabay:22534",
+    "pixabay:439046",
+    "pixabay:4709104",
+    "pixabay:810545",
+    "pixabay:2649850",
+    "pixabay:4909343",
+    "pixabay:7237725",
+    "pixabay:1655783",
+    "pixabay:2021266",
+    "pixabay:10388606",
+    "pixabay:486459"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -2255,6 +2307,14 @@
       "message": "Started 20261215_2000_8ed376: The Mysterious Lead-Sealed Iron Artifacts of the Dropa Stones (short_3/short/es)",
       "metadata": {},
       "created_at": "2026-12-15T20:00:53.031169+00:00"
+    },
+    {
+      "run_id": "20261215_2021_d91321",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261215_2021_d91321: The 9,000-Year-Old Optical Mirror-Polished Obsidian of Çatalhöyük (long/medium/en)",
+      "metadata": {},
+      "created_at": "2026-12-15T20:21:54.979625+00:00"
     }
   ]
 }

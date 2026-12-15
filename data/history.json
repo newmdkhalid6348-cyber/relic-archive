@@ -1050,6 +1050,31 @@
       "youtube_video_id": "BtTCU5mI0zU",
       "facebook_video_id": "1019285904590153",
       "recorded_at": "2026-12-15T20:06:46.668347+00:00"
+    },
+    {
+      "language": "en",
+      "slot_type": "long",
+      "format_type": "medium",
+      "topic": "The 9,000-Year-Old Optical Mirror-Polished Obsidian of Çatalhöyük",
+      "normalized_title": "the impossible 9 000 year old mirror that defies history",
+      "title": "The Impossible 9,000-Year-Old Mirror That Defies History",
+      "description": "Deep beneath the layers of the Çatalhöyük settlement lies an artifact that shouldn't exist: a volcanic obsidian mirror polished to a level of precision that challenges our understanding of Neolithic technology. While mainstream history suggests these tools were simple implements, microscopic analysis reveals a surface quality that mirrors modern industrial standards, sparking intense debate about the true capabilities of our ancestors. How did a Stone Age society achieve a flawless, reflective finish on one of the hardest materials known to ancient man without advanced machinery?\n\nThis investi",
+      "description_signature": "7c451896c643f310",
+      "hashtags": [
+        "#CatalhoyukMystery",
+        "#ObsidianMirror",
+        "#ForbiddenArchaeology",
+        "#AncientTech",
+        "#LostCivilizationSecrets"
+      ],
+      "script_hash": "3ec392a6f316a0488ac524527f6c3bca61f580884cac81a6fe77e560f9f9982e",
+      "series_id": null,
+      "episode_num": null,
+      "publish_date_bdt": "2026-12-16",
+      "publish_at_utc": "2026-12-16T01:10:00+00:00",
+      "youtube_video_id": "NX36rmtyZqI",
+      "facebook_video_id": "1710104480810391",
+      "recorded_at": "2026-12-15T20:40:50.017080+00:00"
     }
   ],
   "series_state": {
