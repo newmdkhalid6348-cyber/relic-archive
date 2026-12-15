@@ -752,54 +752,29 @@
       "recorded_at": "2026-12-15T05:53:24.036309+00:00"
     },
     {
-      "language": "ja",
+      "language": "ko",
       "slot_type": "long",
       "format_type": "deep_dive",
-      "topic": "The Prehistoric Vitrified Glass Forts of Scotland",
-      "normalized_title": "スコットランドの謎 鉄器時代に岩をガラス化させた 超古代の巨大熱線兵器 の正体",
-      "title": "スコットランドの謎：鉄器時代に岩をガラス化させた「超古代の巨大熱線兵器」の正体",
-      "description": "スコットランドの荒野に眠る、謎の石造要塞「ビトリファイド・フォート（ガラス化要塞）」。数千度の高熱で岩石がドロドロに溶け、巨大なガラスの塊へと変貌したこれらの遺跡は、通常の木や石の燃焼では再現不可能とされています。古代人はいかにして山をも溶かす超高熱を生み出したのか？ ロストテクノロジー、失われた文明、そして現代科学をも凌駕する禁断の古代兵器の謎に迫ります。\n\n#ガラス化要塞 #スコットランド古代遺跡 #ロストテクノロジー #オーパーツ #古代核戦争説",
-      "description_signature": "8b81e50a50031302",
+      "topic": "The Cryptic Enigma of the Masuda no Iwafune Megalith",
+      "normalized_title": "일본 아스카에 숨겨진 160톤 거대 거석 마스니다이와후네의 미스터리",
+      "title": "일본 아스카에 숨겨진 160톤 거대 거석, 마스니다이와후네의 미스터리",
+      "description": "일본 나라현 아스카 마을의 숲속에 버려진 듯 거대하게 솟아 있는 '마스니다이와후네(益田の岩船)'. 무게만 무려 160톤에 달하는 이 화강암 거석은 정교하게 파인 홈과 인공적인 각도로 인해 고대 일본의 미스터리 중 가장 풀기 어려운 수수께끼로 꼽힙니다. 불교 사원 건축의 미완성품이라는 주부터 고대 천문 관측소, 또는 잊혀진 고대 문명의 유적이라는 가설까지, 현대 과학으로도 쉽게 설명할 수 없는 이 거석의 진짜 정체를 파헤칩니다.\n\n릴릭 아카이브 한국어 채널에서 인류의 역사 교과서를 뒤흔들 잃어버린 문명의 흔적을 추적합니다. #마스니다이와후네 #아스카거석 #일본고대미스터리 #오버테크놀로지 #금지된고고학",
+      "description_signature": "0a70e4730c5ad44e",
       "hashtags": [
-        "#ガラス化要塞",
-        "#スコットランド古代遺跡",
-        "#ロストテクノロジー",
-        "#オーパーツ",
-        "#古代核戦争説"
+        "#마스니다이와후네",
+        "#아스카거석",
+        "#일본고대미스터리",
+        "#오버테크놀로지",
+        "#금지된고고학"
       ],
-      "script_hash": "61a92d58803d315effbeb652b75cc6cec7bf453440612ae2c2cb64c382553970",
+      "script_hash": "5bba52dc407f7aeff4742080fa862b9305d9a28f7b9de8d1fd50ff5a780c0f5e",
       "series_id": null,
       "episode_num": null,
       "publish_date_bdt": "2026-12-15",
-      "publish_at_utc": "2026-12-15T11:40:00+00:00",
-      "youtube_video_id": "O6b_Usppmg0",
-      "facebook_video_id": "2801998186884491",
-      "recorded_at": "2026-12-15T07:58:11.646727+00:00"
-    },
-    {
-      "language": "de",
-      "slot_type": "short_1",
-      "format_type": "short",
-      "topic": "The Unexplained Precision of the Lake Winnipesaukee Mystery Stone",
-      "normalized_title": "das verbotene rätsel wie schnitt man diesen stein teil 4 5",
-      "title": "Das verbotene Rätsel: Wie schnitt man diesen Stein? Teil 4/5",
-      "description": "Der mysteriöse Stein vom Lake Winnipesaukee wirft bis heute Rätsel auf. Moderne Werkzeuge hinterlassen andere Spuren als die perfekten Mikro-Bohrungen auf diesem Artekat. Welche unbekannte Technologie besaßen die vermeintlich Primitiven wirklich?\n\nFolge Relic Archive Deutsch für die Enthüllung im nächsten Teil.\n\n#WinnipesaukeeStein #VerboteneArchäologie #AlteTechnologie #RätselhafteArtefakte #VerloreneZivilisationen",
-      "description_signature": "e685cd62f8ee3eec",
-      "hashtags": [
-        "#WinnipesaukeeStein",
-        "#VerboteneArchäologie",
-        "#AlteTechnologie",
-        "#RätselhafteArtefakte",
-        "#VerloreneZivilisationen"
-      ],
-      "script_hash": "c75f03b034db2fa0669d4950b13e324a9a7c569b5f3be67fa77c709221f28e92",
-      "series_id": "de_20261214_0914",
-      "episode_num": 4,
-      "publish_date_bdt": "2026-12-15",
-      "publish_at_utc": "2026-12-15T12:40:00+00:00",
-      "youtube_video_id": "U6eimgJWYAg",
-      "facebook_video_id": "1714391193686614",
-      "recorded_at": "2026-12-15T08:56:08.407941+00:00"
+      "publish_at_utc": "2026-12-15T12:10:00+00:00",
+      "youtube_video_id": "EtVdlblWcyM",
+      "facebook_video_id": "3665011376992100",
+      "recorded_at": "2026-12-15T08:58:09.853466+00:00"
     }
   ],
   "series_state": {
