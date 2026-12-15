@@ -236,6 +236,13 @@
       "format_type": "short",
       "region": "auto",
       "created_at": "2026-12-15T05:47:12.739932+00:00"
+    },
+    {
+      "topic": "The Prehistoric Vitrified Glass Forts of Scotland",
+      "normalized_topic": "the prehistoric vitrified glass forts of scotland",
+      "format_type": "deep_dive",
+      "region": "auto",
+      "created_at": "2026-12-15T07:21:12.797081+00:00"
     }
   ],
   "videos": [
@@ -942,6 +949,22 @@
       "facebook_video_id": "1030901256731368",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-15T10:10:00+00:00"
+    },
+    {
+      "id": "b8fae154-e314-4fac-97cf-7178ab4710cf",
+      "created_at": "2026-12-15T07:58:11.647580+00:00",
+      "run_id": "20261215_0721_63adca",
+      "topic": "The Prehistoric Vitrified Glass Forts of Scotland",
+      "language": "ja",
+      "format_type": "deep_dive",
+      "title": "スコットランドの謎：鉄器時代に岩をガラス化させた「超古代の巨大熱線兵器」の正体",
+      "duration_seconds": 2227.06,
+      "youtube_video_id": "O6b_Usppmg0",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-15T11:40:00+00:00",
+      "facebook_video_id": "2801998186884491",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-15T11:40:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -1438,7 +1461,8 @@
     "pixabay:5317948",
     "pixabay:6577149",
     "pixabay:5115897",
-    "pixabay:6560768"
+    "pixabay:6560768",
+    "pixabay:10447712"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -1705,6 +1729,14 @@
       "message": "Started 20261215_0546_18347d: The 7,000-Year-Old Reptilian Figurines of Tell al-'Ubaid (short_2/short/ko)",
       "metadata": {},
       "created_at": "2026-12-15T05:47:12.741354+00:00"
+    },
+    {
+      "run_id": "20261215_0721_63adca",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261215_0721_63adca: The Prehistoric Vitrified Glass Forts of Scotland (long/deep_dive/ja)",
+      "metadata": {},
+      "created_at": "2026-12-15T07:21:12.798132+00:00"
     }
   ]
 }
