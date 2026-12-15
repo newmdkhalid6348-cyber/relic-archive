@@ -1,14 +1,5 @@
 [
   {
-    "id": "59a542e7e645",
-    "platform": "facebook",
-    "lang": "de",
-    "video_id": "1598202778659000",
-    "publish_at_utc": "2026-12-15T21:40:00+00:00",
-    "comment_text": "Glaubst du, dass The Cryptic 7,000-Year-Old Tartaria Tablets of Transylvania auf vergessene antike Technik hinweist? Schreib deine Meinung unten hinein und folge der Seite für das nächste Rätsel!",
-    "retry_count": 0
-  },
-  {
     "id": "adbb33f1696d",
     "platform": "facebook",
     "lang": "en",
@@ -69,6 +60,15 @@
     "video_id": "1715202873376967",
     "publish_at_utc": "2026-12-16T01:40:00+00:00",
     "comment_text": "Você acha que The Anomalous Electromagnetic Properties of the Klerksdorp Spheres revela uma engenharia antiga esquecida? Deixe sua opinião abaixo e siga a página para acompanhar o próximo mistério!",
+    "retry_count": 0
+  },
+  {
+    "id": "08a16c538d56",
+    "platform": "facebook",
+    "lang": "en",
+    "video_id": "1187860297116756",
+    "publish_at_utc": "2026-12-16T03:10:00+00:00",
+    "comment_text": "Do you think The 9,000-Year-Old Optical Mirror-Polished Obsidian of Çatalhöyük points to forgotten ancient engineering or something even older? Tell us what you think below, and follow the page for the next mystery!",
     "retry_count": 0
   }
 ]

@@ -1100,6 +1100,31 @@
       "youtube_video_id": "B15-Ez113YM",
       "facebook_video_id": "1715202873376967",
       "recorded_at": "2026-12-15T21:00:38.543847+00:00"
+    },
+    {
+      "language": "en",
+      "slot_type": "short_3",
+      "format_type": "short",
+      "topic": "The 9,000-Year-Old Optical Mirror-Polished Obsidian of Çatalhöyük",
+      "normalized_title": "a 9 000 year old obsidian mirror impossible tech part 2 5",
+      "title": "A 9,000-Year-Old Obsidian Mirror: Impossible Tech? Part 2/5",
+      "description": "🎬 Watch the full investigation here: https://www.youtube.com/watch?v=NX36rmtyZqI\n\nDeep within the ruins of Çatalhöyük, an artifact defies 9,000 years of logic. Perfectly polished obsidian that predates modern optics by millennia. How did they achieve this level of precision without machinery?\n\nJoin the full investigation into the impossible engineering of the ancient world. The truth is hidden in the stone.\n\n#Catalhoyuk #AncientTechnology #ObsidianMirror #ForbiddenHistory #ArchaeologicalMystery",
+      "description_signature": "9e43dd9dcbba4f8d",
+      "hashtags": [
+        "#Catalhoyuk",
+        "#AncientTechnology",
+        "#ObsidianMirror",
+        "#ForbiddenHistory",
+        "#ArchaeologicalMystery"
+      ],
+      "script_hash": "f2d9dc0d9c64f9f205d57fa00dde74b49f7339f3237a500e088f0b6ccd80b0cf",
+      "series_id": "en_20261215_1800",
+      "episode_num": 2,
+      "publish_date_bdt": "2026-12-16",
+      "publish_at_utc": "2026-12-16T03:10:00+00:00",
+      "youtube_video_id": "3BIfXGzMzc0",
+      "facebook_video_id": "1187860297116756",
+      "recorded_at": "2026-12-15T22:35:44.045371+00:00"
     }
   ],
   "series_state": {
@@ -1123,9 +1148,9 @@
     },
     "en": {
       "series_id": "en_20261215_1800",
-      "episode": 1,
+      "episode": 2,
       "theme": "The Enigmatic Bronze Age Seeburg Fibulae of Germany",
-      "updated_at": "2026-12-15T18:14:20.377810+00:00"
+      "updated_at": "2026-12-15T22:35:44.045377+00:00"
     },
     "ja": {
       "series_id": "ja_20261215_0942",
