@@ -700,6 +700,31 @@
       "youtube_video_id": "TAN3mXXTf0k",
       "facebook_video_id": "1199684122534524",
       "recorded_at": "2026-12-14T23:41:02.165972+00:00"
+    },
+    {
+      "language": "ja",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The Precision Micro-Carvings of China's Ancient Liangzhu Jade Cong",
+      "normalized_title": "現代技術でも不可能 良渚玉琮の謎 第5話 全5回",
+      "title": "現代技術でも不可能？良渚玉琮の謎 第5話/全5回",
+      "description": "5000年前の中国・良渚文化が生んだ「玉琮」の超微細彫刻。肉眼では見えないほどの線画は何を意味するのか？失われた古代文明のオーパーツの真実に迫る。\n\n#良渚文化 #玉琮 #オーパーツ #古代文明 #超微細彫刻",
+      "description_signature": "86ea739e6a9cecf4",
+      "hashtags": [
+        "#良渚文化",
+        "#玉琮",
+        "#オーパーツ",
+        "#古代文明",
+        "#超微細彫刻"
+      ],
+      "script_hash": "9963ba5eaa1caf9eb12a3849a8277927aafb9224ed4a2d78eb2479e9b3c74cd5",
+      "series_id": "ja_20261213_2243",
+      "episode_num": 5,
+      "publish_date_bdt": "2026-12-15",
+      "publish_at_utc": "2026-12-15T09:40:00+00:00",
+      "youtube_video_id": "ZXT9zH1f9t4",
+      "facebook_video_id": "1152515480865309",
+      "recorded_at": "2026-12-15T05:27:40.874914+00:00"
     }
   ],
   "series_state": {
@@ -729,9 +754,9 @@
     },
     "ja": {
       "series_id": "ja_20261213_2243",
-      "episode": 4,
+      "episode": 5,
       "theme": "The Acoustic Anomalies of Malta's Hal Saflieni Hypogeum",
-      "updated_at": "2026-12-14T23:02:34.405594+00:00"
+      "updated_at": "2026-12-15T05:27:40.874923+00:00"
     },
     "ko": {
       "series_id": "ko_20261213_2314",

@@ -222,6 +222,13 @@
       "format_type": "short",
       "region": "auto",
       "created_at": "2026-12-14T23:31:46.424141+00:00"
+    },
+    {
+      "topic": "The Precision Micro-Carvings of China's Ancient Liangzhu Jade Cong",
+      "normalized_topic": "the precision micro carvings of china s ancient liangzhu jade cong",
+      "format_type": "short",
+      "region": "auto",
+      "created_at": "2026-12-15T05:19:59.892022+00:00"
     }
   ],
   "videos": [
@@ -896,6 +903,22 @@
       "facebook_video_id": "1199684122534524",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-15T04:10:00+00:00"
+    },
+    {
+      "id": "68af29dc-2d16-4372-ad67-ecadff1e6eed",
+      "created_at": "2026-12-15T05:27:40.875998+00:00",
+      "run_id": "20261215_0519_641895",
+      "topic": "The Precision Micro-Carvings of China's Ancient Liangzhu Jade Cong",
+      "language": "ja",
+      "format_type": "short",
+      "title": "現代技術でも不可能？良渚玉琮の謎 第5話/全5回",
+      "duration_seconds": 34.99,
+      "youtube_video_id": "ZXT9zH1f9t4",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-15T09:40:00+00:00",
+      "facebook_video_id": "1152515480865309",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-15T09:40:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -1634,6 +1657,14 @@
       "message": "Started 20261214_2331_aa0795: The Enigmatic Strata and Advanced Geometry of the Yonaguni Monument (short_1/short/ko)",
       "metadata": {},
       "created_at": "2026-12-14T23:31:46.425635+00:00"
+    },
+    {
+      "run_id": "20261215_0519_641895",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261215_0519_641895: The Precision Micro-Carvings of China's Ancient Liangzhu Jade Cong (short_2/short/ja)",
+      "metadata": {},
+      "created_at": "2026-12-15T05:19:59.893375+00:00"
     }
   ]
 }
