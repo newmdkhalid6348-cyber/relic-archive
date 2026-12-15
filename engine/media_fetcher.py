@@ -6,7 +6,7 @@ import base64
 import os
 import re
 from pathlib import Path
-from typing import Optional
+from typing import Any, Dict, List, Optional
 
 import requests
 from PIL import Image, ImageDraw
@@ -14,9 +14,78 @@ from PIL import Image, ImageDraw
 from engine.config import THEME_GOLD_RGB, THEME_OBSIDIAN_RGB
 from engine.db import DatabaseClient
 
+HUMAN_BLOCKLIST = {
+    "woman",
+    "women",
+    "girl",
+    "female",
+    "lady",
+    "man",
+    "men",
+    "boy",
+    "male",
+    "person",
+    "people",
+    "human",
+    "humans",
+    "face",
+    "faces",
+    "portrait",
+    "portraits",
+    "model",
+    "crowd",
+    "selfie",
+    "actor",
+    "actress",
+    "child",
+    "kid",
+    "baby",
+    "couple",
+    "eyes",
+    "lips",
+    "singer",
+    "hoodie",
+    "hand",
+    "hands",
+}
+
+AMBIGUOUS_QUERY_WORDS = {
+    "web",
+    "titan",
+    "person",
+    "face",
+    "human",
+    "people",
+    "man",
+    "woman",
+    "portrait",
+}
+
+STRICT_NO_HUMAN_SUFFIX = (
+    "strictly no humans, no people, no faces, no portraits, no women, no men, "
+    "purely inanimate environment, architecture, artifacts, or cosmic scenery"
+)
+
 FORBIDDEN_TERMS_RE = re.compile(
-    r"\b(watermark|logo|text|signature|brand|copyright|face|portrait|selfie|"
-    r"close-?up\s+face|photorealistic\s+human|person\s+looking\s+at\s+camera)\b",
+    r"\b("
+    + "|".join(
+        sorted(
+            HUMAN_BLOCKLIST
+            | {
+                "watermark",
+                "watermarks",
+                "logo",
+                "text",
+                "signature",
+                "brand",
+                "copyright",
+                "statue",
+                "bust",
+                "photorealistic",
+            }
+        )
+    )
+    + r")\b",
     re.IGNORECASE,
 )
 
@@ -24,12 +93,56 @@ FORBIDDEN_TERMS_RE = re.compile(
 def sanitize_flux_prompt(raw_prompt: str) -> str:
     """Enforce Relic Archive faceless dark cinematic illustration style & strip risk terms."""
     cleaned = FORBIDDEN_TERMS_RE.sub("", raw_prompt or "").strip()
-    cleaned = re.sub(r"\s{2,}", " ", cleaned)
+    cleaned = re.sub(r"\s{2,}", " ", cleaned).strip(" ,.-")
     return (
         f"{cleaned}. Stylized dark cinematic digital illustration, ancient artwork, "
-        "dramatic silhouette, Dark Obsidian shadows, Antique Gold rim lighting, "
-        "no human faces, no text, no watermarks, ultra detailed museum atmosphere."
+        "dramatic shadows, Dark Obsidian shadows, Antique Gold rim lighting, "
+        f"{STRICT_NO_HUMAN_SUFFIX}, no text, no watermarks, ultra detailed museum atmosphere."
     )
+
+
+def is_clean_inanimate_hit(hit: Dict[str, Any]) -> bool:
+    """Reject any stock clip/photo whose metadata or URL contains human/portrait terms."""
+    parts = [
+        str(hit.get("alt", "")),
+        str(hit.get("tags", "")),
+        str(hit.get("title", "")),
+        str(hit.get("url", "")),
+        str(hit.get("pageURL", "")),
+        str(hit.get("largeImageURL", "")),
+        str(hit.get("webformatURL", "")),
+    ]
+    combined = " ".join(parts).lower()
+    tokens = set(re.findall(r"[a-z]+", combined))
+    return not bool(tokens & HUMAN_BLOCKLIST)
+
+
+def build_inanimate_stock_queries(prompt: str) -> List[str]:
+    """Build explicit inanimate stock-search queries excluding human and ambiguous words."""
+    blocked = HUMAN_BLOCKLIST | AMBIGUOUS_QUERY_WORDS
+    raw_words = re.findall(r"[a-zA-Z]{4,}", prompt or "")
+    clean_words = [w.lower() for w in raw_words if w.lower() not in blocked]
+    # Deduplicate preserving order
+    seen = set()
+    query_words = [w for w in clean_words if not (w in seen or seen.add(w))][:4]
+
+    candidates: List[str] = []
+    if query_words:
+        candidates.append(" ".join(query_words))
+        if len(query_words) > 2:
+            candidates.append(" ".join(query_words[:2]))
+
+    candidates.extend(
+        [
+            "ancient stone ruins architecture",
+            "antique clockwork gears",
+            "deep space galaxies cosmos nebula",
+            "quantum physics fluid waves",
+            "egypt pyramid monument",
+            "subterranean stone chamber temple",
+        ]
+    )
+    return candidates
 
 
 class MediaFetcher:
@@ -111,21 +224,7 @@ class MediaFetcher:
         orientation: str,
         language: str,
     ) -> bool:
-        query_words = [w for w in re.findall(r"[a-zA-Z]{4,}", prompt)][:4]
-        candidates = []
-        if query_words:
-            candidates.append(" ".join(query_words))
-            if len(query_words) > 2:
-                candidates.append(" ".join(query_words[:2]))
-        candidates.extend(
-            [
-                "ancient ruins temple",
-                "egypt pyramid stone",
-                "archaeology monument",
-                "dark cave underground",
-                "ancient statue mystery",
-            ]
-        )
+        candidates = build_inanimate_stock_queries(prompt)
 
         fallback_hits = []
         for q in candidates:
@@ -147,6 +246,8 @@ class MediaFetcher:
                     if not hits:
                         break
                     for hit in hits:
+                        if not is_clean_inanimate_hit(hit):
+                            continue
                         mid = str(hit.get("id", ""))
                         img_url = hit.get("largeImageURL") or hit.get("webformatURL")
                         if not mid or not img_url:

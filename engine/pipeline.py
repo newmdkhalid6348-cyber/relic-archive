@@ -14,6 +14,7 @@ from typing import Any, Dict, List, Optional
 import requests
 
 from engine.audio_mixer import mix_voice_with_ambient
+from engine.comments_queue import enqueue_pending_comment
 from engine.config import (
     BDT_TZ,
     FORMAT_SPECS,
@@ -26,7 +27,7 @@ from engine.config import (
 from engine.db import DatabaseClient
 from engine.history import HistoryManager
 from engine.media_fetcher import MediaFetcher
-from engine.publisher import Publisher
+from engine.publisher import Publisher, sanitize_facebook_reel_caption
 from engine.script_generator import ScriptGenerator
 from engine.thumbnail_generator import generate_thumbnail
 from engine.video_composer import compose_video
@@ -105,18 +106,19 @@ def _process_single_language(
         linked_long_video=linked_long,
     )
 
-    # Inject top-of-description Long Video CTA for Short #3 funnel
+    # Inject top-of-description Long Video CTA for YouTube Short #3 funnel.
+    # Facebook Reels captions NEVER contain URLs (strictly 2-line curiosity hook).
     yt_desc = script_data["description"]
-    fb_desc = script_data["description"]
+    if format_type == "short":
+        fb_desc = sanitize_facebook_reel_caption(script_data["title"], script_data["description"])
+    else:
+        fb_desc = script_data["description"]
+
     if slot_name == "short_3" and linked_long:
         prefix = channel.get("long_cta_prefix", "Watch the full investigation here:")
         if linked_long.get("youtube_video_id"):
             yt_long_url = f"https://www.youtube.com/watch?v={linked_long['youtube_video_id']}"
             yt_desc = f"🎬 {prefix} {yt_long_url}\n\n{yt_desc}"
-        if linked_long.get("facebook_video_id"):
-            page_id = os.getenv(channel["fb_page_id_env"], "").strip()
-            fb_long_url = f"https://www.facebook.com/{page_id}/videos/{linked_long['facebook_video_id']}"
-            fb_desc = f"🎬 {prefix} {fb_long_url}\n\n{fb_desc}"
 
     # 2. Voiceover + WordBoundary safe-zone .ass subtitles
     voice_mp3, ass_path, timed_scenes, total_dur = synthesize_voice_and_subtitles(
@@ -339,6 +341,33 @@ def run_pipeline(
 
             yt_info = pub_res.get("youtube", {})
             fb_info = pub_res.get("facebook", {})
+
+            if not dry_run:
+                try:
+                    if yt_info.get("status") == "scheduled" and yt_info.get("video_id"):
+                        enqueue_pending_comment(
+                            platform="youtube",
+                            language=ch["language"],
+                            video_id=yt_info.get("video_id"),
+                            publish_at_utc=yt_info.get("publish_at"),
+                            topic=item["topic"],
+                            format_type=format_type,
+                            playlist_url=yt_info.get("playlist_url"),
+                        )
+                except Exception:
+                    pass
+                try:
+                    if fb_info.get("status") == "scheduled" and fb_info.get("video_id"):
+                        enqueue_pending_comment(
+                            platform="facebook",
+                            language=ch["language"],
+                            video_id=fb_info.get("video_id"),
+                            publish_at_utc=fb_info.get("publish_at"),
+                            topic=item["topic"],
+                            format_type=format_type,
+                        )
+                except Exception:
+                    pass
 
             history.record_entry(
                 language=ch["language"],

@@ -13,7 +13,7 @@ from engine.config import (
     THEME_TEXT_RGB,
     resolve_font_for_language,
 )
-from engine.media_fetcher import MediaFetcher
+from engine.media_fetcher import MediaFetcher, STRICT_NO_HUMAN_SUFFIX
 from engine.voice_synthesizer import fit_text_to_safe_box
 
 
@@ -30,7 +30,8 @@ def generate_thumbnail(
     bg_path = out_path.with_suffix(".bg.png")
     thumb_prompt = (
         f"{visual_prompt}, epic mysterious ancient artifact focal point on the right, "
-        "high contrast dark obsidian shadows on the left, bright antique gold rim glow"
+        "high contrast dark obsidian shadows on the left, bright antique gold rim glow, "
+        f"{STRICT_NO_HUMAN_SUFFIX}"
     )
     fetcher.fetch_scene_image(thumb_prompt, bg_path, width, height, language=language)
 
@@ -67,9 +68,11 @@ def generate_thumbnail(
     draw.rectangle((86, 86, 86 + 640, 156), fill=(*THEME_GOLD_RGB, 240))
     draw.text((110, 98), badge_wrapped, font=badge_font, fill=(*THEME_OBSIDIAN_RGB, 255))
 
-    # Dynamic safe-zone down-scaled 2-line curiosity-gap headline (max 58% width = 1110px)
+    # Dynamic safe-zone down-scaled 2-4 word curiosity-gap headline (max 58% width = 1110px)
+    thumb_words = (thumbnail_text or "LOST RELIC").strip().split()
+    clean_thumb_text = " ".join(thumb_words[:4]) if len(thumb_words) > 4 else " ".join(thumb_words)
     wrapped, main_fs = fit_text_to_safe_box(
-        (thumbnail_text or "LOST RELIC").strip(),
+        clean_thumb_text or "LOST RELIC",
         language,
         base_font_size=136,
         max_box_px=1100,

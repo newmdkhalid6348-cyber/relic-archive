@@ -26,10 +26,32 @@ STYLE_RULES = (
     "Every visual_prompt must describe a bright, high-contrast stylized cinematic digital illustration, "
     "ancient artwork, or dramatic silhouette with Dark Obsidian (#0B0C10) depth and glowing "
     "Antique Gold (#D4AF37) focal highlights (NEVER pure black empty darkness on frame 1). "
-    "NEVER include real human faces, closeups of people, living animals, or photorealistic humans. "
-    "Focus on monolithic ruins, subterranean chambers, glowing engraved stone tablets, "
-    "forgotten brass/gold mechanisms, sunken temples, and ancient star maps."
+    "STRICTLY NO HUMANS / NO PORTRAITS: Always enforce 'strictly no humans, no people, no faces, "
+    "no portraits, no women, no men, purely inanimate environment, architecture, artifacts, or cosmic scenery'. "
+    "NEVER include real human faces, closeups of people, living animals, statues with faces, or photorealistic humans. "
+    "Focus ONLY on monolithic ruins, subterranean chambers, glowing engraved stone tablets, "
+    "antique clockwork gears, deep space cosmic scenery, sunken temples, and ancient artifacts."
 )
+
+MID_ROLL_CTAS: Dict[str, str] = {
+    "en": "If uncovered artifacts like this fascinate you, subscribe now so you never miss the next declassified mystery.",
+    "es": "Si estos hallazgos ocultos te intrigan, suscríbete ahora para no perderte la próxima investigación.",
+    "de": "Wenn dich solche verbotenen Artefakte faszinieren, abonniere jetzt, um das nächste ungelöste Rätsel nicht zu verpassen.",
+    "fr": "Si ces artefacts inexpliqués vous fascinent, abonnez-vous pour ne pas manquer la prochaine enquête secrète.",
+    "pt": "Se estes artefatos ocultos intrigam você, inscreva-se agora para não perder o próximo mistério.",
+    "ja": "こうした禁断の遺物と古代の謎に惹かれたなら、次回の未解決ファイルを見逃さないようチャンネル登録をお忘れなく。",
+    "ko": "이처럼 감춰진 고대 유물의 미스터리가 흥미롭다면, 다음 비밀 다큐멘터리를 놓치지 않도록 지금 구독해 주세요.",
+}
+
+END_DOC_TEASERS: Dict[str, str] = {
+    "en": "Coming in our next documentary: a sunken geometric structure buried beneath the ocean floor that rewrites human chronology.",
+    "es": "En nuestro próximo documental: una estructura geométrica sumergida bajo el océano que desafía toda cronología conocida.",
+    "de": "In unserer nächsten Dokumentation: eine versunkene geometrische Struktur auf dem Meeresgrund, die jede bekannte Zeitlinie infrage stellt.",
+    "fr": "Dans notre prochain documentaire : une structure géométrique engloutie sous l'océan qui bouleverse la chronologie antique.",
+    "pt": "Em nosso próximo documentário: uma estrutura geométrica submersa no oceano que desafia toda a cronologia antiga.",
+    "ja": "次回のドキュメンタリーでは、海底深くに沈む謎の幾何学構造物が古代史の常識を根底から覆します。",
+    "ko": "다음 다큐멘터리에서는 깊은 바다 아래 가라앉은 기하학적 고대 구조물이 인류의 연대기를 어떻게 뒤집는지 추적합니다.",
+}
 
 
 class ScriptGenerator:
@@ -252,7 +274,7 @@ Return JSON only:
             next_ep = (episode_num % 5) + 1
             funnel_rules = f"""5-PART MINI-SERIES & CONVERSION RULES:
 - Episode label: "{series_badge}" (include this exact episode tag cleanly in the title).
-- FIRST 3 SECONDS: Open immediately with a shocking historical anomaly or contradiction (ZERO greetings, ZERO slow intro).
+- COLD-OPEN HOOK (FIRST 3 SECONDS): Open IMMEDIATELY with the most shocking mystery, fact, or contradiction (ZERO greetings, ZERO welcome, ZERO slow intro).
 - VISUAL PACING: Write 10-12 concise scenes so visuals cut every 2.5-3.5 seconds.
 - ENDING CLIFFHANGER CTA (LAST 2 SECONDS): End on an unsolved twist teasing Part {next_ep}/5 so viewers follow/subscribe to catch the next episode.
 - STRICTLY BAN generic phrases like "like and subscribe", "smash the like button", or "follow for more"."""
@@ -279,15 +301,16 @@ Format: short ({length_guidance}).
 LANGUAGE & HASHTAG RULES:
 1. Write ALL narration, title, description, hashtags, tags, and thumbnail_text natively in {lang_name} ({lang}) — idiomatic, gripping storytelling.
 2. STRICT DURATION CAP: Keep each scene narration crisp (1 short punchy sentence) so total spoken audio stays strictly 30-40 seconds (NEVER exceed 42 seconds!).
-3. Generate 5 FRESH, topic-specific hashtags in {lang_name} tailored strictly to "{master_topic}" (DO NOT reuse generic static templates).
-4. Keep "visual_prompt" in English.
-5. {STYLE_RULES}
-6. "thumbnail_text" MUST be 2-3 punchy words in {lang_name}.
+3. TITLE RULE: Clean curiosity-gap title under 70 characters (including '{series_badge}'); NEVER put any URL or link in the title.
+4. Generate 5 FRESH, topic-specific hashtags in {lang_name} tailored strictly to "{master_topic}" (DO NOT reuse generic static templates).
+5. Keep "visual_prompt" in English.
+6. {STYLE_RULES}
+7. "thumbnail_text" MUST be 2-4 punchy high-contrast words in {lang_name}.
 
 Return valid JSON only:
 {{
-  "title": "High-CTR localized title including '{series_badge}' (max 78 chars)",
-  "thumbnail_text": "2-3 word high-CTR hook",
+  "title": "High-CTR curiosity-gap localized title including '{series_badge}' (max 70 chars, no URLs)",
+  "thumbnail_text": "2-4 word high-CTR hook",
   "description": "Engaging 2-paragraph localized description + 5 topic-specific hashtags",
   "hashtags": ["#TopicTag1", "#TopicTag2", "#TopicTag3", "#TopicTag4", "#TopicTag5"],
   "tags": ["tag1", "tag2", "tag3", "tag4", "tag5", "tag6", "tag7"],
@@ -359,14 +382,18 @@ Master Topic: "{master_topic}"
 Niche: {NICHE_DESCRIPTION}.
 
 Create a {num_chapters}-chapter documentary outline for a {target_min_label} archaeological mystery film.
-For a 30-40 minute film, plant escalating narrative twists and curiosity re-hooks at every chapter boundary (every ~4-5 minutes).
-Generate 5 fresh topic-specific hashtags in {lang_name} (not static generic templates).
+For a 30-40 minute film, plant escalating narrative twists and curiosity re-hooks every ~4-5 minutes.
+CRITICAL RULES:
+- Title MUST be a high-CTR curiosity-gap title in {lang_name} strictly under 70 characters, with NO URLs or links.
+- "thumbnail_text" MUST be 2 to 4 punchy, curiosity-gap words in {lang_name}.
+- NEVER include video chapters or timestamps (like 00:00) in the description so documentary suspense stays intact.
+- Generate 5 fresh topic-specific hashtags in {lang_name} (not static generic templates).
 Return JSON only:
 {{
-  "title": "High-CTR curiosity-gap documentary title in {lang_name} (max 78 chars)",
-  "thumbnail_text": "2-3 punchy curiosity-gap words in {lang_name}",
-  "thumbnail_prompt": "Bright high-contrast stylized dark cinematic digital illustration for 16:9 thumbnail showing {master_topic}",
-  "description": "Detailed 2-paragraph documentary description in {lang_name} with 5 topic-specific hashtags",
+  "title": "High-CTR curiosity-gap documentary title in {lang_name} (max 70 chars, zero URLs)",
+  "thumbnail_text": "2-4 punchy curiosity-gap words in {lang_name}",
+  "thumbnail_prompt": "Bright high-contrast stylized dark cinematic digital illustration for 16:9 thumbnail showing {master_topic}, strictly no humans, no people, no faces, no portraits",
+  "description": "Detailed 2-paragraph documentary description in {lang_name} with 5 topic-specific hashtags (NO timestamps or video chapters)",
   "hashtags": ["#Tag1", "#Tag2", "#Tag3", "#Tag4", "#Tag5"],
   "tags": ["tag1", "tag2", "tag3", "tag4", "tag5", "tag6", "tag7"],
   "sfx_mood": "space",
@@ -387,10 +414,11 @@ Return JSON only:
         words_per_chapter = max(380, spec.target_duration * 2 // num_chapters)
 
         def _append_chapter(ch_idx: int, ch_title: str, ch_focus: str, is_extra: bool = False) -> None:
+            mid_ch_idx = 1 if num_chapters >= 2 else 0
             if ch_idx == 0:
                 hook_note = (
-                    "Start the very first 3 seconds with a shocking archaeological anomaly hook "
-                    "and open a major unsolved question."
+                    "COLD-OPEN HOOK (FIRST 15 SECONDS): ZERO welcome, ZERO greetings, ZERO slow background intro. "
+                    "Open immediately with the most mysterious fact, haunting paradox, or shocking archaeological anomaly."
                 )
             elif is_extra:
                 prev_tail = all_scenes[-1]["narration"][-140:] if all_scenes else master_topic
@@ -398,10 +426,20 @@ Return JSON only:
                     f'Continue seamlessly after: "...{prev_tail}" — introduce a new narrative twist, '
                     "forensic scan anomaly, or comparative ancient site without repeating earlier facts."
                 )
+            elif ch_idx == mid_ch_idx:
+                hook_note = (
+                    "Open with a fresh 4-5 minute re-hook twist, and naturally weave ONE story-aligned "
+                    f"subscribe/follow invitation line in {lang_name} around the 35-40% mark of the documentary."
+                )
             else:
                 hook_note = (
                     "Open this chapter with a fresh 4-5 minute re-hook twist that deepens the mystery "
-                    "and makes leaving impossible. Never use generic 'like and subscribe' filler."
+                    "and makes leaving impossible."
+                )
+            if ch_idx == num_chapters - 1 and not is_extra:
+                hook_note += (
+                    f" END OF DOCUMENTARY: On the final scene, include a 1-line teaser in {lang_name} "
+                    "hinting at the next mystery documentary."
                 )
 
             ch_prompt = f"""Write Chapter {ch_idx + 1} for "{brand_name}" in {lang_name} ({lang}).
@@ -449,6 +487,8 @@ Return JSON only:
             )
             extra_i += 1
 
+        self._ensure_longform_midroll_and_teaser(all_scenes, lang)
+
         payload = {
             "title": outline.get("title", master_topic),
             "thumbnail_text": outline.get("thumbnail_text", "HIDDEN RELIC"),
@@ -460,6 +500,55 @@ Return JSON only:
             "scenes": all_scenes,
         }
         return self._normalize_script_payload(payload, channel, spec)
+
+    @staticmethod
+    def _ensure_longform_midroll_and_teaser(scenes: List[Dict[str, str]], language: str) -> None:
+        """Guarantee ~38% natural mid-roll CTA and final-scene next-doc teaser in native language."""
+        if len(scenes) < 4:
+            return
+        mid_idx = max(1, min(len(scenes) - 2, int(round(len(scenes) * 0.38))))
+        mid_txt = scenes[mid_idx]["narration"]
+        cta_markers = ("subscribe", "subscr", "abonn", "abon", "inscrev", "チャンネル", "구독", "follow", "sigue", "folge", "suivez")
+        if not any(m in mid_txt.lower() for m in cta_markers):
+            cta_line = MID_ROLL_CTAS.get(language, MID_ROLL_CTAS["en"])
+            scenes[mid_idx]["narration"] = f"{mid_txt} {cta_line}".strip()
+
+        end_txt = scenes[-1]["narration"]
+        teaser_markers = ("next", "próxim", "nächst", "prochain", "次回", "다음", "coming")
+        if not any(m in end_txt.lower() for m in teaser_markers):
+            teaser_line = END_DOC_TEASERS.get(language, END_DOC_TEASERS["en"])
+            scenes[-1]["narration"] = f"{end_txt} {teaser_line}".strip()
+
+    @staticmethod
+    def _sanitize_clean_title(
+        raw_title: str,
+        series_badge: Optional[str] = None,
+        max_chars: int = 70,
+    ) -> str:
+        """Strip any URLs and enforce clean <= 70 character curiosity-gap title."""
+        cleaned = re.sub(r"https?://\S+|www\.\S+", "", raw_title or "", flags=re.IGNORECASE)
+        cleaned = re.sub(r"\s{2,}", " ", cleaned).strip(" -|:")
+        if not cleaned:
+            cleaned = "Ancient Mystery"
+        if series_badge and series_badge.lower() not in cleaned.lower():
+            badge_suffix = f" ({series_badge})"
+            head_limit = max(20, max_chars - len(badge_suffix))
+            if len(cleaned) > head_limit:
+                cleaned = cleaned[:head_limit].rsplit(" ", 1)[0].strip(" ,.-:") or cleaned[:head_limit]
+            cleaned = f"{cleaned}{badge_suffix}"
+        if len(cleaned) > max_chars:
+            cleaned = cleaned[:max_chars].rsplit(" ", 1)[0].strip(" ,.-:") or cleaned[:max_chars]
+        return cleaned
+
+    @staticmethod
+    def _strip_chapters_timestamps(desc: str) -> str:
+        """Remove any accidental chapter timestamp lines (e.g. 00:00 Intro) to keep suspense."""
+        kept_lines = []
+        for line in (desc or "").splitlines():
+            if re.match(r"^\s*(?:\d{1,2}:)?\d{1,2}:\d{2}\b", line):
+                continue
+            kept_lines.append(line)
+        return re.sub(r"\n{3,}", "\n\n", "\n".join(kept_lines)).strip()
 
     def _normalize_script_payload(
         self,
@@ -476,9 +565,11 @@ Return JSON only:
             for s in data.get("scenes", [])
             if str(s.get("narration", "")).strip()
         ]
-        raw_title = str(data.get("title", "Ancient Mystery")).strip()
-        if series_badge and series_badge.lower() not in raw_title.lower():
-            raw_title = f"{raw_title[:68]} ({series_badge})"
+        raw_title = self._sanitize_clean_title(
+            str(data.get("title", "Ancient Mystery")).strip(),
+            series_badge=series_badge,
+            max_chars=70,
+        )
 
         raw_hashtags = [
             (h if str(h).startswith("#") else f"#{str(h).strip()}")
@@ -488,16 +579,21 @@ Return JSON only:
         if not raw_hashtags:
             raw_hashtags = re.findall(r"#\S+", str(data.get("description", "")))
 
-        desc = str(data.get("description", channel.get("channel_description", ""))).strip()
+        desc = self._strip_chapters_timestamps(
+            str(data.get("description", channel.get("channel_description", ""))).strip()
+        )
         if raw_hashtags and not any(h.lower() in desc.lower() for h in raw_hashtags):
             desc = f"{desc}\n\n{' '.join(raw_hashtags[:5])}"
+
+        thumb_words = str(data.get("thumbnail_text", "LOST RELIC")).strip().split()
+        thumb_text = " ".join(thumb_words[:4]) if len(thumb_words) > 4 else " ".join(thumb_words)
 
         tags = list(dict.fromkeys((data.get("tags") or []) + channel.get("youtube_keywords", [])))
         return {
             "language": channel["language"],
-            "title": raw_title[:95],
+            "title": raw_title,
             "series_badge": series_badge or "",
-            "thumbnail_text": str(data.get("thumbnail_text", "LOST RELIC")).strip()[:36],
+            "thumbnail_text": (thumb_text or "LOST RELIC")[:36],
             "thumbnail_prompt": str(data.get("thumbnail_prompt", "")).strip(),
             "description": desc,
             "hashtags": raw_hashtags[:8],

@@ -5,6 +5,7 @@ from __future__ import annotations
 import logging
 import os
 import random
+import re
 import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -18,12 +19,71 @@ from googleapiclient.errors import HttpError
 from googleapiclient.http import MediaFileUpload
 
 from engine.config import get_target_platform
+from engine.playlists import add_video_to_master_playlist
 
 logger = logging.getLogger(__name__)
 
 GRAPH_VERSION = "v21.0"
 GRAPH_URL = f"https://graph.facebook.com/{GRAPH_VERSION}"
 GRAPH_VIDEO_URL = f"https://graph-video.facebook.com/{GRAPH_VERSION}"
+
+_URL_RE = re.compile(r"https?://\S+|www\.\S+", re.IGNORECASE)
+_TIMESTAMP_LINE_RE = re.compile(r"^\s*(?:\d{1,2}:)?\d{1,2}:\d{2}\b")
+
+
+def sanitize_youtube_title(title: str, format_type: str, max_chars: int = 70) -> str:
+    """Strip any URLs and enforce <= 70 character clean YouTube curiosity title."""
+    clean = _URL_RE.sub("", title or "").strip()
+    clean = re.sub(r"\s{2,}", " ", clean).strip(" -|:")
+    if not clean:
+        clean = "Ancient Mystery"
+    if format_type == "short" and "#shorts" not in clean.lower():
+        suffix = " #Shorts"
+        head_limit = max(20, max_chars - len(suffix))
+        if len(clean) > head_limit:
+            clean = clean[:head_limit].rsplit(" ", 1)[0].strip(" ,.-:") or clean[:head_limit]
+        return f"{clean}{suffix}"
+    if len(clean) > max_chars:
+        clean = clean[:max_chars].rsplit(" ", 1)[0].strip(" ,.-:") or clean[:max_chars]
+    return clean
+
+
+def strip_video_chapters(description: str) -> str:
+    """Ensure YouTube descriptions never include video chapter timestamps."""
+    lines = [
+        line for line in (description or "").splitlines()
+        if not _TIMESTAMP_LINE_RE.match(line)
+    ]
+    return re.sub(r"\n{3,}", "\n\n", "\n".join(lines)).strip()
+
+
+def sanitize_facebook_reel_caption(title: str, description: str) -> str:
+    """Build a strictly 2-line intriguing Facebook Reels caption with ZERO URLs/links."""
+    clean_title = _URL_RE.sub("", title or "").strip()
+    clean_title = re.sub(r"\s{2,}", " ", clean_title).strip(" -|:")
+
+    clean_desc = _URL_RE.sub("", description or "")
+    candidate_lines: list[str] = []
+    for raw_line in clean_desc.splitlines():
+        line = re.sub(r"#\S+", "", raw_line).strip()
+        line = re.sub(r"\s{2,}", " ", line).strip(" -|:")
+        if not line or line.startswith("🎬"):
+            continue
+        if len(line) < 12:
+            continue
+        candidate_lines.append(line)
+
+    line1 = clean_title or (candidate_lines[0] if candidate_lines else "Ancient Unsolved Mystery")
+    # Pick a distinct second hook sentence/line
+    line2 = ""
+    for cand in candidate_lines:
+        if cand.lower() != line1.lower():
+            first_sent = re.split(r"(?<=[.!?。！？])\s+", cand, maxsplit=1)[0].strip()
+            line2 = (first_sent or cand)[:180].strip()
+            break
+    if not line2:
+        line2 = clean_title[:160]
+    return f"{line1[:120]}\n{line2}".strip()
 
 
 class Publisher:
@@ -87,15 +147,13 @@ class Publisher:
 
         self._apply_api_jitter()
         youtube = self._build_youtube_service(refresh_token)
-        if format_type == "short" and "#shorts" not in title.lower():
-            yt_title = f"{title[:88]} #Shorts"
-        else:
-            yt_title = title[:98]
+        yt_title = sanitize_youtube_title(title, format_type, max_chars=70)
+        clean_desc = strip_video_chapters(description)
 
         body = {
             "snippet": {
                 "title": yt_title,
-                "description": description,
+                "description": clean_desc,
                 "tags": tags[:15],
                 "categoryId": "27",
                 "defaultLanguage": channel["youtube_language"],
@@ -134,12 +192,23 @@ class Publisher:
             if format_type == "short"
             else f"https://www.youtube.com/watch?v={video_id}"
         )
-        return {
+        playlist_info: Optional[Dict[str, str]] = None
+        if format_type != "short":
+            try:
+                playlist_info = add_video_to_master_playlist(youtube, channel, video_id)
+            except Exception as pl_exc:
+                logger.warning("Playlist assignment skipped for %s: %s", video_id, pl_exc)
+
+        out: Dict[str, Any] = {
             "status": "scheduled",
             "video_id": video_id,
             "url": yt_url,
             "publish_at": body["status"]["publishAt"],
         }
+        if playlist_info:
+            out["playlist_id"] = playlist_info.get("playlist_id")
+            out["playlist_url"] = playlist_info.get("url")
+        return out
 
     def configure_youtube_channel_metadata(self, channel: Dict[str, Any]) -> Dict[str, Any]:
         """Set target country, localized series description, and keywords via YouTube Data API v3."""
@@ -221,9 +290,11 @@ class Publisher:
         self._apply_api_jitter()
         sched_ts = self._ensure_fb_schedule_ts(publish_at_utc)
         if format_type == "short":
+            reel_caption = sanitize_facebook_reel_caption(title, description)
+            clean_title = _URL_RE.sub("", title or "").strip()[:70]
             try:
                 result = self._publish_fb_reel(
-                    page_id, page_token, video_path, f"{title}\n\n{description}", sched_ts
+                    page_id, page_token, video_path, reel_caption, sched_ts
                 )
             except Exception as reel_exc:
                 logger.warning(
@@ -232,7 +303,7 @@ class Publisher:
                     reel_exc,
                 )
                 result = self._publish_fb_resumable_video(
-                    page_id, page_token, video_path, title, description, sched_ts
+                    page_id, page_token, video_path, clean_title, reel_caption, sched_ts
                 )
         else:
             # 16:9 horizontal videos strictly use standard horizontal /videos endpoint
@@ -288,7 +359,7 @@ class Publisher:
                         "video_id": video_id,
                         "video_state": "SCHEDULED",
                         "scheduled_publish_time": str(sched_ts),
-                        "description": description[:2200],
+                        "description": _URL_RE.sub("", description)[:2200].strip(),
                         "access_token": token,
                     },
                     timeout=60,

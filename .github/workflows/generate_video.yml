@@ -128,6 +128,7 @@ jobs:
           FB_PAGE_ID_KO: ${{ secrets.FB_PAGE_ID_KO }}
           FB_PAGE_ACCESS_TOKEN_KO: ${{ secrets.FB_PAGE_ACCESS_TOKEN_KO }}
         run: |
+          python scripts/process_comments.py || true
           MODE="${{ github.event.inputs.mode || 'auto' }}"
           REGION="${{ github.event.inputs.region || 'auto' }}"
           PLATFORM="${{ github.event.inputs.platform || 'all' }}"
@@ -137,6 +138,7 @@ jobs:
           else
             python scripts/run_factory.py --mode "$MODE" --region "$REGION" --platform "$PLATFORM"
           fi
+          python scripts/process_comments.py || true
 
       - name: Cleanup temp and output media
         if: always()
@@ -146,10 +148,11 @@ jobs:
         run: |
           git config user.name "Relic Archive Bot"
           git config user.email "bot@relic-archive.local"
-          git add data/local_db.json data/history.json
+          git add data/local_db.json data/history.json data/playlists_cache.json data/pending_comments.json 2>/dev/null || true
           if ! git diff --staged --quiet; then
             git commit -m "chore(db): update history & local_db [skip ci]"
-            for i in 1 2 3 4; do
+            for i in 1 2 3; do
+              git fetch origin main || true
               git pull --rebase -X theirs origin main || { git rebase --abort || true; git pull --no-rebase -X ours origin main; }
               if git push; then
                 break

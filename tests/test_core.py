@@ -6,6 +6,12 @@ from datetime import datetime, timezone
 from pathlib import Path
 from unittest.mock import patch
 
+from engine.comments_queue import (
+    build_smart_first_comment,
+    enqueue_pending_comment,
+    load_pending_comments,
+    process_pending_comments,
+)
 from engine.config import (
     FORMAT_SPECS,
     compute_prime_publish_time_utc,
@@ -17,8 +23,18 @@ from engine.config import (
 )
 from engine.db import DatabaseClient
 from engine.history import HistoryManager
-from engine.media_fetcher import sanitize_flux_prompt
-from engine.publisher import Publisher
+from engine.media_fetcher import (
+    build_inanimate_stock_queries,
+    is_clean_inanimate_hit,
+    sanitize_flux_prompt,
+)
+from engine.playlists import add_video_to_master_playlist, load_playlists_cache
+from engine.publisher import (
+    Publisher,
+    sanitize_facebook_reel_caption,
+    sanitize_youtube_title,
+    strip_video_chapters,
+)
 from engine.script_generator import ScriptGenerator
 from engine.voice_synthesizer import (
     TimedScene,
@@ -350,6 +366,161 @@ def test_gemini_daily_exhausted_models_skipped_and_cloudflare_fallback(tmp_path:
         out2 = sg._generate_json("Pick another")
         assert out2["topic"] == "Derinkuyu Underground City"
         assert attempted == []
+
+
+def test_strict_no_human_visual_filter_and_queries() -> None:
+    assert not is_clean_inanimate_hit({"tags": "ancient temple, woman standing", "url": "https://ex/1"})
+    assert not is_clean_inanimate_hit({"alt": "Portrait closeup eyes", "tags": "history"})
+    assert not is_clean_inanimate_hit({"title": "Man in hoodie holding artifact", "tags": "relic"})
+    assert not is_clean_inanimate_hit({"tags": "gold coins", "url": "https://cdn/human-face.jpg"})
+    assert is_clean_inanimate_hit({"tags": "ancient stone ruins, pyramid, golden artifact", "alt": "Subterranean temple"})
+
+    queries = build_inanimate_stock_queries("person face human web titan ancient bronze gears")
+    joined = " ".join(queries).lower()
+    for bad in ("person", "face", "human", "web", "titan"):
+        assert bad not in joined.split()
+    assert "ancient stone ruins architecture" in queries
+
+    prompt = sanitize_flux_prompt("Ancient relic with human portrait and watermark")
+    assert "strictly no humans, no people, no faces, no portraits, no women, no men" in prompt
+
+
+def test_clean_titles_no_chapters_and_clean_fb_reel_captions() -> None:
+    yt_short = sanitize_youtube_title(
+        "The Impossible Stone Vault https://evil.example.com/watch Hidden Forever Inside Earth",
+        "short",
+    )
+    assert "http" not in yt_short.lower()
+    assert len(yt_short) <= 70
+    assert "#Shorts" in yt_short
+
+    yt_long = sanitize_youtube_title(
+        "https://youtube.com/watch?v=123 Unsolved Megalithic Cavern Mystery Discovered Deep Underground",
+        "deep_dive",
+    )
+    assert "http" not in yt_long.lower()
+    assert len(yt_long) <= 70
+
+    desc = strip_video_chapters("00:00 Intro\n04:15 Second Clue\nDeep mystery description.\n#Relic")
+    assert "00:00" not in desc
+    assert "04:15" not in desc
+    assert "Deep mystery description." in desc
+
+    fb_cap = sanitize_facebook_reel_caption(
+        "Secret Vault (Part 3/5)",
+        "🎬 Watch here: https://www.facebook.com/123/videos/999\n\nThis sealed vault defied every tool known to archaeologists.\nSecond sentence here.",
+    )
+    assert "http" not in fb_cap.lower()
+    assert "facebook.com" not in fb_cap.lower()
+    assert len([ln for ln in fb_cap.splitlines() if ln.strip()]) == 2
+
+
+def test_master_playlist_creation_and_cache_reuse(tmp_path: Path) -> None:
+    cache_path = tmp_path / "playlists_cache.json"
+    ch = get_channels("all")[0]
+    created_calls = {"pl": 0, "item": 0}
+
+    class FakeExec:
+        def __init__(self, data):
+            self._data = data
+
+        def execute(self):
+            return self._data
+
+    class FakePlaylists:
+        def list(self, **kwargs):
+            return FakeExec({"items": []})
+
+        def insert(self, **kwargs):
+            created_calls["pl"] += 1
+            return FakeExec({"id": "PL_MASTER_001"})
+
+    class FakePlaylistItems:
+        def insert(self, **kwargs):
+            created_calls["item"] += 1
+            return FakeExec({"id": "PLI_1"})
+
+    fake_yt = type(
+        "FakeYT",
+        (),
+        {"playlists": lambda self: FakePlaylists(), "playlistItems": lambda self: FakePlaylistItems()},
+    )()
+
+    res1 = add_video_to_master_playlist(fake_yt, ch, "vid_1", cache_path=cache_path)
+    res2 = add_video_to_master_playlist(fake_yt, ch, "vid_2", cache_path=cache_path)
+    assert res1 and res1["playlist_id"] == "PL_MASTER_001"
+    assert res2 and res2["playlist_id"] == "PL_MASTER_001"
+    assert created_calls["pl"] == 1
+    assert created_calls["item"] == 2
+    cache = load_playlists_cache(cache_path)
+    assert cache["en"]["url"] == "https://www.youtube.com/playlist?list=PL_MASTER_001"
+
+
+def test_smart_first_comment_queue_lifecycle_and_alerts(tmp_path: Path, monkeypatch) -> None:
+    queue_path = tmp_path / "pending_comments.json"
+    monkeypatch.setenv("TELEGRAM_BOT_TOKEN", "bot-secret")
+    monkeypatch.setenv("TELEGRAM_CHAT_ID", "99999")
+    pub_time = datetime(2026, 12, 15, 12, 0, tzinfo=timezone.utc)
+
+    # YouTube Shorts must NEVER be queued
+    assert not enqueue_pending_comment(
+        platform="youtube",
+        language="en",
+        video_id="yt_short_1",
+        publish_at_utc=pub_time.isoformat(),
+        topic="Antikythera",
+        format_type="short",
+        queue_path=queue_path,
+    )
+
+    # YouTube Long keeps internal playlist URL; Facebook Reel/Long has NO external URL
+    assert enqueue_pending_comment(
+        platform="youtube",
+        language="en",
+        video_id="yt_long_1",
+        publish_at_utc=pub_time.isoformat(),
+        topic="Nan Madol",
+        format_type="medium",
+        playlist_url="https://www.youtube.com/playlist?list=PL_123",
+        queue_path=queue_path,
+    )
+    assert enqueue_pending_comment(
+        platform="facebook",
+        language="es",
+        video_id="fb_reel_1",
+        publish_at_utc=pub_time.isoformat(),
+        topic="Nan Madol",
+        format_type="short",
+        queue_path=queue_path,
+    )
+    fb_text = build_smart_first_comment("facebook", "es", "Nan Madol")
+    assert "http" not in fb_text.lower()
+    assert "youtube" not in fb_text.lower()
+
+    items = load_pending_comments(queue_path)
+    assert len(items) == 2
+    assert set(items[0].keys()) == {"id", "platform", "lang", "video_id", "publish_at_utc", "comment_text", "retry_count"}
+
+    # Before +2 min: stays waiting
+    s_wait = process_pending_comments(queue_path=queue_path, now_utc=datetime(2026, 12, 15, 12, 1, tzinfo=timezone.utc))
+    assert s_wait["waiting"] == 2
+    assert s_wait["posted"] == 0
+
+    # At +3 min: YT posts successfully, FB gets (#200) permission error -> Telegram alert & removed
+    alerts = []
+    with patch("engine.comments_queue._post_youtube_comment") as mock_yt, patch(
+        "engine.comments_queue._post_facebook_comment",
+        side_effect=RuntimeError("(#200) pages_manage_engagement missing"),
+    ), patch("engine.comments_queue.send_telegram_alert", side_effect=lambda m: alerts.append(m)):
+        s_run = process_pending_comments(queue_path=queue_path, now_utc=datetime(2026, 12, 15, 12, 3, tzinfo=timezone.utc))
+
+    assert mock_yt.called
+    assert s_run["posted"] == 1
+    assert s_run["removed"] == 1
+    assert len(alerts) == 1
+    assert "fb_reel_1" in alerts[0]
+    assert load_pending_comments(queue_path) == []
+
 
 
 
