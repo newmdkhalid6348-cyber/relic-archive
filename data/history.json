@@ -725,6 +725,31 @@
       "youtube_video_id": "ZXT9zH1f9t4",
       "facebook_video_id": "1152515480865309",
       "recorded_at": "2026-12-15T05:27:40.874914+00:00"
+    },
+    {
+      "language": "ko",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The 7,000-Year-Old Reptilian Figurines of Tell al-'Ubaid",
+      "normalized_title": "인간이 아닌 자들의 고대 도시 5부 5부",
+      "title": "인간이 아닌 자들의 고대 도시 5부/5부",
+      "description": "메소포타미아 사막 아래에서 발굴된 7천 년 전 의문의 파충류 인간 유골과 조각상들. 인류의 기원을 송두리째 흔드는 이 금단의 유물들은 과연 무엇을 숨기고 있는 걸까요?\n\n이 모든 미스터리의 시작점, 그 충격적인 진실의 퍼즐을 맞추려면 지금 바로 1부로 돌아가 전체 비밀을 확인하세요.\n\n#우베이드문명 #파충류인간 #고대아누나키 #금단고고학 #메소포타미아비밀",
+      "description_signature": "114d7d45f7b4c640",
+      "hashtags": [
+        "#우베이드문명",
+        "#파충류인간",
+        "#고대아누나키",
+        "#금단고고학",
+        "#메소포타미아비밀"
+      ],
+      "script_hash": "faaf9b95c4de663c10d67c61e8d86df7348b55af8fad3fd00112adb136f8cecf",
+      "series_id": "ko_20261213_2314",
+      "episode_num": 5,
+      "publish_date_bdt": "2026-12-15",
+      "publish_at_utc": "2026-12-15T10:10:00+00:00",
+      "youtube_video_id": "WF5VQZzkcJ0",
+      "facebook_video_id": "1030901256731368",
+      "recorded_at": "2026-12-15T05:53:24.036309+00:00"
     }
   ],
   "series_state": {
@@ -760,9 +785,9 @@
     },
     "ko": {
       "series_id": "ko_20261213_2314",
-      "episode": 4,
+      "episode": 5,
       "theme": "The Astronomical Calendar Secrets of Bronze Age Golden Hats",
-      "updated_at": "2026-12-14T23:41:02.165980+00:00"
+      "updated_at": "2026-12-15T05:53:24.036319+00:00"
     },
     "de": {
       "series_id": "de_20261214_0914",
