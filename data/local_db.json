@@ -306,6 +306,13 @@
       "format_type": "short",
       "region": "auto",
       "created_at": "2026-12-15T18:00:29.745269+00:00"
+    },
+    {
+      "topic": "The Anomalous Electromagnetic Properties of the Klerksdorp Spheres",
+      "normalized_topic": "the anomalous electromagnetic properties of the klerksdorp spheres",
+      "format_type": "medium",
+      "region": "auto",
+      "created_at": "2026-12-15T18:48:43.390322+00:00"
     }
   ],
   "videos": [
@@ -1172,6 +1179,22 @@
       "facebook_video_id": "1194977032986413",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-15T22:40:00+00:00"
+    },
+    {
+      "id": "3b5215cd-0c17-47a2-8e3c-f485bfca7af8",
+      "created_at": "2026-12-15T19:21:08.624987+00:00",
+      "run_id": "20261215_1847_b52051",
+      "topic": "The Anomalous Electromagnetic Properties of the Klerksdorp Spheres",
+      "language": "pt",
+      "format_type": "medium",
+      "title": "O Mistério das Esferas de 3 Bilhões de Anos que Desafiam a Ciência",
+      "duration_seconds": 702.55,
+      "youtube_video_id": "ACiiC_Stlh4",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-15T23:40:00+00:00",
+      "facebook_video_id": "1003893635749854",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-15T23:40:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -1793,7 +1816,50 @@
     "pixabay:573811",
     "pixabay:2433965",
     "pixabay:4497496",
-    "pixabay:2181689"
+    "pixabay:2181689",
+    "pixabay:788435",
+    "pixabay:1626368",
+    "pixabay:600477",
+    "pixabay:2897334",
+    "pixabay:7857794",
+    "pixabay:10261258",
+    "pixabay:3941993",
+    "pixabay:9932357",
+    "pixabay:3319946",
+    "pixabay:2178299",
+    "pixabay:1840936",
+    "pixabay:3375344",
+    "pixabay:871135",
+    "pixabay:3526558",
+    "pixabay:7547668",
+    "pixabay:4521520",
+    "pixabay:8220744",
+    "pixabay:2079166",
+    "pixabay:5137269",
+    "pixabay:9372814",
+    "pixabay:578897",
+    "pixabay:3706774",
+    "pixabay:6880626",
+    "pixabay:4821870",
+    "pixabay:1438382",
+    "pixabay:4790427",
+    "pixabay:2726350",
+    "pixabay:6811874",
+    "pixabay:7083325",
+    "pixabay:1647688",
+    "pixabay:6920117",
+    "pixabay:6983536",
+    "pixabay:7220327",
+    "pixabay:1755730",
+    "pixabay:8483401",
+    "pixabay:7076216",
+    "pixabay:602252",
+    "pixabay:8383920",
+    "pixabay:419254",
+    "pixabay:2507902",
+    "pixabay:2695569",
+    "pixabay:5767708",
+    "pixabay:3733262"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -2140,6 +2206,14 @@
       "message": "Started 20261215_1800_ce6e22: The Enigmatic Bronze Age Seeburg Fibulae of Germany (short_2/short/en)",
       "metadata": {},
       "created_at": "2026-12-15T18:00:29.746774+00:00"
+    },
+    {
+      "run_id": "20261215_1847_b52051",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261215_1847_b52051: The Anomalous Electromagnetic Properties of the Klerksdorp Spheres (long/medium/pt)",
+      "metadata": {},
+      "created_at": "2026-12-15T18:48:43.392415+00:00"
     }
   ]
 }
