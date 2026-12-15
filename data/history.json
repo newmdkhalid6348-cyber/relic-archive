@@ -927,29 +927,29 @@
       "recorded_at": "2026-12-15T13:21:46.713739+00:00"
     },
     {
-      "language": "es",
-      "slot_type": "short_2",
-      "format_type": "short",
-      "topic": "The Acoustic Resonance and Underground Acoustics of Ireland's Newgrange Tomb",
-      "normalized_title": "newgrange santuario o caja de resonancia parte 2 5",
-      "title": "Newgrange: ¿Santuario o caja de resonancia? Parte 2/5",
-      "description": "Exploramos la arquitectura secreta de Newgrange. ¿Fue diseñada esta tumba milenaria como un sofisticado amplificador acústico para rituales desconocidos? Descubre las anomalías sonoras que desafían la arqueología convencional.\n\nLa geometría del pasaje sugiere una ingeniería sónica avanzada. ¿Qué sonidos ocultos buscaban invocar los antiguos constructores al sellar esta cámara de piedra?\n\n#NewgrangeSecreto #AcusticaAncestral #MisteriosIrlanda #ArqueologiaProhibida #FrecuenciasAntiguas",
-      "description_signature": "d2ffc97a8ef88dc0",
+      "language": "fr",
+      "slot_type": "long",
+      "format_type": "medium",
+      "topic": "The Anomalous Miniature Gold Figurines of Quimbaya Culture",
+      "normalized_title": "quimbaya ces avions en or défient l histoire officielle",
+      "title": "Quimbaya : Ces avions en or défient l'histoire officielle",
+      "description": "Plongez au cœur d'une énigme archéologique qui remet en question tout ce que nous pensions savoir sur les civilisations précolombiennes. Les figurines en or de la culture Quimbaya, découvertes en Colombie, présentent des caractéristiques aérodynamiques troublantes qui semblent anticiper la technologie moderne de plusieurs millénaires. S'agit-il de représentations symboliques de la faune locale ou du vestige oublié d'une connaissance aéronautique perdue léguée par une culture avancée ?\n\nDans cette exploration captivante, nous analysons la précision géométrique de ces reliques et les théories di",
+      "description_signature": "ed9f4580d3b9117c",
       "hashtags": [
-        "#NewgrangeSecreto",
-        "#AcusticaAncestral",
-        "#MisteriosIrlanda",
-        "#ArqueologiaProhibida",
-        "#FrecuenciasAntiguas"
+        "#QuimbayaMystere",
+        "#ArcheologieInterdite",
+        "#ObjetsImpossibles",
+        "#CivilisationsPerdues",
+        "#EnigmeAntique"
       ],
-      "script_hash": "9f6629fb843f006baf9adb22d31be817dfff4235f42d79f13bcf4241ccb070e5",
-      "series_id": "es_20261215_0914",
-      "episode_num": 2,
+      "script_hash": "dafe1809d19b6e8c5cfbd493521b220c58644458288dc06a9c21c4363dfd7c15",
+      "series_id": null,
+      "episode_num": null,
       "publish_date_bdt": "2026-12-16",
-      "publish_at_utc": "2026-12-15T19:40:00+00:00",
-      "youtube_video_id": "WLKdCzQhTD4",
-      "facebook_video_id": "2030471540962719",
-      "recorded_at": "2026-12-15T15:27:19.771327+00:00"
+      "publish_at_utc": "2026-12-15T19:55:00+00:00",
+      "youtube_video_id": "Z6seTxeSTxU",
+      "facebook_video_id": "2812389122514865",
+      "recorded_at": "2026-12-15T15:43:03.900789+00:00"
     }
   ],
   "series_state": {
