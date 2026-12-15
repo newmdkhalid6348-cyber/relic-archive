@@ -952,29 +952,29 @@
       "recorded_at": "2026-12-15T16:36:32.811836+00:00"
     },
     {
-      "language": "fr",
-      "slot_type": "short_3",
-      "format_type": "short",
-      "topic": "The Prehistoric Glass-Fused Vitrified Walls of the Heuneburg",
-      "normalized_title": "le mystère des murailles de verre partie 3 5",
-      "title": "Le Mystère des Murailles de Verre - Partie 3/5",
-      "description": "🎬 Regardez l'enquête complète ici : https://www.youtube.com/watch?v=XcpSWzK7JP4\n\nComment des murs de pierre massifs ont-ils pu être transformés en verre liquide il y a des millénaires ? L'énigme de la Heuneburg défie toute explication conventionnelle sur les capacités techniques de nos ancêtres.\n\nPlongez dans une enquête où la science frôle l'impossible et découvrez quel feu oublié a pu liquéfier le granit. Regardez la vidéo complète pour percer le secret de cette technologie thermique perdue.\n\n#Heuneburg #ArchéologieInterdite #MuraillesVitrifiées #MystèresAntiques #HistoireInconnue",
-      "description_signature": "f7198ac1197359ee",
+      "language": "es",
+      "slot_type": "long",
+      "format_type": "medium",
+      "topic": "The Cryptic Carvings of Scotland's Prehistoric Cochno Stone",
+      "normalized_title": "el enigma de cochno un mapa estelar de una civilización perdida",
+      "title": "El Enigma de Cochno: ¿Un Mapa Estelar de una Civilización Perdida?",
+      "description": "Adéntrate en los secretos de la Piedra de Cochno, un lienzo prehistórico de 5.000 años de antigüedad que desafía toda lógica arqueológica convencional. Bajo sus espirales y grabados de extraña geometría se esconde una narrativa que muchos se atreven a llamar el mapa de una civilización olvidada. ¿Por qué fueron enterradas estas marcas bajo metros de tierra durante décadas, y qué mensaje intentaron preservar los antiguos habitantes de Escocia sobre el cosmos y el origen de nuestra historia perdida? Exploramos las teorías más controvertidas que sugieren que este bloque de piedra no es un simple ",
+      "description_signature": "601a077d07fce72c",
       "hashtags": [
-        "#Heuneburg",
-        "#ArchéologieInterdite",
-        "#MuraillesVitrifiées",
-        "#MystèresAntiques",
-        "#HistoireInconnue"
+        "#PiedraDeCochno",
+        "#MisteriosEscoceses",
+        "#ArqueologiaProhibida",
+        "#CivilizacionesPerdidas",
+        "#EnigmasMegaliticos"
       ],
-      "script_hash": "a3f68d7f7333ce7670971c6ef0212d91196f7e5c11faf93e4432f2aede81456f",
-      "series_id": "fr_20261215_0855",
-      "episode_num": 3,
+      "script_hash": "2bc57541a080eb11e3146f4570db8a8c3c24a202af698963060934496006c0e8",
+      "series_id": null,
+      "episode_num": null,
       "publish_date_bdt": "2026-12-16",
-      "publish_at_utc": "2026-12-15T21:55:00+00:00",
-      "youtube_video_id": "nFHq3d9AHw8",
-      "facebook_video_id": "1338711315051251",
-      "recorded_at": "2026-12-15T17:20:56.992602+00:00"
+      "publish_at_utc": "2026-12-15T21:40:00+00:00",
+      "youtube_video_id": "vFE_Ym1fHSg",
+      "facebook_video_id": "1702690624904154",
+      "recorded_at": "2026-12-15T17:25:40.631762+00:00"
     }
   ],
   "series_state": {
