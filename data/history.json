@@ -1150,6 +1150,31 @@
       "youtube_video_id": "sMysHcYCQ_I",
       "facebook_video_id": "1730771525314336",
       "recorded_at": "2026-12-15T23:02:01.665247+00:00"
+    },
+    {
+      "language": "ko",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The Golden Metal Library of the Tayos Caves",
+      "normalized_title": "타요스 동굴의 금속 도서관 누가 숨겼나 2부 5부",
+      "title": "타요스 동굴의 금속 도서관: 누가 숨겼나? 2부/5부",
+      "description": "에콰도르 정글 깊은 곳, 타요스 동굴 아래에는 인류의 역사를 송두리째 뒤흔들 금속 서판들이 숨겨져 있습니다. 과학으로 설명할 수 없는 이 거대한 지하 도서관의 실체는 무엇일까요?\n\n잊혀진 문명의 기록이 담긴 금속 서판의 미스터리를 파헤칩니다. 다음 이야기에서 이 도서관이 품은 치명적인 비밀을 확인하세요.\n\n#타요스동굴 #금속도서관 #고대문명 #오파츠 #미스터리탐사",
+      "description_signature": "8d1b008d4ac42106",
+      "hashtags": [
+        "#타요스동굴",
+        "#금속도서관",
+        "#고대문명",
+        "#오파츠",
+        "#미스터리탐사"
+      ],
+      "script_hash": "7c204ec418ecb43df2514fe16416a5dac1d3b889adafc2eecec21b5e4f4789a1",
+      "series_id": "ko_20261215_1005",
+      "episode_num": 2,
+      "publish_date_bdt": "2026-12-16",
+      "publish_at_utc": "2026-12-16T04:10:00+00:00",
+      "youtube_video_id": "pRFktSW7pFY",
+      "facebook_video_id": "1398358605571750",
+      "recorded_at": "2026-12-15T23:35:01.539762+00:00"
     }
   ],
   "series_state": {
@@ -1185,9 +1210,9 @@
     },
     "ko": {
       "series_id": "ko_20261215_1005",
-      "episode": 1,
+      "episode": 2,
       "theme": "The Anomalous 2,000-Year-Old Baghdad Battery Clay Jars",
-      "updated_at": "2026-12-15T10:18:58.866037+00:00"
+      "updated_at": "2026-12-15T23:35:01.539770+00:00"
     },
     "de": {
       "series_id": "de_20261215_1721",

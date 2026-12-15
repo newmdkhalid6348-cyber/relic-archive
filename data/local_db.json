@@ -348,6 +348,13 @@
       "format_type": "short",
       "region": "auto",
       "created_at": "2026-12-15T22:54:46.949307+00:00"
+    },
+    {
+      "topic": "The Golden Metal Library of the Tayos Caves",
+      "normalized_topic": "the golden metal library of the tayos caves",
+      "format_type": "short",
+      "region": "auto",
+      "created_at": "2026-12-15T23:26:12.140073+00:00"
     }
   ],
   "videos": [
@@ -1310,6 +1317,22 @@
       "facebook_video_id": "1730771525314336",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-16T03:40:00+00:00"
+    },
+    {
+      "id": "ddcef995-a59a-4b1c-835a-be4589f36df3",
+      "created_at": "2026-12-15T23:35:01.541239+00:00",
+      "run_id": "20261215_2325_e8c856",
+      "topic": "The Golden Metal Library of the Tayos Caves",
+      "language": "ko",
+      "format_type": "short",
+      "title": "타요스 동굴의 금속 도서관: 누가 숨겼나? 2부/5부",
+      "duration_seconds": 36.82,
+      "youtube_video_id": "pRFktSW7pFY",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-16T04:10:00+00:00",
+      "facebook_video_id": "1398358605571750",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-16T04:10:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -2046,7 +2069,18 @@
     "pixabay:7271284",
     "pixabay:4939",
     "pixabay:10550182",
-    "pixabay:5373320"
+    "pixabay:5373320",
+    "pixabay:8652475",
+    "pixabay:10198428",
+    "pixabay:7305702",
+    "pixabay:4123346",
+    "pixabay:5301517",
+    "pixabay:172770",
+    "pixabay:408364",
+    "pixabay:7718335",
+    "pixabay:4834813",
+    "pixabay:3148593",
+    "pixabay:9295243"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -2441,6 +2475,14 @@
       "message": "Started 20261215_2254_dcbfeb: The Enigmatic Acoustic Resonance of Peru's Chavín de Huántar Labyrinths (short_1/short/ja)",
       "metadata": {},
       "created_at": "2026-12-15T22:54:46.950953+00:00"
+    },
+    {
+      "run_id": "20261215_2325_e8c856",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261215_2325_e8c856: The Golden Metal Library of the Tayos Caves (short_1/short/ko)",
+      "metadata": {},
+      "created_at": "2026-12-15T23:26:12.142069+00:00"
     }
   ]
 }
