@@ -243,6 +243,13 @@
       "format_type": "deep_dive",
       "region": "auto",
       "created_at": "2026-12-15T07:21:12.797081+00:00"
+    },
+    {
+      "topic": "The Unexplained Precision of the Lake Winnipesaukee Mystery Stone",
+      "normalized_topic": "the unexplained precision of the lake winnipesaukee mystery stone",
+      "format_type": "short",
+      "region": "auto",
+      "created_at": "2026-12-15T08:44:20.409957+00:00"
     }
   ],
   "videos": [
@@ -965,6 +972,22 @@
       "facebook_video_id": "2801998186884491",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-15T11:40:00+00:00"
+    },
+    {
+      "id": "19d0d9b9-cc2f-4f68-9d73-8f83d7071010",
+      "created_at": "2026-12-15T08:56:08.410500+00:00",
+      "run_id": "20261215_0843_bcccde",
+      "topic": "The Unexplained Precision of the Lake Winnipesaukee Mystery Stone",
+      "language": "de",
+      "format_type": "short",
+      "title": "Das verbotene Rätsel: Wie schnitt man diesen Stein? Teil 4/5",
+      "duration_seconds": 34.92,
+      "youtube_video_id": "U6eimgJWYAg",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-15T12:40:00+00:00",
+      "facebook_video_id": "1714391193686614",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-15T12:40:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -1462,7 +1485,18 @@
     "pixabay:6577149",
     "pixabay:5115897",
     "pixabay:6560768",
-    "pixabay:10447712"
+    "pixabay:10447712",
+    "pixabay:7947727",
+    "pixabay:4402415",
+    "pixabay:1066410",
+    "pixabay:4000478",
+    "pixabay:4255944",
+    "pixabay:7432217",
+    "pixabay:8070908",
+    "pixabay:4843615",
+    "pixabay:6063465",
+    "pixabay:4782059",
+    "pixabay:8096092"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -1737,6 +1771,14 @@
       "message": "Started 20261215_0721_63adca: The Prehistoric Vitrified Glass Forts of Scotland (long/deep_dive/ja)",
       "metadata": {},
       "created_at": "2026-12-15T07:21:12.798132+00:00"
+    },
+    {
+      "run_id": "20261215_0843_bcccde",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261215_0843_bcccde: The Unexplained Precision of the Lake Winnipesaukee Mystery Stone (short_1/short/de)",
+      "metadata": {},
+      "created_at": "2026-12-15T08:44:20.411611+00:00"
     }
   ]
 }

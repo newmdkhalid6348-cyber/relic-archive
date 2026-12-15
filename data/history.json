@@ -775,6 +775,31 @@
       "youtube_video_id": "O6b_Usppmg0",
       "facebook_video_id": "2801998186884491",
       "recorded_at": "2026-12-15T07:58:11.646727+00:00"
+    },
+    {
+      "language": "de",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The Unexplained Precision of the Lake Winnipesaukee Mystery Stone",
+      "normalized_title": "das verbotene rätsel wie schnitt man diesen stein teil 4 5",
+      "title": "Das verbotene Rätsel: Wie schnitt man diesen Stein? Teil 4/5",
+      "description": "Der mysteriöse Stein vom Lake Winnipesaukee wirft bis heute Rätsel auf. Moderne Werkzeuge hinterlassen andere Spuren als die perfekten Mikro-Bohrungen auf diesem Artekat. Welche unbekannte Technologie besaßen die vermeintlich Primitiven wirklich?\n\nFolge Relic Archive Deutsch für die Enthüllung im nächsten Teil.\n\n#WinnipesaukeeStein #VerboteneArchäologie #AlteTechnologie #RätselhafteArtefakte #VerloreneZivilisationen",
+      "description_signature": "e685cd62f8ee3eec",
+      "hashtags": [
+        "#WinnipesaukeeStein",
+        "#VerboteneArchäologie",
+        "#AlteTechnologie",
+        "#RätselhafteArtefakte",
+        "#VerloreneZivilisationen"
+      ],
+      "script_hash": "c75f03b034db2fa0669d4950b13e324a9a7c569b5f3be67fa77c709221f28e92",
+      "series_id": "de_20261214_0914",
+      "episode_num": 4,
+      "publish_date_bdt": "2026-12-15",
+      "publish_at_utc": "2026-12-15T12:40:00+00:00",
+      "youtube_video_id": "U6eimgJWYAg",
+      "facebook_video_id": "1714391193686614",
+      "recorded_at": "2026-12-15T08:56:08.407941+00:00"
     }
   ],
   "series_state": {
@@ -816,9 +841,9 @@
     },
     "de": {
       "series_id": "de_20261214_0914",
-      "episode": 3,
+      "episode": 4,
       "theme": "The Cryptic Encrypted Carvings of the Ancient Shigir Idol",
-      "updated_at": "2026-12-14T17:30:14.299003+00:00"
+      "updated_at": "2026-12-15T08:56:08.407949+00:00"
     }
   }
 }
