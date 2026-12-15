@@ -902,29 +902,29 @@
       "recorded_at": "2026-12-15T11:30:14.778246+00:00"
     },
     {
-      "language": "en",
-      "slot_type": "short_1",
+      "language": "de",
+      "slot_type": "short_2",
       "format_type": "short",
-      "topic": "The 3,000-Year-Old Assyrian Rock Crystal Nimrud Lens",
-      "normalized_title": "the assyrian lens ancient tech or alien sight part 5 5",
-      "title": "The Assyrian Lens: Ancient Tech or Alien Sight? Part 5/5",
-      "description": "Did the Assyrians possess advanced optics 3,000 years ago? This rock crystal lens challenges everything we know about history. We analyze the mysterious origins of this relic and why mainstream science remains baffled by its craftsmanship.\n\nCould this be proof of forgotten technology lost to time? Revisit the beginning of our investigation to uncover the full scope of this historical anomaly.\n\n#NimrudLens #ForbiddenArchaeology #AncientTechnology #AssyrianEmpire #RelicArchive",
-      "description_signature": "d96bbf82aa711938",
+      "topic": "The Prehistoric Sajama Lines of the Bolivian Andes",
+      "normalized_title": "das sajama rätsel wer baute diese linien teil 5 5",
+      "title": "Das Sajama-Rätsel: Wer baute diese Linien? Teil 5/5",
+      "description": "Die Sajama-Linien bleiben eines der größten archäologischen Rätsel Südamerikas. Über 16.000 Kilometer perfekt gerade Linien durchziehen das Hochland, doch ihr Ursprung entzieht sich jeder logischen Erklärung.\n\nWar es ein riesiger astronomischer Kalender oder eine vergessene Landkarte für Reisende? Wir decken die letzten Geheimnisse dieser prähistorischen Meisterleistung auf und fragen, ob wir die wahre Geschichte der Anden jemals erfahren werden. #SajamaLinien #AndenMysterium #VergesseneZivilisation #BolivienArchäologie #UnerklärlicheArtefakte",
+      "description_signature": "b8b22f395fffdcff",
       "hashtags": [
-        "#NimrudLens",
-        "#ForbiddenArchaeology",
-        "#AncientTechnology",
-        "#AssyrianEmpire",
-        "#RelicArchive"
+        "#SajamaLinien",
+        "#AndenMysterium",
+        "#VergesseneZivilisation",
+        "#BolivienArchäologie",
+        "#UnerklärlicheArtefakte"
       ],
-      "script_hash": "2c4b3ce9a79b3a557f5412c6a510b14dfc7734ef98c5dc6b2babac86927c27b3",
-      "series_id": "en_20261213_1740",
+      "script_hash": "69edc77a91ffc88c5666bd8e69d0d04594e12fc74453b4e771b14ca72d502f37",
+      "series_id": "de_20261214_0914",
       "episode_num": 5,
       "publish_date_bdt": "2026-12-15",
       "publish_at_utc": "2026-12-15T17:40:00+00:00",
-      "youtube_video_id": "Q4gAlCM1OWk",
-      "facebook_video_id": "1825079591877394",
-      "recorded_at": "2026-12-15T13:19:58.619777+00:00"
+      "youtube_video_id": "lHQ8_t95Dhw",
+      "facebook_video_id": "1817728369279151",
+      "recorded_at": "2026-12-15T13:21:06.262638+00:00"
     }
   ],
   "series_state": {
@@ -966,9 +966,9 @@
     },
     "de": {
       "series_id": "de_20261214_0914",
-      "episode": 4,
+      "episode": 5,
       "theme": "The Cryptic Encrypted Carvings of the Ancient Shigir Idol",
-      "updated_at": "2026-12-15T08:56:08.407949+00:00"
+      "updated_at": "2026-12-15T13:21:06.262647+00:00"
     }
   }
 }
