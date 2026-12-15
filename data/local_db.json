@@ -257,6 +257,13 @@
       "format_type": "short",
       "region": "auto",
       "created_at": "2026-12-15T09:14:00.197332+00:00"
+    },
+    {
+      "topic": "The Mysterious Carved Petrospheres of Prehistoric Scotland",
+      "normalized_topic": "the mysterious carved petrospheres of prehistoric scotland",
+      "format_type": "short",
+      "region": "auto",
+      "created_at": "2026-12-15T09:42:00.089826+00:00"
     }
   ],
   "videos": [
@@ -1011,6 +1018,22 @@
       "facebook_video_id": "2168902043985418",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-15T13:10:00+00:00"
+    },
+    {
+      "id": "f976cb96-d045-44bc-8dd6-77d792ce0819",
+      "created_at": "2026-12-15T09:48:35.475822+00:00",
+      "run_id": "20261215_0941_e1afe9",
+      "topic": "The Acoustic Anomalies and Iron Age Metallurgy of France's Bibracte",
+      "language": "ja",
+      "format_type": "short",
+      "title": "地底から響く呪いの重低音？古代ケルトが隠した不吉な超製鉄炉 第1話/全5回",
+      "duration_seconds": 36.41,
+      "youtube_video_id": "YmWwhgJbfrw",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-15T13:40:00+00:00",
+      "facebook_video_id": "2188291932572809",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-15T13:40:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -1528,7 +1551,17 @@
     "pixabay:4941332",
     "pixabay:67471",
     "pixabay:867931",
-    "pixabay:5426581"
+    "pixabay:5426581",
+    "pixabay:2991478",
+    "pixabay:1024347",
+    "pixabay:4749792",
+    "pixabay:2390757",
+    "pixabay:6356536",
+    "pixabay:8339115",
+    "pixabay:3173514",
+    "pixabay:8562474",
+    "pixabay:1457423",
+    "pixabay:3109898"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -1819,6 +1852,14 @@
       "message": "Started 20261215_0909_e7454e: The Acoustic Anomalies of Malta's Prehistoric Ħal-Saflieni Hypogeum (short_1/short/es)",
       "metadata": {},
       "created_at": "2026-12-15T09:14:00.198830+00:00"
+    },
+    {
+      "run_id": "20261215_0941_e1afe9",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261215_0941_e1afe9: The Mysterious Carved Petrospheres of Prehistoric Scotland (short_3/short/ja)",
+      "metadata": {},
+      "created_at": "2026-12-15T09:42:00.091201+00:00"
     }
   ]
 }

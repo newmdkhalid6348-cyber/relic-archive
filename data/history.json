@@ -825,6 +825,31 @@
       "youtube_video_id": "BrsWJ_RTj4c",
       "facebook_video_id": "2168902043985418",
       "recorded_at": "2026-12-15T09:23:44.456369+00:00"
+    },
+    {
+      "language": "ja",
+      "slot_type": "short_3",
+      "format_type": "short",
+      "topic": "The Acoustic Anomalies and Iron Age Metallurgy of France's Bibracte",
+      "normalized_title": "地底から響く呪いの重低音 古代ケルトが隠した不吉な超製鉄炉 第1話 全5回",
+      "title": "地底から響く呪いの重低音？古代ケルトが隠した不吉な超製鉄炉 第1話/全5回",
+      "description": "🎬 本編の完全調査動画はこちら: https://www.youtube.com/watch?v=usSQbkY9bnA\n\nフランス・ブーヴレ山の地下深く、今も解明できない謎の低周波が蠢いている。古代ケルトの都市ビブラクテに存在した、音響効果を操る異様な製鉄遺構の真実とは？\n\n解明不能な音と失われた鍛冶技術の結びつきについて、本編動画でさらに深く切り込みます。詳細は下のリンクからご覧ください。\n\n#ビブラクテ #ケルト神話 #オーパーツ #古代製鉄 #音響考古学",
+      "description_signature": "eda35ded98ec1973",
+      "hashtags": [
+        "#ビブラクテ",
+        "#ケルト神話",
+        "#オーパーツ",
+        "#古代製鉄",
+        "#音響考古学"
+      ],
+      "script_hash": "5f6f255933a7c9c973d80c22f1f2228d7caaf5bcd1f427d5c3384c53782220a4",
+      "series_id": "ja_20261215_0942",
+      "episode_num": 1,
+      "publish_date_bdt": "2026-12-15",
+      "publish_at_utc": "2026-12-15T13:40:00+00:00",
+      "youtube_video_id": "YmWwhgJbfrw",
+      "facebook_video_id": "2188291932572809",
+      "recorded_at": "2026-12-15T09:48:35.474759+00:00"
     }
   ],
   "series_state": {
@@ -853,10 +878,10 @@
       "updated_at": "2026-12-14T22:24:38.011556+00:00"
     },
     "ja": {
-      "series_id": "ja_20261213_2243",
-      "episode": 5,
-      "theme": "The Acoustic Anomalies of Malta's Hal Saflieni Hypogeum",
-      "updated_at": "2026-12-15T05:27:40.874923+00:00"
+      "series_id": "ja_20261215_0942",
+      "episode": 1,
+      "theme": "The Mysterious Carved Petrospheres of Prehistoric Scotland",
+      "updated_at": "2026-12-15T09:48:35.474766+00:00"
     },
     "ko": {
       "series_id": "ko_20261213_2314",
