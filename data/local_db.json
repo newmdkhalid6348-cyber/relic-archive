@@ -294,11 +294,11 @@
       "created_at": "2026-12-15T16:08:08.924436+00:00"
     },
     {
-      "topic": "The Cryptic Carvings of Scotland's Prehistoric Cochno Stone",
-      "normalized_topic": "the cryptic carvings of scotland s prehistoric cochno stone",
-      "format_type": "medium",
+      "topic": "The Anomalous 3,500-Year-Old Bronze Age Nebra Sky Disc",
+      "normalized_topic": "the anomalous 3 500 year old bronze age nebra sky disc",
+      "format_type": "short",
       "region": "auto",
-      "created_at": "2026-12-15T17:03:38.283861+00:00"
+      "created_at": "2026-12-15T17:21:45.736157+00:00"
     }
   ],
   "videos": [
@@ -1135,18 +1135,18 @@
       "facebook_publish_at": "2026-12-15T19:40:00+00:00"
     },
     {
-      "id": "95a82914-3e47-423f-b380-88fc4c2f08e4",
-      "created_at": "2026-12-15T17:25:40.633153+00:00",
-      "run_id": "20261215_1703_1c4853",
-      "topic": "The Cryptic Carvings of Scotland's Prehistoric Cochno Stone",
-      "language": "es",
-      "format_type": "medium",
-      "title": "El Enigma de Cochno: ¿Un Mapa Estelar de una Civilización Perdida?",
-      "duration_seconds": 545.66,
-      "youtube_video_id": "vFE_Ym1fHSg",
+      "id": "2896190d-dc05-4253-ae6f-2f09252dc7c7",
+      "created_at": "2026-12-15T17:29:46.788426+00:00",
+      "run_id": "20261215_1721_253c2f",
+      "topic": "The Cryptic 7,000-Year-Old Tartaria Tablets of Transylvania",
+      "language": "de",
+      "format_type": "short",
+      "title": "Die verbotene Schrift: Tartaria-Rätsel gelüftet? Teil 1/5",
+      "duration_seconds": 35.3,
+      "youtube_video_id": "9s4KQCOuAZI",
       "youtube_status": "scheduled",
       "youtube_publish_at": "2026-12-15T21:40:00+00:00",
-      "facebook_video_id": "1702690624904154",
+      "facebook_video_id": "1598202778659000",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-15T21:40:00+00:00"
     }
@@ -1748,35 +1748,17 @@
     "pixabay:3346064",
     "pixabay:4657813",
     "pixabay:3550739",
-    "pixabay:9207005",
-    "pixabay:2030639",
-    "pixabay:788430",
-    "pixabay:2504693",
-    "pixabay:7614755",
-    "pixabay:3346075",
-    "pixabay:7459783",
-    "pixabay:999626",
-    "pixabay:3345130",
-    "pixabay:959913",
-    "pixabay:10490041",
-    "pixabay:2787899",
-    "pixabay:2705182",
-    "pixabay:1835260",
-    "pixabay:3295302",
-    "pixabay:1248955",
-    "pixabay:10601976",
-    "pixabay:6302137",
-    "pixabay:5673901",
-    "pixabay:8028375",
-    "pixabay:2138992",
-    "pixabay:9827954",
-    "pixabay:64833",
-    "pixabay:6566418",
-    "pixabay:8279517",
-    "pixabay:1204696",
-    "pixabay:838666",
-    "pixabay:6966784",
-    "pixabay:5992695"
+    "pixabay:5200610",
+    "pixabay:7034615",
+    "pixabay:4115144",
+    "pixabay:316692",
+    "pixabay:2407292",
+    "pixabay:3254433",
+    "pixabay:3952062",
+    "pixabay:1211718",
+    "pixabay:2581777",
+    "pixabay:1599527",
+    "pixabay:9780503"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -2109,12 +2091,12 @@
       "created_at": "2026-12-15T16:08:08.925923+00:00"
     },
     {
-      "run_id": "20261215_1703_1c4853",
+      "run_id": "20261215_1721_253c2f",
       "level": "INFO",
       "component": "pipeline",
-      "message": "Started 20261215_1703_1c4853: The Cryptic Carvings of Scotland's Prehistoric Cochno Stone (long/medium/es)",
+      "message": "Started 20261215_1721_253c2f: The Anomalous 3,500-Year-Old Bronze Age Nebra Sky Disc (short_3/short/de)",
       "metadata": {},
-      "created_at": "2026-12-15T17:03:38.285398+00:00"
+      "created_at": "2026-12-15T17:21:45.737929+00:00"
     }
   ]
 }

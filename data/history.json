@@ -952,29 +952,29 @@
       "recorded_at": "2026-12-15T16:36:32.811836+00:00"
     },
     {
-      "language": "es",
-      "slot_type": "long",
-      "format_type": "medium",
-      "topic": "The Cryptic Carvings of Scotland's Prehistoric Cochno Stone",
-      "normalized_title": "el enigma de cochno un mapa estelar de una civilización perdida",
-      "title": "El Enigma de Cochno: ¿Un Mapa Estelar de una Civilización Perdida?",
-      "description": "Adéntrate en los secretos de la Piedra de Cochno, un lienzo prehistórico de 5.000 años de antigüedad que desafía toda lógica arqueológica convencional. Bajo sus espirales y grabados de extraña geometría se esconde una narrativa que muchos se atreven a llamar el mapa de una civilización olvidada. ¿Por qué fueron enterradas estas marcas bajo metros de tierra durante décadas, y qué mensaje intentaron preservar los antiguos habitantes de Escocia sobre el cosmos y el origen de nuestra historia perdida? Exploramos las teorías más controvertidas que sugieren que este bloque de piedra no es un simple ",
-      "description_signature": "601a077d07fce72c",
+      "language": "de",
+      "slot_type": "short_3",
+      "format_type": "short",
+      "topic": "The Cryptic 7,000-Year-Old Tartaria Tablets of Transylvania",
+      "normalized_title": "die verbotene schrift tartaria rätsel gelüftet teil 1 5",
+      "title": "Die verbotene Schrift: Tartaria-Rätsel gelüftet? Teil 1/5",
+      "description": "🎬 Sieh dir hier die vollständige Analyse an: https://www.youtube.com/watch?v=QPzDnn3TKws\n\nWas, wenn unsere Geschichtsbücher eine Lüge sind? In Transsilvanien wurden Tonschilder gefunden, die 7.000 Jahre alt sind und eine unbekannte, hoch entwickelte Schrift zeigen. Sie passen in keine bekannte Epoche.\n\nWir analysieren die unmöglich präzisen Gravuren und fragen uns: Wer besaß dieses Wissen vor dem Aufstieg der Hochkulturen? Die Wahrheit ist verstörender als gedacht. Das vollständige Dossier findet ihr im Hauptvideo.\n\n#TartariaGeheimnis #VerboteneArchäologie #TranssilvanienRätsel #UraltesWissen ",
+      "description_signature": "80db5f7bf1aabe62",
       "hashtags": [
-        "#PiedraDeCochno",
-        "#MisteriosEscoceses",
-        "#ArqueologiaProhibida",
-        "#CivilizacionesPerdidas",
-        "#EnigmasMegaliticos"
+        "#TartariaGeheimnis",
+        "#VerboteneArchäologie",
+        "#TranssilvanienRätsel",
+        "#UraltesWissen",
+        "#ArchäologischeAnomalie"
       ],
-      "script_hash": "2bc57541a080eb11e3146f4570db8a8c3c24a202af698963060934496006c0e8",
-      "series_id": null,
-      "episode_num": null,
+      "script_hash": "f83164e1c457825943740d3ad04e522f19b59398225e687f7a34bf24a629dce7",
+      "series_id": "de_20261215_1721",
+      "episode_num": 1,
       "publish_date_bdt": "2026-12-16",
       "publish_at_utc": "2026-12-15T21:40:00+00:00",
-      "youtube_video_id": "vFE_Ym1fHSg",
-      "facebook_video_id": "1702690624904154",
-      "recorded_at": "2026-12-15T17:25:40.631762+00:00"
+      "youtube_video_id": "9s4KQCOuAZI",
+      "facebook_video_id": "1598202778659000",
+      "recorded_at": "2026-12-15T17:29:46.787037+00:00"
     }
   ],
   "series_state": {
@@ -1015,10 +1015,10 @@
       "updated_at": "2026-12-15T10:18:58.866037+00:00"
     },
     "de": {
-      "series_id": "de_20261214_0914",
-      "episode": 5,
-      "theme": "The Cryptic Encrypted Carvings of the Ancient Shigir Idol",
-      "updated_at": "2026-12-15T13:21:06.262647+00:00"
+      "series_id": "de_20261215_1721",
+      "episode": 1,
+      "theme": "The Anomalous 3,500-Year-Old Bronze Age Nebra Sky Disc",
+      "updated_at": "2026-12-15T17:29:46.787047+00:00"
     }
   }
 }
