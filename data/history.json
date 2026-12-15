@@ -850,6 +850,31 @@
       "youtube_video_id": "YmWwhgJbfrw",
       "facebook_video_id": "2188291932572809",
       "recorded_at": "2026-12-15T09:48:35.474759+00:00"
+    },
+    {
+      "language": "ko",
+      "slot_type": "short_3",
+      "format_type": "short",
+      "topic": "The Cryptic Enigma of the Masuda no Iwafune Megalith",
+      "normalized_title": "일본 숲속 160톤 거석의 미스터리 마스다이와후네의 비밀 1부 5부",
+      "title": "일본 숲속 160톤 거석의 미스터리, 마스다이와후네의 비밀 [1부/5부]",
+      "description": "🎬 전체 심층 다큐멘터리 보기: https://www.youtube.com/watch?v=O6b_Usppmg0\n\n일본 아스카 숲속 깊은 곳에 솟아 있는 160톤의 거대한 거석 '마스다이와후네'. 단단한 화강암에 정밀하게 파여진 사각형 구멍과 측면의 패인 홈들은 현대 공학자들조차 감탄하게 만듭니다. 과연 고대인들은 어떤 목적으로 이 거대 바위를 깎아 만든 것일까요?\n\n역사서조차 침묵하는 이 금지된 아스카 거석 미스터리의 진실을 아래 연결된 풀버전 영상에서 지금 바로 확인해 보세요!\n\n#마스다이와후네 #아스카거석 #미스터리유적 #고대문명 #고고학",
+      "description_signature": "333ab9df7d477224",
+      "hashtags": [
+        "#마스다이와후네",
+        "#아스카거석",
+        "#미스터리유적",
+        "#고대문명",
+        "#고고학"
+      ],
+      "script_hash": "0db032dfbdf01fdd458217447435cf53c9dcc6f284bb9f2cd06a982296fbf2e2",
+      "series_id": "ko_20261215_1005",
+      "episode_num": 1,
+      "publish_date_bdt": "2026-12-15",
+      "publish_at_utc": "2026-12-15T14:10:00+00:00",
+      "youtube_video_id": "I4w10nBO8ic",
+      "facebook_video_id": "2627008401057432",
+      "recorded_at": "2026-12-15T10:18:58.866025+00:00"
     }
   ],
   "series_state": {
@@ -884,10 +909,10 @@
       "updated_at": "2026-12-15T09:48:35.474766+00:00"
     },
     "ko": {
-      "series_id": "ko_20261213_2314",
-      "episode": 5,
-      "theme": "The Astronomical Calendar Secrets of Bronze Age Golden Hats",
-      "updated_at": "2026-12-15T05:53:24.036319+00:00"
+      "series_id": "ko_20261215_1005",
+      "episode": 1,
+      "theme": "The Anomalous 2,000-Year-Old Baghdad Battery Clay Jars",
+      "updated_at": "2026-12-15T10:18:58.866037+00:00"
     },
     "de": {
       "series_id": "de_20261214_0914",

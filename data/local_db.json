@@ -264,6 +264,13 @@
       "format_type": "short",
       "region": "auto",
       "created_at": "2026-12-15T09:42:00.089826+00:00"
+    },
+    {
+      "topic": "The Anomalous 2,000-Year-Old Baghdad Battery Clay Jars",
+      "normalized_topic": "the anomalous 2 000 year old baghdad battery clay jars",
+      "format_type": "short",
+      "region": "auto",
+      "created_at": "2026-12-15T10:05:35.079788+00:00"
     }
   ],
   "videos": [
@@ -1034,6 +1041,22 @@
       "facebook_video_id": "2188291932572809",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-15T13:40:00+00:00"
+    },
+    {
+      "id": "5ca7e274-c0a8-4e2d-b74f-4da87f8987b7",
+      "created_at": "2026-12-15T10:18:58.867436+00:00",
+      "run_id": "20261215_1003_2268c9",
+      "topic": "The Cryptic Enigma of the Masuda no Iwafune Megalith",
+      "language": "ko",
+      "format_type": "short",
+      "title": "일본 숲속 160톤 거석의 미스터리, 마스다이와후네의 비밀 [1부/5부]",
+      "duration_seconds": 40.61,
+      "youtube_video_id": "I4w10nBO8ic",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-15T14:10:00+00:00",
+      "facebook_video_id": "2627008401057432",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-15T14:10:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -1561,7 +1584,16 @@
     "pixabay:3173514",
     "pixabay:8562474",
     "pixabay:1457423",
-    "pixabay:3109898"
+    "pixabay:3109898",
+    "pixabay:7600801",
+    "pixabay:422699",
+    "pixabay:6122953",
+    "pixabay:10528056",
+    "pixabay:1773447",
+    "pixabay:260529",
+    "pixabay:6667436",
+    "pixabay:7344228",
+    "pixabay:9074504"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -1860,6 +1892,14 @@
       "message": "Started 20261215_0941_e1afe9: The Mysterious Carved Petrospheres of Prehistoric Scotland (short_3/short/ja)",
       "metadata": {},
       "created_at": "2026-12-15T09:42:00.091201+00:00"
+    },
+    {
+      "run_id": "20261215_1003_2268c9",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261215_1003_2268c9: The Anomalous 2,000-Year-Old Baghdad Battery Clay Jars (short_3/short/ko)",
+      "metadata": {},
+      "created_at": "2026-12-15T10:05:35.081372+00:00"
     }
   ]
 }
