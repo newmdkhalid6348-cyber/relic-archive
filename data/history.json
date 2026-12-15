@@ -771,18 +771,43 @@
       "series_id": null,
       "episode_num": null,
       "publish_date_bdt": "2026-12-15",
-      "publish_at_utc": "2026-12-15T12:10:00+00:00",
-      "youtube_video_id": "EtVdlblWcyM",
-      "facebook_video_id": "3665011376992100",
-      "recorded_at": "2026-12-15T08:58:09.853466+00:00"
+      "publish_at_utc": "2026-12-15T11:40:00+00:00",
+      "youtube_video_id": "O6b_Usppmg0",
+      "facebook_video_id": "2801998186884491",
+      "recorded_at": "2026-12-15T07:58:11.646727+00:00"
+    },
+    {
+      "language": "fr",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The Prehistoric Metallic Pipe Structures of Mount Baigong",
+      "normalized_title": "les tuyaux de baigong l anomalie impossible partie 1 5",
+      "title": "Les Tuyaux de Baigong : L'Anomalie Impossible (Partie 1/5)",
+      "description": "Découvrez le mystère impénétrable du mont Baigong en Chine, où des tuyaux métalliques vieux de 150 000 ans remettent en cause l'histoire officielle de l'humanité. Comment ces structures de fer ont-elles pu être façonnées bien avant l'apparition de la métallurgie ?\n\nRejoignez Relic Archive Français dans cette enquête captivante sur les vestiges les plus énigmatiques de notre planète.\n\n#TuyauxDeBaigong #ArcheologieInterdite #MysteresAntiques #CivilisationsDisparues #AnomalieHistorique",
+      "description_signature": "b980b9c3e1745ba9",
+      "hashtags": [
+        "#TuyauxDeBaigong",
+        "#ArcheologieInterdite",
+        "#MysteresAntiques",
+        "#CivilisationsDisparues",
+        "#AnomalieHistorique"
+      ],
+      "script_hash": "690433b90c1bb2803efc466b79f1b45eecabdd9a5515a247f3361eb5abadf95a",
+      "series_id": "fr_20261215_0855",
+      "episode_num": 1,
+      "publish_date_bdt": "2026-12-15",
+      "publish_at_utc": "2026-12-15T12:55:00+00:00",
+      "youtube_video_id": "ky98vqchFGg",
+      "facebook_video_id": "3730471653781718",
+      "recorded_at": "2026-12-15T09:02:12.541717+00:00"
     }
   ],
   "series_state": {
     "fr": {
-      "series_id": "fr_20261213_1256",
-      "episode": 5,
-      "theme": "The Unexplained Cuneiform Script of the Bolivian Fuente Magna Bowl",
-      "updated_at": "2026-12-14T17:28:03.972224+00:00"
+      "series_id": "fr_20261215_0855",
+      "episode": 1,
+      "theme": "The Prehistoric Metallic Pipe Structures of Mount Baigong",
+      "updated_at": "2026-12-15T09:02:12.541724+00:00"
     },
     "es": {
       "series_id": "es_20261213_1448",

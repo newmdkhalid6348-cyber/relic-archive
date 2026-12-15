@@ -242,7 +242,14 @@
       "normalized_topic": "the cryptic enigma of the masuda no iwafune megalith",
       "format_type": "deep_dive",
       "region": "auto",
-      "created_at": "2026-12-15T07:59:06.214882+00:00"
+      "created_at": "2026-12-15T07:21:12.797081+00:00"
+    },
+    {
+      "topic": "The Prehistoric Metallic Pipe Structures of Mount Baigong",
+      "normalized_topic": "the prehistoric metallic pipe structures of mount baigong",
+      "format_type": "short",
+      "region": "auto",
+      "created_at": "2026-12-15T08:55:49.926845+00:00"
     }
   ],
   "videos": [
@@ -964,7 +971,23 @@
       "youtube_publish_at": "2026-12-15T12:10:00+00:00",
       "facebook_video_id": "3665011376992100",
       "facebook_status": "scheduled",
-      "facebook_publish_at": "2026-12-15T12:10:00+00:00"
+      "facebook_publish_at": "2026-12-15T11:40:00+00:00"
+    },
+    {
+      "id": "0e45a25a-1e99-4f79-bc09-6be58ce8eef8",
+      "created_at": "2026-12-15T09:02:12.542763+00:00",
+      "run_id": "20261215_0855_79749d",
+      "topic": "The Prehistoric Metallic Pipe Structures of Mount Baigong",
+      "language": "fr",
+      "format_type": "short",
+      "title": "Les Tuyaux de Baigong : L'Anomalie Impossible (Partie 1/5)",
+      "duration_seconds": 37.92,
+      "youtube_video_id": "ky98vqchFGg",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-15T12:55:00+00:00",
+      "facebook_video_id": "3730471653781718",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-15T12:55:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -1462,58 +1485,17 @@
     "pixabay:6577149",
     "pixabay:5115897",
     "pixabay:6560768",
-    "pixabay:2116041",
-    "pixabay:2137978",
-    "pixabay:481",
-    "pixabay:84492",
-    "pixabay:66361",
-    "pixabay:195009",
-    "pixabay:479",
-    "pixabay:2292509",
-    "pixabay:3084261",
-    "pixabay:7081949",
-    "pixabay:3333792",
-    "pixabay:387277",
-    "pixabay:3326950",
-    "pixabay:1002917",
-    "pixabay:7811353",
-    "pixabay:5848292",
-    "pixabay:8026823",
-    "pixabay:406486",
-    "pixabay:1744581",
-    "pixabay:5148602",
-    "pixabay:3473335",
-    "pixabay:5533941",
-    "pixabay:2797178",
-    "pixabay:4155023",
-    "pixabay:1400677",
-    "pixabay:4478955",
-    "pixabay:3953370",
-    "pixabay:4967988",
-    "pixabay:3343460",
-    "pixabay:3953368",
-    "pixabay:2589053",
-    "pixabay:3327428",
-    "pixabay:3426946",
-    "pixabay:1002911",
-    "pixabay:483",
-    "pixabay:2137979",
-    "pixabay:9016164",
-    "pixabay:685189",
-    "pixabay:3759996",
-    "pixabay:9505450",
-    "pixabay:295695",
-    "pixabay:1931077",
-    "pixabay:3370706",
-    "pixabay:9483193",
-    "pixabay:2595752",
-    "pixabay:2018822",
-    "pixabay:2575709",
-    "pixabay:8032702",
-    "pixabay:1002913",
-    "pixabay:1934897",
-    "pixabay:7459842",
-    "pixabay:237873"
+    "pixabay:10447712",
+    "pixabay:7462098",
+    "pixabay:114559",
+    "pixabay:9732797",
+    "pixabay:665751",
+    "pixabay:2983550",
+    "pixabay:7768168",
+    "pixabay:1757353",
+    "pixabay:2408569",
+    "pixabay:4890",
+    "pixabay:2961723"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -1787,7 +1769,15 @@
       "component": "pipeline",
       "message": "Started 20261215_0758_26bf9e: The Cryptic Enigma of the Masuda no Iwafune Megalith (long/deep_dive/ko)",
       "metadata": {},
-      "created_at": "2026-12-15T07:59:06.217635+00:00"
+      "created_at": "2026-12-15T07:21:12.798132+00:00"
+    },
+    {
+      "run_id": "20261215_0855_79749d",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261215_0855_79749d: The Prehistoric Metallic Pipe Structures of Mount Baigong (short_1/short/fr)",
+      "metadata": {},
+      "created_at": "2026-12-15T08:55:49.928209+00:00"
     }
   ]
 }
