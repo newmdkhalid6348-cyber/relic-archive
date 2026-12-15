@@ -800,6 +800,31 @@
       "youtube_video_id": "ky98vqchFGg",
       "facebook_video_id": "3730471653781718",
       "recorded_at": "2026-12-15T09:02:12.541717+00:00"
+    },
+    {
+      "language": "es",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The Acoustic Anomalies of Malta's Prehistoric Ħal-Saflieni Hypogeum",
+      "normalized_title": "el enigma acústico de malta parte 1 5",
+      "title": "El Enigma Acústico de Malta | Parte 1/5",
+      "description": "El Hipogeo de Ħal-Saflieni en Malta alberga un secreto acústico que desafía la física moderna. Construido hace más de cinco mil años, sus cámaras labradas en piedra maciza amplifican únicamente frecuencias masculinas a 110 Hertz.\n\n¿Por qué los constructores neolíticos diseñaron una catedral subterránea capaz de alterar la conciencia mediante ondas sonoras? Explora el origen de este misterio insondable.\n\n#HipogeoMalta #ArqueologiaProhibida #MisteriosSubterraneos #ResonanciaAncestral #HalSaflieni",
+      "description_signature": "6cf489b0dc3d63b3",
+      "hashtags": [
+        "#HipogeoMalta",
+        "#ArqueologiaProhibida",
+        "#MisteriosSubterraneos",
+        "#ResonanciaAncestral",
+        "#HalSaflieni"
+      ],
+      "script_hash": "73be0ad5c1d9346a01b1f0ab8eb354db57a232323e7a25c21509cf45a000aae8",
+      "series_id": "es_20261215_0914",
+      "episode_num": 1,
+      "publish_date_bdt": "2026-12-15",
+      "publish_at_utc": "2026-12-15T13:10:00+00:00",
+      "youtube_video_id": "BrsWJ_RTj4c",
+      "facebook_video_id": "2168902043985418",
+      "recorded_at": "2026-12-15T09:23:44.456369+00:00"
     }
   ],
   "series_state": {
@@ -810,10 +835,10 @@
       "updated_at": "2026-12-15T09:02:12.541724+00:00"
     },
     "es": {
-      "series_id": "es_20261213_1448",
-      "episode": 5,
-      "theme": "The Ancient Magnetic Potbelly Sculptures of Monte Alto",
-      "updated_at": "2026-12-14T20:14:46.453965+00:00"
+      "series_id": "es_20261215_0914",
+      "episode": 1,
+      "theme": "The Acoustic Anomalies of Malta's Prehistoric Ħal-Saflieni Hypogeum",
+      "updated_at": "2026-12-15T09:23:44.456376+00:00"
     },
     "pt": {
       "series_id": "pt_20261213_1639",

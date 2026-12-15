@@ -250,6 +250,13 @@
       "format_type": "short",
       "region": "auto",
       "created_at": "2026-12-15T08:55:49.926845+00:00"
+    },
+    {
+      "topic": "The Acoustic Anomalies of Malta's Prehistoric Ħal-Saflieni Hypogeum",
+      "normalized_topic": "the acoustic anomalies of malta s prehistoric al saflieni hypogeum",
+      "format_type": "short",
+      "region": "auto",
+      "created_at": "2026-12-15T09:14:00.197332+00:00"
     }
   ],
   "videos": [
@@ -988,6 +995,22 @@
       "facebook_video_id": "3730471653781718",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-15T12:55:00+00:00"
+    },
+    {
+      "id": "71579ef2-f61f-48a0-84b3-1538408f4b19",
+      "created_at": "2026-12-15T09:23:44.457510+00:00",
+      "run_id": "20261215_0909_e7454e",
+      "topic": "The Acoustic Anomalies of Malta's Prehistoric Ħal-Saflieni Hypogeum",
+      "language": "es",
+      "format_type": "short",
+      "title": "El Enigma Acústico de Malta | Parte 1/5",
+      "duration_seconds": 41.23,
+      "youtube_video_id": "BrsWJ_RTj4c",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-15T13:10:00+00:00",
+      "facebook_video_id": "2168902043985418",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-15T13:10:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -1495,7 +1518,17 @@
     "pixabay:1757353",
     "pixabay:2408569",
     "pixabay:4890",
-    "pixabay:2961723"
+    "pixabay:2961723",
+    "pixabay:4559977",
+    "pixabay:473781",
+    "pixabay:7749766",
+    "pixabay:254120",
+    "pixabay:5096532",
+    "pixabay:1692869",
+    "pixabay:4941332",
+    "pixabay:67471",
+    "pixabay:867931",
+    "pixabay:5426581"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -1778,6 +1811,14 @@
       "message": "Started 20261215_0855_79749d: The Prehistoric Metallic Pipe Structures of Mount Baigong (short_1/short/fr)",
       "metadata": {},
       "created_at": "2026-12-15T08:55:49.928209+00:00"
+    },
+    {
+      "run_id": "20261215_0909_e7454e",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261215_0909_e7454e: The Acoustic Anomalies of Malta's Prehistoric Ħal-Saflieni Hypogeum (short_1/short/es)",
+      "metadata": {},
+      "created_at": "2026-12-15T09:14:00.198830+00:00"
     }
   ]
 }
