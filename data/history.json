@@ -1075,6 +1075,31 @@
       "youtube_video_id": "NX36rmtyZqI",
       "facebook_video_id": "1710104480810391",
       "recorded_at": "2026-12-15T20:40:50.017080+00:00"
+    },
+    {
+      "language": "pt",
+      "slot_type": "short_3",
+      "format_type": "short",
+      "topic": "The Anomalous Electromagnetic Properties of the Klerksdorp Spheres",
+      "normalized_title": "esferas de 3 bilhões de anos tecnologia proibida parte 2 5",
+      "title": "Esferas de 3 Bilhões de Anos: Tecnologia Proibida? Parte 2/5",
+      "description": "🎬 Assista à investigação completa aqui: https://www.youtube.com/watch?v=ACiiC_Stlh4\n\nElas não deveriam existir. Encontradas em camadas geológicas datadas de 3 bilhões de anos, as Esferas de Klerksdorp desafiam toda a lógica da evolução humana. Como objetos metálicos com ranhuras precisas foram fabricados antes da existência de vida complexa na Terra?\n\nNeste episódio, analisamos as propriedades eletromagnéticas anômalas que fazem esses objetos vibrarem sob condições específicas. A resposta está escondida em nossa investigação completa. Confira o vídeo agora.\n\n#EsferasDeKlerksdorp #ArqueologiaPr",
+      "description_signature": "ba4a24c0fbbe2f09",
+      "hashtags": [
+        "#EsferasDeKlerksdorp",
+        "#ArqueologiaProibida",
+        "#MistériosGeológicos",
+        "#TecnologiaAncestral",
+        "#RelicArchive"
+      ],
+      "script_hash": "ba892f579dec0d7d449f9de3f1d6ffaecded2b0738f57b3eb728a0884533e816",
+      "series_id": "pt_20261215_1703",
+      "episode_num": 2,
+      "publish_date_bdt": "2026-12-16",
+      "publish_at_utc": "2026-12-16T01:40:00+00:00",
+      "youtube_video_id": "B15-Ez113YM",
+      "facebook_video_id": "1715202873376967",
+      "recorded_at": "2026-12-15T21:00:38.543847+00:00"
     }
   ],
   "series_state": {
@@ -1092,9 +1117,9 @@
     },
     "pt": {
       "series_id": "pt_20261215_1703",
-      "episode": 1,
+      "episode": 2,
       "theme": "The Enigmatic Ice Age Voyagers of Europe's Glozel Artifacts",
-      "updated_at": "2026-12-15T17:10:21.771883+00:00"
+      "updated_at": "2026-12-15T21:00:38.543853+00:00"
     },
     "en": {
       "series_id": "en_20261215_1800",
