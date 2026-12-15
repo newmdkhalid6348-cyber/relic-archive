@@ -975,6 +975,31 @@
       "youtube_video_id": "9s4KQCOuAZI",
       "facebook_video_id": "1598202778659000",
       "recorded_at": "2026-12-15T17:29:46.787037+00:00"
+    },
+    {
+      "language": "en",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The Enigmatic Bronze Age Seeburg Fibulae of Germany",
+      "normalized_title": "the forbidden bronze age anomaly part 1 5",
+      "title": "The Forbidden Bronze Age Anomaly: Part 1/5",
+      "description": "Deep within the German soil, an artifact challenges our timeline. The Seeburg Fibulae defy known Bronze Age craftsmanship, suggesting a lost technological leap that history books refuse to acknowledge. \n\nWas this intricate metalwork the product of an advanced forgotten civilization, or something far more alien? Join us as we uncover the secrets of these impossible relics.\n\n#SeeburgFibulae #BronzeAgeMystery #ForbiddenArchaeology #AncientTechnology #RelicArchive",
+      "description_signature": "29deff7f5d865dea",
+      "hashtags": [
+        "#SeeburgFibulae",
+        "#BronzeAgeMystery",
+        "#ForbiddenArchaeology",
+        "#AncientTechnology",
+        "#RelicArchive"
+      ],
+      "script_hash": "5cb2199e32dcbb24d6aef23ba3820550e448ce75bd29ce33f441e4ec2dcd5ed3",
+      "series_id": "en_20261215_1800",
+      "episode_num": 1,
+      "publish_date_bdt": "2026-12-16",
+      "publish_at_utc": "2026-12-15T22:40:00+00:00",
+      "youtube_video_id": "DnvV99kHZAA",
+      "facebook_video_id": "1194977032986413",
+      "recorded_at": "2026-12-15T18:14:20.377804+00:00"
     }
   ],
   "series_state": {
@@ -997,10 +1022,10 @@
       "updated_at": "2026-12-15T17:10:21.771883+00:00"
     },
     "en": {
-      "series_id": "en_20261213_1740",
-      "episode": 5,
-      "theme": "The Acoustic Anomalies of Costa Rica's Mysterious Stone Spheres",
-      "updated_at": "2026-12-15T13:19:58.619785+00:00"
+      "series_id": "en_20261215_1800",
+      "episode": 1,
+      "theme": "The Enigmatic Bronze Age Seeburg Fibulae of Germany",
+      "updated_at": "2026-12-15T18:14:20.377810+00:00"
     },
     "ja": {
       "series_id": "ja_20261215_0942",
