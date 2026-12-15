@@ -902,37 +902,37 @@
       "recorded_at": "2026-12-15T11:30:14.778246+00:00"
     },
     {
-      "language": "de",
+      "language": "fr",
       "slot_type": "short_2",
       "format_type": "short",
-      "topic": "The Prehistoric Sajama Lines of the Bolivian Andes",
-      "normalized_title": "das sajama rätsel wer baute diese linien teil 5 5",
-      "title": "Das Sajama-Rätsel: Wer baute diese Linien? Teil 5/5",
-      "description": "Die Sajama-Linien bleiben eines der größten archäologischen Rätsel Südamerikas. Über 16.000 Kilometer perfekt gerade Linien durchziehen das Hochland, doch ihr Ursprung entzieht sich jeder logischen Erklärung.\n\nWar es ein riesiger astronomischer Kalender oder eine vergessene Landkarte für Reisende? Wir decken die letzten Geheimnisse dieser prähistorischen Meisterleistung auf und fragen, ob wir die wahre Geschichte der Anden jemals erfahren werden. #SajamaLinien #AndenMysterium #VergesseneZivilisation #BolivienArchäologie #UnerklärlicheArtefakte",
-      "description_signature": "b8b22f395fffdcff",
+      "topic": "The Aerodynamic Precision of Colombia's Ancient Quimbaya Artifacts",
+      "normalized_title": "l aérodynamisme impossible des quimbayas partie 2 5",
+      "title": "L'Aérodynamisme Impossible des Quimbayas (Partie 2/5)",
+      "description": "Des ingénieurs aéronautiques ont reproduit à grande échelle les mystérieuses figurines en or de la culture Quimbaya. Les résultats des tests en soufflerie sont formels : ces artefacts précolombiens possèdent une portance et une stabilité de vol parfaites.\n\nComment une civilisation ancienne a-t-elle pu concevoir des ailes en delta et des dérives verticales des siècles avant l'invention de l'aviation moderne ? Le mystère s'épaissit encore lorsqu'on analyse la composition de leur métal.\n\n#ArtefactsQuimbaya #ArcheologieInterdite #MysteresDeLHistoire #CivilisationsDisparues #AeronautiqueAntique",
+      "description_signature": "83dc1bef5e6e5fa3",
       "hashtags": [
-        "#SajamaLinien",
-        "#AndenMysterium",
-        "#VergesseneZivilisation",
-        "#BolivienArchäologie",
-        "#UnerklärlicheArtefakte"
+        "#ArtefactsQuimbaya",
+        "#ArcheologieInterdite",
+        "#MysteresDeLHistoire",
+        "#CivilisationsDisparues",
+        "#AeronautiqueAntique"
       ],
-      "script_hash": "69edc77a91ffc88c5666bd8e69d0d04594e12fc74453b4e771b14ca72d502f37",
-      "series_id": "de_20261214_0914",
-      "episode_num": 5,
+      "script_hash": "b06dbba674a25e84eabd7cc23a236142a38f69346edeac369fdef74bde475a81",
+      "series_id": "fr_20261215_0855",
+      "episode_num": 2,
       "publish_date_bdt": "2026-12-15",
-      "publish_at_utc": "2026-12-15T17:40:00+00:00",
-      "youtube_video_id": "lHQ8_t95Dhw",
-      "facebook_video_id": "1817728369279151",
-      "recorded_at": "2026-12-15T13:21:06.262638+00:00"
+      "publish_at_utc": "2026-12-15T17:55:00+00:00",
+      "youtube_video_id": "lNntcKhqIxY",
+      "facebook_video_id": "1738299544356195",
+      "recorded_at": "2026-12-15T13:21:46.713739+00:00"
     }
   ],
   "series_state": {
     "fr": {
       "series_id": "fr_20261215_0855",
-      "episode": 1,
+      "episode": 2,
       "theme": "The Prehistoric Metallic Pipe Structures of Mount Baigong",
-      "updated_at": "2026-12-15T09:02:12.541724+00:00"
+      "updated_at": "2026-12-15T13:21:46.713745+00:00"
     },
     "es": {
       "series_id": "es_20261215_0914",

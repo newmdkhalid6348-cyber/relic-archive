@@ -280,11 +280,11 @@
       "created_at": "2026-12-15T11:15:17.587625+00:00"
     },
     {
-      "topic": "The Prehistoric Sajama Lines of the Bolivian Andes",
-      "normalized_topic": "the prehistoric sajama lines of the bolivian andes",
+      "topic": "The Aerodynamic Precision of Colombia's Ancient Quimbaya Artifacts",
+      "normalized_topic": "the aerodynamic precision of colombia s ancient quimbaya artifacts",
       "format_type": "short",
       "region": "auto",
-      "created_at": "2026-12-15T13:05:40.274803+00:00"
+      "created_at": "2026-12-15T13:12:09.343319+00:00"
     }
   ],
   "videos": [
@@ -1089,20 +1089,20 @@
       "facebook_publish_at": "2026-12-15T15:40:00+00:00"
     },
     {
-      "id": "3ceef409-4cfa-4f51-a4f1-037423e2d187",
-      "created_at": "2026-12-15T13:21:06.263912+00:00",
-      "run_id": "20261215_1304_40c707",
-      "topic": "The Prehistoric Sajama Lines of the Bolivian Andes",
-      "language": "de",
+      "id": "0724a505-8e91-4cb1-bb7e-a9a41ac220a8",
+      "created_at": "2026-12-15T13:21:46.714750+00:00",
+      "run_id": "20261215_1311_e13e95",
+      "topic": "The Aerodynamic Precision of Colombia's Ancient Quimbaya Artifacts",
+      "language": "fr",
       "format_type": "short",
-      "title": "Das Sajama-Rätsel: Wer baute diese Linien? Teil 5/5",
-      "duration_seconds": 37.1,
-      "youtube_video_id": "lHQ8_t95Dhw",
+      "title": "L'Aérodynamisme Impossible des Quimbayas (Partie 2/5)",
+      "duration_seconds": 38.21,
+      "youtube_video_id": "lNntcKhqIxY",
       "youtube_status": "scheduled",
-      "youtube_publish_at": "2026-12-15T17:40:00+00:00",
-      "facebook_video_id": "1817728369279151",
+      "youtube_publish_at": "2026-12-15T17:55:00+00:00",
+      "facebook_video_id": "1738299544356195",
       "facebook_status": "scheduled",
-      "facebook_publish_at": "2026-12-15T17:40:00+00:00"
+      "facebook_publish_at": "2026-12-15T17:55:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -1650,17 +1650,16 @@
     "pixabay:9837152",
     "pixabay:4117671",
     "pixabay:9957219",
-    "pixabay:4690369",
-    "pixabay:3557749",
-    "pixabay:9227532",
-    "pixabay:1835410",
-    "pixabay:4252410",
-    "pixabay:10458298",
-    "pixabay:2852095",
-    "pixabay:8329322",
-    "pixabay:10330906",
-    "pixabay:5336747",
-    "pixabay:7543646"
+    "pixabay:6952202",
+    "pixabay:10037972",
+    "pixabay:3902304",
+    "pixabay:5431268",
+    "pixabay:4741994",
+    "pixabay:5813338",
+    "pixabay:5380747",
+    "pixabay:399834",
+    "pixabay:10332626",
+    "pixabay:7040028"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -1977,12 +1976,12 @@
       "created_at": "2026-12-15T11:15:17.589265+00:00"
     },
     {
-      "run_id": "20261215_1304_40c707",
+      "run_id": "20261215_1311_e13e95",
       "level": "INFO",
       "component": "pipeline",
-      "message": "Started 20261215_1304_40c707: The Prehistoric Sajama Lines of the Bolivian Andes (short_2/short/de)",
+      "message": "Started 20261215_1311_e13e95: The Aerodynamic Precision of Colombia's Ancient Quimbaya Artifacts (short_2/short/fr)",
       "metadata": {},
-      "created_at": "2026-12-15T13:05:40.276176+00:00"
+      "created_at": "2026-12-15T13:12:09.344489+00:00"
     }
   ]
 }
