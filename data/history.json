@@ -875,6 +875,31 @@
       "youtube_video_id": "I4w10nBO8ic",
       "facebook_video_id": "2627008401057432",
       "recorded_at": "2026-12-15T10:18:58.866025+00:00"
+    },
+    {
+      "language": "pt",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The Enigmatic Acoustic Resonance of the Djenné-Jeno Terracotta Statues",
+      "normalized_title": "o segredo acústico de djenné jeno parte 5 5",
+      "title": "O Segredo Acústico de Djenné-Jeno | Parte 5/5",
+      "description": "O mistério final das esculturas de argila de Djenné-Jeno revela uma sofisticação acústica inexplicável para sua época. Análises modernas comprovam que essas relíquias foram moldadas com câmaras de ressonância capazes de induzir estados alterados de consciência em frequências cerebrais precisas.\n\nComo um povo ancestral do Níger dominava cálculos sonoros tão avançados milênios atrás? O ciclo se fecha, revelando que a resposta pode estar oculta nas origens reveladas no início desta jornada.\n\n#DjenneJeno #ArqueologiaProibida #RessonanciaAcustica #ReliquiasPerdidas #MisteriosDaHistoria",
+      "description_signature": "93fc999869682f6c",
+      "hashtags": [
+        "#DjenneJeno",
+        "#ArqueologiaProibida",
+        "#RessonanciaAcustica",
+        "#ReliquiasPerdidas",
+        "#MisteriosDaHistoria"
+      ],
+      "script_hash": "fe3e3c52138f7621305b2e983f1007beb31baed33fb9fdf6ebebfb76f538ead9",
+      "series_id": "pt_20261213_1639",
+      "episode_num": 5,
+      "publish_date_bdt": "2026-12-15",
+      "publish_at_utc": "2026-12-15T15:40:00+00:00",
+      "youtube_video_id": "Oj-AEly-iyE",
+      "facebook_video_id": "1112253861841610",
+      "recorded_at": "2026-12-15T11:30:14.778246+00:00"
     }
   ],
   "series_state": {
@@ -892,9 +917,9 @@
     },
     "pt": {
       "series_id": "pt_20261213_1639",
-      "episode": 4,
+      "episode": 5,
       "theme": "The Enigmatic Piri Reis Map and Antarctic Coastline",
-      "updated_at": "2026-12-14T21:10:43.005746+00:00"
+      "updated_at": "2026-12-15T11:30:14.778253+00:00"
     },
     "en": {
       "series_id": "en_20261213_1740",
