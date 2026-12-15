@@ -1125,6 +1125,31 @@
       "youtube_video_id": "3BIfXGzMzc0",
       "facebook_video_id": "1187860297116756",
       "recorded_at": "2026-12-15T22:35:44.045371+00:00"
+    },
+    {
+      "language": "ja",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The Enigmatic Acoustic Resonance of Peru's Chavín de Huántar Labyrinths",
+      "normalized_title": "咆哮する地下迷宮 3000年前の音響技術 第2話 全5回",
+      "title": "咆哮する地下迷宮：3000年前の音響技術 第2話/全5回",
+      "description": "ペルーの古代遺跡、チャビン・デ・ワンタルの地下に眠る迷宮は、ただの通路ではありませんでした。高度に計算された設計により、水音をジャガーの咆哮へと変貌させる巨大な音響装置だったのです。\n\nなぜ古代の人々は、音によって空間を支配しようとしたのでしょうか？その驚愕の目的が、最新の音響調査で明らかになりつつあります。次回、石像が語り出す禁断の儀式とは。 #チャビンデワンタル #古代遺跡 #考古学 #オーパーツ #歴史の謎",
+      "description_signature": "f5803002a422a553",
+      "hashtags": [
+        "#チャビンデワンタル",
+        "#古代文明の謎",
+        "#オーパーツ",
+        "#考古学",
+        "#歴史ミステリー"
+      ],
+      "script_hash": "33747b731dbc2d2227da980c61863f564bc7e2bd826c40ee06e0f7d19785aa21",
+      "series_id": "ja_20261215_0942",
+      "episode_num": 2,
+      "publish_date_bdt": "2026-12-16",
+      "publish_at_utc": "2026-12-16T03:40:00+00:00",
+      "youtube_video_id": "sMysHcYCQ_I",
+      "facebook_video_id": "1730771525314336",
+      "recorded_at": "2026-12-15T23:02:01.665247+00:00"
     }
   ],
   "series_state": {
@@ -1154,9 +1179,9 @@
     },
     "ja": {
       "series_id": "ja_20261215_0942",
-      "episode": 1,
+      "episode": 2,
       "theme": "The Mysterious Carved Petrospheres of Prehistoric Scotland",
-      "updated_at": "2026-12-15T09:48:35.474766+00:00"
+      "updated_at": "2026-12-15T23:02:01.665253+00:00"
     },
     "ko": {
       "series_id": "ko_20261215_1005",

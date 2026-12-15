@@ -341,6 +341,13 @@
       "format_type": "short",
       "region": "auto",
       "created_at": "2026-12-15T22:23:48.236711+00:00"
+    },
+    {
+      "topic": "The Enigmatic Acoustic Resonance of Peru's Chavín de Huántar Labyrinths",
+      "normalized_topic": "the enigmatic acoustic resonance of peru s chav n de hu ntar labyrinths",
+      "format_type": "short",
+      "region": "auto",
+      "created_at": "2026-12-15T22:54:46.949307+00:00"
     }
   ],
   "videos": [
@@ -1287,6 +1294,22 @@
       "facebook_video_id": "1187860297116756",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-16T03:10:00+00:00"
+    },
+    {
+      "id": "8603c269-8575-4648-b25d-27059c8ebac2",
+      "created_at": "2026-12-15T23:02:01.666565+00:00",
+      "run_id": "20261215_2254_dcbfeb",
+      "topic": "The Enigmatic Acoustic Resonance of Peru's Chavín de Huántar Labyrinths",
+      "language": "ja",
+      "format_type": "short",
+      "title": "咆哮する地下迷宮：3000年前の音響技術 第2話/全5回",
+      "duration_seconds": 34.99,
+      "youtube_video_id": "sMysHcYCQ_I",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-16T03:40:00+00:00",
+      "facebook_video_id": "1730771525314336",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-16T03:40:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -2012,7 +2035,18 @@
     "pixabay:10596568",
     "pixabay:3180684",
     "pixabay:2208593",
-    "pixabay:1249467"
+    "pixabay:1249467",
+    "pixabay:1900194",
+    "pixabay:117278",
+    "pixabay:3642928",
+    "pixabay:7891955",
+    "pixabay:166539",
+    "pixabay:1680757",
+    "pixabay:4993835",
+    "pixabay:7271284",
+    "pixabay:4939",
+    "pixabay:10550182",
+    "pixabay:5373320"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -2399,6 +2433,14 @@
       "message": "Started 20261215_2223_1de87b: The Anomalous Dendera Light Reliefs of Egypt (short_3/short/en)",
       "metadata": {},
       "created_at": "2026-12-15T22:23:48.238369+00:00"
+    },
+    {
+      "run_id": "20261215_2254_dcbfeb",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261215_2254_dcbfeb: The Enigmatic Acoustic Resonance of Peru's Chavín de Huántar Labyrinths (short_1/short/ja)",
+      "metadata": {},
+      "created_at": "2026-12-15T22:54:46.950953+00:00"
     }
   ]
 }
