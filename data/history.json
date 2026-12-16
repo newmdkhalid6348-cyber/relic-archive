@@ -1472,9 +1472,34 @@
       "episode_num": null,
       "publish_date_bdt": "2026-12-17",
       "publish_at_utc": "2026-12-16T19:40:00+00:00",
-      "youtube_video_id": "M6wzevsRs80",
-      "facebook_video_id": "1885238589349949",
-      "recorded_at": "2026-12-16T15:09:42.439390+00:00"
+      "youtube_video_id": "KnXsKsG6kWM",
+      "facebook_video_id": "2296264361270717",
+      "recorded_at": "2026-12-16T14:36:28.812091+00:00"
+    },
+    {
+      "language": "fr",
+      "slot_type": "long",
+      "format_type": "deep_dive",
+      "topic": "The Unexplained 2,000-Year-Old Mica Shielding of Teotihuacán",
+      "normalized_title": "teotihuacán le secret interdit de la cité des dieux",
+      "title": "Teotihuacán : Le secret interdit de la cité des Dieux",
+      "description": "Pourquoi une civilisation vieille de 2 000 ans a-t-elle importé des tonnes de mica pur, un minéral aux propriétés isolantes exceptionnelles, depuis des contrées lointaines pour les dissimuler sous les sols de Teotihuacán ? Ce documentaire plonge au cœur d'une énigme archéologique qui défie la raison, explorant les théories les plus controversées sur l'usage technologique potentiel de ce matériau utilisé aujourd'hui dans l'industrie aérospatiale moderne.\n\nDe la structure complexe de la Pyramide du Soleil aux chambres souterraines inviolées, nous analysons les preuves d'une ingénierie avancée qu",
+      "description_signature": "67a284e5f4517c0a",
+      "hashtags": [
+        "#Teotihuacán",
+        "#ArchéologieInterdite",
+        "#MicaMystère",
+        "#CivilisationsPerdues",
+        "#ÉnigmesAntiques"
+      ],
+      "script_hash": "33b7309247df81cad2e3526e94deb46e053b995c428f06eeac4793ba40caba68",
+      "series_id": null,
+      "episode_num": null,
+      "publish_date_bdt": "2026-12-17",
+      "publish_at_utc": "2026-12-16T19:55:00+00:00",
+      "youtube_video_id": "ji8VY5A3j2I",
+      "facebook_video_id": "2128014651921118",
+      "recorded_at": "2026-12-16T15:29:29.038782+00:00"
     }
   ],
   "series_state": {
