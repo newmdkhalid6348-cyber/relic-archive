@@ -134,6 +134,13 @@ jobs:
           YOUTUBE_REFRESH_TOKEN_PT: ${{ secrets.YOUTUBE_REFRESH_TOKEN_PT }}
           YOUTUBE_REFRESH_TOKEN_JA: ${{ secrets.YOUTUBE_REFRESH_TOKEN_JA }}
           YOUTUBE_REFRESH_TOKEN_KO: ${{ secrets.YOUTUBE_REFRESH_TOKEN_KO }}
+          YOUTUBE_PLAYLIST_ID: ${{ secrets.YOUTUBE_PLAYLIST_ID }}
+          YOUTUBE_PLAYLIST_ID_ES: ${{ secrets.YOUTUBE_PLAYLIST_ID_ES }}
+          YOUTUBE_PLAYLIST_ID_DE: ${{ secrets.YOUTUBE_PLAYLIST_ID_DE }}
+          YOUTUBE_PLAYLIST_ID_FR: ${{ secrets.YOUTUBE_PLAYLIST_ID_FR }}
+          YOUTUBE_PLAYLIST_ID_PT: ${{ secrets.YOUTUBE_PLAYLIST_ID_PT }}
+          YOUTUBE_PLAYLIST_ID_JA: ${{ secrets.YOUTUBE_PLAYLIST_ID_JA }}
+          YOUTUBE_PLAYLIST_ID_KO: ${{ secrets.YOUTUBE_PLAYLIST_ID_KO }}
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
           FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
           FB_PAGE_ID_ES: ${{ secrets.FB_PAGE_ID_ES }}

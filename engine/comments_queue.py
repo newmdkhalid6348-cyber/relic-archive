@@ -128,6 +128,15 @@ def send_telegram_alert(message: str) -> None:
         pass
 
 
+def clean_localized_topic(topic_or_title: str) -> str:
+    """Strip URLs, #Shorts, and 5-part series badges so titles read naturally as comment topics."""
+    txt = re.sub(r"https?://\S+|www\.\S+", "", (topic_or_title or "")).strip()
+    txt = re.sub(r"#shorts\b", "", txt, flags=re.IGNORECASE).strip()
+    txt = re.sub(r"\s*\([^)]*(?:/5|5부|全5回)[^)]*\)\s*$", "", txt).strip()
+    txt = re.sub(r"\s{2,}", " ", txt).strip(" -|:")
+    return txt or "this discovery"
+
+
 def build_smart_first_comment(
     platform: str,
     language: str,
@@ -136,7 +145,7 @@ def build_smart_first_comment(
 ) -> str:
     """Build native, topic-specific first comment obeying platform link rules."""
     lang = (language or "en").lower()
-    clean_topic = re.sub(r"https?://\S+|www\.\S+", "", (topic or "this discovery").strip()).strip()
+    clean_topic = clean_localized_topic(topic)
     if platform == "youtube":
         tmpl = YT_COMMENT_TEMPLATES.get(lang, YT_COMMENT_TEMPLATES["en"])
         body = tmpl.format(topic=clean_topic)
@@ -330,6 +339,27 @@ def _is_deleted_or_unavailable_error(err_str: str) -> bool:
     return any(m in lower for m in markers)
 
 
+def _youtube_already_commented(youtube: Any, my_channel_id: str, video_id: str) -> bool:
+    """Return True if our own channel already has a top-level comment on this video."""
+    if not my_channel_id:
+        return False
+    try:
+        resp = youtube.commentThreads().list(
+            part="snippet",
+            videoId=video_id,
+            maxResults=50,
+            textFormat="plainText",
+        ).execute()
+        for item in resp.get("items") or []:
+            top = (item.get("snippet") or {}).get("topLevelComment") or {}
+            author_id = ((top.get("snippet") or {}).get("authorChannelId") or {}).get("value", "")
+            if author_id == my_channel_id:
+                return True
+    except Exception:
+        pass
+    return False
+
+
 def _post_youtube_comment(channel: Dict[str, Any], video_id: str, comment_text: str) -> None:
     refresh_token = os.getenv(channel["youtube_token_env"], "").strip()
     client_id = os.getenv("YOUTUBE_CLIENT_ID", "").strip()
@@ -352,6 +382,20 @@ def _post_youtube_comment(channel: Dict[str, Any], video_id: str, comment_text: 
     )
     creds.refresh(Request())
     youtube = build("youtube", "v3", credentials=creds, cache_discovery=False)
+
+    # Pre-post duplicate check: skip insert if our own channel already commented
+    my_channel_id = ""
+    try:
+        mine = youtube.channels().list(part="id", mine=True).execute()
+        items = mine.get("items") or []
+        if items:
+            my_channel_id = str(items[0].get("id", "")).strip()
+    except Exception:
+        pass
+    if _youtube_already_commented(youtube, my_channel_id, video_id):
+        logger.info("Skipping duplicate YT comment for %s (%s): already commented.", video_id, channel["language"])
+        return
+
     youtube.commentThreads().insert(
         part="snippet",
         body={
@@ -367,10 +411,33 @@ def _post_youtube_comment(channel: Dict[str, Any], video_id: str, comment_text: 
     ).execute()
 
 
+def _facebook_already_commented(page_id: str, page_token: str, video_id: str) -> bool:
+    """Return True if our own Page ID already commented on this post/video."""
+    if not page_id:
+        return False
+    try:
+        resp = requests.get(
+            f"{GRAPH_URL}/{video_id}/comments",
+            params={"fields": "id,from", "limit": 50, "access_token": page_token},
+            timeout=20,
+        )
+        if resp.ok:
+            for c in (resp.json() or {}).get("data") or []:
+                if str((c.get("from") or {}).get("id", "")) == str(page_id):
+                    return True
+    except Exception:
+        pass
+    return False
+
+
 def _post_facebook_comment(channel: Dict[str, Any], video_id: str, comment_text: str) -> None:
     page_token = os.getenv(channel["fb_token_env"], "").strip()
+    page_id = os.getenv(channel["fb_page_id_env"], "").strip()
     if not page_token:
         raise RuntimeError("pages_manage_engagement missing: Facebook token not configured")
+    if _facebook_already_commented(page_id, page_token, video_id):
+        logger.info("Skipping duplicate FB comment for %s (%s): already commented.", video_id, channel["language"])
+        return
     resp = requests.post(
         f"{GRAPH_URL}/{video_id}/comments",
         data={"message": comment_text, "access_token": page_token},

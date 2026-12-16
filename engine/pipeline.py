@@ -14,7 +14,7 @@ from typing import Any, Dict, List, Optional
 import requests
 
 from engine.audio_mixer import mix_voice_with_ambient
-from engine.comments_queue import enqueue_pending_comment
+from engine.comments_queue import clean_localized_topic, enqueue_pending_comment
 from engine.config import (
     BDT_TZ,
     FORMAT_SPECS,
@@ -343,6 +343,11 @@ def run_pipeline(
             fb_info = pub_res.get("facebook", {})
 
             if not dry_run:
+                comment_topic = (
+                    item["topic"]
+                    if ch["language"] == "en"
+                    else (clean_localized_topic(sd["title"]) or item["topic"])
+                )
                 try:
                     if yt_info.get("status") == "scheduled" and yt_info.get("video_id"):
                         enqueue_pending_comment(
@@ -350,7 +355,7 @@ def run_pipeline(
                             language=ch["language"],
                             video_id=yt_info.get("video_id"),
                             publish_at_utc=yt_info.get("publish_at"),
-                            topic=item["topic"],
+                            topic=comment_topic,
                             format_type=format_type,
                             playlist_url=yt_info.get("playlist_url"),
                         )
@@ -363,7 +368,7 @@ def run_pipeline(
                             language=ch["language"],
                             video_id=fb_info.get("video_id"),
                             publish_at_utc=fb_info.get("publish_at"),
-                            topic=item["topic"],
+                            topic=comment_topic,
                             format_type=format_type,
                         )
                 except Exception:

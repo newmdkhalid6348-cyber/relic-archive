@@ -7,7 +7,11 @@ from pathlib import Path
 from unittest.mock import patch
 
 from engine.comments_queue import (
+    _facebook_already_commented,
+    _post_facebook_comment,
+    _youtube_already_commented,
     build_smart_first_comment,
+    clean_localized_topic,
     enqueue_pending_comment,
     load_pending_comments,
     process_pending_comments,
@@ -28,7 +32,11 @@ from engine.media_fetcher import (
     is_clean_inanimate_hit,
     sanitize_flux_prompt,
 )
-from engine.playlists import add_video_to_master_playlist, load_playlists_cache
+from engine.playlists import (
+    add_video_to_master_playlist,
+    get_cached_playlist_url,
+    load_playlists_cache,
+)
 from engine.publisher import (
     Publisher,
     sanitize_facebook_reel_caption,
@@ -415,7 +423,8 @@ def test_clean_titles_no_chapters_and_clean_fb_reel_captions() -> None:
     assert len([ln for ln in fb_cap.splitlines() if ln.strip()]) == 2
 
 
-def test_master_playlist_creation_and_cache_reuse(tmp_path: Path) -> None:
+def test_master_playlist_creation_and_cache_reuse(tmp_path: Path, monkeypatch) -> None:
+    monkeypatch.delenv("YOUTUBE_PLAYLIST_ID", raising=False)
     cache_path = tmp_path / "playlists_cache.json"
     ch = get_channels("all")[0]
     created_calls = {"pl": 0, "item": 0}
@@ -554,6 +563,44 @@ def test_smart_first_comment_queue_lifecycle_and_alerts(tmp_path: Path, monkeypa
     assert len(alerts) == 2  # Only +1 for YouTube; Facebook stays silent!
     assert "yt_long_2" in alerts[1]
     assert load_pending_comments(queue_path) == []
+
+
+def test_prepost_duplicate_checks_localized_topic_and_playlist_env(tmp_path: Path, monkeypatch) -> None:
+    assert clean_localized_topic("El Misterio de Yonaguni (Parte 2/5) #Shorts") == "El Misterio de Yonaguni"
+    assert clean_localized_topic("失われた古代都市の謎 (第1話/全5回)") == "失われた古代都市の謎"
+
+    # Pre-post YouTube duplicate check
+    class FakeExec:
+        def __init__(self, data):
+            self._data = data
+
+        def execute(self):
+            return self._data
+
+    class FakeCT:
+        def list(self, **kwargs):
+            return FakeExec({"items": [{"snippet": {"topLevelComment": {"snippet": {"authorChannelId": {"value": "UC_ME"}}}}}]})
+
+    fake_yt = type("FakeYT", (), {"commentThreads": lambda self: FakeCT()})()
+    assert _youtube_already_commented(fake_yt, "UC_ME", "vid_123")
+    assert not _youtube_already_commented(fake_yt, "UC_OTHER", "vid_123")
+
+    # Pre-post Facebook duplicate check skips POST
+    monkeypatch.setenv("FB_PAGE_ID_ES", "PAGE_ES_1")
+    monkeypatch.setenv("FB_PAGE_ACCESS_TOKEN_ES", "fb-tok-es")
+    ch_es = [c for c in get_channels("all") if c["language"] == "es"][0]
+    fake_get = type("Resp", (), {"ok": True, "json": staticmethod(lambda: {"data": [{"id": "c1", "from": {"id": "PAGE_ES_1"}}]})})()
+    with patch("engine.comments_queue.requests.get", return_value=fake_get), patch(
+        "engine.comments_queue.requests.post"
+    ) as mock_post:
+        assert _facebook_already_commented("PAGE_ES_1", "fb-tok-es", "fb_vid_1")
+        _post_facebook_comment(ch_es, "fb_vid_1", "Hola")
+        assert not mock_post.called
+
+    # Playlist env lookup works even when cache file does not exist
+    monkeypatch.setenv("YOUTUBE_PLAYLIST_ID_DE", "PL_DE_ENV")
+    assert get_cached_playlist_url("de", cache_path=tmp_path / "missing.json") == "https://www.youtube.com/playlist?list=PL_DE_ENV"
+
 
 
 

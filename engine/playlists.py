@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import json
 import logging
+import os
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Dict, Optional
@@ -71,10 +72,18 @@ def save_playlists_cache(
         logger.warning("Could not save playlists cache %s: %s", cache_path, exc)
 
 
+def get_playlist_env_name(language: str) -> str:
+    lang = (language or "en").strip().lower()
+    return "YOUTUBE_PLAYLIST_ID" if lang == "en" else f"YOUTUBE_PLAYLIST_ID_{lang.upper()}"
+
+
 def get_cached_playlist_url(
     language: str,
     cache_path: Path = PLAYLISTS_CACHE_PATH,
 ) -> Optional[str]:
+    env_pid = os.getenv(get_playlist_env_name(language), "").strip()
+    if env_pid:
+        return f"https://www.youtube.com/playlist?list={env_pid}"
     cache = load_playlists_cache(cache_path)
     entry = cache.get(language)
     if isinstance(entry, dict) and entry.get("playlist_id"):
@@ -105,6 +114,18 @@ def ensure_master_playlist(
             "title": str(cached.get("title") or target_title),
             "url": f"https://www.youtube.com/playlist?list={pid}",
         }
+
+    env_pid = os.getenv(get_playlist_env_name(lang), "").strip()
+    if env_pid:
+        entry = {
+            "playlist_id": env_pid,
+            "title": target_title,
+            "url": f"https://www.youtube.com/playlist?list={env_pid}",
+            "updated_at": datetime.now(timezone.utc).isoformat(),
+        }
+        cache[lang] = entry
+        save_playlists_cache(cache, cache_path)
+        return entry
 
     # Check existing playlists via playlists.list(mine=True) to prevent duplicates
     found_id: Optional[str] = None
