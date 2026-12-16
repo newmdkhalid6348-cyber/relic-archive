@@ -1675,6 +1675,31 @@
       "youtube_video_id": "bO9jUpXGD6Q",
       "facebook_video_id": "2439695530158758",
       "recorded_at": "2026-12-16T22:31:30.877636+00:00"
+    },
+    {
+      "language": "ko",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The Anomalous 3,000-Year-Old Electric Blue Glass Beads of Le Grand Pressigny",
+      "normalized_title": "3천 년 전 전기 블루 글라스 현대 기술의 미스터리 5부 5부",
+      "title": "3천 년 전 전기 블루 글라스, 현대 기술의 미스터리 5부/5부",
+      "description": "프랑스 르 그랑 프레시니에서 발견된 의문의 전기 블루 글라스 비즈. 3,000년 전의 기술로는 도저히 설명할 수 없는 기묘한 물리적 특성이 드러났습니다. 고대 문명의 잃어버린 과학인지, 아니면 더 거대한 비밀이 숨겨진 걸까요? 역사의 뒤편에 감춰진 진실을 추적합니다.\n\n#고대유물 #오파츠 #미스터리 #르그랑프레시니 #고대과학",
+      "description_signature": "725c29c8cc9cc6bd",
+      "hashtags": [
+        "#고대유물",
+        "#오파츠",
+        "#미스터리",
+        "#르그랑프레시니",
+        "#고대과학"
+      ],
+      "script_hash": "272770808a597250d68e4f00f0a857578e24af33e37c31f5c257c9260bcfcf66",
+      "series_id": "ko_20261215_1005",
+      "episode_num": 5,
+      "publish_date_bdt": "2026-12-17",
+      "publish_at_utc": "2026-12-17T04:10:00+00:00",
+      "youtube_video_id": "ZqheSCTZBzw",
+      "facebook_video_id": "1504419348457844",
+      "recorded_at": "2026-12-16T22:49:27.658981+00:00"
     }
   ],
   "series_state": {
@@ -1710,9 +1735,9 @@
     },
     "ko": {
       "series_id": "ko_20261215_1005",
-      "episode": 4,
+      "episode": 5,
       "theme": "The Anomalous 2,000-Year-Old Baghdad Battery Clay Jars",
-      "updated_at": "2026-12-16T09:06:32.844435+00:00"
+      "updated_at": "2026-12-16T22:49:27.658989+00:00"
     },
     "de": {
       "series_id": "de_20261215_1721",

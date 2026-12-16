@@ -495,6 +495,13 @@
       "format_type": "short",
       "region": "auto",
       "created_at": "2026-12-16T22:17:17.759831+00:00"
+    },
+    {
+      "topic": "The Anomalous 3,000-Year-Old Electric Blue Glass Beads of Le Grand Pressigny",
+      "normalized_topic": "the anomalous 3 000 year old electric blue glass beads of le grand pressigny",
+      "format_type": "short",
+      "region": "auto",
+      "created_at": "2026-12-16T22:41:51.061453+00:00"
     }
   ],
   "videos": [
@@ -1793,6 +1800,22 @@
       "facebook_video_id": "2439695530158758",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-17T03:40:00+00:00"
+    },
+    {
+      "id": "447ad31d-b7f1-44ed-b29b-272debd87201",
+      "created_at": "2026-12-16T22:49:27.661000+00:00",
+      "run_id": "20261216_2241_7fd369",
+      "topic": "The Anomalous 3,000-Year-Old Electric Blue Glass Beads of Le Grand Pressigny",
+      "language": "ko",
+      "format_type": "short",
+      "title": "3천 년 전 전기 블루 글라스, 현대 기술의 미스터리 5부/5부",
+      "duration_seconds": 36.74,
+      "youtube_video_id": "ZqheSCTZBzw",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-17T04:10:00+00:00",
+      "facebook_video_id": "1504419348457844",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-17T04:10:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -2921,7 +2944,18 @@
     "pixabay:2800935",
     "pixabay:4896011",
     "pixabay:4950141",
-    "pixabay:3357137"
+    "pixabay:3357137",
+    "pixabay:2018925",
+    "pixabay:6106129",
+    "pixabay:286303",
+    "pixabay:484699",
+    "pixabay:359970",
+    "pixabay:1890746",
+    "pixabay:1958394",
+    "pixabay:2387501",
+    "pixabay:8881470",
+    "pixabay:1837212",
+    "pixabay:1164518"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -3484,6 +3518,14 @@
       "message": "Started 20261216_2216_1dfa9a: The 2,000-Year-Old Anomalous Metallurgical Purity of the Iron Pillar of Delhi (short_1/short/ja)",
       "metadata": {},
       "created_at": "2026-12-16T22:17:17.761432+00:00"
+    },
+    {
+      "run_id": "20261216_2241_7fd369",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261216_2241_7fd369: The Anomalous 3,000-Year-Old Electric Blue Glass Beads of Le Grand Pressigny (short_1/short/ko)",
+      "metadata": {},
+      "created_at": "2026-12-16T22:41:51.064202+00:00"
     }
   ]
 }
