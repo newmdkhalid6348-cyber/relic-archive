@@ -1175,6 +1175,31 @@
       "youtube_video_id": "pRFktSW7pFY",
       "facebook_video_id": "1398358605571750",
       "recorded_at": "2026-12-15T23:35:01.539762+00:00"
+    },
+    {
+      "language": "ja",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The Complex Micro-Hydraulic Engineering of Peru's Sayhuite Monolith",
+      "normalized_title": "失われた超技術 サイフテ遺跡の驚異的マイクロ水路 第3話 全5回",
+      "title": "失われた超技術！サイフテ遺跡の驚異的マイクロ水路 第3話/全5回",
+      "description": "ペルーのジャングル奥地に眠る巨大なサフイテ石像。そこには現代科学をも凌駕する、精密なマイクロ水路が刻まれていました。古代人はなぜ、肉眼では捉えられないほどの微細な流体制御を必要としたのでしょうか。\n\n失われた超文明の謎に迫る全5回シリーズの第3話。この微小水理学が指し示す驚愕の目的に迫ります。チャンネルをフォローして次回の衝撃の真実をお見逃しなく。\n\n#サイフテ遺跡 #オーパーツ #古代水理学 #禁断の考古学 #超古代文明",
+      "description_signature": "6dfedee94166803a",
+      "hashtags": [
+        "#サイフテ遺跡",
+        "#オーパーツ",
+        "#古代水理学",
+        "#禁断の考古学",
+        "#超古代文明"
+      ],
+      "script_hash": "98e062169583633143da2305298b3f7ec178da3b53abe3e71da304f49860a501",
+      "series_id": "ja_20261215_0942",
+      "episode_num": 3,
+      "publish_date_bdt": "2026-12-16",
+      "publish_at_utc": "2026-12-16T09:40:00+00:00",
+      "youtube_video_id": "cYFLOFVMDds",
+      "facebook_video_id": "2100300760687771",
+      "recorded_at": "2026-12-16T04:28:49.042908+00:00"
     }
   ],
   "series_state": {
@@ -1204,9 +1229,9 @@
     },
     "ja": {
       "series_id": "ja_20261215_0942",
-      "episode": 2,
+      "episode": 3,
       "theme": "The Mysterious Carved Petrospheres of Prehistoric Scotland",
-      "updated_at": "2026-12-15T23:02:01.665253+00:00"
+      "updated_at": "2026-12-16T04:28:49.042919+00:00"
     },
     "ko": {
       "series_id": "ko_20261215_1005",
