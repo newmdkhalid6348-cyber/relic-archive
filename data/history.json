@@ -1325,6 +1325,31 @@
       "youtube_video_id": "-x9CUnCdSmo",
       "facebook_video_id": "2175440076398218",
       "recorded_at": "2026-12-16T08:16:32.102603+00:00"
+    },
+    {
+      "language": "ja",
+      "slot_type": "short_3",
+      "format_type": "short",
+      "topic": "The Anomalous 2,500-Year-Old Iron Pillar of Heliodorus",
+      "normalized_title": "2500年錆びない古代の鉄柱 現代科学を拒むオーパーツの謎 第4話 全5回",
+      "title": "2500年錆びない古代の鉄柱…現代科学を拒むオーパーツの謎 第4話/全5回",
+      "description": "🎬 本編の完全調査動画はこちら: https://www.youtube.com/watch?v=wba9G7wnBxo\n\nインドの地に佇むヘリオドロスの鉄柱。2500年以上もの歳月、雨風に晒されながらも一切の錆を寄せ付けないこの建造物は、現代科学の常識を覆す未知のオーパーツです。\n\nなぜ古代人は現代すら凌駕する鉄の精錬技術を持っていたのか？鉄柱に刻まれた異国の碑文と最新分析が明かす衝撃の事実。完全版の考察動画は下部リンクからご視聴いただけます。\n\n#ヘリオドロスの鉄柱 #オーパーツ #古代文明 #オーパーツの謎 #古代の叡智",
+      "description_signature": "b6a7f25cf2992f53",
+      "hashtags": [
+        "#ヘリオドロスの鉄柱",
+        "#オーパーツ",
+        "#古代文明",
+        "#オーパーツの謎",
+        "#古代の叡智"
+      ],
+      "script_hash": "6b1709ca459a52554d0326ac7d4eb710e8c7e19b4e97586bb30f85f0e2524837",
+      "series_id": "ja_20261215_0942",
+      "episode_num": 4,
+      "publish_date_bdt": "2026-12-16",
+      "publish_at_utc": "2026-12-16T13:40:00+00:00",
+      "youtube_video_id": "j_LaUm-hwJU",
+      "facebook_video_id": "1156106780395284",
+      "recorded_at": "2026-12-16T08:40:48.182135+00:00"
     }
   ],
   "series_state": {
@@ -1354,9 +1379,9 @@
     },
     "ja": {
       "series_id": "ja_20261215_0942",
-      "episode": 3,
+      "episode": 4,
       "theme": "The Mysterious Carved Petrospheres of Prehistoric Scotland",
-      "updated_at": "2026-12-16T04:28:49.042919+00:00"
+      "updated_at": "2026-12-16T08:40:48.182144+00:00"
     },
     "ko": {
       "series_id": "ko_20261215_1005",

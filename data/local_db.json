@@ -397,6 +397,13 @@
       "format_type": "short",
       "region": "auto",
       "created_at": "2026-12-16T08:04:10.938824+00:00"
+    },
+    {
+      "topic": "The Anomalous 20,000-Year-Old Aluminum Wedge of Aiud",
+      "normalized_topic": "the anomalous 20 000 year old aluminum wedge of aiud",
+      "format_type": "short",
+      "region": "auto",
+      "created_at": "2026-12-16T08:34:34.611667+00:00"
     }
   ],
   "videos": [
@@ -1471,6 +1478,22 @@
       "facebook_video_id": "2175440076398218",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-16T13:10:00+00:00"
+    },
+    {
+      "id": "4992c632-e1ed-43fb-83a7-2dfe27119172",
+      "created_at": "2026-12-16T08:40:48.183373+00:00",
+      "run_id": "20261216_0833_66bff7",
+      "topic": "The Anomalous 2,500-Year-Old Iron Pillar of Heliodorus",
+      "language": "ja",
+      "format_type": "short",
+      "title": "2500年錆びない古代の鉄柱…現代科学を拒むオーパーツの謎 第4話/全5回",
+      "duration_seconds": 39.17,
+      "youtube_video_id": "j_LaUm-hwJU",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-16T13:40:00+00:00",
+      "facebook_video_id": "1156106780395284",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-16T13:40:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -2776,6 +2799,14 @@
       "message": "Started 20261216_0803_338efd: The Anomalous 2,000-Year-Old Roman Dodecahedron Artifacts (short_1/short/es)",
       "metadata": {},
       "created_at": "2026-12-16T08:04:10.941302+00:00"
+    },
+    {
+      "run_id": "20261216_0833_66bff7",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261216_0833_66bff7: The Anomalous 20,000-Year-Old Aluminum Wedge of Aiud (short_3/short/ja)",
+      "metadata": {},
+      "created_at": "2026-12-16T08:34:34.613530+00:00"
     }
   ]
 }
