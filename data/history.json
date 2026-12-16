@@ -1300,6 +1300,31 @@
       "youtube_video_id": "mLUbh4R3awo",
       "facebook_video_id": "1473439514896109",
       "recorded_at": "2026-12-16T07:59:57.546505+00:00"
+    },
+    {
+      "language": "es",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The Anomalous 2,000-Year-Old Roman Dodecahedron Artifacts",
+      "normalized_title": "el enigma del bronce romano parte 4 5",
+      "title": "El Enigma del Bronce Romano: Parte 4/5",
+      "description": "Explora las teorías más intrigantes sobre el dodecaedro romano. Desde calendarios solares hasta herramientas de agrimensura secreta, estos objetos desafían nuestra comprensión de la ingeniería antigua.\n\n¿Por qué los romanos guardaron silencio sobre su uso? Descubre el conocimiento esotérico detrás de estas piezas de bronce únicas en el mundo. #DodecaedroRomano #ArqueologiaProhibida #MisteriosHistoricos #ReliquiasAntiguas #EnigmasDelPasado",
+      "description_signature": "9cc620c7438ab2e0",
+      "hashtags": [
+        "#DodecaedroRomano",
+        "#ArqueologiaProhibida",
+        "#MisteriosHistoricos",
+        "#ReliquiasAntiguas",
+        "#EnigmasDelPasado"
+      ],
+      "script_hash": "a48ee180ef971fafe2a9083f69dc55780aa204126b2791011ef36c0f303b2080",
+      "series_id": "es_20261215_0914",
+      "episode_num": 4,
+      "publish_date_bdt": "2026-12-16",
+      "publish_at_utc": "2026-12-16T13:10:00+00:00",
+      "youtube_video_id": "-x9CUnCdSmo",
+      "facebook_video_id": "2175440076398218",
+      "recorded_at": "2026-12-16T08:16:32.102603+00:00"
     }
   ],
   "series_state": {
@@ -1311,9 +1336,9 @@
     },
     "es": {
       "series_id": "es_20261215_0914",
-      "episode": 3,
+      "episode": 4,
       "theme": "The Acoustic Anomalies of Malta's Prehistoric Ħal-Saflieni Hypogeum",
-      "updated_at": "2026-12-15T20:06:46.668354+00:00"
+      "updated_at": "2026-12-16T08:16:32.102615+00:00"
     },
     "pt": {
       "series_id": "pt_20261215_1703",
