@@ -446,6 +446,13 @@
       "format_type": "deep_dive",
       "region": "auto",
       "created_at": "2026-12-16T14:39:47.523706+00:00"
+    },
+    {
+      "topic": "The Anomalous Lead-Inlay Patterns of the Neolithic Tărtăria Tablets",
+      "normalized_topic": "the anomalous lead inlay patterns of the neolithic t rt ria tablets",
+      "format_type": "short",
+      "region": "auto",
+      "created_at": "2026-12-16T16:15:08.333710+00:00"
     }
   ],
   "videos": [
@@ -1632,6 +1639,22 @@
       "facebook_video_id": "2128014651921118",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-16T19:55:00+00:00"
+    },
+    {
+      "id": "5a3afbf5-005f-42a4-b779-5af1e805e921",
+      "created_at": "2026-12-16T16:22:52.860740+00:00",
+      "run_id": "20261216_1614_1bb08b",
+      "topic": "The Anomalous Lead-Inlay Patterns of the Neolithic Tărtăria Tablets",
+      "language": "pt",
+      "format_type": "short",
+      "title": "O Mistério do Chumbo: Tărtăria Parte 4/5",
+      "duration_seconds": 35.02,
+      "youtube_video_id": "YNWqAREPGQ0",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-16T21:40:00+00:00",
+      "facebook_video_id": "3726694257486933",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-16T21:40:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -2573,7 +2596,19 @@
     "pixabay:4428919",
     "pixabay:1393979",
     "pixabay:8870962",
-    "pixabay:4081947"
+    "pixabay:4081947",
+    "pixabay:8222919",
+    "pixabay:3647834",
+    "pixabay:4629943",
+    "pixabay:2824248",
+    "pixabay:298243",
+    "pixabay:6769948",
+    "pixabay:3746653",
+    "pixabay:3489394",
+    "pixabay:5129279",
+    "pixabay:4498253",
+    "pixabay:6573",
+    "pixabay:9348003"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -3080,6 +3115,14 @@
       "message": "Started 20261216_1438_db2778: The Unexplained 2,000-Year-Old Mica Shielding of Teotihuacán (long/deep_dive/fr)",
       "metadata": {},
       "created_at": "2026-12-16T14:39:47.526104+00:00"
+    },
+    {
+      "run_id": "20261216_1614_1bb08b",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261216_1614_1bb08b: The Anomalous Lead-Inlay Patterns of the Neolithic Tărtăria Tablets (short_2/short/pt)",
+      "metadata": {},
+      "created_at": "2026-12-16T16:15:08.335512+00:00"
     }
   ]
 }
