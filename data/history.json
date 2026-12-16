@@ -1452,29 +1452,29 @@
       "recorded_at": "2026-12-16T12:43:05.961081+00:00"
     },
     {
-      "language": "es",
-      "slot_type": "short_2",
-      "format_type": "short",
-      "topic": "The Prehistoric Optical Polishing of Peru's Nazca Obsidian Mirrors",
-      "normalized_title": "tecnología imposible de nazca espejos perfectos parte 5 5",
-      "title": "Tecnología imposible de Nazca: Espejos perfectos | Parte 5/5",
-      "description": "Cerramos el misterio de la obsidiana de Nazca. ¿Cómo lograron una precisión óptica de nivel industrial sin herramientas metálicas ni electricidad? Esta es la evidencia final que la arqueología convencional prefiere ignorar.\n\nDescubre el origen prohibido de esta tecnología antigua y por qué el conocimiento técnico de estas civilizaciones parece haber desaparecido repentinamente del registro histórico. #ObsidianaNazca #ArqueologiaProhibida #MisteriosPeruanos #TecnologiaAncestral #EnigmasHistoricos",
-      "description_signature": "98ed61a199a3d381",
+      "language": "de",
+      "slot_type": "long",
+      "format_type": "deep_dive",
+      "topic": "The Anomalous Metallurgical Purity of the 1,500-Year-Old Indian Votive Swords of Khairagarh",
+      "normalized_title": "das 1 500 jahre alte metall rätsel von khairagarh",
+      "title": "Das 1.500 Jahre alte Metall-Rätsel von Khairagarh",
+      "description": "Tauchen Sie ein in eines der bizarrsten Rätsel der Archäometallurgie, das Experten seit Jahrzehnten vor ein unlösbares Problem stellt. In den Tiefen Zentralindiens entdeckte Votivwaffen aus dem 5. Jahrhundert weisen einen Reinheitsgrad auf, den moderne Industrieöfen eigentlich erst seit der industriellen Revolution erreichen können. Wie war es einer angeblich 'primitiven' Zivilisation möglich, eine absolut schlackenfreie Legierung von kosmischer Reinheit zu erschaffen, die jeglicher irdischen Oxidation trotzt? Begleiten Sie uns auf eine fesselnde Spurensuche jenseits der etablierten Geschichts",
+      "description_signature": "d57a6d443c96dbec",
       "hashtags": [
-        "#ObsidianaNazca",
-        "#ArqueologiaProhibida",
-        "#MisteriosPeruanos",
-        "#TecnologiaAncestral",
-        "#EnigmasHistoricos"
+        "#KhairagarhSchwerter",
+        "#VerboteneArchäologie",
+        "#AlteMetalle",
+        "#IndiensGeheimnisse",
+        "#VerloreneZivilisationen"
       ],
-      "script_hash": "d6bd687131cd3775ec2c3ff473d62099c5d3387a375bb3cc9ec50b4e5933325a",
-      "series_id": "es_20261215_0914",
-      "episode_num": 5,
+      "script_hash": "1f5581bf0e7b973581d81df8b530244cb2a8af3f756755e0c2e63b653c10ebba",
+      "series_id": null,
+      "episode_num": null,
       "publish_date_bdt": "2026-12-17",
       "publish_at_utc": "2026-12-16T19:40:00+00:00",
-      "youtube_video_id": "KnXsKsG6kWM",
-      "facebook_video_id": "2296264361270717",
-      "recorded_at": "2026-12-16T14:36:28.812091+00:00"
+      "youtube_video_id": "M6wzevsRs80",
+      "facebook_video_id": "1885238589349949",
+      "recorded_at": "2026-12-16T15:09:42.439390+00:00"
     }
   ],
   "series_state": {
