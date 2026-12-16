@@ -467,6 +467,13 @@
       "format_type": "deep_dive",
       "region": "auto",
       "created_at": "2026-12-16T18:09:18.128201+00:00"
+    },
+    {
+      "topic": "The Forbidden Roman Head of Tecaxic-Calixtlahuaca",
+      "normalized_topic": "the forbidden roman head of tecaxic calixtlahuaca",
+      "format_type": "short",
+      "region": "auto",
+      "created_at": "2026-12-16T19:21:00.872970+00:00"
     }
   ],
   "videos": [
@@ -1701,6 +1708,22 @@
       "facebook_video_id": "1637373180981539",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-16T23:40:00+00:00"
+    },
+    {
+      "id": "8b06ffc3-e69a-4193-abf8-8d80a58498b4",
+      "created_at": "2026-12-16T19:32:50.246857+00:00",
+      "run_id": "20261216_1920_8edda4",
+      "topic": "The Prehistoric Seismic Engineering and Acoustic Anomalies of Peru's Marcahuasi Stone Forest",
+      "language": "es",
+      "format_type": "short",
+      "title": "¿Tecnología sónica en Perú? Parte 1/5",
+      "duration_seconds": 33.72,
+      "youtube_video_id": "FcPVfB8yn6o",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-17T00:40:00+00:00",
+      "facebook_video_id": "1940472181083698",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-17T00:40:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -2784,7 +2807,18 @@
     "pixabay:230014",
     "pixabay:8598424",
     "pixabay:789619",
-    "pixabay:932693"
+    "pixabay:932693",
+    "pixabay:7115375",
+    "pixabay:2725921",
+    "pixabay:5977418",
+    "pixabay:6362296",
+    "pixabay:2458500",
+    "pixabay:213643",
+    "pixabay:3303371",
+    "pixabay:4559617",
+    "pixabay:4382412",
+    "pixabay:987714",
+    "pixabay:2902709"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -3315,6 +3349,14 @@
       "message": "Started 20261216_1808_0c8c93: The Cryptic 2,500-Year-Old Etruscan Bronze Liver of Piacenza (long/deep_dive/pt)",
       "metadata": {},
       "created_at": "2026-12-16T18:09:18.130751+00:00"
+    },
+    {
+      "run_id": "20261216_1920_8edda4",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261216_1920_8edda4: The Forbidden Roman Head of Tecaxic-Calixtlahuaca (short_3/short/es)",
+      "metadata": {},
+      "created_at": "2026-12-16T19:21:00.874835+00:00"
     }
   ]
 }

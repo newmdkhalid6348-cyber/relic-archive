@@ -1575,6 +1575,31 @@
       "youtube_video_id": "6Jh5A3K37g4",
       "facebook_video_id": "1637373180981539",
       "recorded_at": "2026-12-16T19:00:17.689683+00:00"
+    },
+    {
+      "language": "es",
+      "slot_type": "short_3",
+      "format_type": "short",
+      "topic": "The Prehistoric Seismic Engineering and Acoustic Anomalies of Peru's Marcahuasi Stone Forest",
+      "normalized_title": "tecnología sónica en perú parte 1 5",
+      "title": "¿Tecnología sónica en Perú? Parte 1/5",
+      "description": "🎬 Mira la investigación completa aquí: https://www.youtube.com/watch?v=gs3FWFfm14Y\n\nDescubre los secretos mejor guardados del bosque de piedra de Marcahuasi y su ingeniería sónica inexplicable. ¿Qué civilización antigua esculpió estas formaciones imposibles en los Andes peruanos?\n\nMira el video completo en el canal para conocer toda la verdad detrás de este misterio arqueológico.\n\n#Marcahuasi #ArqueologiaProhibida #MisteriosDePeruu #AntiguasCivilizaciones #IngenieriaSonica",
+      "description_signature": "fce07a6414d2ac08",
+      "hashtags": [
+        "#Marcahuasi",
+        "#ArqueologiaProhibida",
+        "#MisteriosDePeruu",
+        "#AntiguasCivilizaciones",
+        "#IngenieriaSonica"
+      ],
+      "script_hash": "dbebcaf4a2d0bff0881dc1167bcd2a57c241bf770455ed9359975f2e84e586af",
+      "series_id": "es_20261216_1921",
+      "episode_num": 1,
+      "publish_date_bdt": "2026-12-17",
+      "publish_at_utc": "2026-12-17T00:40:00+00:00",
+      "youtube_video_id": "FcPVfB8yn6o",
+      "facebook_video_id": "1940472181083698",
+      "recorded_at": "2026-12-16T19:32:50.245231+00:00"
     }
   ],
   "series_state": {
@@ -1585,10 +1610,10 @@
       "updated_at": "2026-12-16T16:35:13.428025+00:00"
     },
     "es": {
-      "series_id": "es_20261215_0914",
-      "episode": 5,
-      "theme": "The Acoustic Anomalies of Malta's Prehistoric Ħal-Saflieni Hypogeum",
-      "updated_at": "2026-12-16T14:36:28.812098+00:00"
+      "series_id": "es_20261216_1921",
+      "episode": 1,
+      "theme": "The Forbidden Roman Head of Tecaxic-Calixtlahuaca",
+      "updated_at": "2026-12-16T19:32:50.245242+00:00"
     },
     "pt": {
       "series_id": "pt_20261215_1703",
