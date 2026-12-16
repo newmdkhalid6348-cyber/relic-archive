@@ -1502,29 +1502,29 @@
       "recorded_at": "2026-12-16T15:29:29.038782+00:00"
     },
     {
-      "language": "fr",
-      "slot_type": "short_3",
-      "format_type": "short",
-      "topic": "The Unexplained 2,000-Year-Old Mica Shielding of Teotihuacán",
-      "normalized_title": "le secret sous la pyramide partie 1 5",
-      "title": "Le secret sous la Pyramide (Partie 1/5)",
-      "description": "🎬 Regardez l'enquête complète ici : https://www.youtube.com/watch?v=ji8VY5A3j2I\n\nPourquoi les bâtisseurs de Teotihuacán ont-ils scellé des tonnes de mica sous leurs sols ? Ce minéral, utilisé aujourd'hui comme isolant thermique de pointe, n'avait aucune utilité décorative à cette époque.\n\nDécouvrez l'énigme qui défie l'archéologie moderne. S'agissait-il d'une centrale énergétique ou d'un bouclier contre une force oubliée ? La réponse est dans notre enquête complète.\n\n#Teotihuacan #ArcheologieInterdite #MystereAntique #CivilisationPerdue #MicaSecret",
-      "description_signature": "f28c47749cb206b6",
+      "language": "es",
+      "slot_type": "long",
+      "format_type": "deep_dive",
+      "topic": "The Prehistoric Seismic Engineering and Acoustic Anomalies of Peru's Marcahuasi Stone Forest",
+      "normalized_title": "marcahuasi quién talló esta tecnología sónica ancestral en perú",
+      "title": "Marcahuasi: ¿Quién talló esta tecnología sónica ancestral en Perú?",
+      "description": "Adéntrate en las profundidades de la meseta de Marcahuasi, donde la geología convencional se desmorona ante la evidencia de una ingeniería sísmica que desafía los libros de historia. Analizamos las extrañas formaciones rocosas que funcionan como gigantescos diapasones naturales, sugiriendo que esta civilización perdida poseía una comprensión avanzada de la frecuencia y la resonancia acústica, diseñadas para resistir cataclismos tectónicos hace milenios.\n\nMás allá de la piedra, exploramos el enigma de los ecos imposibles y los patrones de tallado que no encajan con la tecnología de la era neolí",
+      "description_signature": "b8be861cd0424edb",
       "hashtags": [
-        "#Teotihuacan",
-        "#ArcheologieInterdite",
-        "#MystereAntique",
-        "#CivilisationPerdue",
-        "#MicaSecret"
+        "#MarcahuasiMisterio",
+        "#IngenieríaAncestral",
+        "#ArqueologíaProhibida",
+        "#EcosDelPasado",
+        "#PerúEsotérico"
       ],
-      "script_hash": "5393f6b546ddf65632c00218a27af99d387038208feebc8754c22a8037aee3f2",
-      "series_id": "fr_20261216_1622",
-      "episode_num": 1,
+      "script_hash": "2fa031d8ef89076e940230cae4b83ee1b2a1f286f295f405c9b62551598368cc",
+      "series_id": null,
+      "episode_num": null,
       "publish_date_bdt": "2026-12-17",
-      "publish_at_utc": "2026-12-16T21:55:00+00:00",
-      "youtube_video_id": "PQfqsVyyHuI",
-      "facebook_video_id": "1846418916585247",
-      "recorded_at": "2026-12-16T16:35:13.428018+00:00"
+      "publish_at_utc": "2026-12-16T21:40:00+00:00",
+      "youtube_video_id": "gs3FWFfm14Y",
+      "facebook_video_id": "1146743131507073",
+      "recorded_at": "2026-12-16T17:00:59.730936+00:00"
     }
   ],
   "series_state": {
