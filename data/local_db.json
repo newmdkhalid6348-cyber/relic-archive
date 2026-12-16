@@ -369,6 +369,13 @@
       "format_type": "short",
       "region": "auto",
       "created_at": "2026-12-16T04:48:10.589599+00:00"
+    },
+    {
+      "topic": "The Anomalous 2,500-Year-Old Iron Pillar of Heliodorus",
+      "normalized_topic": "the anomalous 2 500 year old iron pillar of heliodorus",
+      "format_type": "medium",
+      "region": "auto",
+      "created_at": "2026-12-16T06:21:17.520497+00:00"
     }
   ],
   "videos": [
@@ -1379,6 +1386,22 @@
       "facebook_video_id": "1039049071901508",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-16T10:10:00+00:00"
+    },
+    {
+      "id": "626a35c4-4e37-46c0-9402-9462d25da968",
+      "created_at": "2026-12-16T06:51:28.817099+00:00",
+      "run_id": "20261216_0621_ddb248",
+      "topic": "The Anomalous 2,500-Year-Old Iron Pillar of Heliodorus",
+      "language": "ja",
+      "format_type": "medium",
+      "title": "2500年間、錆びることを拒む謎の鉄柱：現代科学が敗北した古代のオーパーツ",
+      "duration_seconds": 646.27,
+      "youtube_video_id": "wba9G7wnBxo",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-16T11:40:00+00:00",
+      "facebook_video_id": "1677442554031568",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-16T11:40:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -2149,7 +2172,50 @@
     "pixabay:8360945",
     "pixabay:5884606",
     "pixabay:4667049",
-    "pixabay:8531576"
+    "pixabay:8531576",
+    "pixabay:403074",
+    "pixabay:2209439",
+    "pixabay:3645269",
+    "pixabay:10603510",
+    "pixabay:1639990",
+    "pixabay:5495378",
+    "pixabay:6873012",
+    "pixabay:2676392",
+    "pixabay:5235953",
+    "pixabay:5279884",
+    "pixabay:1127518",
+    "pixabay:4373800",
+    "pixabay:1072366",
+    "pixabay:3337207",
+    "pixabay:1776244",
+    "pixabay:5195430",
+    "pixabay:6580351",
+    "pixabay:4393170",
+    "pixabay:6780603",
+    "pixabay:4808331",
+    "pixabay:1391798",
+    "pixabay:3791039",
+    "pixabay:2532158",
+    "pixabay:1842678",
+    "pixabay:1842681",
+    "pixabay:1842673",
+    "pixabay:1843240",
+    "pixabay:1593881",
+    "pixabay:3186483",
+    "pixabay:4262124",
+    "pixabay:2063957",
+    "pixabay:6817130",
+    "pixabay:7565403",
+    "pixabay:139356",
+    "pixabay:2262295",
+    "pixabay:7850299",
+    "pixabay:6814561",
+    "pixabay:67616",
+    "pixabay:5454613",
+    "pixabay:1703349",
+    "pixabay:9779346",
+    "pixabay:4854108",
+    "pixabay:2179937"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -2568,6 +2634,14 @@
       "message": "Started 20261216_0448_59e3f8: The Acoustic Resonance and Underground Chambers of Malta's Ghar Dalam Cave (short_2/short/ko)",
       "metadata": {},
       "created_at": "2026-12-16T04:48:10.591084+00:00"
+    },
+    {
+      "run_id": "20261216_0621_ddb248",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261216_0621_ddb248: The Anomalous 2,500-Year-Old Iron Pillar of Heliodorus (long/medium/ja)",
+      "metadata": {},
+      "created_at": "2026-12-16T06:21:17.522229+00:00"
     }
   ]
 }
