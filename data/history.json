@@ -1275,6 +1275,31 @@
       "youtube_video_id": "_04D3h_k-Ys",
       "facebook_video_id": "1697323995171174",
       "recorded_at": "2026-12-16T07:27:18.721708+00:00"
+    },
+    {
+      "language": "de",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The Enigmatic Architectural Geometry of the Great Ziggurat of Ur",
+      "normalized_title": "geheime geometrie von ur teil 2 5",
+      "title": "Geheime Geometrie von Ur Teil 2/5",
+      "description": "Die Architektur der großen Zikkurat von Ur birgt mathematische Rätsel, die selbst moderne Ingenieure vor ein unlösbares Rätsel stellen. Warum stimmen die Proportionen exakt mit astronomischen Zyklen überein?\n\nErfahre im nächsten Teil, welches dunkle Geheimnis in den Fundamenten verborgen liegt. Folge dem Kanal, um kein Rätsel zu verpassen.\n\n#ZikkuratVonUr #VerboteneArchäologie #AlteGeometrie #MesopotamienRätsel #VerloreneKulturen",
+      "description_signature": "bda38678a7441ed7",
+      "hashtags": [
+        "#ZikkuratVonUr",
+        "#VerboteneArchäologie",
+        "#AlteGeometrie",
+        "#MesopotamienRätsel",
+        "#VerloreneKulturen"
+      ],
+      "script_hash": "054fb9d851867162a9ac47f4ed39191261b0bbfab3d241939291353319796064",
+      "series_id": "de_20261215_1721",
+      "episode_num": 2,
+      "publish_date_bdt": "2026-12-16",
+      "publish_at_utc": "2026-12-16T12:40:00+00:00",
+      "youtube_video_id": "7pcUtsRZ0s8",
+      "facebook_video_id": "1006433945455081",
+      "recorded_at": "2026-12-16T07:53:38.731733+00:00"
     }
   ],
   "series_state": {
@@ -1316,9 +1341,9 @@
     },
     "de": {
       "series_id": "de_20261215_1721",
-      "episode": 1,
+      "episode": 2,
       "theme": "The Anomalous 3,500-Year-Old Bronze Age Nebra Sky Disc",
-      "updated_at": "2026-12-15T17:29:46.787047+00:00"
+      "updated_at": "2026-12-16T07:53:38.731741+00:00"
     }
   }
 }

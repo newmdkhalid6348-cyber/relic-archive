@@ -383,6 +383,13 @@
       "format_type": "medium",
       "region": "auto",
       "created_at": "2026-12-16T06:57:31.980769+00:00"
+    },
+    {
+      "topic": "The Enigmatic Architectural Geometry of the Great Ziggurat of Ur",
+      "normalized_topic": "the enigmatic architectural geometry of the great ziggurat of ur",
+      "format_type": "short",
+      "region": "auto",
+      "created_at": "2026-12-16T07:40:54.323153+00:00"
     }
   ],
   "videos": [
@@ -1425,6 +1432,22 @@
       "facebook_video_id": "1697323995171174",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-16T12:10:00+00:00"
+    },
+    {
+      "id": "bed01a9f-8e34-4e37-8e92-d5d35cde190b",
+      "created_at": "2026-12-16T07:53:38.733400+00:00",
+      "run_id": "20261216_0740_e58b53",
+      "topic": "The Enigmatic Architectural Geometry of the Great Ziggurat of Ur",
+      "language": "de",
+      "format_type": "short",
+      "title": "Geheime Geometrie von Ur Teil 2/5",
+      "duration_seconds": 40.34,
+      "youtube_video_id": "7pcUtsRZ0s8",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-16T12:40:00+00:00",
+      "facebook_video_id": "1006433945455081",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-16T12:40:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -2267,7 +2290,17 @@
     "pixabay:436498",
     "pixabay:1776746",
     "pixabay:1869820",
-    "pixabay:1205475"
+    "pixabay:1205475",
+    "pixabay:2139502",
+    "pixabay:1239281",
+    "pixabay:577064",
+    "pixabay:2646215",
+    "pixabay:7539730",
+    "pixabay:5092487",
+    "pixabay:7629771",
+    "pixabay:202077",
+    "pixabay:845136",
+    "pixabay:4282566"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -2702,6 +2735,14 @@
       "message": "Started 20261216_0657_2398c9: The Prehistoric Optical Lenses of Ancient Nimrud (long/medium/ko)",
       "metadata": {},
       "created_at": "2026-12-16T06:57:31.982558+00:00"
+    },
+    {
+      "run_id": "20261216_0740_e58b53",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261216_0740_e58b53: The Enigmatic Architectural Geometry of the Great Ziggurat of Ur (short_1/short/de)",
+      "metadata": {},
+      "created_at": "2026-12-16T07:40:54.325691+00:00"
     }
   ]
 }
