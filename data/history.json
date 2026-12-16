@@ -1402,29 +1402,29 @@
       "recorded_at": "2026-12-16T10:42:21.707335+00:00"
     },
     {
-      "language": "en",
-      "slot_type": "short_1",
+      "language": "de",
+      "slot_type": "short_2",
       "format_type": "short",
-      "topic": "The Prehistoric Electrical Conductivity of Iraq's Baqiah Ceramic Vessels",
-      "normalized_title": "ancient iraq s hidden power source part 3 5",
-      "title": "Ancient Iraq’s Hidden Power Source: Part 3/5",
-      "description": "Evidence suggests the Baqiah vessels were not mere clay jars, but sophisticated components of a prehistoric power grid. We examine the chemical residue found inside these artifacts that defies conventional archaeology. \n\nCould an unknown civilization have mastered electricity thousands of years before the modern era? The chemical analysis results change everything we know about ancient Iraqi technology. Join us as we decode the blueprints left behind in these buried relics.\n\n#BaqiahVessels #AncientTechnology #ForbiddenArchaeology #IraqMysteries #LostTech",
-      "description_signature": "6c21a6bff13c7d9b",
+      "topic": "The Prehistoric Antifriction Properties of Costa Rica's Diquís Stone Spheres",
+      "normalized_title": "diquís perfekte kugeln aus dem nichts teil 3 5",
+      "title": "Diquís: Perfekte Kugeln aus dem Nichts? | Teil 3/5",
+      "description": "Wie konnten die Diquís-Kugeln mit solcher mathematischen Perfektion geformt werden? Wir analysieren die geheimnisvolle Geometrie, die moderne Ingenieure vor ein Rätsel stellt.\n\nErgründen Sie mit uns die verlorenen Technologien antiker Zivilisationen und die physikalischen Anomalien dieser mysteriösen Artefakte. Bleiben Sie dran für die Enthüllung der verbotenen Herkunft.\n\n#DiquisKugeln #VerboteneArchäologie #CostaRicaMysterien #PräzisionsSteinmetz #AntikeTechnik",
+      "description_signature": "5e5d7e37bdea085a",
       "hashtags": [
-        "#BaqiahVessels",
-        "#AncientTechnology",
-        "#ForbiddenArchaeology",
-        "#IraqMysteries",
-        "#LostTech"
+        "#DiquisKugeln",
+        "#VerboteneArchäologie",
+        "#CostaRicaMysterien",
+        "#PräzisionsSteinmetz",
+        "#AntikeTechnik"
       ],
-      "script_hash": "9af040c98964bdefe64f282d5699db4a502ade4d6e60b7ee30ca533700d59529",
-      "series_id": "en_20261215_1800",
+      "script_hash": "ae648a94099508f67be07fc6a2c69a5e77233392666f0c27fdc709666b78a7f2",
+      "series_id": "de_20261215_1721",
       "episode_num": 3,
       "publish_date_bdt": "2026-12-16",
       "publish_at_utc": "2026-12-16T17:40:00+00:00",
-      "youtube_video_id": "90I43LaWcDo",
-      "facebook_video_id": "1579804583988173",
-      "recorded_at": "2026-12-16T12:30:52.747310+00:00"
+      "youtube_video_id": "ZJOtaNFiezo",
+      "facebook_video_id": "1143362641801247",
+      "recorded_at": "2026-12-16T12:37:14.312474+00:00"
     }
   ],
   "series_state": {
@@ -1466,9 +1466,9 @@
     },
     "de": {
       "series_id": "de_20261215_1721",
-      "episode": 2,
+      "episode": 3,
       "theme": "The Anomalous 3,500-Year-Old Bronze Age Nebra Sky Disc",
-      "updated_at": "2026-12-16T07:53:38.731741+00:00"
+      "updated_at": "2026-12-16T12:37:14.312482+00:00"
     }
   }
 }
