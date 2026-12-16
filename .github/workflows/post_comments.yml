@@ -51,7 +51,7 @@ jobs:
         run: |
           git config user.name "Relic Archive Bot"
           git config user.email "bot@relic-archive.local"
-          git add data/pending_comments.json data/playlists_cache.json 2>/dev/null || true
+          git add data/pending_comments.json data/playlists_cache.json data/comment_scope_alerts.json 2>/dev/null || true
           if ! git diff --staged --quiet; then
             git commit -m "chore(comments): update pending comments queue [skip ci]"
             for i in 1 2 3; do

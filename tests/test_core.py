@@ -521,6 +521,41 @@ def test_smart_first_comment_queue_lifecycle_and_alerts(tmp_path: Path, monkeypa
     assert "fb_reel_1" in alerts[0]
     assert load_pending_comments(queue_path) == []
 
+    # Second permission error within 7 days on same platform must NOT spam Telegram,
+    # and YouTube 'insufficient authentication scopes' is caught & silenced cleanly after 1 alert.
+    assert enqueue_pending_comment(
+        platform="facebook",
+        language="pt",
+        video_id="fb_reel_2",
+        publish_at_utc=pub_time.isoformat(),
+        topic="Gobekli",
+        format_type="short",
+        queue_path=queue_path,
+    )
+    assert enqueue_pending_comment(
+        platform="youtube",
+        language="pt",
+        video_id="yt_long_2",
+        publish_at_utc=pub_time.isoformat(),
+        topic="Gobekli",
+        format_type="medium",
+        queue_path=queue_path,
+    )
+    with patch(
+        "engine.comments_queue._post_youtube_comment",
+        side_effect=RuntimeError('403 "Request had insufficient authentication scopes."'),
+    ), patch(
+        "engine.comments_queue._post_facebook_comment",
+        side_effect=RuntimeError("(#200) pages_read_user_content,pages_manage_engagement"),
+    ), patch("engine.comments_queue.send_telegram_alert", side_effect=lambda m: alerts.append(m)):
+        s_run2 = process_pending_comments(queue_path=queue_path, now_utc=datetime(2026, 12, 15, 13, 0, tzinfo=timezone.utc))
+
+    assert s_run2["removed"] == 2
+    assert len(alerts) == 2  # Only +1 for YouTube; Facebook stays silent!
+    assert "yt_long_2" in alerts[1]
+    assert load_pending_comments(queue_path) == []
+
+
 
 
 

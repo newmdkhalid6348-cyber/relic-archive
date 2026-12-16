@@ -271,14 +271,49 @@ def _is_permission_error(err_str: str) -> bool:
     markers = (
         "insufficientpermissions",
         "insufficient permission",
+        "insufficient authentication scopes",
+        "insufficient_scope",
         "youtube.force-ssl",
         "oauthexception",
         "(#200)",
         "pages_manage_engagement",
+        "pages_read_user_content",
         "invalid_grant",
         "permissions error",
     )
     return any(m in lower for m in markers)
+
+
+def _should_send_scope_alert(
+    queue_path: Path,
+    platform: str,
+    now_utc: datetime,
+    cooldown_hours: int = 168,
+) -> bool:
+    """Rate-limit permission/scope Telegram alerts to at most once per platform per 7 days."""
+    alert_file = queue_path.parent / "comment_scope_alerts.json"
+    data: Dict[str, str] = {}
+    try:
+        if alert_file.exists():
+            parsed = json.loads(alert_file.read_text(encoding="utf-8"))
+            if isinstance(parsed, dict):
+                data = {str(k): str(v) for k, v in parsed.items()}
+    except Exception:
+        data = {}
+
+    last_dt = _parse_utc(data.get(platform, ""))
+    if last_dt is not None and (now_utc - last_dt) < timedelta(hours=cooldown_hours):
+        return False
+
+    data[platform] = now_utc.isoformat()
+    try:
+        alert_file.parent.mkdir(parents=True, exist_ok=True)
+        tmp = alert_file.with_suffix(".json.tmp")
+        tmp.write_text(json.dumps(data, indent=2), encoding="utf-8")
+        tmp.replace(alert_file)
+    except Exception:
+        pass
+    return True
 
 
 def _is_deleted_or_unavailable_error(err_str: str) -> bool:
@@ -312,6 +347,7 @@ def _post_youtube_comment(channel: Dict[str, Any], video_id: str, comment_text: 
             "https://www.googleapis.com/auth/youtube.upload",
             "https://www.googleapis.com/auth/youtube",
             "https://www.googleapis.com/auth/youtube.readonly",
+            "https://www.googleapis.com/auth/youtube.force-ssl",
         ],
     )
     creds.refresh(Request())
@@ -410,15 +446,25 @@ def process_pending_comments(
                 item["retry_count"] = retries
 
                 if _is_permission_error(safe_err) or retries >= 3:
-                    try:
-                        send_telegram_alert(
-                            f"⚠️ First Comment Failed ({plat.upper()} / {lang.upper()})\n"
-                            f"Video ID: {vid}\n"
-                            f"Error: {safe_err[:180]}\n"
-                            "(Removed from queue to avoid repeat spam)"
+                    should_alert = True
+                    if _is_permission_error(safe_err):
+                        should_alert = _should_send_scope_alert(queue_path, plat, now)
+                    if should_alert:
+                        hint = (
+                            "Fix: Re-authorize YouTube channels using scripts/auth_youtube_channels.py (needs youtube.force-ssl scope)."
+                            if plat == "youtube"
+                            else "Fix: Facebook API comments require Meta App Review approval for pages_manage_engagement & pages_read_user_content."
                         )
-                    except Exception:
-                        pass
+                        try:
+                            send_telegram_alert(
+                                f"⚠️ First Comment Paused ({plat.upper()} / {lang.upper()})\n"
+                                f"Video ID: {vid}\n"
+                                f"Error: {safe_err[:160]}\n"
+                                f"{hint}\n"
+                                "(Silenced for 7 days per platform so your Telegram stays clean)"
+                            )
+                        except Exception:
+                            pass
                     stats["removed"] += 1
                     continue
 

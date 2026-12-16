@@ -198,7 +198,7 @@ jobs:
         run: |
           git config user.name "Relic Archive Bot"
           git config user.email "bot@relic-archive.local"
-          git add data/local_db.json data/history.json data/playlists_cache.json data/pending_comments.json 2>/dev/null || true
+          git add data/local_db.json data/history.json data/playlists_cache.json data/pending_comments.json data/comment_scope_alerts.json 2>/dev/null || true
           if ! git diff --staged --quiet; then
             git commit -m "chore(db): update history & local_db [skip ci]"
             for i in 1 2 3; do
