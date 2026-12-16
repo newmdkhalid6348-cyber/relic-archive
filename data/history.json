@@ -1375,6 +1375,31 @@
       "youtube_video_id": "4g1wcf35i4g",
       "facebook_video_id": "29820791627515716",
       "recorded_at": "2026-12-16T09:06:32.844427+00:00"
+    },
+    {
+      "language": "pt",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 5,000-Year-Old Gold-Coated Artificial Eye of the Burnt City",
+      "normalized_title": "o mistério da prótese ocular de 5 000 anos parte 3 5",
+      "title": "O Mistério da Prótese Ocular de 5.000 Anos! Parte 3/5",
+      "description": "Como uma civilização da Idade do Bronze criou uma prótese ocular com precisão cirúrgica? Analisamos a composição química impossível deste artefato encontrado na Cidade Queimada.\n\nO que revela a análise microscópica das finíssimas linhas gravadas no ouro? O segredo tecnológico desta relíquia desafia toda a arqueologia convencional. Acompanhe a jornada pelo desconhecido.\n\n#CidadeQueimada #ArqueologiaProibida #MisteriosAntigos #ArtefatosImpossiveis #RelicArchive",
+      "description_signature": "753096f45431b3d4",
+      "hashtags": [
+        "#CidadeQueimada",
+        "#ArqueologiaProibida",
+        "#MisteriosAntigos",
+        "#ArtefatosImpossiveis",
+        "#RelicArchive"
+      ],
+      "script_hash": "0ebe916092ebccf975f89266bd8f8303b5788faa8f95c767a51a38082db8c58e",
+      "series_id": "pt_20261215_1703",
+      "episode_num": 3,
+      "publish_date_bdt": "2026-12-16",
+      "publish_at_utc": "2026-12-16T15:40:00+00:00",
+      "youtube_video_id": "3HxB3mAwv6g",
+      "facebook_video_id": "2762015900981529",
+      "recorded_at": "2026-12-16T10:42:21.707335+00:00"
     }
   ],
   "series_state": {
@@ -1392,9 +1417,9 @@
     },
     "pt": {
       "series_id": "pt_20261215_1703",
-      "episode": 2,
+      "episode": 3,
       "theme": "The Enigmatic Ice Age Voyagers of Europe's Glozel Artifacts",
-      "updated_at": "2026-12-15T21:00:38.543853+00:00"
+      "updated_at": "2026-12-16T10:42:21.707340+00:00"
     },
     "en": {
       "series_id": "en_20261215_1800",
