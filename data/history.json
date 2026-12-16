@@ -1350,6 +1350,31 @@
       "youtube_video_id": "j_LaUm-hwJU",
       "facebook_video_id": "1156106780395284",
       "recorded_at": "2026-12-16T08:40:48.182135+00:00"
+    },
+    {
+      "language": "ko",
+      "slot_type": "short_3",
+      "format_type": "short",
+      "topic": "The Prehistoric Optical Lenses of Ancient Nimrud",
+      "normalized_title": "3천 년 전 메소포타미아에 현대 광학 렌즈가 풀영상에서 밝혀지는 진실 4부 4부 5부",
+      "title": "3천 년 전 메소포타미아에 현대 광학 렌즈가? 풀영상에서 밝혀지는 진실 4부 (4부/5부)",
+      "description": "🎬 전체 심층 다큐멘터리 보기: https://www.youtube.com/watch?v=_04D3h_k-Ys\n\n3,000년 전 고대 앗시리아 님루드 유적에서 출토된 완벽한 대칭의 수정 렌즈. 현대 정밀 공정으로도 설명할 수 없는 이 오파츠의 정체는 무엇일까요? 고대 메소포타미아의 숨겨진 광학 기술의 비밀을 풀영상을 통해 확인하세요.\n\n지금 바로 관련 링크를 클릭하여 전체 조사 영상에서 놀라운 진실을 확인해 보세요.\n\n#님루드렌즈 #고대광학 #오파츠 #메소포타미아비밀 #미스터리역사",
+      "description_signature": "edfd46983310e823",
+      "hashtags": [
+        "#님루드렌즈",
+        "#고대광학",
+        "#오파츠",
+        "#메소포타미아비밀",
+        "#미스터리역사"
+      ],
+      "script_hash": "3867266f823b938cd6430baf9157643bf678552bfd4c41ae09f1257588f5aa25",
+      "series_id": "ko_20261215_1005",
+      "episode_num": 4,
+      "publish_date_bdt": "2026-12-16",
+      "publish_at_utc": "2026-12-16T14:10:00+00:00",
+      "youtube_video_id": "4g1wcf35i4g",
+      "facebook_video_id": "29820791627515716",
+      "recorded_at": "2026-12-16T09:06:32.844427+00:00"
     }
   ],
   "series_state": {
@@ -1385,9 +1410,9 @@
     },
     "ko": {
       "series_id": "ko_20261215_1005",
-      "episode": 3,
+      "episode": 4,
       "theme": "The Anomalous 2,000-Year-Old Baghdad Battery Clay Jars",
-      "updated_at": "2026-12-16T04:57:16.381527+00:00"
+      "updated_at": "2026-12-16T09:06:32.844435+00:00"
     },
     "de": {
       "series_id": "de_20261215_1721",
