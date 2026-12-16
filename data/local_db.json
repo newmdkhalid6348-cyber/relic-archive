@@ -432,6 +432,13 @@
       "format_type": "short",
       "region": "auto",
       "created_at": "2026-12-16T12:32:49.497217+00:00"
+    },
+    {
+      "topic": "The Prehistoric Optical Polishing of Peru's Nazca Obsidian Mirrors",
+      "normalized_topic": "the prehistoric optical polishing of peru s nazca obsidian mirrors",
+      "format_type": "short",
+      "region": "auto",
+      "created_at": "2026-12-16T14:28:34.185346+00:00"
     }
   ],
   "videos": [
@@ -1586,6 +1593,22 @@
       "facebook_video_id": "1697027981873296",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-16T17:55:00+00:00"
+    },
+    {
+      "id": "5505fe5f-3d13-496c-ae1c-5ff3c4436778",
+      "created_at": "2026-12-16T14:36:28.813810+00:00",
+      "run_id": "20261216_1428_d361ce",
+      "topic": "The Prehistoric Optical Polishing of Peru's Nazca Obsidian Mirrors",
+      "language": "es",
+      "format_type": "short",
+      "title": "Tecnología imposible de Nazca: Espejos perfectos | Parte 5/5",
+      "duration_seconds": 35.09,
+      "youtube_video_id": "KnXsKsG6kWM",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-16T19:40:00+00:00",
+      "facebook_video_id": "2296264361270717",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-16T19:40:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -2450,7 +2473,18 @@
     "pixabay:3676161",
     "pixabay:2725920",
     "pixabay:5064637",
-    "pixabay:2725914"
+    "pixabay:2725914",
+    "pixabay:701440",
+    "pixabay:9639806",
+    "pixabay:218897",
+    "pixabay:8843868",
+    "pixabay:8934573",
+    "pixabay:5312344",
+    "pixabay:8628909",
+    "pixabay:378137",
+    "pixabay:7360502",
+    "pixabay:509752",
+    "pixabay:4390176"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -2941,6 +2975,14 @@
       "message": "Started 20261216_1232_829ce6: The Prehistoric Seismic Engineering of Peru's Pachacamac Pyramids (short_2/short/fr)",
       "metadata": {},
       "created_at": "2026-12-16T12:32:49.499566+00:00"
+    },
+    {
+      "run_id": "20261216_1428_d361ce",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261216_1428_d361ce: The Prehistoric Optical Polishing of Peru's Nazca Obsidian Mirrors (short_2/short/es)",
+      "metadata": {},
+      "created_at": "2026-12-16T14:28:34.194542+00:00"
     }
   ]
 }

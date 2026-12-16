@@ -1450,6 +1450,31 @@
       "youtube_video_id": "jQeikrnQ6Y0",
       "facebook_video_id": "1697027981873296",
       "recorded_at": "2026-12-16T12:43:05.961081+00:00"
+    },
+    {
+      "language": "es",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The Prehistoric Optical Polishing of Peru's Nazca Obsidian Mirrors",
+      "normalized_title": "tecnología imposible de nazca espejos perfectos parte 5 5",
+      "title": "Tecnología imposible de Nazca: Espejos perfectos | Parte 5/5",
+      "description": "Cerramos el misterio de la obsidiana de Nazca. ¿Cómo lograron una precisión óptica de nivel industrial sin herramientas metálicas ni electricidad? Esta es la evidencia final que la arqueología convencional prefiere ignorar.\n\nDescubre el origen prohibido de esta tecnología antigua y por qué el conocimiento técnico de estas civilizaciones parece haber desaparecido repentinamente del registro histórico. #ObsidianaNazca #ArqueologiaProhibida #MisteriosPeruanos #TecnologiaAncestral #EnigmasHistoricos",
+      "description_signature": "98ed61a199a3d381",
+      "hashtags": [
+        "#ObsidianaNazca",
+        "#ArqueologiaProhibida",
+        "#MisteriosPeruanos",
+        "#TecnologiaAncestral",
+        "#EnigmasHistoricos"
+      ],
+      "script_hash": "d6bd687131cd3775ec2c3ff473d62099c5d3387a375bb3cc9ec50b4e5933325a",
+      "series_id": "es_20261215_0914",
+      "episode_num": 5,
+      "publish_date_bdt": "2026-12-17",
+      "publish_at_utc": "2026-12-16T19:40:00+00:00",
+      "youtube_video_id": "KnXsKsG6kWM",
+      "facebook_video_id": "2296264361270717",
+      "recorded_at": "2026-12-16T14:36:28.812091+00:00"
     }
   ],
   "series_state": {
@@ -1461,9 +1486,9 @@
     },
     "es": {
       "series_id": "es_20261215_0914",
-      "episode": 4,
+      "episode": 5,
       "theme": "The Acoustic Anomalies of Malta's Prehistoric Ħal-Saflieni Hypogeum",
-      "updated_at": "2026-12-16T08:16:32.102615+00:00"
+      "updated_at": "2026-12-16T14:36:28.812098+00:00"
     },
     "pt": {
       "series_id": "pt_20261215_1703",
