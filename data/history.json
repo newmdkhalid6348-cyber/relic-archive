@@ -1502,29 +1502,29 @@
       "recorded_at": "2026-12-16T15:29:29.038782+00:00"
     },
     {
-      "language": "pt",
-      "slot_type": "short_2",
+      "language": "de",
+      "slot_type": "short_3",
       "format_type": "short",
-      "topic": "The Anomalous Lead-Inlay Patterns of the Neolithic Tărtăria Tablets",
-      "normalized_title": "o mistério do chumbo tărtăria parte 4 5",
-      "title": "O Mistério do Chumbo: Tărtăria Parte 4/5",
-      "description": "As investigações nas tabuletas de Tărtăria revelaram algo que a ciência oficial não consegue explicar: incrustações de chumbo metálico em plena Era da Pedra. Como uma civilização neolítica dominou a metalurgia de precisão milênios antes do previsto?\n\nAnálises isotópicas sugerem que este metal possui uma assinatura não encontrada em minas locais, levantando questões sobre rotas comerciais impossíveis ou origens ainda mais misteriosas. Prepare-se para o desfecho final.\n\n#Tartaria #ArqueologiaProibida #MisteriosAntigos #Neolitico #TabuletasDeTartaria",
-      "description_signature": "3246703fe91a74df",
+      "topic": "The Anomalous Metallurgical Purity of the 1,500-Year-Old Indian Votive Swords of Khairagarh",
+      "normalized_title": "1500 jahre ohne rost das khairagarh rätsel teil 4 5",
+      "title": "1500 Jahre ohne Rost: Das Khairagarh-Rätsel Teil 4/5",
+      "description": "🎬 Sieh dir hier die vollständige Analyse an: https://www.youtube.com/watch?v=KnXsKsG6kWM\n\n1.500 Jahre lang lagen diese rituellen Schwerter in der indischen Erde, unberührt von Korrosion. Wie konnten antike Schmiede Eisen mit einer solchen Reinheit erzeugen, die wir erst heute mit moderner Technik erreichen? \n\nIn unserer heutigen Untersuchung blicken wir tief in die atomare Struktur des Khairagarh-Eisens. Das Ergebnis ist schockierend und stellt alles infrage, was wir über die Metallurgie der Antike zu wissen glaubten. Das volle Video findest du direkt unter diesem Kurzfilm!\n\n#Khairagarh #Metal",
+      "description_signature": "b23cd97f02480ff9",
       "hashtags": [
-        "#Tartaria",
-        "#ArqueologiaProibida",
-        "#MisteriosAntigos",
-        "#Neolitico",
-        "#TabuletasDeTartaria"
+        "#Khairagarh",
+        "#MetallurgieRätsel",
+        "#Archäologie",
+        "#IndienGeheimnisse",
+        "#AntikeTechnik"
       ],
-      "script_hash": "eb3a82151694eef96621f4028dd39b84b7005e0b49aa760f9ee879f389a6d9cd",
-      "series_id": "pt_20261215_1703",
+      "script_hash": "78e6cb22d6e5c0d53ff031b936505b82ee10ddaf77ade9d9b1e13a1c314d426a",
+      "series_id": "de_20261215_1721",
       "episode_num": 4,
       "publish_date_bdt": "2026-12-17",
       "publish_at_utc": "2026-12-16T21:40:00+00:00",
-      "youtube_video_id": "YNWqAREPGQ0",
-      "facebook_video_id": "3726694257486933",
-      "recorded_at": "2026-12-16T16:22:52.859422+00:00"
+      "youtube_video_id": "kVnm_Meohv4",
+      "facebook_video_id": "1899893714797504",
+      "recorded_at": "2026-12-16T16:23:11.457156+00:00"
     }
   ],
   "series_state": {
@@ -1566,9 +1566,9 @@
     },
     "de": {
       "series_id": "de_20261215_1721",
-      "episode": 3,
+      "episode": 4,
       "theme": "The Anomalous 3,500-Year-Old Bronze Age Nebra Sky Disc",
-      "updated_at": "2026-12-16T12:37:14.312482+00:00"
+      "updated_at": "2026-12-16T16:23:11.457166+00:00"
     }
   }
 }
