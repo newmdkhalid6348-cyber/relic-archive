@@ -1422,17 +1422,42 @@
       "episode_num": 3,
       "publish_date_bdt": "2026-12-16",
       "publish_at_utc": "2026-12-16T17:40:00+00:00",
-      "youtube_video_id": "ZJOtaNFiezo",
-      "facebook_video_id": "1143362641801247",
-      "recorded_at": "2026-12-16T12:37:14.312474+00:00"
+      "youtube_video_id": "90I43LaWcDo",
+      "facebook_video_id": "1579804583988173",
+      "recorded_at": "2026-12-16T12:30:52.747310+00:00"
+    },
+    {
+      "language": "fr",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The Prehistoric Seismic Engineering of Peru's Pachacamac Pyramids",
+      "normalized_title": "le secret sismique de pachacamac partie 5 5",
+      "title": "Le secret sismique de Pachacamac Partie 5/5",
+      "description": "Comment les bâtisseurs péruviens ont-ils conçu des pyramides capables de défier les pires séismes sans s'effondrer ? Plongez au cœur de l'ingénierie préhistorique interdite de Pachacamac, où chaque bloc de pierre cache une technologie sismique oubliée. Restez à l'écoute pour redécouvrir toute l'énigme depuis le début.\n\n#Pachacamac #ArcheologieInterdite #PerouAncien #Megalithes #SeismePrehistorique",
+      "description_signature": "d7cb97e6c3f7c478",
+      "hashtags": [
+        "#Pachacamac",
+        "#ArcheologieInterdite",
+        "#PerouAncien",
+        "#Megalithes",
+        "#SeismePrehistorique"
+      ],
+      "script_hash": "676790706a839c6d41321c4b9cddb09ca43b14c11864b7d4bcd0ac0f427e7744",
+      "series_id": "fr_20261215_0855",
+      "episode_num": 5,
+      "publish_date_bdt": "2026-12-16",
+      "publish_at_utc": "2026-12-16T17:55:00+00:00",
+      "youtube_video_id": "jQeikrnQ6Y0",
+      "facebook_video_id": "1697027981873296",
+      "recorded_at": "2026-12-16T12:43:05.961081+00:00"
     }
   ],
   "series_state": {
     "fr": {
       "series_id": "fr_20261215_0855",
-      "episode": 4,
+      "episode": 5,
       "theme": "The Prehistoric Metallic Pipe Structures of Mount Baigong",
-      "updated_at": "2026-12-16T07:59:57.546514+00:00"
+      "updated_at": "2026-12-16T12:43:05.961090+00:00"
     },
     "es": {
       "series_id": "es_20261215_0914",
