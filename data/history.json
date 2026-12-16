@@ -1602,29 +1602,29 @@
       "recorded_at": "2026-12-16T19:32:50.245231+00:00"
     },
     {
-      "language": "en",
-      "slot_type": "long",
-      "format_type": "deep_dive",
-      "topic": "The 12,000-Year-Old Astronomical Sophistication of the Göbekli Tepe Pillar 43",
-      "normalized_title": "the 12 000 year astronomical map hiding in plain sight",
-      "title": "The 12,000-Year Astronomical Map Hiding in Plain Sight",
-      "description": "Deep within the ancient stone circles of southern Anatolia lies a carving that rewrites the timeline of human intellect. Pillar 43 of Göbekli Tepe is not merely a collection of symbolic animal carvings, but a sophisticated, precise astronomical map tracking the night sky from twelve millennia ago. Join us as we decode the vulture, the headless figure, and the celestial alignments that suggest a forgotten Ice Age civilization possessed knowledge we thought was impossible for their era. Prepare to challenge everything you know about the dawn of human history as we uncover the message left behind",
-      "description_signature": "10da0fde357c6742",
+      "language": "pt",
+      "slot_type": "short_3",
+      "format_type": "short",
+      "topic": "The Cryptic 2,500-Year-Old Etruscan Bronze Liver of Piacenza",
+      "normalized_title": "o segredo proibido do fígado de bronze parte 5 5",
+      "title": "O Segredo Proibido do Fígado de Bronze: Parte 5/5",
+      "description": "🎬 Assista à investigação completa aqui: https://www.youtube.com/watch?v=6Jh5A3K37g4\n\nUm objeto de bronze com 2.500 anos desafia tudo o que sabemos sobre a antiguidade. Seria um mapa estelar ou algo muito mais sombrio escondido pelos etruscos?\n\nDescubra a verdade sobre o Fígado de Piacenza no vídeo completo. O que os historiadores tentaram esconder está finalmente sendo revelado.\n\n#Etruscos #MisteriosAntigos #ArqueologiaProibida #Piacenza #EnigmasHistoricos",
+      "description_signature": "5f6f73a7e48167e8",
       "hashtags": [
-        "#GobekliTepe",
-        "#AncientAstronomy",
-        "#LostCivilization",
-        "#ForbiddenHistory",
-        "#MegalithicMystery"
+        "#Etruscos",
+        "#MisteriosAntigos",
+        "#ArqueologiaProibida",
+        "#Piacenza",
+        "#EnigmasHistoricos"
       ],
-      "script_hash": "7386c1b8a6f3b84e27f18905702f99700d3788387c17d9981b8af0da3bef3afe",
-      "series_id": null,
-      "episode_num": null,
+      "script_hash": "d815b0ced49290c659d4253e0d6ca79e8cb996ea3333758e204935d240013cc6",
+      "series_id": "pt_20261215_1703",
+      "episode_num": 5,
       "publish_date_bdt": "2026-12-17",
-      "publish_at_utc": "2026-12-17T01:10:00+00:00",
-      "youtube_video_id": "eg83LI4j4rQ",
-      "facebook_video_id": "1729826565413946",
-      "recorded_at": "2026-12-16T20:20:41.989759+00:00"
+      "publish_at_utc": "2026-12-17T01:40:00+00:00",
+      "youtube_video_id": "VhMvuMzSSr4",
+      "facebook_video_id": "1660421501736754",
+      "recorded_at": "2026-12-16T20:27:53.117740+00:00"
     }
   ],
   "series_state": {
@@ -1642,9 +1642,9 @@
     },
     "pt": {
       "series_id": "pt_20261215_1703",
-      "episode": 4,
+      "episode": 5,
       "theme": "The Enigmatic Ice Age Voyagers of Europe's Glozel Artifacts",
-      "updated_at": "2026-12-16T16:22:52.859428+00:00"
+      "updated_at": "2026-12-16T20:27:53.117751+00:00"
     },
     "en": {
       "series_id": "en_20261215_1800",
