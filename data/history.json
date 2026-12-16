@@ -1277,37 +1277,37 @@
       "recorded_at": "2026-12-16T07:27:18.721708+00:00"
     },
     {
-      "language": "de",
+      "language": "fr",
       "slot_type": "short_1",
       "format_type": "short",
-      "topic": "The Enigmatic Architectural Geometry of the Great Ziggurat of Ur",
-      "normalized_title": "geheime geometrie von ur teil 2 5",
-      "title": "Geheime Geometrie von Ur Teil 2/5",
-      "description": "Die Architektur der großen Zikkurat von Ur birgt mathematische Rätsel, die selbst moderne Ingenieure vor ein unlösbares Rätsel stellen. Warum stimmen die Proportionen exakt mit astronomischen Zyklen überein?\n\nErfahre im nächsten Teil, welches dunkle Geheimnis in den Fundamenten verborgen liegt. Folge dem Kanal, um kein Rätsel zu verpassen.\n\n#ZikkuratVonUr #VerboteneArchäologie #AlteGeometrie #MesopotamienRätsel #VerloreneKulturen",
-      "description_signature": "bda38678a7441ed7",
+      "topic": "The Anomalous Metallurgical Composition of the Roman Lycurgus Cup",
+      "normalized_title": "l alchimie interdite du verre partie 4 5",
+      "title": "L'Alchimie Interdite du Verre : Partie 4/5",
+      "description": "Plongez dans le mystère moléculaire de la Coupe de Lycurgue. Comment les artisans romains ont-ils pu manipuler l'or et l'argent à l'échelle nanoscopique sans nos laboratoires modernes ?\n\nCette précision technique défie toute explication historique rationnelle. S'agit-il d'un héritage d'une civilisation disparue ou d'une découverte accidentelle trop avancée pour son temps ? #CoupeDeLycurgue #NanotechnologieAntique #ArcheologieMysterieuse #SecretRomain #MetallurgieAncienne",
+      "description_signature": "1bd611bda10af10c",
       "hashtags": [
-        "#ZikkuratVonUr",
-        "#VerboteneArchäologie",
-        "#AlteGeometrie",
-        "#MesopotamienRätsel",
-        "#VerloreneKulturen"
+        "#CoupeDeLycurgue",
+        "#NanotechnologieAntique",
+        "#ArcheologieMysterieuse",
+        "#SecretRomain",
+        "#MetallurgieAncienne"
       ],
-      "script_hash": "054fb9d851867162a9ac47f4ed39191261b0bbfab3d241939291353319796064",
-      "series_id": "de_20261215_1721",
-      "episode_num": 2,
+      "script_hash": "e5b2abcff80e476ff10b07548aa37fa7b0c5a7792fc0da0912d79d886868e3bb",
+      "series_id": "fr_20261215_0855",
+      "episode_num": 4,
       "publish_date_bdt": "2026-12-16",
-      "publish_at_utc": "2026-12-16T12:40:00+00:00",
-      "youtube_video_id": "7pcUtsRZ0s8",
-      "facebook_video_id": "1006433945455081",
-      "recorded_at": "2026-12-16T07:53:38.731733+00:00"
+      "publish_at_utc": "2026-12-16T12:55:00+00:00",
+      "youtube_video_id": "mLUbh4R3awo",
+      "facebook_video_id": "1473439514896109",
+      "recorded_at": "2026-12-16T07:59:57.546505+00:00"
     }
   ],
   "series_state": {
     "fr": {
       "series_id": "fr_20261215_0855",
-      "episode": 3,
+      "episode": 4,
       "theme": "The Prehistoric Metallic Pipe Structures of Mount Baigong",
-      "updated_at": "2026-12-15T17:20:56.992609+00:00"
+      "updated_at": "2026-12-16T07:59:57.546514+00:00"
     },
     "es": {
       "series_id": "es_20261215_0914",

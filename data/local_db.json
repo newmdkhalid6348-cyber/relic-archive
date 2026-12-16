@@ -385,11 +385,11 @@
       "created_at": "2026-12-16T06:57:31.980769+00:00"
     },
     {
-      "topic": "The Enigmatic Architectural Geometry of the Great Ziggurat of Ur",
-      "normalized_topic": "the enigmatic architectural geometry of the great ziggurat of ur",
+      "topic": "The Anomalous Metallurgical Composition of the Roman Lycurgus Cup",
+      "normalized_topic": "the anomalous metallurgical composition of the roman lycurgus cup",
       "format_type": "short",
       "region": "auto",
-      "created_at": "2026-12-16T07:40:54.323153+00:00"
+      "created_at": "2026-12-16T07:47:25.675943+00:00"
     }
   ],
   "videos": [
@@ -1434,20 +1434,20 @@
       "facebook_publish_at": "2026-12-16T12:10:00+00:00"
     },
     {
-      "id": "bed01a9f-8e34-4e37-8e92-d5d35cde190b",
-      "created_at": "2026-12-16T07:53:38.733400+00:00",
-      "run_id": "20261216_0740_e58b53",
-      "topic": "The Enigmatic Architectural Geometry of the Great Ziggurat of Ur",
-      "language": "de",
+      "id": "0c15f9ed-ec9a-47cd-8112-993e1842a442",
+      "created_at": "2026-12-16T07:59:57.548201+00:00",
+      "run_id": "20261216_0747_25dc69",
+      "topic": "The Anomalous Metallurgical Composition of the Roman Lycurgus Cup",
+      "language": "fr",
       "format_type": "short",
-      "title": "Geheime Geometrie von Ur Teil 2/5",
-      "duration_seconds": 40.34,
-      "youtube_video_id": "7pcUtsRZ0s8",
+      "title": "L'Alchimie Interdite du Verre : Partie 4/5",
+      "duration_seconds": 35.66,
+      "youtube_video_id": "mLUbh4R3awo",
       "youtube_status": "scheduled",
-      "youtube_publish_at": "2026-12-16T12:40:00+00:00",
-      "facebook_video_id": "1006433945455081",
+      "youtube_publish_at": "2026-12-16T12:55:00+00:00",
+      "facebook_video_id": "1473439514896109",
       "facebook_status": "scheduled",
-      "facebook_publish_at": "2026-12-16T12:40:00+00:00"
+      "facebook_publish_at": "2026-12-16T12:55:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -2291,16 +2291,18 @@
     "pixabay:1776746",
     "pixabay:1869820",
     "pixabay:1205475",
-    "pixabay:2139502",
-    "pixabay:1239281",
-    "pixabay:577064",
-    "pixabay:2646215",
-    "pixabay:7539730",
-    "pixabay:5092487",
-    "pixabay:7629771",
-    "pixabay:202077",
-    "pixabay:845136",
-    "pixabay:4282566"
+    "pixabay:67488",
+    "pixabay:6528079",
+    "pixabay:7965967",
+    "pixabay:7231312",
+    "pixabay:9442958",
+    "pixabay:4984912",
+    "pixabay:3291449",
+    "pixabay:7832746",
+    "pixabay:2101306",
+    "pixabay:9895683",
+    "pixabay:4506574",
+    "pixabay:8504392"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -2737,12 +2739,12 @@
       "created_at": "2026-12-16T06:57:31.982558+00:00"
     },
     {
-      "run_id": "20261216_0740_e58b53",
+      "run_id": "20261216_0747_25dc69",
       "level": "INFO",
       "component": "pipeline",
-      "message": "Started 20261216_0740_e58b53: The Enigmatic Architectural Geometry of the Great Ziggurat of Ur (short_1/short/de)",
+      "message": "Started 20261216_0747_25dc69: The Anomalous Metallurgical Composition of the Roman Lycurgus Cup (short_1/short/fr)",
       "metadata": {},
-      "created_at": "2026-12-16T07:40:54.325691+00:00"
+      "created_at": "2026-12-16T07:47:25.678373+00:00"
     }
   ]
 }
