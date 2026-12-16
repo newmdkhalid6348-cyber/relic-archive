@@ -1525,6 +1525,31 @@
       "youtube_video_id": "gs3FWFfm14Y",
       "facebook_video_id": "1146743131507073",
       "recorded_at": "2026-12-16T17:00:59.730936+00:00"
+    },
+    {
+      "language": "en",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The 3,000-Year-Old Concave Olmec Hematite Mirrors of San Lorenzo",
+      "normalized_title": "ancient olmec tech the forbidden mirrors part 4 5",
+      "title": "Ancient Olmec Tech: The Forbidden Mirrors Part 4/5",
+      "description": "How did a civilization without glass-making technology engineer perfect concave mirrors? These hematite relics defy every timeline of human history. We explore the impossibility of their manufacturing process in this series.\n\nCould these artifacts be proof of lost advanced knowledge? Discover the truth as we investigate the hidden physics behind these ancient relics in our deep-dive analysis.\n\n#OlmecMystery #HematiteMirrors #ForbiddenArchaeology #AncientTech #RelicArchive",
+      "description_signature": "55a1b67b1ab0601f",
+      "hashtags": [
+        "#OlmecMystery",
+        "#HematiteMirrors",
+        "#ForbiddenArchaeology",
+        "#AncientTech",
+        "#RelicArchive"
+      ],
+      "script_hash": "f81e106205981f92528d2004e23f5b97775ab46f4105160c8adb41dab2d06194",
+      "series_id": "en_20261215_1800",
+      "episode_num": 4,
+      "publish_date_bdt": "2026-12-17",
+      "publish_at_utc": "2026-12-16T22:40:00+00:00",
+      "youtube_video_id": "TyHCfP_tkho",
+      "facebook_video_id": "3405002003033972",
+      "recorded_at": "2026-12-16T17:25:56.217196+00:00"
     }
   ],
   "series_state": {
@@ -1548,9 +1573,9 @@
     },
     "en": {
       "series_id": "en_20261215_1800",
-      "episode": 3,
+      "episode": 4,
       "theme": "The Enigmatic Bronze Age Seeburg Fibulae of Germany",
-      "updated_at": "2026-12-16T12:30:52.747321+00:00"
+      "updated_at": "2026-12-16T17:25:56.217202+00:00"
     },
     "ja": {
       "series_id": "ja_20261215_0942",
