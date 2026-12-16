@@ -362,6 +362,13 @@
       "format_type": "short",
       "region": "auto",
       "created_at": "2026-12-16T04:22:42.071512+00:00"
+    },
+    {
+      "topic": "The Acoustic Resonance and Underground Chambers of Malta's Ghar Dalam Cave",
+      "normalized_topic": "the acoustic resonance and underground chambers of malta s ghar dalam cave",
+      "format_type": "short",
+      "region": "auto",
+      "created_at": "2026-12-16T04:48:10.589599+00:00"
     }
   ],
   "videos": [
@@ -1356,6 +1363,22 @@
       "facebook_video_id": "2100300760687771",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-16T09:40:00+00:00"
+    },
+    {
+      "id": "22a9d368-88b3-4aac-9100-fb8573eba5b2",
+      "created_at": "2026-12-16T04:57:16.382852+00:00",
+      "run_id": "20261216_0448_59e3f8",
+      "topic": "The Acoustic Resonance and Underground Chambers of Malta's Ghar Dalam Cave",
+      "language": "ko",
+      "format_type": "short",
+      "title": "몰타 가르 달람의 비밀: 사라진 문명의 소리 3부/5부",
+      "duration_seconds": 40.18,
+      "youtube_video_id": "F8EiS3qJ4Ys",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-16T10:10:00+00:00",
+      "facebook_video_id": "1039049071901508",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-16T10:10:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -2114,7 +2137,19 @@
     "pixabay:758216",
     "pixabay:4691638",
     "pixabay:2661371",
-    "pixabay:6941191"
+    "pixabay:6941191",
+    "pixabay:7097454",
+    "pixabay:1867636",
+    "pixabay:7348350",
+    "pixabay:9033164",
+    "pixabay:4968242",
+    "pixabay:7883892",
+    "pixabay:337545",
+    "pixabay:9718003",
+    "pixabay:8360945",
+    "pixabay:5884606",
+    "pixabay:4667049",
+    "pixabay:8531576"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -2525,6 +2560,14 @@
       "message": "Started 20261216_0422_7c23b5: The Complex Micro-Hydraulic Engineering of Peru's Sayhuite Monolith (short_2/short/ja)",
       "metadata": {},
       "created_at": "2026-12-16T04:22:42.073707+00:00"
+    },
+    {
+      "run_id": "20261216_0448_59e3f8",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261216_0448_59e3f8: The Acoustic Resonance and Underground Chambers of Malta's Ghar Dalam Cave (short_2/short/ko)",
+      "metadata": {},
+      "created_at": "2026-12-16T04:48:10.591084+00:00"
     }
   ]
 }

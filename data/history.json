@@ -1200,6 +1200,31 @@
       "youtube_video_id": "cYFLOFVMDds",
       "facebook_video_id": "2100300760687771",
       "recorded_at": "2026-12-16T04:28:49.042908+00:00"
+    },
+    {
+      "language": "ko",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The Acoustic Resonance and Underground Chambers of Malta's Ghar Dalam Cave",
+      "normalized_title": "몰타 가르 달람의 비밀 사라진 문명의 소리 3부 5부",
+      "title": "몰타 가르 달람의 비밀: 사라진 문명의 소리 3부/5부",
+      "description": "몰타 가르 달람 동굴 깊은 곳에서 발견된 비정상적인 음향 공명 현상을 추적합니다. 현대 과학으로 설명되지 않는 고대 지하 통로의 비밀을 파헤쳐 보세요.\n\n이 지하 구조물이 단순한 자연 동굴이 아니라는 증거가 발견되었습니다. 다음 화에서는 동굴 벽면의 기하학적 문양이 가리키는 충격적인 장소를 공개합니다.\n\n#가르달람 #몰타유적 #고대지하통로 #음향고고학 #미스터리유물",
+      "description_signature": "8d8ea7573c9df192",
+      "hashtags": [
+        "#가르달람",
+        "#몰타유적",
+        "#고대지하통로",
+        "#음향고고학",
+        "#미스터리유물"
+      ],
+      "script_hash": "678e6d160fbb662b285dee315709237ca273cf7b4a3d5a67a496de0521d0d06e",
+      "series_id": "ko_20261215_1005",
+      "episode_num": 3,
+      "publish_date_bdt": "2026-12-16",
+      "publish_at_utc": "2026-12-16T10:10:00+00:00",
+      "youtube_video_id": "F8EiS3qJ4Ys",
+      "facebook_video_id": "1039049071901508",
+      "recorded_at": "2026-12-16T04:57:16.381519+00:00"
     }
   ],
   "series_state": {
@@ -1235,9 +1260,9 @@
     },
     "ko": {
       "series_id": "ko_20261215_1005",
-      "episode": 2,
+      "episode": 3,
       "theme": "The Anomalous 2,000-Year-Old Baghdad Battery Clay Jars",
-      "updated_at": "2026-12-15T23:35:01.539770+00:00"
+      "updated_at": "2026-12-16T04:57:16.381527+00:00"
     },
     "de": {
       "series_id": "de_20261215_1721",
