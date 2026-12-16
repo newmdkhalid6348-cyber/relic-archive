@@ -1600,6 +1600,31 @@
       "youtube_video_id": "FcPVfB8yn6o",
       "facebook_video_id": "1940472181083698",
       "recorded_at": "2026-12-16T19:32:50.245231+00:00"
+    },
+    {
+      "language": "en",
+      "slot_type": "long",
+      "format_type": "deep_dive",
+      "topic": "The 12,000-Year-Old Astronomical Sophistication of the Göbekli Tepe Pillar 43",
+      "normalized_title": "the 12 000 year astronomical map hiding in plain sight",
+      "title": "The 12,000-Year Astronomical Map Hiding in Plain Sight",
+      "description": "Deep within the ancient stone circles of southern Anatolia lies a carving that rewrites the timeline of human intellect. Pillar 43 of Göbekli Tepe is not merely a collection of symbolic animal carvings, but a sophisticated, precise astronomical map tracking the night sky from twelve millennia ago. Join us as we decode the vulture, the headless figure, and the celestial alignments that suggest a forgotten Ice Age civilization possessed knowledge we thought was impossible for their era. Prepare to challenge everything you know about the dawn of human history as we uncover the message left behind",
+      "description_signature": "10da0fde357c6742",
+      "hashtags": [
+        "#GobekliTepe",
+        "#AncientAstronomy",
+        "#LostCivilization",
+        "#ForbiddenHistory",
+        "#MegalithicMystery"
+      ],
+      "script_hash": "7386c1b8a6f3b84e27f18905702f99700d3788387c17d9981b8af0da3bef3afe",
+      "series_id": null,
+      "episode_num": null,
+      "publish_date_bdt": "2026-12-17",
+      "publish_at_utc": "2026-12-17T01:10:00+00:00",
+      "youtube_video_id": "eg83LI4j4rQ",
+      "facebook_video_id": "1729826565413946",
+      "recorded_at": "2026-12-16T20:20:41.989759+00:00"
     }
   ],
   "series_state": {

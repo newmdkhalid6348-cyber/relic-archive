@@ -474,6 +474,13 @@
       "format_type": "short",
       "region": "auto",
       "created_at": "2026-12-16T19:21:00.872970+00:00"
+    },
+    {
+      "topic": "The 12,000-Year-Old Astronomical Sophistication of the Göbekli Tepe Pillar 43",
+      "normalized_topic": "the 12 000 year old astronomical sophistication of the g bekli tepe pillar 43",
+      "format_type": "deep_dive",
+      "region": "auto",
+      "created_at": "2026-12-16T19:40:45.996250+00:00"
     }
   ],
   "videos": [
@@ -1724,6 +1731,22 @@
       "facebook_video_id": "1940472181083698",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-17T00:40:00+00:00"
+    },
+    {
+      "id": "bb26cacc-e39d-45e3-b524-6c559ca99b68",
+      "created_at": "2026-12-16T20:20:41.991722+00:00",
+      "run_id": "20261216_1940_fe4439",
+      "topic": "The 12,000-Year-Old Astronomical Sophistication of the Göbekli Tepe Pillar 43",
+      "language": "en",
+      "format_type": "deep_dive",
+      "title": "The 12,000-Year Astronomical Map Hiding in Plain Sight",
+      "duration_seconds": 1984.08,
+      "youtube_video_id": "eg83LI4j4rQ",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-17T01:10:00+00:00",
+      "facebook_video_id": "1729826565413946",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-17T01:10:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -2818,7 +2841,60 @@
     "pixabay:4559617",
     "pixabay:4382412",
     "pixabay:987714",
-    "pixabay:2902709"
+    "pixabay:2902709",
+    "pixabay:1590576",
+    "pixabay:1839298",
+    "pixabay:10158385",
+    "pixabay:67504",
+    "pixabay:3510684",
+    "pixabay:6719289",
+    "pixabay:8128674",
+    "pixabay:11595",
+    "pixabay:5122424",
+    "pixabay:8379081",
+    "pixabay:2842026",
+    "pixabay:194840",
+    "pixabay:7338327",
+    "pixabay:1867616",
+    "pixabay:7516282",
+    "pixabay:5191492",
+    "pixabay:3185020",
+    "pixabay:7742039",
+    "pixabay:3738933",
+    "pixabay:7118382",
+    "pixabay:869061",
+    "pixabay:10543460",
+    "pixabay:4537529",
+    "pixabay:2562563",
+    "pixabay:1839737",
+    "pixabay:3104869",
+    "pixabay:10447744",
+    "pixabay:1869954",
+    "pixabay:3608029",
+    "pixabay:2890925",
+    "pixabay:5807010",
+    "pixabay:947831",
+    "pixabay:6158526",
+    "pixabay:1170963",
+    "pixabay:8332732",
+    "pixabay:4904631",
+    "pixabay:4069596",
+    "pixabay:3061610",
+    "pixabay:2502213",
+    "pixabay:1837306",
+    "pixabay:2609647",
+    "pixabay:11188",
+    "pixabay:2750627",
+    "pixabay:74005",
+    "pixabay:4984262",
+    "pixabay:5905903",
+    "pixabay:11099",
+    "pixabay:1853491",
+    "pixabay:1655503",
+    "pixabay:1866820",
+    "pixabay:1845068",
+    "pixabay:8338930",
+    "pixabay:3607885"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -3357,6 +3433,14 @@
       "message": "Started 20261216_1920_8edda4: The Forbidden Roman Head of Tecaxic-Calixtlahuaca (short_3/short/es)",
       "metadata": {},
       "created_at": "2026-12-16T19:21:00.874835+00:00"
+    },
+    {
+      "run_id": "20261216_1940_fe4439",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261216_1940_fe4439: The 12,000-Year-Old Astronomical Sophistication of the Göbekli Tepe Pillar 43 (long/deep_dive/en)",
+      "metadata": {},
+      "created_at": "2026-12-16T19:40:45.998839+00:00"
     }
   ]
 }
