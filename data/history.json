@@ -1550,6 +1550,31 @@
       "youtube_video_id": "TyHCfP_tkho",
       "facebook_video_id": "3405002003033972",
       "recorded_at": "2026-12-16T17:25:56.217196+00:00"
+    },
+    {
+      "language": "pt",
+      "slot_type": "long",
+      "format_type": "deep_dive",
+      "topic": "The Cryptic 2,500-Year-Old Etruscan Bronze Liver of Piacenza",
+      "normalized_title": "o mapa estelar proibido o mistério do fígado de bronze etrusco",
+      "title": "O Mapa Estelar Proibido: O Mistério do Fígado de Bronze Etrusco",
+      "description": "Mergulhe nas entranhas de um dos artefatos mais enigmáticos já descobertos: o Fígado de Piacenza. Esta peça de bronze com 2.500 anos não é apenas uma representação anatômica, mas um manual complexo de comunicação com o divino que desafia nossa compreensão sobre o conhecimento astronômico e ritualístico dos antigos etruscos. Através desta jornada cinematográfica, desvendamos como este objeto servia como uma interface entre os mortais e a vontade dos deuses, escondendo segredos que a arqueologia convencional ainda luta para decifrar.\n\nPrepare-se para questionar a origem da sabedoria ancestral en",
+      "description_signature": "6c8b57ed22cb8410",
+      "hashtags": [
+        "#FígadoDePiacenza",
+        "#MistériosEtruscos",
+        "#ArqueologiaProibida",
+        "#CódigosAntigos",
+        "#RelíquiasPerdidas"
+      ],
+      "script_hash": "b34cefaffad48187b81ea791e28ee163d2599528df898493211a9c4862c323dd",
+      "series_id": null,
+      "episode_num": null,
+      "publish_date_bdt": "2026-12-17",
+      "publish_at_utc": "2026-12-16T23:40:00+00:00",
+      "youtube_video_id": "6Jh5A3K37g4",
+      "facebook_video_id": "1637373180981539",
+      "recorded_at": "2026-12-16T19:00:17.689683+00:00"
     }
   ],
   "series_state": {
