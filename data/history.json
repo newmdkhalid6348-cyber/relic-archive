@@ -1650,6 +1650,31 @@
       "youtube_video_id": "MOksetImJb8",
       "facebook_video_id": "1215143468123884",
       "recorded_at": "2026-12-16T22:00:14.442578+00:00"
+    },
+    {
+      "language": "ja",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 2,000-Year-Old Anomalous Metallurgical Purity of the Iron Pillar of Delhi",
+      "normalized_title": "デリーの鉄柱 2000年錆びない謎の正体とは 第5話 全5回",
+      "title": "デリーの鉄柱：2000年錆びない謎の正体とは？第5話/全5回",
+      "description": "インド・デリーにそびえる「鉄の柱」。2000年以上もの間、一度も錆びることなく立ち続けるこの遺物は、現代冶金学の常識を覆すオーパーツです。なぜ古代の技術で純度の高い鉄が生成できたのか。\n\n最終回では、この謎が隠された歴史の深淵に迫ります。太古の叡智か、それとも未解明の化学か。古代文明の遺産に隠された真実をその目で確かめてください。\n\n#デリーの鉄柱 #オーパーツ #古代文明 #禁断の歴史 #未解決ミステリー",
+      "description_signature": "5313026507ecbc7e",
+      "hashtags": [
+        "#デリーの鉄柱",
+        "#オーパーツ",
+        "#古代文明",
+        "#禁断の歴史",
+        "#未解決ミステリー"
+      ],
+      "script_hash": "bcd43e5e615135963c1c228324e579ebfccc96610941f7e6160425f6636251f9",
+      "series_id": "ja_20261215_0942",
+      "episode_num": 5,
+      "publish_date_bdt": "2026-12-17",
+      "publish_at_utc": "2026-12-17T03:40:00+00:00",
+      "youtube_video_id": "bO9jUpXGD6Q",
+      "facebook_video_id": "2439695530158758",
+      "recorded_at": "2026-12-16T22:31:30.877636+00:00"
     }
   ],
   "series_state": {
@@ -1679,9 +1704,9 @@
     },
     "ja": {
       "series_id": "ja_20261215_0942",
-      "episode": 4,
+      "episode": 5,
       "theme": "The Mysterious Carved Petrospheres of Prehistoric Scotland",
-      "updated_at": "2026-12-16T08:40:48.182144+00:00"
+      "updated_at": "2026-12-16T22:31:30.877642+00:00"
     },
     "ko": {
       "series_id": "ko_20261215_1005",
