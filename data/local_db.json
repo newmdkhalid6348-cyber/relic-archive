@@ -448,11 +448,11 @@
       "created_at": "2026-12-16T14:39:47.523706+00:00"
     },
     {
-      "topic": "The Anomalous 3,000-Year-Old Baghdad Battery Clay Jars",
-      "normalized_topic": "the anomalous 3 000 year old baghdad battery clay jars",
+      "topic": "The Megalithic Floating Basalt City of Nan Madol",
+      "normalized_topic": "the megalithic floating basalt city of nan madol",
       "format_type": "short",
       "region": "auto",
-      "created_at": "2026-12-16T16:16:02.209280+00:00"
+      "created_at": "2026-12-16T16:22:49.043705+00:00"
     }
   ],
   "videos": [
@@ -1641,20 +1641,20 @@
       "facebook_publish_at": "2026-12-16T19:55:00+00:00"
     },
     {
-      "id": "292e066a-70dc-468e-a7ca-06deefa289ae",
-      "created_at": "2026-12-16T16:23:11.458607+00:00",
-      "run_id": "20261216_1615_ad668b",
-      "topic": "The Anomalous Metallurgical Purity of the 1,500-Year-Old Indian Votive Swords of Khairagarh",
-      "language": "de",
+      "id": "b53c69e7-778d-4823-8563-761260cafbec",
+      "created_at": "2026-12-16T16:35:13.429325+00:00",
+      "run_id": "20261216_1620_b02174",
+      "topic": "The Unexplained 2,000-Year-Old Mica Shielding of Teotihuacán",
+      "language": "fr",
       "format_type": "short",
-      "title": "1500 Jahre ohne Rost: Das Khairagarh-Rätsel Teil 4/5",
-      "duration_seconds": 35.47,
-      "youtube_video_id": "kVnm_Meohv4",
+      "title": "Le secret sous la Pyramide (Partie 1/5)",
+      "duration_seconds": 35.66,
+      "youtube_video_id": "PQfqsVyyHuI",
       "youtube_status": "scheduled",
-      "youtube_publish_at": "2026-12-16T21:40:00+00:00",
-      "facebook_video_id": "1899893714797504",
+      "youtube_publish_at": "2026-12-16T21:55:00+00:00",
+      "facebook_video_id": "1846418916585247",
       "facebook_status": "scheduled",
-      "facebook_publish_at": "2026-12-16T21:40:00+00:00"
+      "facebook_publish_at": "2026-12-16T21:55:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -2597,18 +2597,16 @@
     "pixabay:1393979",
     "pixabay:8870962",
     "pixabay:4081947",
-    "pixabay:9064240",
-    "pixabay:1582259",
-    "pixabay:10524720",
-    "pixabay:7472238",
-    "pixabay:978",
-    "pixabay:10501905",
-    "pixabay:3705361",
-    "pixabay:5830753",
-    "pixabay:7972193",
-    "pixabay:5049784",
-    "pixabay:7837959",
-    "pixabay:9765068"
+    "pixabay:4776887",
+    "pixabay:381659",
+    "pixabay:2684866",
+    "pixabay:103417",
+    "pixabay:1197886",
+    "pixabay:10072702",
+    "pixabay:5339659",
+    "pixabay:7146800",
+    "pixabay:6039591",
+    "pixabay:7405403"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -3117,12 +3115,12 @@
       "created_at": "2026-12-16T14:39:47.526104+00:00"
     },
     {
-      "run_id": "20261216_1615_ad668b",
+      "run_id": "20261216_1620_b02174",
       "level": "INFO",
       "component": "pipeline",
-      "message": "Started 20261216_1615_ad668b: The Anomalous 3,000-Year-Old Baghdad Battery Clay Jars (short_3/short/de)",
+      "message": "Started 20261216_1620_b02174: The Megalithic Floating Basalt City of Nan Madol (short_3/short/fr)",
       "metadata": {},
-      "created_at": "2026-12-16T16:16:02.211043+00:00"
+      "created_at": "2026-12-16T16:22:49.045529+00:00"
     }
   ]
 }
