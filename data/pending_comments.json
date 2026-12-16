@@ -1,23 +1,5 @@
 [
   {
-    "id": "04c1950c337f",
-    "platform": "youtube",
-    "lang": "ko",
-    "video_id": "_04D3h_k-Ys",
-    "publish_at_utc": "2026-12-16T12:10:00Z",
-    "comment_text": "'The Prehistoric Optical Lenses of Ancient Nimrud'에서 가장 설명하기 어렵다고 느낀 단서는 무엇인가요? 여러분의 가설을 댓글로 남겨주세요!\n시리즈 전체 다큐멘터리 모아보기:\nhttps://www.youtube.com/playlist?list=PLMx5M9yDwiFs",
-    "retry_count": 0
-  },
-  {
-    "id": "8b402426cc24",
-    "platform": "facebook",
-    "lang": "ko",
-    "video_id": "1697323995171174",
-    "publish_at_utc": "2026-12-16T12:10:00+00:00",
-    "comment_text": "'The Prehistoric Optical Lenses of Ancient Nimrud'은(는) 잊혀진 고대 공학의 흔적일까요? 여러분의 생각을 댓글로 남기고 페이지를 팔로우해 다음 미스터리도 확인하세요!",
-    "retry_count": 0
-  },
-  {
     "id": "7bb1b6ae88b8",
     "platform": "facebook",
     "lang": "fr",
@@ -60,6 +42,15 @@
     "video_id": "2762015900981529",
     "publish_at_utc": "2026-12-16T15:40:00+00:00",
     "comment_text": "Você acha que The 5,000-Year-Old Gold-Coated Artificial Eye of the Burnt City revela uma engenharia antiga esquecida? Deixe sua opinião abaixo e siga a página para acompanhar o próximo mistério!",
+    "retry_count": 0
+  },
+  {
+    "id": "e38b5d030f2f",
+    "platform": "facebook",
+    "lang": "en",
+    "video_id": "1579804583988173",
+    "publish_at_utc": "2026-12-16T17:40:00+00:00",
+    "comment_text": "Do you think The Prehistoric Electrical Conductivity of Iraq's Baqiah Ceramic Vessels points to forgotten ancient engineering or something even older? Tell us what you think below, and follow the page for the next mystery!",
     "retry_count": 0
   }
 ]

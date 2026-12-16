@@ -1400,6 +1400,31 @@
       "youtube_video_id": "3HxB3mAwv6g",
       "facebook_video_id": "2762015900981529",
       "recorded_at": "2026-12-16T10:42:21.707335+00:00"
+    },
+    {
+      "language": "en",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The Prehistoric Electrical Conductivity of Iraq's Baqiah Ceramic Vessels",
+      "normalized_title": "ancient iraq s hidden power source part 3 5",
+      "title": "Ancient Iraq’s Hidden Power Source: Part 3/5",
+      "description": "Evidence suggests the Baqiah vessels were not mere clay jars, but sophisticated components of a prehistoric power grid. We examine the chemical residue found inside these artifacts that defies conventional archaeology. \n\nCould an unknown civilization have mastered electricity thousands of years before the modern era? The chemical analysis results change everything we know about ancient Iraqi technology. Join us as we decode the blueprints left behind in these buried relics.\n\n#BaqiahVessels #AncientTechnology #ForbiddenArchaeology #IraqMysteries #LostTech",
+      "description_signature": "6c21a6bff13c7d9b",
+      "hashtags": [
+        "#BaqiahVessels",
+        "#AncientTechnology",
+        "#ForbiddenArchaeology",
+        "#IraqMysteries",
+        "#LostTech"
+      ],
+      "script_hash": "9af040c98964bdefe64f282d5699db4a502ade4d6e60b7ee30ca533700d59529",
+      "series_id": "en_20261215_1800",
+      "episode_num": 3,
+      "publish_date_bdt": "2026-12-16",
+      "publish_at_utc": "2026-12-16T17:40:00+00:00",
+      "youtube_video_id": "90I43LaWcDo",
+      "facebook_video_id": "1579804583988173",
+      "recorded_at": "2026-12-16T12:30:52.747310+00:00"
     }
   ],
   "series_state": {
@@ -1423,9 +1448,9 @@
     },
     "en": {
       "series_id": "en_20261215_1800",
-      "episode": 2,
+      "episode": 3,
       "theme": "The Enigmatic Bronze Age Seeburg Fibulae of Germany",
-      "updated_at": "2026-12-15T22:35:44.045377+00:00"
+      "updated_at": "2026-12-16T12:30:52.747321+00:00"
     },
     "ja": {
       "series_id": "ja_20261215_0942",
