@@ -1625,6 +1625,31 @@
       "youtube_video_id": "VhMvuMzSSr4",
       "facebook_video_id": "1660421501736754",
       "recorded_at": "2026-12-16T20:27:53.117740+00:00"
+    },
+    {
+      "language": "en",
+      "slot_type": "short_3",
+      "format_type": "short",
+      "topic": "The 9,000-Year-Old Optical Mirror-Polished Obsidian of Çatalhöyük",
+      "normalized_title": "9 000 year old obsidian tech defies physics part 5 5",
+      "title": "9,000-Year-Old Obsidian Tech Defies Physics Part 5/5",
+      "description": "🎬 Watch the full investigation here: https://www.youtube.com/watch?v=NX36rmtyZqI\n\nArchaeologists are stunned by a 9,000-year-old obsidian artifact that functions with modern optical precision. How did Neolithic craftsmen master high-level polishing techniques thousands of years before the invention of the lens? \n\nThis mysterious mirror from Çatalhöyük challenges everything we know about ancient human development. We dive into the physics of this impossible relic and why mainstream history cannot explain its existence. Watch the full investigation now to see the truth behind these forbidden art",
+      "description_signature": "2163ddec722a857d",
+      "hashtags": [
+        "#Catalhoyuk",
+        "#AncientTech",
+        "#ForbiddenArchaeology",
+        "#ObsidianMystery",
+        "#LostCivilization"
+      ],
+      "script_hash": "28198476b12828e9fe3942b0b0f250c64e921f4c41432ac63978772998e31f97",
+      "series_id": "en_20261215_1800",
+      "episode_num": 5,
+      "publish_date_bdt": "2026-12-17",
+      "publish_at_utc": "2026-12-17T03:10:00+00:00",
+      "youtube_video_id": "MOksetImJb8",
+      "facebook_video_id": "1215143468123884",
+      "recorded_at": "2026-12-16T22:00:14.442578+00:00"
     }
   ],
   "series_state": {
@@ -1648,9 +1673,9 @@
     },
     "en": {
       "series_id": "en_20261215_1800",
-      "episode": 4,
+      "episode": 5,
       "theme": "The Enigmatic Bronze Age Seeburg Fibulae of Germany",
-      "updated_at": "2026-12-16T17:25:56.217202+00:00"
+      "updated_at": "2026-12-16T22:00:14.442586+00:00"
     },
     "ja": {
       "series_id": "ja_20261215_0942",
