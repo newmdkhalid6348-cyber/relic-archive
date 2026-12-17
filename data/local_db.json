@@ -614,6 +614,13 @@
       "format_type": "short",
       "region": "auto",
       "created_at": "2026-12-17T19:24:52.446136+00:00"
+    },
+    {
+      "topic": "The 2,300-Year-Old Complex Solar-Alignment of the Qizilbash Mirrors",
+      "normalized_topic": "the 2 300 year old complex solar alignment of the qizilbash mirrors",
+      "format_type": "medium",
+      "region": "auto",
+      "created_at": "2026-12-17T19:43:28.438125+00:00"
     }
   ],
   "videos": [
@@ -2184,6 +2191,22 @@
       "facebook_video_id": "1159060450327999",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-18T00:40:00+00:00"
+    },
+    {
+      "id": "7424e6f1-3c81-4de4-878e-96736c18447b",
+      "created_at": "2026-12-17T20:01:52.185195+00:00",
+      "run_id": "20261217_1942_4d8903",
+      "topic": "The 2,300-Year-Old Complex Solar-Alignment of the Qizilbash Mirrors",
+      "language": "en",
+      "format_type": "medium",
+      "title": "The 2,300-Year-Old Mirror That Defies Ancient Science",
+      "duration_seconds": 602.62,
+      "youtube_video_id": "mfe8GME5abk",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-18T01:10:00+00:00",
+      "facebook_video_id": "1518011060269575",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-18T01:10:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -3565,7 +3588,36 @@
     "pixabay:2458622",
     "pixabay:436567",
     "pixabay:4724674",
-    "pixabay:3539760"
+    "pixabay:3539760",
+    "pixabay:2129862",
+    "pixabay:9604005",
+    "pixabay:2010877",
+    "pixabay:4567927",
+    "pixabay:3171261",
+    "pixabay:1928727",
+    "pixabay:5665770",
+    "pixabay:487889",
+    "pixabay:7215229",
+    "pixabay:1378979",
+    "pixabay:8183918",
+    "pixabay:4535760",
+    "pixabay:8301882",
+    "pixabay:1845046",
+    "pixabay:5552326",
+    "pixabay:5069582",
+    "pixabay:1090536",
+    "pixabay:4697803",
+    "pixabay:4781577",
+    "pixabay:9942887",
+    "pixabay:1242854",
+    "pixabay:10345738",
+    "pixabay:1834446",
+    "pixabay:1655504",
+    "pixabay:8594124",
+    "pixabay:7050781",
+    "pixabay:1483681",
+    "pixabay:4670773",
+    "pixabay:7616742"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -4264,6 +4316,14 @@
       "message": "Started 20261217_1924_086dcc: The 1,200-Year-Old Complex High-Temperature Ceramic Production of Central Asia's Lost Afrasiab Blue (short_3/short/es)",
       "metadata": {},
       "created_at": "2026-12-17T19:24:52.448378+00:00"
+    },
+    {
+      "run_id": "20261217_1942_4d8903",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261217_1942_4d8903: The 2,300-Year-Old Complex Solar-Alignment of the Qizilbash Mirrors (long/medium/en)",
+      "metadata": {},
+      "created_at": "2026-12-17T19:43:28.440821+00:00"
     }
   ]
 }

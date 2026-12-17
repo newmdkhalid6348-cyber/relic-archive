@@ -1,23 +1,5 @@
 [
   {
-    "id": "374fcc50b6d4",
-    "platform": "youtube",
-    "lang": "fr",
-    "video_id": "E0zlOYV-lH8",
-    "publish_at_utc": "2026-12-17T19:55:00Z",
-    "comment_text": "Quel détail sur Chankillo : Le code acoustique oublié des anciens Incas révélé vous intrigue le plus ? Partagez votre théorie ci-dessous !\nRegardez tous les documentaires complets de la série :\nhttps://www.youtube.com/playlist?list=PLbYRkgsbeXzE",
-    "retry_count": 0
-  },
-  {
-    "id": "3ee6351c6bda",
-    "platform": "facebook",
-    "lang": "fr",
-    "video_id": "29683614984581803",
-    "publish_at_utc": "2026-12-17T19:55:00+00:00",
-    "comment_text": "Pensez-vous que Chankillo : Le code acoustique oublié des anciens Incas révélé révèle une ingénierie antique oubliée ? Donnez votre avis ci-dessous et abonnez-vous à la page pour la prochaine enquête !",
-    "retry_count": 0
-  },
-  {
     "id": "a6d115b3065b",
     "platform": "youtube",
     "lang": "es",
@@ -69,6 +51,24 @@
     "video_id": "1159060450327999",
     "publish_at_utc": "2026-12-18T00:40:00+00:00",
     "comment_text": "¿Crees que Nanotecnología imposible de hace 1800 años revela una ingeniería antigua olvidada? Cuéntanos tu opinión abajo y sigue la página para descubrir el próximo misterio.",
+    "retry_count": 0
+  },
+  {
+    "id": "3ddabc2a015d",
+    "platform": "youtube",
+    "lang": "en",
+    "video_id": "mfe8GME5abk",
+    "publish_at_utc": "2026-12-18T01:10:00Z",
+    "comment_text": "What detail about The 2,300-Year-Old Complex Solar-Alignment of the Qizilbash Mirrors raised the biggest question for you? Share your theory below!\nWatch every full documentary in the series:\nhttps://www.youtube.com/playlist?list=PLVdMKwxW2Cjw",
+    "retry_count": 0
+  },
+  {
+    "id": "a7e2b8909b44",
+    "platform": "facebook",
+    "lang": "en",
+    "video_id": "1518011060269575",
+    "publish_at_utc": "2026-12-18T01:10:00+00:00",
+    "comment_text": "Do you think The 2,300-Year-Old Complex Solar-Alignment of the Qizilbash Mirrors points to forgotten ancient engineering or something even older? Tell us what you think below, and follow the page for the next mystery!",
     "retry_count": 0
   }
 ]
