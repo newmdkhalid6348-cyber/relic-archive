@@ -1,14 +1,5 @@
 [
   {
-    "id": "f8a2b566ee23",
-    "platform": "facebook",
-    "lang": "fr",
-    "video_id": "984358987873666",
-    "publish_at_utc": "2026-12-17T17:55:00+00:00",
-    "comment_text": "Pensez-vous que Sphères du Diquís: Leurs coordonnées cachées ? révèle une ingénierie antique oubliée ? Donnez votre avis ci-dessous et abonnez-vous à la page pour la prochaine enquête !",
-    "retry_count": 0
-  },
-  {
     "id": "82694761b134",
     "platform": "youtube",
     "lang": "de",
@@ -69,6 +60,24 @@
     "video_id": "948443204926704",
     "publish_at_utc": "2026-12-17T22:40:00+00:00",
     "comment_text": "Do you think The 2,000-Year-Old Complex Celestial Mechanics of the Antikythera Mechanism points to forgotten ancient engineering or something even older? Tell us what you think below, and follow the page for the next mystery!",
+    "retry_count": 0
+  },
+  {
+    "id": "5921760f4342",
+    "platform": "youtube",
+    "lang": "pt",
+    "video_id": "Z3lde0gjDFk",
+    "publish_at_utc": "2026-12-17T23:40:00Z",
+    "comment_text": "Qual detalhe sobre O Segredo Proibido do Ouro de Loma Negra: Tecnologia Perdida? mais desafiou sua lógica? Deixe sua teoria nos comentários!\nAssista a todos os documentários completos da série:\nhttps://www.youtube.com/playlist?list=PLf6n4KIDNU18",
+    "retry_count": 0
+  },
+  {
+    "id": "b9e8a9c4c690",
+    "platform": "facebook",
+    "lang": "pt",
+    "video_id": "1494323362912878",
+    "publish_at_utc": "2026-12-17T23:40:00+00:00",
+    "comment_text": "Você acha que O Segredo Proibido do Ouro de Loma Negra: Tecnologia Perdida? revela uma engenharia antiga esquecida? Deixe sua opinião abaixo e siga a página para acompanhar o próximo mistério!",
     "retry_count": 0
   }
 ]
