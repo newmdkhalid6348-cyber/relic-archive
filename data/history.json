@@ -1922,17 +1922,42 @@
       "episode_num": 1,
       "publish_date_bdt": "2026-12-17",
       "publish_at_utc": "2026-12-17T17:40:00+00:00",
-      "youtube_video_id": "E8WeKQq1GBI",
-      "facebook_video_id": "1461187582667446",
-      "recorded_at": "2026-12-17T12:26:00.695566+00:00"
+      "youtube_video_id": "JvBwzkgZpPo",
+      "facebook_video_id": "1204815481900721",
+      "recorded_at": "2026-12-17T12:22:21.038058+00:00"
+    },
+    {
+      "language": "fr",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The 2,000-Year-Old Precision Geodetic Alignment of Costa Rica's Diquis Spheres",
+      "normalized_title": "sphères du diquís leurs coordonnées cachées partie 3 5",
+      "title": "Sphères du Diquís: Leurs coordonnées cachées ? Partie 3/5",
+      "description": "Ces sphères parfaites cachent une géométrie impossible vieille de deux millénaires. Quel secret cartographique relie ces artéfacts entre eux à travers la jungle ?\n\nExplorez les mystères de l'archéologie interdite et des civilisations perdues avec Relic Archive Français. Abonnez-vous pour ne pas rater la suite.\n\n#SpheresDuDiquis #ArcheologieInterdite #GeodesieAncienne #Megalithes #CivilisationsPerdues",
+      "description_signature": "167420ac5a857e6d",
+      "hashtags": [
+        "#SpheresDuDiquis",
+        "#ArcheologieInterdite",
+        "#GeodesieAncienne",
+        "#Megalithes",
+        "#CivilisationsPerdues"
+      ],
+      "script_hash": "52dd939344a6457e0e4961f827dbf8873fe124c113e90148435035a010529991",
+      "series_id": "fr_20261216_1622",
+      "episode_num": 3,
+      "publish_date_bdt": "2026-12-17",
+      "publish_at_utc": "2026-12-17T17:55:00+00:00",
+      "youtube_video_id": "v-iZmvJTCxc",
+      "facebook_video_id": "984358987873666",
+      "recorded_at": "2026-12-17T12:35:21.084360+00:00"
     }
   ],
   "series_state": {
     "fr": {
       "series_id": "fr_20261216_1622",
-      "episode": 2,
+      "episode": 3,
       "theme": "The Megalithic Floating Basalt City of Nan Madol",
-      "updated_at": "2026-12-17T07:59:04.073591+00:00"
+      "updated_at": "2026-12-17T12:35:21.084368+00:00"
     },
     "es": {
       "series_id": "es_20261216_1921",
