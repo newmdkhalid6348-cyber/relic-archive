@@ -586,6 +586,13 @@
       "format_type": "medium",
       "region": "auto",
       "created_at": "2026-12-17T14:37:39.468147+00:00"
+    },
+    {
+      "topic": "The 2,000-Year-Old Complex Pneumatic Automata of Heron of Alexandria",
+      "normalized_topic": "the 2 000 year old complex pneumatic automata of heron of alexandria",
+      "format_type": "short",
+      "region": "auto",
+      "created_at": "2026-12-17T16:18:13.382294+00:00"
     }
   ],
   "videos": [
@@ -2092,6 +2099,22 @@
       "facebook_video_id": "29683614984581803",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-17T19:55:00+00:00"
+    },
+    {
+      "id": "ffbd675f-3188-4be2-b771-33cea11d7712",
+      "created_at": "2026-12-17T16:29:09.188494+00:00",
+      "run_id": "20261217_1617_8582de",
+      "topic": "The Prehistoric Seismic and Acoustic Engineering of Malta's Skorba Temples",
+      "language": "de",
+      "format_type": "short",
+      "title": "Skorba: Die vergessene Frequenz-Technologie Teil 2/5",
+      "duration_seconds": 37.01,
+      "youtube_video_id": "C8uUnLP9p1M",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-17T21:40:00+00:00",
+      "facebook_video_id": "1875219797092086",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-17T21:40:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -3378,7 +3401,19 @@
     "pixabay:10429735",
     "pixabay:7523474",
     "pixabay:3095703",
-    "pixabay:5050847"
+    "pixabay:5050847",
+    "pixabay:3149671",
+    "pixabay:10224653",
+    "pixabay:21571",
+    "pixabay:275978",
+    "pixabay:4785780",
+    "pixabay:220139",
+    "pixabay:5818603",
+    "pixabay:1664442",
+    "pixabay:5744091",
+    "pixabay:5234306",
+    "pixabay:8683532",
+    "pixabay:3095560"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -4045,6 +4080,14 @@
       "message": "Started 20261217_1437_4fddff: The 3,000-Year-Old Complex Acoustic Resonance of Peru's Chankillo Solar Observatory (long/medium/fr)",
       "metadata": {},
       "created_at": "2026-12-17T14:37:39.471016+00:00"
+    },
+    {
+      "run_id": "20261217_1617_8582de",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261217_1617_8582de: The 2,000-Year-Old Complex Pneumatic Automata of Heron of Alexandria (short_3/short/de)",
+      "metadata": {},
+      "created_at": "2026-12-17T16:18:13.384430+00:00"
     }
   ]
 }

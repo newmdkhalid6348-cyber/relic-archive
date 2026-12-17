@@ -2000,6 +2000,31 @@
       "youtube_video_id": "E0zlOYV-lH8",
       "facebook_video_id": "29683614984581803",
       "recorded_at": "2026-12-17T14:59:05.171248+00:00"
+    },
+    {
+      "language": "de",
+      "slot_type": "short_3",
+      "format_type": "short",
+      "topic": "The Prehistoric Seismic and Acoustic Engineering of Malta's Skorba Temples",
+      "normalized_title": "skorba die vergessene frequenz technologie teil 2 5",
+      "title": "Skorba: Die vergessene Frequenz-Technologie Teil 2/5",
+      "description": "🎬 Sieh dir hier die vollständige Analyse an: https://www.youtube.com/watch?v=4cBInhS5q68\n\nDie Skorba-Tempel auf Malta verbergen ein Geheimnis, das unserer modernen Wissenschaft spottet. War dieser Ort ein prähistorisches Kraftwerk oder ein akustisches Instrument für seismische Frequenzen? Wir entschlüsseln die verborgenen Resonanzkammern, die seit Jahrtausenden unberührt in der Erde liegen.\n\nErfahren Sie heute, warum die Steinmetze der Megalith-Ära ihre Anlagen auf exakten tektonischen Verwerfungen errichteten. Die Antwort liegt in einer vergessenen Technologie, die wir erst jetzt zu verstehen",
+      "description_signature": "887ad481063fd255",
+      "hashtags": [
+        "#SkorbaTempel",
+        "#MegalithAkustik",
+        "#MaltasGeheimnis",
+        "#ArchäoAkustik",
+        "#VerboteneTechnik"
+      ],
+      "script_hash": "9bdc7997c7023bfff0a40b5526a85c3ea2242a7cb1f34b1147e3ae5aa0945cec",
+      "series_id": "de_20261217_1214",
+      "episode_num": 2,
+      "publish_date_bdt": "2026-12-18",
+      "publish_at_utc": "2026-12-17T21:40:00+00:00",
+      "youtube_video_id": "C8uUnLP9p1M",
+      "facebook_video_id": "1875219797092086",
+      "recorded_at": "2026-12-17T16:29:09.186745+00:00"
     }
   ],
   "series_state": {
@@ -2041,9 +2066,9 @@
     },
     "de": {
       "series_id": "de_20261217_1214",
-      "episode": 1,
+      "episode": 2,
       "theme": "The 2,000-Year-Old Anomalous Copper-Alloy Roman Dodecahedra",
-      "updated_at": "2026-12-17T12:26:00.695578+00:00"
+      "updated_at": "2026-12-17T16:29:09.186752+00:00"
     }
   }
 }
