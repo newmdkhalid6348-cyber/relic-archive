@@ -1700,6 +1700,31 @@
       "youtube_video_id": "ZqheSCTZBzw",
       "facebook_video_id": "1504419348457844",
       "recorded_at": "2026-12-16T22:49:27.658981+00:00"
+    },
+    {
+      "language": "ja",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The Prehistoric Sonorous Acoustic Stones of India's Hire Benakal Megaliths",
+      "normalized_title": "インドに眠る 歌う巨石 の謎 ヒレ ベナカルの衝撃的真実 第1話 全5回",
+      "title": "インドに眠る「歌う巨石」の謎：ヒレ・ベナカルの衝撃的真実 第1話/全5回",
+      "description": "インド、ヒレ・ベナカルの荒野に佇む数千年前の巨石群。これらは単なる墓標なのか、それとも驚異的な音響装置なのか。現代科学が解明できない「共鳴する石」の正体に迫る5回シリーズ開幕。\n\n古代のエンジニアリングが秘めた音のテクノロジー。なぜ石は特定の周波数で鳴り響くのか。その謎を紐解く旅が、今始まる。\n\n#ヒレベナカル #オーパーツ #古代文明 #謎の巨石 #失われた技術",
+      "description_signature": "3ad0f977b4bb4c9a",
+      "hashtags": [
+        "#ヒレベナカル",
+        "#オーパーツ",
+        "#古代文明",
+        "#謎の巨石",
+        "#失われた技術"
+      ],
+      "script_hash": "a250cfda19c68b3825eda458e495468c0cfae7e67c9ef4087398daa86ea963c3",
+      "series_id": "ja_20261217_0423",
+      "episode_num": 1,
+      "publish_date_bdt": "2026-12-17",
+      "publish_at_utc": "2026-12-17T09:40:00+00:00",
+      "youtube_video_id": "zsaU8ak_J90",
+      "facebook_video_id": "1492067965761138",
+      "recorded_at": "2026-12-17T04:30:05.469091+00:00"
     }
   ],
   "series_state": {
@@ -1728,10 +1753,10 @@
       "updated_at": "2026-12-16T22:00:14.442586+00:00"
     },
     "ja": {
-      "series_id": "ja_20261215_0942",
-      "episode": 5,
-      "theme": "The Mysterious Carved Petrospheres of Prehistoric Scotland",
-      "updated_at": "2026-12-16T22:31:30.877642+00:00"
+      "series_id": "ja_20261217_0423",
+      "episode": 1,
+      "theme": "The Prehistoric Sonorous Acoustic Stones of India's Hire Benakal Megaliths",
+      "updated_at": "2026-12-17T04:30:05.469106+00:00"
     },
     "ko": {
       "series_id": "ko_20261215_1005",
