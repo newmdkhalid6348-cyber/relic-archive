@@ -607,6 +607,13 @@
       "format_type": "medium",
       "region": "auto",
       "created_at": "2026-12-17T18:08:40.134334+00:00"
+    },
+    {
+      "topic": "The 1,200-Year-Old Complex High-Temperature Ceramic Production of Central Asia's Lost Afrasiab Blue",
+      "normalized_topic": "the 1 200 year old complex high temperature ceramic production of central asia s lost afrasiab blue",
+      "format_type": "short",
+      "region": "auto",
+      "created_at": "2026-12-17T19:24:52.446136+00:00"
     }
   ],
   "videos": [
@@ -2161,6 +2168,22 @@
       "facebook_video_id": "1494323362912878",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-17T23:40:00+00:00"
+    },
+    {
+      "id": "f1f6dca8-6b7c-4b81-aab7-2895a5acad10",
+      "created_at": "2026-12-17T19:30:28.247006+00:00",
+      "run_id": "20261217_1924_086dcc",
+      "topic": "The 1,800-Year-Old Anomalous Damascus Steel Nano-Structures",
+      "language": "es",
+      "format_type": "short",
+      "title": "Nanotecnología imposible de hace 1800 años: Parte 4/5",
+      "duration_seconds": 34.9,
+      "youtube_video_id": "njvo20rC-0I",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-18T00:40:00+00:00",
+      "facebook_video_id": "1159060450327999",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-18T00:40:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -3530,7 +3553,19 @@
     "pixabay:1838414",
     "pixabay:10561321",
     "pixabay:6997211",
-    "pixabay:8129419"
+    "pixabay:8129419",
+    "pixabay:3553231",
+    "pixabay:4927580",
+    "pixabay:7708408",
+    "pixabay:505401",
+    "pixabay:936622",
+    "pixabay:10278772",
+    "pixabay:4523395",
+    "pixabay:7428926",
+    "pixabay:2458622",
+    "pixabay:436567",
+    "pixabay:4724674",
+    "pixabay:3539760"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -4221,6 +4256,14 @@
       "message": "Started 20261217_1808_342ecd: The 3,000-Year-Old Electroless Mercury Gilding of South America's Pre-Incan Loma Negra Artifacts (long/medium/pt)",
       "metadata": {},
       "created_at": "2026-12-17T18:08:40.136931+00:00"
+    },
+    {
+      "run_id": "20261217_1924_086dcc",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261217_1924_086dcc: The 1,200-Year-Old Complex High-Temperature Ceramic Production of Central Asia's Lost Afrasiab Blue (short_3/short/es)",
+      "metadata": {},
+      "created_at": "2026-12-17T19:24:52.448378+00:00"
     }
   ]
 }

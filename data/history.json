@@ -2075,6 +2075,31 @@
       "youtube_video_id": "Z3lde0gjDFk",
       "facebook_video_id": "1494323362912878",
       "recorded_at": "2026-12-17T18:33:12.737191+00:00"
+    },
+    {
+      "language": "es",
+      "slot_type": "short_3",
+      "format_type": "short",
+      "topic": "The 1,800-Year-Old Anomalous Damascus Steel Nano-Structures",
+      "normalized_title": "nanotecnología imposible de hace 1800 años parte 4 5",
+      "title": "Nanotecnología imposible de hace 1800 años: Parte 4/5",
+      "description": "🎬 Mira la investigación completa aquí: https://www.youtube.com/watch?v=BjiImCSqIrc\n\nEn el corazón del acero de Damasco, científicos han descubierto estructuras a nanoescala que desafían la física moderna. ¿Cómo pudieron herreros antiguos manipular la materia a nivel atómico hace casi dos milenios?\n\nLa respuesta no está en los libros de historia tradicionales. Descubre la evidencia prohibida que conecta civilizaciones perdidas con una tecnología que no debería existir en nuestro pasado. Mira el video completo ahora.\n\n#AceroDeDamasco #NanotecnologiaAntigua #ArqueologiaProhibida #MisteriosHistori",
+      "description_signature": "0dcfc0fa6ab2cd8a",
+      "hashtags": [
+        "#AceroDeDamasco",
+        "#NanotecnologiaAntigua",
+        "#ArqueologiaProhibida",
+        "#MisteriosHistoricos",
+        "#ReliquiasOcultas"
+      ],
+      "script_hash": "74c448efab2e712a5e336f2effef8f4bbecc01ce25fe4e02a1250642a6ad2702",
+      "series_id": "es_20261216_1921",
+      "episode_num": 4,
+      "publish_date_bdt": "2026-12-18",
+      "publish_at_utc": "2026-12-18T00:40:00+00:00",
+      "youtube_video_id": "njvo20rC-0I",
+      "facebook_video_id": "1159060450327999",
+      "recorded_at": "2026-12-17T19:30:28.245242+00:00"
     }
   ],
   "series_state": {
@@ -2086,9 +2111,9 @@
     },
     "es": {
       "series_id": "es_20261216_1921",
-      "episode": 3,
+      "episode": 4,
       "theme": "The Forbidden Roman Head of Tecaxic-Calixtlahuaca",
-      "updated_at": "2026-12-17T14:32:20.058149+00:00"
+      "updated_at": "2026-12-17T19:30:28.245248+00:00"
     },
     "pt": {
       "series_id": "pt_20261217_1023",
