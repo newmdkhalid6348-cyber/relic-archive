@@ -544,6 +544,13 @@
       "format_type": "short",
       "region": "auto",
       "created_at": "2026-12-17T08:29:00.303672+00:00"
+    },
+    {
+      "topic": "The 2,000-Year-Old Seismic Engineering of China's Jiayuguan Jiuge Fortifications",
+      "normalized_topic": "the 2 000 year old seismic engineering of china s jiayuguan jiuge fortifications",
+      "format_type": "short",
+      "region": "auto",
+      "created_at": "2026-12-17T08:55:17.248359+00:00"
     }
   ],
   "videos": [
@@ -1954,6 +1961,22 @@
       "facebook_video_id": "3677105975770142",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-17T13:40:00+00:00"
+    },
+    {
+      "id": "02ad6ba5-d3a3-40b5-97a9-2feaf6ad521a",
+      "created_at": "2026-12-17T09:04:49.950139+00:00",
+      "run_id": "20261217_0854_99ac08",
+      "topic": "The 5,000-Year-Old Precision-Knapped Crystal Dagger of Montelirio",
+      "language": "ko",
+      "format_type": "short",
+      "title": "5천 년 전 수정 단검에 숨겨진 미지의 정밀 가공 기술 (2부) (2부/5부)",
+      "duration_seconds": 36.7,
+      "youtube_video_id": "joL-LxedAYE",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-17T14:10:00+00:00",
+      "facebook_video_id": "2148943835757278",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-17T14:10:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -3820,6 +3843,14 @@
       "message": "Started 20261217_0828_2936fe: The 2,000-Year-Old Anomalous Copper Alloy 'Gundestrup Cauldron' (short_3/short/ja)",
       "metadata": {},
       "created_at": "2026-12-17T08:29:00.306022+00:00"
+    },
+    {
+      "run_id": "20261217_0854_99ac08",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261217_0854_99ac08: The 2,000-Year-Old Seismic Engineering of China's Jiayuguan Jiuge Fortifications (short_3/short/ko)",
+      "metadata": {},
+      "created_at": "2026-12-17T08:55:17.251141+00:00"
     }
   ]
 }

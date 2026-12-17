@@ -1850,6 +1850,31 @@
       "youtube_video_id": "4D11PywowlE",
       "facebook_video_id": "3677105975770142",
       "recorded_at": "2026-12-17T08:42:37.026308+00:00"
+    },
+    {
+      "language": "ko",
+      "slot_type": "short_3",
+      "format_type": "short",
+      "topic": "The 5,000-Year-Old Precision-Knapped Crystal Dagger of Montelirio",
+      "normalized_title": "5천 년 전 수정 단검에 숨겨진 미지의 정밀 가공 기술 2부 2부 5부",
+      "title": "5천 년 전 수정 단검에 숨겨진 미지의 정밀 가공 기술 (2부) (2부/5부)",
+      "description": "🎬 전체 심층 다큐멘터리 보기: https://www.youtube.com/watch?v=wxVSf5hXVL0\n\n현대 레이저 절단기보다 정교하다는 5,000년 전 암석 수정 단검의 미스터리! 몬텔리리오 거석 무덤 속에서 발견된 이 기이한 유물은 과연 누구의 손에서 탄생한 것일까요? 고대인의 초고대 기술 흔적을 지금 바로 본 영상에서 확인하세요.\n\n#수정단검 #고대유물 #오츠아이작품 #미스터리 #초고대문명",
+      "description_signature": "7e33da7d39601919",
+      "hashtags": [
+        "#수정단검",
+        "#고대유물",
+        "#오츠아이작품",
+        "#미스터리",
+        "#초고대문명"
+      ],
+      "script_hash": "3d589b36cbd37fec00c862b995a47cc863711d5f6a3065c9ac008bd6e37de106",
+      "series_id": "ko_20261217_0448",
+      "episode_num": 2,
+      "publish_date_bdt": "2026-12-17",
+      "publish_at_utc": "2026-12-17T14:10:00+00:00",
+      "youtube_video_id": "joL-LxedAYE",
+      "facebook_video_id": "2148943835757278",
+      "recorded_at": "2026-12-17T09:04:49.947995+00:00"
     }
   ],
   "series_state": {
@@ -1885,9 +1910,9 @@
     },
     "ko": {
       "series_id": "ko_20261217_0448",
-      "episode": 1,
+      "episode": 2,
       "theme": "The Prehistoric Acoustical Resonance and Subterranean Chambers of Bulgaria's Thracian Tomb of Aleksandrovo",
-      "updated_at": "2026-12-17T04:56:59.340637+00:00"
+      "updated_at": "2026-12-17T09:04:49.948004+00:00"
     },
     "de": {
       "series_id": "de_20261215_1721",
