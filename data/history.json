@@ -1950,6 +1950,31 @@
       "youtube_video_id": "v-iZmvJTCxc",
       "facebook_video_id": "984358987873666",
       "recorded_at": "2026-12-17T12:35:21.084360+00:00"
+    },
+    {
+      "language": "es",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The 1,500-Year-Old Anomalous Waterproof Bitumen Coating of Hit",
+      "normalized_title": "el secreto químico de hit parte 3 5",
+      "title": "El Secreto Químico de Hit: Parte 3/5",
+      "description": "Exploramos la composición anómala del betún de Hit, un material que desafía la cronología técnica de la humanidad. ¿Cómo lograron los antiguos una pureza química de grado industrial sin laboratorios modernos?\n\nLa resistencia de este polímero milenario sugiere el uso de aditivos minerales que la ciencia actual apenas comienza a comprender. Únete a nosotros en esta investigación sobre la alquimia perdida del desierto.\n\n#BetunDeHit #ArqueologiaProhibida #MisteriosAntiguos #TecnologiaPerdida #HistoriaOculta",
+      "description_signature": "e09aad03dd76f451",
+      "hashtags": [
+        "#BetunDeHit",
+        "#ArqueologiaProhibida",
+        "#MisteriosAntiguos",
+        "#TecnologiaPerdida",
+        "#HistoriaOculta"
+      ],
+      "script_hash": "7b332324ac5768ca49468640d4a5e035e5b26437bff258a8510e29908b058b5c",
+      "series_id": "es_20261216_1921",
+      "episode_num": 3,
+      "publish_date_bdt": "2026-12-18",
+      "publish_at_utc": "2026-12-17T19:40:00+00:00",
+      "youtube_video_id": "4cBInhS5q68",
+      "facebook_video_id": "956793217397910",
+      "recorded_at": "2026-12-17T14:32:20.058138+00:00"
     }
   ],
   "series_state": {
@@ -1961,9 +1986,9 @@
     },
     "es": {
       "series_id": "es_20261216_1921",
-      "episode": 2,
+      "episode": 3,
       "theme": "The Forbidden Roman Head of Tecaxic-Calixtlahuaca",
-      "updated_at": "2026-12-17T08:18:01.841756+00:00"
+      "updated_at": "2026-12-17T14:32:20.058149+00:00"
     },
     "pt": {
       "series_id": "pt_20261217_1023",
