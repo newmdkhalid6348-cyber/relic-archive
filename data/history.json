@@ -2175,6 +2175,31 @@
       "youtube_video_id": "GwYxUyD7WjI",
       "facebook_video_id": "1481528777292305",
       "recorded_at": "2026-12-17T21:55:14.316483+00:00"
+    },
+    {
+      "language": "ja",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 5,000-Year-Old Anachronistic Sabu Disc of Ancient Egypt",
+      "normalized_title": "古代エジプトのオーパーツ サブの円盤の謎 第3話 全5回",
+      "title": "古代エジプトのオーパーツ？サブの円盤の謎 第3話/全5回",
+      "description": "5000年前の古代エジプト墳墓から出土した奇妙な石器「サブの円盤」。現代の流体力学やジェットエンジン部品を思わせる三枚羽の形状は、果たして偶然なのか、それとも失われた超高度技術の証なのか。常識を覆すオーパーツの真相に迫ります。\n\n次回の驚愕の真実を見逃さないよう、チャンネル登録してお待ちください。\n#サブの円盤 #古代エジプト #オーパーツ #古代文明 #禁断の歴史",
+      "description_signature": "0d33b180eae10fa4",
+      "hashtags": [
+        "#サブの円盤",
+        "#古代エジプト",
+        "#オーパーツ",
+        "#古代文明",
+        "#禁断の歴史"
+      ],
+      "script_hash": "9d03afc40361c590251ce333a4db7b5dfd5d348b4b79320f987ba77322ee1f29",
+      "series_id": "ja_20261217_0423",
+      "episode_num": 3,
+      "publish_date_bdt": "2026-12-18",
+      "publish_at_utc": "2026-12-18T03:40:00+00:00",
+      "youtube_video_id": "wWrfBY0-GhE",
+      "facebook_video_id": "1171020242185556",
+      "recorded_at": "2026-12-17T22:21:29.956490+00:00"
     }
   ],
   "series_state": {
@@ -2204,9 +2229,9 @@
     },
     "ja": {
       "series_id": "ja_20261217_0423",
-      "episode": 2,
+      "episode": 3,
       "theme": "The Prehistoric Sonorous Acoustic Stones of India's Hire Benakal Megaliths",
-      "updated_at": "2026-12-17T08:42:37.026315+00:00"
+      "updated_at": "2026-12-17T22:21:29.956495+00:00"
     },
     "ko": {
       "series_id": "ko_20261217_0448",
