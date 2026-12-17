@@ -2150,6 +2150,31 @@
       "youtube_video_id": "ivqrM4HMJSU",
       "facebook_video_id": "4494956947425148",
       "recorded_at": "2026-12-17T20:21:05.191777+00:00"
+    },
+    {
+      "language": "en",
+      "slot_type": "short_3",
+      "format_type": "short",
+      "topic": "The 2,300-Year-Old Complex Solar-Alignment of the Qizilbash Mirrors",
+      "normalized_title": "the 2300 year solar mirror mystery part 3 5",
+      "title": "The 2300-Year Solar Mirror Mystery Part 3/5",
+      "description": "🎬 Watch the full investigation here: https://www.youtube.com/watch?v=mfe8GME5abk\n\nHow did a 2300-year-old bronze artifact calculate complex solar alignments millennia ahead of modern science? Step inside the forbidden archive to uncover the lost technology of the Qizilbash mirrors.\n\nWatch the full-length investigation linked below to decode the entire anomaly.\n\n#QizilbashMirrors #AncientAstronomy #ForbiddenArchaeology #SolarAlignment #LostTechnology",
+      "description_signature": "bd5b4ea0be716d16",
+      "hashtags": [
+        "#QizilbashMirrors",
+        "#AncientAstronomy",
+        "#ForbiddenArchaeology",
+        "#SolarAlignment",
+        "#LostTechnology"
+      ],
+      "script_hash": "d6a0cb84024467c3cacc1dd3348703581515ed17cefd772ff145c8024cf250bd",
+      "series_id": "en_20261217_1214",
+      "episode_num": 3,
+      "publish_date_bdt": "2026-12-18",
+      "publish_at_utc": "2026-12-18T03:10:00+00:00",
+      "youtube_video_id": "GwYxUyD7WjI",
+      "facebook_video_id": "1481528777292305",
+      "recorded_at": "2026-12-17T21:55:14.316483+00:00"
     }
   ],
   "series_state": {
@@ -2173,9 +2198,9 @@
     },
     "en": {
       "series_id": "en_20261217_1214",
-      "episode": 2,
+      "episode": 3,
       "theme": "The Prehistoric Lake Michigan Megalith with Mastodon Carving",
-      "updated_at": "2026-12-17T17:31:21.971402+00:00"
+      "updated_at": "2026-12-17T21:55:14.316494+00:00"
     },
     "ja": {
       "series_id": "ja_20261217_0423",

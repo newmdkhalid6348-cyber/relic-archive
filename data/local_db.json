@@ -628,6 +628,13 @@
       "format_type": "short",
       "region": "auto",
       "created_at": "2026-12-17T20:12:14.450361+00:00"
+    },
+    {
+      "topic": "The 2,000-Year-Old Advanced Optical Refraction of Rome's Portland Vase",
+      "normalized_topic": "the 2 000 year old advanced optical refraction of rome s portland vase",
+      "format_type": "short",
+      "region": "auto",
+      "created_at": "2026-12-17T21:45:55.661695+00:00"
     }
   ],
   "videos": [
@@ -2230,6 +2237,22 @@
       "facebook_video_id": "4494956947425148",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-18T01:40:00+00:00"
+    },
+    {
+      "id": "77d00f71-ee26-4c15-a03f-3420969ed963",
+      "created_at": "2026-12-17T21:55:14.318687+00:00",
+      "run_id": "20261217_2145_6867ed",
+      "topic": "The 2,300-Year-Old Complex Solar-Alignment of the Qizilbash Mirrors",
+      "language": "en",
+      "format_type": "short",
+      "title": "The 2300-Year Solar Mirror Mystery Part 3/5",
+      "duration_seconds": 38.54,
+      "youtube_video_id": "GwYxUyD7WjI",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-18T03:10:00+00:00",
+      "facebook_video_id": "1481528777292305",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-18T03:10:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -3651,7 +3674,17 @@
     "pixabay:3964050",
     "pixabay:10333108",
     "pixabay:7845201",
-    "pixabay:7884877"
+    "pixabay:7884877",
+    "pixabay:1283910",
+    "pixabay:1390586",
+    "pixabay:5069306",
+    "pixabay:223780",
+    "pixabay:2168170",
+    "pixabay:314606",
+    "pixabay:6576666",
+    "pixabay:574504",
+    "pixabay:65317",
+    "pixabay:68031"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -4366,6 +4399,14 @@
       "message": "Started 20261217_2011_eff308: The 1,800-Year-Old Seismic Warning Mechanism of China's Houfeng Didongyi (short_3/short/pt)",
       "metadata": {},
       "created_at": "2026-12-17T20:12:14.452957+00:00"
+    },
+    {
+      "run_id": "20261217_2145_6867ed",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261217_2145_6867ed: The 2,000-Year-Old Advanced Optical Refraction of Rome's Portland Vase (short_3/short/en)",
+      "metadata": {},
+      "created_at": "2026-12-17T21:45:55.664314+00:00"
     }
   ]
 }
