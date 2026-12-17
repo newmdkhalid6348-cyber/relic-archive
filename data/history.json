@@ -1900,6 +1900,31 @@
       "youtube_video_id": "m4qXXQiqONs",
       "facebook_video_id": "2301944277387946",
       "recorded_at": "2026-12-17T10:37:11.663230+00:00"
+    },
+    {
+      "language": "en",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The Prehistoric Lake Michigan Megalith with Mastodon Carving",
+      "normalized_title": "the lake michigan megalith a lost underwater secret part 1 5",
+      "title": "The Lake Michigan Megalith: A Lost Underwater Secret? Part 1/5",
+      "description": "Deep beneath the frigid waves of Lake Michigan lies a structure that defies conventional history. Divers have stumbled upon a massive, Stonehenge-like formation that shouldn't exist in North America.\n\nCould a prehistoric civilization have thrived here before the ice retreated? This is the first look at an artifact that is rewriting the timeline of our ancestors. Join us as we uncover the truth behind this submerged enigma. #LakeMichiganMegalith #ForbiddenArchaeology #UnderwaterRuins #PrehistoricMystery #SunkenHistory",
+      "description_signature": "580f485925265757",
+      "hashtags": [
+        "#LakeMichiganMegalith",
+        "#ForbiddenArchaeology",
+        "#UnderwaterRuins",
+        "#PrehistoricMystery",
+        "#SunkenHistory"
+      ],
+      "script_hash": "1ea9bdac5dfdfc662d1d88089be9b5f048992898ee553a8ff8863c90d262f992",
+      "series_id": "en_20261217_1214",
+      "episode_num": 1,
+      "publish_date_bdt": "2026-12-17",
+      "publish_at_utc": "2026-12-17T17:40:00+00:00",
+      "youtube_video_id": "JvBwzkgZpPo",
+      "facebook_video_id": "1204815481900721",
+      "recorded_at": "2026-12-17T12:22:21.038058+00:00"
     }
   ],
   "series_state": {
@@ -1922,10 +1947,10 @@
       "updated_at": "2026-12-17T10:37:11.663243+00:00"
     },
     "en": {
-      "series_id": "en_20261215_1800",
-      "episode": 5,
-      "theme": "The Enigmatic Bronze Age Seeburg Fibulae of Germany",
-      "updated_at": "2026-12-16T22:00:14.442586+00:00"
+      "series_id": "en_20261217_1214",
+      "episode": 1,
+      "theme": "The Prehistoric Lake Michigan Megalith with Mastodon Carving",
+      "updated_at": "2026-12-17T12:22:21.038063+00:00"
     },
     "ja": {
       "series_id": "ja_20261217_0423",
