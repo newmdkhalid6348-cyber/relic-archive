@@ -1,14 +1,5 @@
 [
   {
-    "id": "42ee39339907",
-    "platform": "facebook",
-    "lang": "ko",
-    "video_id": "1508806038104774",
-    "publish_at_utc": "2026-12-17T10:10:00+00:00",
-    "comment_text": "'불가리아 지하의 미스터리: 알렉산드로보 무덤의 소리'은(는) 잊혀진 고대 공학의 흔적일까요? 여러분의 생각을 댓글로 남기고 페이지를 팔로우해 다음 미스터리도 확인하세요!",
-    "retry_count": 0
-  },
-  {
     "id": "47f0b2a4036c",
     "platform": "youtube",
     "lang": "ko",
@@ -60,6 +51,15 @@
     "video_id": "2148943835757278",
     "publish_at_utc": "2026-12-17T14:10:00+00:00",
     "comment_text": "'5천 년 전 수정 단검에 숨겨진 미지의 정밀 가공 기술 (2부)'은(는) 잊혀진 고대 공학의 흔적일까요? 여러분의 생각을 댓글로 남기고 페이지를 팔로우해 다음 미스터리도 확인하세요!",
+    "retry_count": 0
+  },
+  {
+    "id": "02449060ab82",
+    "platform": "facebook",
+    "lang": "pt",
+    "video_id": "2301944277387946",
+    "publish_at_utc": "2026-12-17T15:40:00+00:00",
+    "comment_text": "Você acha que Engrenagens Romanas Proibidas revela uma engenharia antiga esquecida? Deixe sua opinião abaixo e siga a página para acompanhar o próximo mistério!",
     "retry_count": 0
   }
 ]

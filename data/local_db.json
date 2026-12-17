@@ -551,6 +551,13 @@
       "format_type": "short",
       "region": "auto",
       "created_at": "2026-12-17T08:55:17.248359+00:00"
+    },
+    {
+      "topic": "The 2,000-Year-Old Complex Antifriction Bearings of Lake Nemi's Roman Ships",
+      "normalized_topic": "the 2 000 year old complex antifriction bearings of lake nemi s roman ships",
+      "format_type": "short",
+      "region": "auto",
+      "created_at": "2026-12-17T10:23:33.877898+00:00"
     }
   ],
   "videos": [
@@ -1977,6 +1984,22 @@
       "facebook_video_id": "2148943835757278",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-17T14:10:00+00:00"
+    },
+    {
+      "id": "57202574-8bad-4a0c-8982-ec1f6cd26426",
+      "created_at": "2026-12-17T10:37:11.665595+00:00",
+      "run_id": "20261217_1022_b022e9",
+      "topic": "The 2,000-Year-Old Complex Antifriction Bearings of Lake Nemi's Roman Ships",
+      "language": "pt",
+      "format_type": "short",
+      "title": "Engrenagens Romanas Proibidas: Parte 1/5",
+      "duration_seconds": 35.16,
+      "youtube_video_id": "m4qXXQiqONs",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-17T15:40:00+00:00",
+      "facebook_video_id": "2301944277387946",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-17T15:40:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -3851,6 +3874,14 @@
       "message": "Started 20261217_0854_99ac08: The 2,000-Year-Old Seismic Engineering of China's Jiayuguan Jiuge Fortifications (short_3/short/ko)",
       "metadata": {},
       "created_at": "2026-12-17T08:55:17.251141+00:00"
+    },
+    {
+      "run_id": "20261217_1022_b022e9",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261217_1022_b022e9: The 2,000-Year-Old Complex Antifriction Bearings of Lake Nemi's Roman Ships (short_1/short/pt)",
+      "metadata": {},
+      "created_at": "2026-12-17T10:23:33.880930+00:00"
     }
   ]
 }

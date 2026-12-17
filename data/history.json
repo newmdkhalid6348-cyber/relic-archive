@@ -1875,6 +1875,31 @@
       "youtube_video_id": "joL-LxedAYE",
       "facebook_video_id": "2148943835757278",
       "recorded_at": "2026-12-17T09:04:49.947995+00:00"
+    },
+    {
+      "language": "pt",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 2,000-Year-Old Complex Antifriction Bearings of Lake Nemi's Roman Ships",
+      "normalized_title": "engrenagens romanas proibidas parte 1 5",
+      "title": "Engrenagens Romanas Proibidas: Parte 1/5",
+      "description": "Descubra o mistério por trás das esferas de bronze encontradas nos navios de Calígula. Uma tecnologia 2.000 anos à frente do seu tempo ou algo mais sombrio? Esta série investiga as engrenagens antifricção que desafiam tudo o que sabemos sobre a engenharia antiga.\n\nAcompanhe nossa jornada pelas profundezas do Lago Nemi. A verdade sobre esta relíquia oculta começa a ser revelada agora, mudando a história da civilização para sempre.\n\n#TecnologiaAntiga #LagoNemi #EngenhariaOculta #MistériosRomanos #ArqueologiaProibida",
+      "description_signature": "af5519efe1812588",
+      "hashtags": [
+        "#TecnologiaAntiga",
+        "#LagoNemi",
+        "#EngenhariaOculta",
+        "#MistériosRomanos",
+        "#ArqueologiaProibida"
+      ],
+      "script_hash": "edc9d4f7e0701d6cda621bd867c0d9343ff018505f220352d843ca75ca36291d",
+      "series_id": "pt_20261217_1023",
+      "episode_num": 1,
+      "publish_date_bdt": "2026-12-17",
+      "publish_at_utc": "2026-12-17T15:40:00+00:00",
+      "youtube_video_id": "m4qXXQiqONs",
+      "facebook_video_id": "2301944277387946",
+      "recorded_at": "2026-12-17T10:37:11.663230+00:00"
     }
   ],
   "series_state": {
@@ -1891,10 +1916,10 @@
       "updated_at": "2026-12-17T08:18:01.841756+00:00"
     },
     "pt": {
-      "series_id": "pt_20261215_1703",
-      "episode": 5,
-      "theme": "The Enigmatic Ice Age Voyagers of Europe's Glozel Artifacts",
-      "updated_at": "2026-12-16T20:27:53.117751+00:00"
+      "series_id": "pt_20261217_1023",
+      "episode": 1,
+      "theme": "The 2,000-Year-Old Complex Antifriction Bearings of Lake Nemi's Roman Ships",
+      "updated_at": "2026-12-17T10:37:11.663243+00:00"
     },
     "en": {
       "series_id": "en_20261215_1800",
