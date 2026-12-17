@@ -509,6 +509,13 @@
       "format_type": "short",
       "region": "auto",
       "created_at": "2026-12-17T04:23:36.690684+00:00"
+    },
+    {
+      "topic": "The Prehistoric Acoustical Resonance and Subterranean Chambers of Bulgaria's Thracian Tomb of Aleksandrovo",
+      "normalized_topic": "the prehistoric acoustical resonance and subterranean chambers of bulgaria s thracian tomb of aleksandrovo",
+      "format_type": "short",
+      "region": "auto",
+      "created_at": "2026-12-17T04:48:56.782734+00:00"
     }
   ],
   "videos": [
@@ -1839,6 +1846,22 @@
       "facebook_video_id": "1492067965761138",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-17T09:40:00+00:00"
+    },
+    {
+      "id": "c71c035d-5a78-4af7-b4b1-83e3ec2f412d",
+      "created_at": "2026-12-17T04:56:59.342691+00:00",
+      "run_id": "20261217_0448_6014e3",
+      "topic": "The Prehistoric Acoustical Resonance and Subterranean Chambers of Bulgaria's Thracian Tomb of Aleksandrovo",
+      "language": "ko",
+      "format_type": "short",
+      "title": "불가리아 지하의 미스터리: 알렉산드로보 무덤의 소리 (1부/5부)",
+      "duration_seconds": 38.71,
+      "youtube_video_id": "TsnbS6k0h7s",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-17T10:10:00+00:00",
+      "facebook_video_id": "1508806038104774",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-17T10:10:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -2988,7 +3011,18 @@
     "pixabay:7664112",
     "pixabay:1047085",
     "pixabay:7915031",
-    "pixabay:8365123"
+    "pixabay:8365123",
+    "pixabay:7842138",
+    "pixabay:3394198",
+    "pixabay:2222559",
+    "pixabay:5424435",
+    "pixabay:6013918",
+    "pixabay:7721276",
+    "pixabay:7201438",
+    "pixabay:451473",
+    "pixabay:43392",
+    "pixabay:2899517",
+    "pixabay:4245400"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -3567,6 +3601,14 @@
       "message": "Started 20261217_0423_c1aef1: The Prehistoric Sonorous Acoustic Stones of India's Hire Benakal Megaliths (short_2/short/ja)",
       "metadata": {},
       "created_at": "2026-12-17T04:23:36.693419+00:00"
+    },
+    {
+      "run_id": "20261217_0448_6014e3",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261217_0448_6014e3: The Prehistoric Acoustical Resonance and Subterranean Chambers of Bulgaria's Thracian Tomb of Aleksandrovo (short_2/short/ko)",
+      "metadata": {},
+      "created_at": "2026-12-17T04:48:56.785720+00:00"
     }
   ]
 }

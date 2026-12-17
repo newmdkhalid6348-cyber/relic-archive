@@ -1725,6 +1725,31 @@
       "youtube_video_id": "zsaU8ak_J90",
       "facebook_video_id": "1492067965761138",
       "recorded_at": "2026-12-17T04:30:05.469091+00:00"
+    },
+    {
+      "language": "ko",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The Prehistoric Acoustical Resonance and Subterranean Chambers of Bulgaria's Thracian Tomb of Aleksandrovo",
+      "normalized_title": "불가리아 지하의 미스터리 알렉산드로보 무덤의 소리 1부 5부",
+      "title": "불가리아 지하의 미스터리: 알렉산드로보 무덤의 소리 (1부/5부)",
+      "description": "불가리아 알렉산드로보 무덤 깊은 곳, 현대 과학으로 설명 불가능한 기이한 공명 현상이 발견되었습니다. 단순한 무덤일까요, 아니면 고대 문명의 거대한 음향 장치일까요? 5부작 시리즈의 첫 번째 충격적인 진실을 확인하세요.\n\n고대 건축의 미스터리와 잊힌 문명의 흔적을 추적합니다. 지금 바로 다음 편을 통해 밝혀질 숨겨진 지하 공간의 비밀을 놓치지 마세요.\n\n#알렉산드로보 #고대미스터리 #불가리아유적 #고대음향기술 #지하비밀공간",
+      "description_signature": "fed4872205c48df4",
+      "hashtags": [
+        "#알렉산드로보",
+        "#고대미스터리",
+        "#불가리아유적",
+        "#고대음향기술",
+        "#지하비밀공간"
+      ],
+      "script_hash": "ee9846a9cf31eb2388e6cbd28c5568a366c1cdffb16c3f7628ec533816a1e78e",
+      "series_id": "ko_20261217_0448",
+      "episode_num": 1,
+      "publish_date_bdt": "2026-12-17",
+      "publish_at_utc": "2026-12-17T10:10:00+00:00",
+      "youtube_video_id": "TsnbS6k0h7s",
+      "facebook_video_id": "1508806038104774",
+      "recorded_at": "2026-12-17T04:56:59.340625+00:00"
     }
   ],
   "series_state": {
@@ -1759,10 +1784,10 @@
       "updated_at": "2026-12-17T04:30:05.469106+00:00"
     },
     "ko": {
-      "series_id": "ko_20261215_1005",
-      "episode": 5,
-      "theme": "The Anomalous 2,000-Year-Old Baghdad Battery Clay Jars",
-      "updated_at": "2026-12-16T22:49:27.658989+00:00"
+      "series_id": "ko_20261217_0448",
+      "episode": 1,
+      "theme": "The Prehistoric Acoustical Resonance and Subterranean Chambers of Bulgaria's Thracian Tomb of Aleksandrovo",
+      "updated_at": "2026-12-17T04:56:59.340637+00:00"
     },
     "de": {
       "series_id": "de_20261215_1721",
