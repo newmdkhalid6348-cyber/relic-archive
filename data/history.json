@@ -2002,29 +2002,29 @@
       "recorded_at": "2026-12-17T14:59:05.171248+00:00"
     },
     {
-      "language": "de",
-      "slot_type": "short_3",
+      "language": "pt",
+      "slot_type": "short_2",
       "format_type": "short",
-      "topic": "The Prehistoric Seismic and Acoustic Engineering of Malta's Skorba Temples",
-      "normalized_title": "skorba die vergessene frequenz technologie teil 2 5",
-      "title": "Skorba: Die vergessene Frequenz-Technologie Teil 2/5",
-      "description": "🎬 Sieh dir hier die vollständige Analyse an: https://www.youtube.com/watch?v=4cBInhS5q68\n\nDie Skorba-Tempel auf Malta verbergen ein Geheimnis, das unserer modernen Wissenschaft spottet. War dieser Ort ein prähistorisches Kraftwerk oder ein akustisches Instrument für seismische Frequenzen? Wir entschlüsseln die verborgenen Resonanzkammern, die seit Jahrtausenden unberührt in der Erde liegen.\n\nErfahren Sie heute, warum die Steinmetze der Megalith-Ära ihre Anlagen auf exakten tektonischen Verwerfungen errichteten. Die Antwort liegt in einer vergessenen Technologie, die wir erst jetzt zu verstehen",
-      "description_signature": "887ad481063fd255",
+      "topic": "The 2,000-Year-Old Complex Hydraulic Siphon System of Spain's Rio Tinto",
+      "normalized_title": "o mistério das rodas de rio tinto parte 2 5",
+      "title": "O Mistério das Rodas de Rio Tinto - Parte 2/5",
+      "description": "Como os romanos dominaram a hidráulica extrema muito antes da tecnologia moderna? O sistema de rodas de Rio Tinto é uma maravilha técnica que ainda desafia a lógica da arqueologia tradicional.\n\nNeste episódio, mergulhamos nas profundezas das minas espanholas para revelar como tubulações de chumbo suportavam pressões colossais. O segredo por trás desse vácuo perfeito pode mudar o que sabemos sobre o passado. #RioTinto #ArqueologiaProibida #EngenhariaRomana #MisteriosHistoricos #RelicArchive",
+      "description_signature": "9c404dbb50c923d4",
       "hashtags": [
-        "#SkorbaTempel",
-        "#MegalithAkustik",
-        "#MaltasGeheimnis",
-        "#ArchäoAkustik",
-        "#VerboteneTechnik"
+        "#RioTinto",
+        "#ArqueologiaProibida",
+        "#EngenhariaRomana",
+        "#MisteriosHistoricos",
+        "#RelicArchive"
       ],
-      "script_hash": "9bdc7997c7023bfff0a40b5526a85c3ea2242a7cb1f34b1147e3ae5aa0945cec",
-      "series_id": "de_20261217_1214",
+      "script_hash": "f94fc4000d5624e6152583319f484c9177c961b0a87cdb8359631564c8c0309e",
+      "series_id": "pt_20261217_1023",
       "episode_num": 2,
       "publish_date_bdt": "2026-12-18",
       "publish_at_utc": "2026-12-17T21:40:00+00:00",
-      "youtube_video_id": "C8uUnLP9p1M",
-      "facebook_video_id": "1875219797092086",
-      "recorded_at": "2026-12-17T16:29:09.186745+00:00"
+      "youtube_video_id": "CXnLM8r2ClI",
+      "facebook_video_id": "2411298163036107",
+      "recorded_at": "2026-12-17T16:30:56.048285+00:00"
     }
   ],
   "series_state": {
@@ -2042,9 +2042,9 @@
     },
     "pt": {
       "series_id": "pt_20261217_1023",
-      "episode": 1,
+      "episode": 2,
       "theme": "The 2,000-Year-Old Complex Antifriction Bearings of Lake Nemi's Roman Ships",
-      "updated_at": "2026-12-17T10:37:11.663243+00:00"
+      "updated_at": "2026-12-17T16:30:56.048292+00:00"
     },
     "en": {
       "series_id": "en_20261217_1214",
