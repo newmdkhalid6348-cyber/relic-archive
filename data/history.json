@@ -2002,37 +2002,37 @@
       "recorded_at": "2026-12-17T14:59:05.171248+00:00"
     },
     {
-      "language": "pt",
-      "slot_type": "short_2",
+      "language": "fr",
+      "slot_type": "short_3",
       "format_type": "short",
-      "topic": "The 2,000-Year-Old Complex Hydraulic Siphon System of Spain's Rio Tinto",
-      "normalized_title": "o mistério das rodas de rio tinto parte 2 5",
-      "title": "O Mistério das Rodas de Rio Tinto - Parte 2/5",
-      "description": "Como os romanos dominaram a hidráulica extrema muito antes da tecnologia moderna? O sistema de rodas de Rio Tinto é uma maravilha técnica que ainda desafia a lógica da arqueologia tradicional.\n\nNeste episódio, mergulhamos nas profundezas das minas espanholas para revelar como tubulações de chumbo suportavam pressões colossais. O segredo por trás desse vácuo perfeito pode mudar o que sabemos sobre o passado. #RioTinto #ArqueologiaProibida #EngenhariaRomana #MisteriosHistoricos #RelicArchive",
-      "description_signature": "9c404dbb50c923d4",
+      "topic": "The 3,000-Year-Old Complex Acoustic Resonance of Peru's Chankillo Solar Observatory",
+      "normalized_title": "chankillo l énigme du son perdu partie 4 5",
+      "title": "Chankillo : L'énigme du son perdu (Partie 4/5)",
+      "description": "🎬 Regardez l'enquête complète ici : https://www.youtube.com/watch?v=E0zlOYV-lH8\n\nImaginez un site antique capable de manipuler l'esprit humain par le simple son. À Chankillo, les Treize Tours cachent une technologie acoustique qui défie la physique moderne.\n\nComment une civilisation de 3 000 ans a-t-elle pu coder des fréquences cérébrales précises dans la pierre ? La réponse change tout notre passé. #Chankillo #ArchéologieInterdite #MystèresAntiques #PérouMystérieux #FréquencePerdue",
+      "description_signature": "f2e67496856aee65",
       "hashtags": [
-        "#RioTinto",
-        "#ArqueologiaProibida",
-        "#EngenhariaRomana",
-        "#MisteriosHistoricos",
-        "#RelicArchive"
+        "#Chankillo",
+        "#ArchéologieInterdite",
+        "#MystèresAntiques",
+        "#PérouMystérieux",
+        "#FréquencePerdue"
       ],
-      "script_hash": "f94fc4000d5624e6152583319f484c9177c961b0a87cdb8359631564c8c0309e",
-      "series_id": "pt_20261217_1023",
-      "episode_num": 2,
+      "script_hash": "c79396a8fe1c37a0e460c3377ec82a3c74f5b18c5bece7a77e8773e0bb90f282",
+      "series_id": "fr_20261216_1622",
+      "episode_num": 4,
       "publish_date_bdt": "2026-12-18",
-      "publish_at_utc": "2026-12-17T21:40:00+00:00",
-      "youtube_video_id": "CXnLM8r2ClI",
-      "facebook_video_id": "2411298163036107",
-      "recorded_at": "2026-12-17T16:30:56.048285+00:00"
+      "publish_at_utc": "2026-12-17T21:55:00+00:00",
+      "youtube_video_id": "frMhcS2e9u0",
+      "facebook_video_id": "4573388912907176",
+      "recorded_at": "2026-12-17T16:41:37.451442+00:00"
     }
   ],
   "series_state": {
     "fr": {
       "series_id": "fr_20261216_1622",
-      "episode": 3,
+      "episode": 4,
       "theme": "The Megalithic Floating Basalt City of Nan Madol",
-      "updated_at": "2026-12-17T12:35:21.084368+00:00"
+      "updated_at": "2026-12-17T16:41:37.451452+00:00"
     },
     "es": {
       "series_id": "es_20261216_1921",
