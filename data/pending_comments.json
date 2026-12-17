@@ -27,12 +27,21 @@
     "retry_count": 0
   },
   {
-    "id": "74da8dd8d052",
+    "id": "82694761b134",
+    "platform": "youtube",
+    "lang": "de",
+    "video_id": "iG-x3zWwlPI",
+    "publish_at_utc": "2026-12-17T19:40:00Z",
+    "comment_text": "Welches Detail über Skorba: Das akustische Rätsel der maltesischen Megalith-Anlagen wirft für dich die größte Frage auf? Schreib deine Theorie in die Kommentare!\nAlle vollständigen Dokumentationen dieser Reihe ansehen:\nhttps://www.youtube.com/playlist?list=PLDuziClU5Kz4",
+    "retry_count": 0
+  },
+  {
+    "id": "3cbda07e74f1",
     "platform": "facebook",
-    "lang": "es",
-    "video_id": "956793217397910",
+    "lang": "de",
+    "video_id": "2237980067151388",
     "publish_at_utc": "2026-12-17T19:40:00+00:00",
-    "comment_text": "¿Crees que El Secreto Químico de Hit revela una ingeniería antigua olvidada? Cuéntanos tu opinión abajo y sigue la página para descubrir el próximo misterio.",
+    "comment_text": "Glaubst du, dass Skorba: Das akustische Rätsel der maltesischen Megalith-Anlagen auf vergessene antike Technik hinweist? Schreib deine Meinung unten hinein und folge der Seite für das nächste Rätsel!",
     "retry_count": 0
   }
 ]

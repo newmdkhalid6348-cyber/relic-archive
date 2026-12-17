@@ -1952,29 +1952,29 @@
       "recorded_at": "2026-12-17T12:35:21.084360+00:00"
     },
     {
-      "language": "es",
-      "slot_type": "short_2",
-      "format_type": "short",
-      "topic": "The 1,500-Year-Old Anomalous Waterproof Bitumen Coating of Hit",
-      "normalized_title": "el secreto químico de hit parte 3 5",
-      "title": "El Secreto Químico de Hit: Parte 3/5",
-      "description": "Exploramos la composición anómala del betún de Hit, un material que desafía la cronología técnica de la humanidad. ¿Cómo lograron los antiguos una pureza química de grado industrial sin laboratorios modernos?\n\nLa resistencia de este polímero milenario sugiere el uso de aditivos minerales que la ciencia actual apenas comienza a comprender. Únete a nosotros en esta investigación sobre la alquimia perdida del desierto.\n\n#BetunDeHit #ArqueologiaProhibida #MisteriosAntiguos #TecnologiaPerdida #HistoriaOculta",
-      "description_signature": "e09aad03dd76f451",
+      "language": "de",
+      "slot_type": "long",
+      "format_type": "medium",
+      "topic": "The Prehistoric Seismic and Acoustic Engineering of Malta's Skorba Temples",
+      "normalized_title": "skorba das akustische rätsel der maltesischen megalith anlagen",
+      "title": "Skorba: Das akustische Rätsel der maltesischen Megalith-Anlagen",
+      "description": "Die Skorba-Tempel auf Malta bergen ein Geheimnis, das die moderne Archäologie vor ein Rätsel stellt. Während die Wissenschaft die Stätte bisher als einfache Siedlungsstruktur einordnete, legen neue akustische Analysen nahe, dass diese Megalithen als hochkomplexe resonante Kammern konzipiert wurden. Entdecken Sie, wie unsere Vorfahren gezielt seismische Schwingungen nutzten, um Frequenzen zu erzeugen, die das menschliche Bewusstsein manipulieren konnten – eine Technologie, die Jahrtausende vor ihrer Zeit existierte.\n\nWir tauchen tief in die verbotene Archäologie ein und untersuchen die rätselha",
+      "description_signature": "e1716875e7413105",
       "hashtags": [
-        "#BetunDeHit",
-        "#ArqueologiaProhibida",
-        "#MisteriosAntiguos",
-        "#TecnologiaPerdida",
-        "#HistoriaOculta"
+        "#SkorbaMysterium",
+        "#MaltasGeheimnis",
+        "#AntikeAkustik",
+        "#VerboteneArchäologie",
+        "#MegalithKlang"
       ],
-      "script_hash": "7b332324ac5768ca49468640d4a5e035e5b26437bff258a8510e29908b058b5c",
-      "series_id": "es_20261216_1921",
-      "episode_num": 3,
+      "script_hash": "e736a4d1c39da76a8b57b2636c46ee57d2ffbfe70903c4e95f9cd4176d5998ad",
+      "series_id": null,
+      "episode_num": null,
       "publish_date_bdt": "2026-12-18",
       "publish_at_utc": "2026-12-17T19:40:00+00:00",
-      "youtube_video_id": "4cBInhS5q68",
-      "facebook_video_id": "956793217397910",
-      "recorded_at": "2026-12-17T14:32:20.058138+00:00"
+      "youtube_video_id": "iG-x3zWwlPI",
+      "facebook_video_id": "2237980067151388",
+      "recorded_at": "2026-12-17T14:42:27.462094+00:00"
     }
   ],
   "series_state": {
