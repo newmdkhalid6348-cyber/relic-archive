@@ -2025,6 +2025,31 @@
       "youtube_video_id": "BjiImCSqIrc",
       "facebook_video_id": "3095470244128972",
       "recorded_at": "2026-12-17T16:47:06.068315+00:00"
+    },
+    {
+      "language": "en",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The 2,000-Year-Old Complex Celestial Mechanics of the Antikythera Mechanism",
+      "normalized_title": "gears from nowhere antikythera part 2 5",
+      "title": "Gears From Nowhere: Antikythera Part 2/5",
+      "description": "Deep beneath the Mediterranean, divers recovered a corroded bronze mass that shattered our timeline of human technology. How did ancient Greeks build a mechanical computer centuries ahead of its time?\n\nJoin us as we decode the forbidden engineering hidden inside the Antikythera Mechanism. Follow our channel to uncover the next chilling secret in Part 3/5!\n\n#AntikytheraMechanism #ForbiddenHistory #AncientTechnology #OOPARTS #LostCivilization",
+      "description_signature": "ba630155e8bd2a6d",
+      "hashtags": [
+        "#AntikytheraMechanism",
+        "#ForbiddenHistory",
+        "#AncientTechnology",
+        "#OOPARTS",
+        "#LostCivilization"
+      ],
+      "script_hash": "fd4343c825c75c0f7a00e81e5bd68d55aedded73e3931c5ba76c378786998294",
+      "series_id": "en_20261217_1214",
+      "episode_num": 2,
+      "publish_date_bdt": "2026-12-18",
+      "publish_at_utc": "2026-12-17T22:40:00+00:00",
+      "youtube_video_id": "bHtrgtylNaQ",
+      "facebook_video_id": "948443204926704",
+      "recorded_at": "2026-12-17T17:31:21.971395+00:00"
     }
   ],
   "series_state": {
@@ -2048,9 +2073,9 @@
     },
     "en": {
       "series_id": "en_20261217_1214",
-      "episode": 1,
+      "episode": 2,
       "theme": "The Prehistoric Lake Michigan Megalith with Mastodon Carving",
-      "updated_at": "2026-12-17T12:22:21.038063+00:00"
+      "updated_at": "2026-12-17T17:31:21.971402+00:00"
     },
     "ja": {
       "series_id": "ja_20261217_0423",
