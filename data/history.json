@@ -1800,6 +1800,31 @@
       "youtube_video_id": "KtAS-OPip5Q",
       "facebook_video_id": "1103142399444524",
       "recorded_at": "2026-12-17T07:59:04.073581+00:00"
+    },
+    {
+      "language": "es",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 10,000-Year-Old Astronomical Alignments of Russia's Lake Onega Petroglyphs",
+      "normalized_title": "el mapa estelar olvidado de rusia parte 2 5",
+      "title": "El mapa estelar olvidado de Rusia Parte 2/5",
+      "description": "Descubre los secretos astronómicos grabados en la piedra milenaria del Lago Onega. ¿Quién poseía este conocimiento avanzado antes de la historia escrita?\n\n#PetroglifosOnega #AstronomiaAncestral #ArqueologiaProhibida #MisteriosDeRusia #CivilizacionesPerdidas",
+      "description_signature": "e3c27b307aee7da0",
+      "hashtags": [
+        "#PetroglifosOnega",
+        "#AstronomiaAncestral",
+        "#ArqueologiaProhibida",
+        "#MisteriosDeRusia",
+        "#CivilizacionesPerdidas"
+      ],
+      "script_hash": "e3a82e60426109e2c2fe7bc86c6448cd30017dbe51837e9ae67d47d82c18e5f2",
+      "series_id": "es_20261216_1921",
+      "episode_num": 2,
+      "publish_date_bdt": "2026-12-17",
+      "publish_at_utc": "2026-12-17T13:10:00+00:00",
+      "youtube_video_id": "O3r_gyUVuq8",
+      "facebook_video_id": "1695697268612667",
+      "recorded_at": "2026-12-17T08:18:01.841748+00:00"
     }
   ],
   "series_state": {
@@ -1811,9 +1836,9 @@
     },
     "es": {
       "series_id": "es_20261216_1921",
-      "episode": 1,
+      "episode": 2,
       "theme": "The Forbidden Roman Head of Tecaxic-Calixtlahuaca",
-      "updated_at": "2026-12-16T19:32:50.245242+00:00"
+      "updated_at": "2026-12-17T08:18:01.841756+00:00"
     },
     "pt": {
       "series_id": "pt_20261215_1703",
