@@ -1771,43 +1771,43 @@
       "series_id": null,
       "episode_num": null,
       "publish_date_bdt": "2026-12-17",
-      "publish_at_utc": "2026-12-17T11:40:00+00:00",
-      "youtube_video_id": "Ds8of9YeuIY",
-      "facebook_video_id": "29401558492800727",
-      "recorded_at": "2026-12-17T07:08:12.965685+00:00"
+      "publish_at_utc": "2026-12-17T12:10:00+00:00",
+      "youtube_video_id": "wxVSf5hXVL0",
+      "facebook_video_id": "29204464272589319",
+      "recorded_at": "2026-12-17T07:43:11.169933+00:00"
     },
     {
-      "language": "de",
+      "language": "fr",
       "slot_type": "short_1",
       "format_type": "short",
-      "topic": "The 2,000-Year-Old Anomalous Genetic Mapping of the Paracas Skulls",
-      "normalized_title": "die fremde dna der paracas schädel teil 5 5",
-      "title": "Die fremde DNA der Paracas Schädel Teil 5/5",
-      "description": "Die genetische Analyse der Paracas-Schädel enthüllt Anomalien, die nicht in den bekannten Stammbaum der Menschheit passen. Handelt es sich um den Beweis einer vergessenen Abstammung oder um uralte Manipulationen?\n\nFolge uns, um das Rätsel dieser mysteriösen Artefakte von Anfang an zu entschlüsseln.\n\n#ParacasSchädel #VerboteneArchäologie #AlteMysterien #UnbekannteDNA #RelicArchive",
-      "description_signature": "fe86413b91dc61b9",
+      "topic": "The 1,200-Year-Old Fire-Resistant Geopolymer Concrete of ancient Cacaxtla",
+      "normalized_title": "le béton indestructible de cacaxtla partie 2 5",
+      "title": "Le béton indestructible de Cacaxtla Partie 2/5",
+      "description": "Comment les anciens de Cacaxtla ont-ils forgé un béton ignifuge il y a 1 200 ans ? Plongez au cœur de cette technologie préhispanique impossible qui défie notre science moderne.\n\nAbonnez-vous pour découvrir la suite de notre enquête archéologique.\n\n#Cacaxtla #Geopolymere #ArcheologieInterdite #MetiersAnciens #SecretsMayas",
+      "description_signature": "a524d1b41cc98231",
       "hashtags": [
-        "#ParacasSchädel",
-        "#VerboteneArchäologie",
-        "#AlteMysterien",
-        "#UnbekannteDNA",
-        "#RelicArchive"
+        "#Cacaxtla",
+        "#Geopolymere",
+        "#ArcheologieInterdite",
+        "#MetiersAnciens",
+        "#SecretsMayas"
       ],
-      "script_hash": "3bffd4fed3d4a4a8b6d4bc77307e9294ac7832c2227bbb644e7394c2674798a7",
-      "series_id": "de_20261215_1721",
-      "episode_num": 5,
+      "script_hash": "a13a277033777a971c64335c1a47f10664c6c3184c44bd493bcaee6503d0958e",
+      "series_id": "fr_20261216_1622",
+      "episode_num": 2,
       "publish_date_bdt": "2026-12-17",
-      "publish_at_utc": "2026-12-17T12:40:00+00:00",
-      "youtube_video_id": "ZbCUe14LqPo",
-      "facebook_video_id": "4429068594023031",
-      "recorded_at": "2026-12-17T07:56:49.890515+00:00"
+      "publish_at_utc": "2026-12-17T12:55:00+00:00",
+      "youtube_video_id": "KtAS-OPip5Q",
+      "facebook_video_id": "1103142399444524",
+      "recorded_at": "2026-12-17T07:59:04.073581+00:00"
     }
   ],
   "series_state": {
     "fr": {
       "series_id": "fr_20261216_1622",
-      "episode": 1,
+      "episode": 2,
       "theme": "The Megalithic Floating Basalt City of Nan Madol",
-      "updated_at": "2026-12-16T16:35:13.428025+00:00"
+      "updated_at": "2026-12-17T07:59:04.073591+00:00"
     },
     "es": {
       "series_id": "es_20261216_1921",
