@@ -1972,9 +1972,34 @@
       "episode_num": null,
       "publish_date_bdt": "2026-12-18",
       "publish_at_utc": "2026-12-17T19:40:00+00:00",
-      "youtube_video_id": "iG-x3zWwlPI",
-      "facebook_video_id": "2237980067151388",
-      "recorded_at": "2026-12-17T14:42:27.462094+00:00"
+      "youtube_video_id": "4cBInhS5q68",
+      "facebook_video_id": "956793217397910",
+      "recorded_at": "2026-12-17T14:32:20.058138+00:00"
+    },
+    {
+      "language": "fr",
+      "slot_type": "long",
+      "format_type": "medium",
+      "topic": "The 3,000-Year-Old Complex Acoustic Resonance of Peru's Chankillo Solar Observatory",
+      "normalized_title": "chankillo le code acoustique oublié des anciens incas révélé",
+      "title": "Chankillo : Le code acoustique oublié des anciens Incas révélé",
+      "description": "Plongez au cœur du désert péruvien pour explorer l'observatoire solaire de Chankillo, un site vieux de 3 000 ans qui défie notre compréhension de l'ingénierie antique. Plus qu'un simple calendrier de pierre, ces structures révèlent une résonance acoustique complexe, suggérant que les bâtisseurs communiquaient avec les étoiles par le son autant que par la vue. Nous analysons comment ces murs auraient pu amplifier les fréquences stellaires, transformant l'architecture en un instrument de mesure sonore colossal jamais identifié auparavant.\n\nAu-delà de la mesure du temps, cette enquête dévoile des",
+      "description_signature": "d278bdb24a98e1ed",
+      "hashtags": [
+        "#ChankilloMystere",
+        "#ArchéoAcoustique",
+        "#CivilisationPerdue",
+        "#SecretsDuPérou",
+        "#GéométrieSacrée"
+      ],
+      "script_hash": "81196cca52e702d13d2df7a78a5a5721e1ab0b6780709770c5cf3bddca9b0573",
+      "series_id": null,
+      "episode_num": null,
+      "publish_date_bdt": "2026-12-18",
+      "publish_at_utc": "2026-12-17T19:55:00+00:00",
+      "youtube_video_id": "E0zlOYV-lH8",
+      "facebook_video_id": "29683614984581803",
+      "recorded_at": "2026-12-17T14:59:05.171248+00:00"
     }
   ],
   "series_state": {

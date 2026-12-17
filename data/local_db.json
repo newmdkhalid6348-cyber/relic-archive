@@ -578,7 +578,14 @@
       "normalized_topic": "the prehistoric seismic and acoustic engineering of malta s skorba temples",
       "format_type": "medium",
       "region": "auto",
-      "created_at": "2026-12-17T14:25:16.121880+00:00"
+      "created_at": "2026-12-17T14:25:15.105404+00:00"
+    },
+    {
+      "topic": "The 3,000-Year-Old Complex Acoustic Resonance of Peru's Chankillo Solar Observatory",
+      "normalized_topic": "the 3 000 year old complex acoustic resonance of peru s chankillo solar observatory",
+      "format_type": "medium",
+      "region": "auto",
+      "created_at": "2026-12-17T14:37:39.468147+00:00"
     }
   ],
   "videos": [
@@ -2069,6 +2076,22 @@
       "facebook_video_id": "2237980067151388",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-17T19:40:00+00:00"
+    },
+    {
+      "id": "76bd0125-7080-4d5e-bba1-87557ae0c641",
+      "created_at": "2026-12-17T14:59:05.173188+00:00",
+      "run_id": "20261217_1437_4fddff",
+      "topic": "The 3,000-Year-Old Complex Acoustic Resonance of Peru's Chankillo Solar Observatory",
+      "language": "fr",
+      "format_type": "medium",
+      "title": "Chankillo : Le code acoustique oublié des anciens Incas révélé",
+      "duration_seconds": 565.42,
+      "youtube_video_id": "E0zlOYV-lH8",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-17T19:55:00+00:00",
+      "facebook_video_id": "29683614984581803",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-17T19:55:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -3326,7 +3349,36 @@
     "pixabay:2381918",
     "pixabay:7091738",
     "pixabay:6536782",
-    "pixabay:7439231"
+    "pixabay:7439231",
+    "pixabay:1587023",
+    "pixabay:5979491",
+    "pixabay:1872998",
+    "pixabay:55673",
+    "pixabay:4977599",
+    "pixabay:8055954",
+    "pixabay:4392336",
+    "pixabay:2459465",
+    "pixabay:140304",
+    "pixabay:5083606",
+    "pixabay:1665878",
+    "pixabay:6660734",
+    "pixabay:3087145",
+    "pixabay:7295571",
+    "pixabay:7095790",
+    "pixabay:1120252",
+    "pixabay:4682055",
+    "pixabay:10551107",
+    "pixabay:7620937",
+    "pixabay:7105517",
+    "pixabay:5834006",
+    "pixabay:7433765",
+    "pixabay:683437",
+    "pixabay:3130879",
+    "pixabay:1283140",
+    "pixabay:10429735",
+    "pixabay:7523474",
+    "pixabay:3095703",
+    "pixabay:5050847"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -3984,7 +4036,15 @@
       "component": "pipeline",
       "message": "Started 20261217_1424_7440df: The Prehistoric Seismic and Acoustic Engineering of Malta's Skorba Temples (long/medium/de)",
       "metadata": {},
-      "created_at": "2026-12-17T14:25:16.125047+00:00"
+      "created_at": "2026-12-17T14:25:15.108040+00:00"
+    },
+    {
+      "run_id": "20261217_1437_4fddff",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261217_1437_4fddff: The 3,000-Year-Old Complex Acoustic Resonance of Peru's Chankillo Solar Observatory (long/medium/fr)",
+      "metadata": {},
+      "created_at": "2026-12-17T14:37:39.471016+00:00"
     }
   ]
 }
