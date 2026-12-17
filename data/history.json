@@ -2125,6 +2125,31 @@
       "youtube_video_id": "mfe8GME5abk",
       "facebook_video_id": "1518011060269575",
       "recorded_at": "2026-12-17T20:01:52.183139+00:00"
+    },
+    {
+      "language": "pt",
+      "slot_type": "short_3",
+      "format_type": "short",
+      "topic": "The 3,000-Year-Old Electroless Mercury Gilding of South America's Pre-Incan Loma Negra Artifacts",
+      "normalized_title": "alquimia proibida em loma negra parte 3 5",
+      "title": "Alquimia Proibida em Loma Negra? Parte 3/5",
+      "description": "🎬 Assista à investigação completa aqui: https://www.youtube.com/watch?v=Z3lde0gjDFk\n\nComo uma civilização antiga dominou a nanotecnologia do ouro sem eletricidade? Os artefatos de Loma Negra escondem um segredo químico que a ciência moderna ainda tenta explicar. Investigamos a técnica de amálgama de mercúrio que não deveria existir há 3.000 anos.\n\nAssista ao vídeo completo e mergulhe neste mistério proibido da arqueologia sul-americana clicando no link fixado. #ArqueologiaProibida #LomaNegra #CulturaVicus #TecnologiaPerdida #EnigmaDoOuro",
+      "description_signature": "902217b9b5937d9e",
+      "hashtags": [
+        "#ArqueologiaProibida",
+        "#LomaNegra",
+        "#CulturaVicus",
+        "#TecnologiaPerdida",
+        "#EnigmaDoOuro"
+      ],
+      "script_hash": "50f2e7f792eb6cda5c83f79499dc2b0d4184731848a326460a95c8343a01f481",
+      "series_id": "pt_20261217_1023",
+      "episode_num": 3,
+      "publish_date_bdt": "2026-12-18",
+      "publish_at_utc": "2026-12-18T01:40:00+00:00",
+      "youtube_video_id": "ivqrM4HMJSU",
+      "facebook_video_id": "4494956947425148",
+      "recorded_at": "2026-12-17T20:21:05.191777+00:00"
     }
   ],
   "series_state": {
@@ -2142,9 +2167,9 @@
     },
     "pt": {
       "series_id": "pt_20261217_1023",
-      "episode": 2,
+      "episode": 3,
       "theme": "The 2,000-Year-Old Complex Antifriction Bearings of Lake Nemi's Roman Ships",
-      "updated_at": "2026-12-17T16:30:56.048292+00:00"
+      "updated_at": "2026-12-17T20:21:05.191790+00:00"
     },
     "en": {
       "series_id": "en_20261217_1214",
