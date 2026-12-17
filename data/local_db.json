@@ -642,6 +642,13 @@
       "format_type": "short",
       "region": "auto",
       "created_at": "2026-12-17T22:14:08.359244+00:00"
+    },
+    {
+      "topic": "The 2,000-Year-Old Seismic Warning Mechanism of the Phaistos Disc",
+      "normalized_topic": "the 2 000 year old seismic warning mechanism of the phaistos disc",
+      "format_type": "short",
+      "region": "auto",
+      "created_at": "2026-12-17T22:41:52.504455+00:00"
     }
   ],
   "videos": [
@@ -2276,6 +2283,22 @@
       "facebook_video_id": "1171020242185556",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-18T03:40:00+00:00"
+    },
+    {
+      "id": "8ab7c7dd-9f4d-4b99-b724-a9411533214b",
+      "created_at": "2026-12-17T22:53:13.764219+00:00",
+      "run_id": "20261217_2241_1d4d6d",
+      "topic": "The 2,000-Year-Old Seismic Warning Mechanism of the Phaistos Disc",
+      "language": "ko",
+      "format_type": "short",
+      "title": "파이스토스 원반은 고대 지진 경보 장치였다? 3부/5부",
+      "duration_seconds": 34.87,
+      "youtube_video_id": "MB1wrfSBab4",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-18T04:10:00+00:00",
+      "facebook_video_id": "2648756605564149",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-18T04:10:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -3719,7 +3742,17 @@
     "pixabay:185958",
     "pixabay:2697483",
     "pixabay:6395368",
-    "pixabay:928748"
+    "pixabay:928748",
+    "pixabay:115766",
+    "pixabay:6768014",
+    "pixabay:2486551",
+    "pixabay:1665892",
+    "pixabay:4927717",
+    "pixabay:484704",
+    "pixabay:5468792",
+    "pixabay:3287124",
+    "pixabay:4987136",
+    "pixabay:4496743"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -4450,6 +4483,14 @@
       "message": "Started 20261217_2213_2c2d50: The 5,000-Year-Old Anachronistic Sabu Disc of Ancient Egypt (short_1/short/ja)",
       "metadata": {},
       "created_at": "2026-12-17T22:14:08.361402+00:00"
+    },
+    {
+      "run_id": "20261217_2241_1d4d6d",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261217_2241_1d4d6d: The 2,000-Year-Old Seismic Warning Mechanism of the Phaistos Disc (short_1/short/ko)",
+      "metadata": {},
+      "created_at": "2026-12-17T22:41:52.506643+00:00"
     }
   ]
 }

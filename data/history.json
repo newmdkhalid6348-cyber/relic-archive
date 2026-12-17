@@ -2200,6 +2200,31 @@
       "youtube_video_id": "wWrfBY0-GhE",
       "facebook_video_id": "1171020242185556",
       "recorded_at": "2026-12-17T22:21:29.956490+00:00"
+    },
+    {
+      "language": "ko",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 2,000-Year-Old Seismic Warning Mechanism of the Phaistos Disc",
+      "normalized_title": "파이스토스 원반은 고대 지진 경보 장치였다 3부 5부",
+      "title": "파이스토스 원반은 고대 지진 경보 장치였다? 3부/5부",
+      "description": "미스터리한 파이스토스 원반에 숨겨진 고대 지진 감지 메커니즘의 비밀을 파헤칩니다. 2천 년 전 인류가 남긴 충격적인 과학적 경고의 진실을 확인하세요.\n\n#파이스토스원반 #고대지진경보 #오츠파트 #미스터리유물 #고대과학기술",
+      "description_signature": "1119e011f64f2f68",
+      "hashtags": [
+        "#파이스토스원반",
+        "#고대지진경보",
+        "#오츠파트",
+        "#미스터리유물",
+        "#고대과학기술"
+      ],
+      "script_hash": "46588212875a8f6d6ac9c0c015afc93dd87d396451047150839d66406d02366b",
+      "series_id": "ko_20261217_0448",
+      "episode_num": 3,
+      "publish_date_bdt": "2026-12-18",
+      "publish_at_utc": "2026-12-18T04:10:00+00:00",
+      "youtube_video_id": "MB1wrfSBab4",
+      "facebook_video_id": "2648756605564149",
+      "recorded_at": "2026-12-17T22:53:13.762341+00:00"
     }
   ],
   "series_state": {
@@ -2235,9 +2260,9 @@
     },
     "ko": {
       "series_id": "ko_20261217_0448",
-      "episode": 2,
+      "episode": 3,
       "theme": "The Prehistoric Acoustical Resonance and Subterranean Chambers of Bulgaria's Thracian Tomb of Aleksandrovo",
-      "updated_at": "2026-12-17T09:04:49.948004+00:00"
+      "updated_at": "2026-12-17T22:53:13.762350+00:00"
     },
     "de": {
       "series_id": "de_20261217_1214",
