@@ -560,11 +560,11 @@
       "created_at": "2026-12-17T10:23:33.877898+00:00"
     },
     {
-      "topic": "The Prehistoric Lake Michigan Megalith with Mastodon Carving",
-      "normalized_topic": "the prehistoric lake michigan megalith with mastodon carving",
+      "topic": "The 2,000-Year-Old Anomalous Copper-Alloy Roman Dodecahedra",
+      "normalized_topic": "the 2 000 year old anomalous copper alloy roman dodecahedra",
       "format_type": "short",
       "region": "auto",
-      "created_at": "2026-12-17T12:14:09.238427+00:00"
+      "created_at": "2026-12-17T12:14:28.640075+00:00"
     }
   ],
   "videos": [
@@ -2009,18 +2009,18 @@
       "facebook_publish_at": "2026-12-17T15:40:00+00:00"
     },
     {
-      "id": "9f6f67a4-45ea-4e07-ae90-3c5a5e5d3a8c",
-      "created_at": "2026-12-17T12:22:21.039612+00:00",
-      "run_id": "20261217_1213_b87d44",
-      "topic": "The Prehistoric Lake Michigan Megalith with Mastodon Carving",
-      "language": "en",
+      "id": "fd6c7bd5-f6aa-42ba-b333-fa2459b43d92",
+      "created_at": "2026-12-17T12:26:00.697598+00:00",
+      "run_id": "20261217_1213_48b19a",
+      "topic": "The 2,000-Year-Old Anomalous Copper-Alloy Roman Dodecahedra",
+      "language": "de",
       "format_type": "short",
-      "title": "The Lake Michigan Megalith: A Lost Underwater Secret? Part 1/5",
-      "duration_seconds": 32.42,
-      "youtube_video_id": "JvBwzkgZpPo",
+      "title": "Dasrätselhafte Römische Dodekaeder Teil 1/5",
+      "duration_seconds": 38.04,
+      "youtube_video_id": "E8WeKQq1GBI",
       "youtube_status": "scheduled",
       "youtube_publish_at": "2026-12-17T17:40:00+00:00",
-      "facebook_video_id": "1204815481900721",
+      "facebook_video_id": "1461187582667446",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-17T17:40:00+00:00"
     }
@@ -3907,12 +3907,12 @@
       "created_at": "2026-12-17T10:23:33.880930+00:00"
     },
     {
-      "run_id": "20261217_1213_b87d44",
+      "run_id": "20261217_1213_48b19a",
       "level": "INFO",
       "component": "pipeline",
-      "message": "Started 20261217_1213_b87d44: The Prehistoric Lake Michigan Megalith with Mastodon Carving (short_1/short/en)",
+      "message": "Started 20261217_1213_48b19a: The 2,000-Year-Old Anomalous Copper-Alloy Roman Dodecahedra (short_2/short/de)",
       "metadata": {},
-      "created_at": "2026-12-17T12:14:09.240508+00:00"
+      "created_at": "2026-12-17T12:14:28.642483+00:00"
     }
   ]
 }

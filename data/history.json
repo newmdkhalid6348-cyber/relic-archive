@@ -1902,29 +1902,29 @@
       "recorded_at": "2026-12-17T10:37:11.663230+00:00"
     },
     {
-      "language": "en",
-      "slot_type": "short_1",
+      "language": "de",
+      "slot_type": "short_2",
       "format_type": "short",
-      "topic": "The Prehistoric Lake Michigan Megalith with Mastodon Carving",
-      "normalized_title": "the lake michigan megalith a lost underwater secret part 1 5",
-      "title": "The Lake Michigan Megalith: A Lost Underwater Secret? Part 1/5",
-      "description": "Deep beneath the frigid waves of Lake Michigan lies a structure that defies conventional history. Divers have stumbled upon a massive, Stonehenge-like formation that shouldn't exist in North America.\n\nCould a prehistoric civilization have thrived here before the ice retreated? This is the first look at an artifact that is rewriting the timeline of our ancestors. Join us as we uncover the truth behind this submerged enigma. #LakeMichiganMegalith #ForbiddenArchaeology #UnderwaterRuins #PrehistoricMystery #SunkenHistory",
-      "description_signature": "580f485925265757",
+      "topic": "The 2,000-Year-Old Anomalous Copper-Alloy Roman Dodecahedra",
+      "normalized_title": "dasrätselhafte römische dodekaeder teil 1 5",
+      "title": "Dasrätselhafte Römische Dodekaeder Teil 1/5",
+      "description": "Über ganz Europa tauchen mysteriöse, hohle Bronzeobjekte aus der Römerzeit auf, deren wahrer Zweck bis heute völlig rätselhaft bleibt. Keine antike Schriftrolle erwähnt sie, kein Forscher hat eine bewiesene Antwort.\n\nFolgen Sie uns in Teil 2, um die bizarrsten Theorien hinter diesen verbotenen Artefakten zu enthüllen.\n\n#RömischeDodekaeder #VerboteneArchäologie #AntikeMysterien #ArchäologieRätsel #UnbekannteArtefakte",
+      "description_signature": "6be5f7b0230ba7a9",
       "hashtags": [
-        "#LakeMichiganMegalith",
-        "#ForbiddenArchaeology",
-        "#UnderwaterRuins",
-        "#PrehistoricMystery",
-        "#SunkenHistory"
+        "#RömischeDodekaeder",
+        "#VerboteneArchäologie",
+        "#AntikeMysterien",
+        "#ArchäologieRätsel",
+        "#UnbekannteArtefakte"
       ],
-      "script_hash": "1ea9bdac5dfdfc662d1d88089be9b5f048992898ee553a8ff8863c90d262f992",
-      "series_id": "en_20261217_1214",
+      "script_hash": "1aab9ee5979234aa6b3617ca575c03b7cb9ef19e370bc344d649f4cdf3182bcf",
+      "series_id": "de_20261217_1214",
       "episode_num": 1,
       "publish_date_bdt": "2026-12-17",
       "publish_at_utc": "2026-12-17T17:40:00+00:00",
-      "youtube_video_id": "JvBwzkgZpPo",
-      "facebook_video_id": "1204815481900721",
-      "recorded_at": "2026-12-17T12:22:21.038058+00:00"
+      "youtube_video_id": "E8WeKQq1GBI",
+      "facebook_video_id": "1461187582667446",
+      "recorded_at": "2026-12-17T12:26:00.695566+00:00"
     }
   ],
   "series_state": {
@@ -1965,10 +1965,10 @@
       "updated_at": "2026-12-17T09:04:49.948004+00:00"
     },
     "de": {
-      "series_id": "de_20261215_1721",
-      "episode": 5,
-      "theme": "The Anomalous 3,500-Year-Old Bronze Age Nebra Sky Disc",
-      "updated_at": "2026-12-17T07:56:49.890522+00:00"
+      "series_id": "de_20261217_1214",
+      "episode": 1,
+      "theme": "The 2,000-Year-Old Anomalous Copper-Alloy Roman Dodecahedra",
+      "updated_at": "2026-12-17T12:26:00.695578+00:00"
     }
   }
 }
