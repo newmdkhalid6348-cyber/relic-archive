@@ -132,7 +132,12 @@ def clean_localized_topic(topic_or_title: str) -> str:
     """Strip URLs, #Shorts, and 5-part series badges so titles read naturally as comment topics."""
     txt = re.sub(r"https?://\S+|www\.\S+", "", (topic_or_title or "")).strip()
     txt = re.sub(r"#shorts\b", "", txt, flags=re.IGNORECASE).strip()
-    txt = re.sub(r"\s*\([^)]*(?:/5|5부|全5回)[^)]*\)\s*$", "", txt).strip()
+    txt = re.sub(
+        r"\s*(?:\([^)]*(?:/5|5부|全5回)[^)]*\)|(?:Part|Parte|Teil|Partie)\s*\d+/5|第\d+話/全5回|\d+부/5부)\s*$",
+        "",
+        txt,
+        flags=re.IGNORECASE,
+    ).strip()
     txt = re.sub(r"\s{2,}", " ", txt).strip(" -|:")
     return txt or "this discovery"
 
@@ -383,6 +388,19 @@ def _post_youtube_comment(channel: Dict[str, Any], video_id: str, comment_text: 
     creds.refresh(Request())
     youtube = build("youtube", "v3", credentials=creds, cache_discovery=False)
 
+    # Verify video is already public (never mark/drop while still private/scheduled)
+    try:
+        v_resp = youtube.videos().list(part="status", id=video_id).execute()
+        v_items = v_resp.get("items") or []
+        if v_items:
+            priv = (v_items[0].get("status") or {}).get("privacyStatus", "public")
+            if priv != "public":
+                raise RuntimeError(f"Video {video_id} still {priv} — keep pending")
+    except RuntimeError:
+        raise
+    except Exception:
+        pass
+
     # Pre-post duplicate check: skip insert if our own channel already commented
     my_channel_id = ""
     try:
@@ -435,14 +453,50 @@ def _post_facebook_comment(channel: Dict[str, Any], video_id: str, comment_text:
     page_id = os.getenv(channel["fb_page_id_env"], "").strip()
     if not page_token:
         raise RuntimeError("pages_manage_engagement missing: Facebook token not configured")
-    if _facebook_already_commented(page_id, page_token, video_id):
+
+    target_id = video_id
+    # Check publish state & resolve post_id fallback for Reels/Videos
+    try:
+        meta_r = requests.get(
+            f"{GRAPH_URL}/{video_id}",
+            params={"fields": "id,published,post_id", "access_token": page_token},
+            timeout=15,
+        )
+        if meta_r.ok:
+            meta = meta_r.json() or {}
+            if meta.get("published") is False:
+                raise RuntimeError(f"FB video {video_id} still scheduled/unpublished — keep pending")
+            if meta.get("post_id"):
+                # Keep video_id primary; store post_id as fallback if needed
+                fb_post_id = str(meta["post_id"])
+            else:
+                fb_post_id = ""
+        else:
+            fb_post_id = ""
+    except RuntimeError:
+        raise
+    except Exception:
+        fb_post_id = ""
+
+    if _facebook_already_commented(page_id, page_token, target_id) or (
+        fb_post_id and _facebook_already_commented(page_id, page_token, fb_post_id)
+    ):
         logger.info("Skipping duplicate FB comment for %s (%s): already commented.", video_id, channel["language"])
         return
+
     resp = requests.post(
-        f"{GRAPH_URL}/{video_id}/comments",
+        f"{GRAPH_URL}/{target_id}/comments",
         data={"message": comment_text, "access_token": page_token},
         timeout=30,
     )
+    if not resp.ok and fb_post_id and fb_post_id != target_id:
+        resp2 = requests.post(
+            f"{GRAPH_URL}/{fb_post_id}/comments",
+            data={"message": comment_text, "access_token": page_token},
+            timeout=30,
+        )
+        if resp2.ok:
+            return
     if not resp.ok:
         raise RuntimeError(f"FB HTTP {resp.status_code}: {_scrub_secret_like_text(resp.text)}")
 
@@ -504,15 +558,25 @@ def process_pending_comments(
                 stats["posted"] += 1
             except Exception as exc:
                 safe_err = _scrub_secret_like_text(str(exc))
-                if _is_deleted_or_unavailable_error(safe_err):
-                    logger.info("Removing deleted/unavailable %s/%s (%s) from comment queue.", plat, lang, vid)
-                    stats["removed"] += 1
+                is_still_pending = any(
+                    m in safe_err.lower()
+                    for m in ("still private", "still scheduled", "still unpublished", "keep pending", "processing")
+                )
+                if is_still_pending:
+                    # Never drop or count against retries while video is genuinely still scheduled/private
+                    remaining.append(item)
+                    stats["waiting"] += 1
                     continue
 
                 retries = int(item.get("retry_count", 0)) + 1
                 item["retry_count"] = retries
 
-                if _is_permission_error(safe_err) or retries >= 3:
+                if _is_deleted_or_unavailable_error(safe_err) and (now - pub_dt >= timedelta(hours=3) or retries >= 5):
+                    logger.info("Removing deleted/unavailable %s/%s (%s) from comment queue.", plat, lang, vid)
+                    stats["removed"] += 1
+                    continue
+
+                if _is_permission_error(safe_err) or retries >= 5:
                     should_alert = True
                     if _is_permission_error(safe_err):
                         should_alert = _should_send_scope_alert(queue_path, plat, now)
@@ -524,11 +588,10 @@ def process_pending_comments(
                         )
                         try:
                             send_telegram_alert(
-                                f"⚠️ First Comment Paused ({plat.upper()} / {lang.upper()})\n"
+                                f"⚠️ First Comment Failed ({plat.upper()} / {lang.upper()})\n"
                                 f"Video ID: {vid}\n"
                                 f"Error: {safe_err[:160]}\n"
-                                f"{hint}\n"
-                                "(Silenced for 7 days per platform so your Telegram stays clean)"
+                                f"{hint}"
                             )
                         except Exception:
                             pass

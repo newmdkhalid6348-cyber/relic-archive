@@ -602,6 +602,29 @@ def test_prepost_duplicate_checks_localized_topic_and_playlist_env(tmp_path: Pat
     assert get_cached_playlist_url("de", cache_path=tmp_path / "missing.json") == "https://www.youtube.com/playlist?list=PL_DE_ENV"
 
 
+def test_private_or_scheduled_video_stays_pending_never_dropped(tmp_path: Path) -> None:
+    queue_path = tmp_path / "pending_comments.json"
+    pub_time = datetime(2026, 12, 17, 1, 0, tzinfo=timezone.utc)
+    assert enqueue_pending_comment(
+        platform="youtube",
+        language="ko",
+        video_id="yt_sched_ko",
+        publish_at_utc=pub_time.isoformat(),
+        topic="Tayos Caves",
+        format_type="medium",
+        queue_path=queue_path,
+    )
+    with patch(
+        "engine.comments_queue._post_youtube_comment",
+        side_effect=RuntimeError("Video yt_sched_ko still private — keep pending"),
+    ):
+        stats = process_pending_comments(queue_path=queue_path, now_utc=datetime(2026, 12, 17, 1, 10, tzinfo=timezone.utc))
+    assert stats["waiting"] == 1
+    assert stats["removed"] == 0
+    assert len(load_pending_comments(queue_path)) == 1
+
+
+
 
 
 
