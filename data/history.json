@@ -1825,6 +1825,31 @@
       "youtube_video_id": "O3r_gyUVuq8",
       "facebook_video_id": "1695697268612667",
       "recorded_at": "2026-12-17T08:18:01.841748+00:00"
+    },
+    {
+      "language": "ja",
+      "slot_type": "short_3",
+      "format_type": "short",
+      "topic": "The Anomalous 2,500-Year-Old Iron Pillar of Heliodorus",
+      "normalized_title": "2500年錆びない鉄柱の秘密 現代科学が敗北した理由 第2話 全5回",
+      "title": "2500年錆びない鉄柱の秘密！現代科学が敗北した理由 第2話/全5回",
+      "description": "🎬 本編の完全調査動画はこちら: https://www.youtube.com/watch?v=wba9G7wnBxo\n\nなぜこの鉄柱は2500年間も一度も錆びていないのか？現代の冶金学すら超越した古代インドの超技術の正体に迫ります。完全版の考察と衝撃の結論は、関連動画リンクから今すぐご確認ください。\n\n#ヘリオドロスの鉄柱 #オーパーツ #古代文明 #禁断の歴史 #未解決ミステリー",
+      "description_signature": "b6edc2a9adf1c3fd",
+      "hashtags": [
+        "#ヘリオドロスの鉄柱",
+        "#オーパーツ",
+        "#古代文明",
+        "#禁断の歴史",
+        "#未解決ミステリー"
+      ],
+      "script_hash": "777ee30d099ac762f9aa17b9330b6120a879eff8a07daa2d112f48cb50518307",
+      "series_id": "ja_20261217_0423",
+      "episode_num": 2,
+      "publish_date_bdt": "2026-12-17",
+      "publish_at_utc": "2026-12-17T13:40:00+00:00",
+      "youtube_video_id": "4D11PywowlE",
+      "facebook_video_id": "3677105975770142",
+      "recorded_at": "2026-12-17T08:42:37.026308+00:00"
     }
   ],
   "series_state": {
@@ -1854,9 +1879,9 @@
     },
     "ja": {
       "series_id": "ja_20261217_0423",
-      "episode": 1,
+      "episode": 2,
       "theme": "The Prehistoric Sonorous Acoustic Stones of India's Hire Benakal Megaliths",
-      "updated_at": "2026-12-17T04:30:05.469106+00:00"
+      "updated_at": "2026-12-17T08:42:37.026315+00:00"
     },
     "ko": {
       "series_id": "ko_20261217_0448",
