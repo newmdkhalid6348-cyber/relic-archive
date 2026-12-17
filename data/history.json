@@ -2002,29 +2002,29 @@
       "recorded_at": "2026-12-17T14:59:05.171248+00:00"
     },
     {
-      "language": "fr",
-      "slot_type": "short_3",
-      "format_type": "short",
-      "topic": "The 3,000-Year-Old Complex Acoustic Resonance of Peru's Chankillo Solar Observatory",
-      "normalized_title": "chankillo l énigme du son perdu partie 4 5",
-      "title": "Chankillo : L'énigme du son perdu (Partie 4/5)",
-      "description": "🎬 Regardez l'enquête complète ici : https://www.youtube.com/watch?v=E0zlOYV-lH8\n\nImaginez un site antique capable de manipuler l'esprit humain par le simple son. À Chankillo, les Treize Tours cachent une technologie acoustique qui défie la physique moderne.\n\nComment une civilisation de 3 000 ans a-t-elle pu coder des fréquences cérébrales précises dans la pierre ? La réponse change tout notre passé. #Chankillo #ArchéologieInterdite #MystèresAntiques #PérouMystérieux #FréquencePerdue",
-      "description_signature": "f2e67496856aee65",
+      "language": "es",
+      "slot_type": "long",
+      "format_type": "medium",
+      "topic": "The 1,800-Year-Old Anomalous Damascus Steel Nano-Structures",
+      "normalized_title": "el objeto de 1800 años con nanotecnología que no debería existir",
+      "title": "El Objeto de 1800 Años con Nanotecnología que no Debería Existir",
+      "description": "Un descubrimiento en las profundidades de la metalurgia antigua ha dejado a los científicos modernos en un estado de shock absoluto. Al analizar hojas de acero de Damasco de hace 1.800 años, los investigadores encontraron rastros de nanotubos de carbono, una estructura molecular que la ciencia contemporánea apenas comenzó a comprender en el siglo XX. ¿Cómo es posible que una civilización antigua poseyera conocimientos de nanotecnología para forjar armas de una resistencia y filo que hoy consideramos sobrenaturales?\n\nEn este documental, exploramos los orígenes perdidos de este material legendar",
+      "description_signature": "8fa1c2cc49427741",
       "hashtags": [
-        "#Chankillo",
-        "#ArchéologieInterdite",
-        "#MystèresAntiques",
-        "#PérouMystérieux",
-        "#FréquencePerdue"
+        "#AceroDeDamasco",
+        "#ArqueologiaProhibida",
+        "#NanotecnologiaAntigua",
+        "#MisteriosHistoricos",
+        "#CivilizacionesPerdidas"
       ],
-      "script_hash": "c79396a8fe1c37a0e460c3377ec82a3c74f5b18c5bece7a77e8773e0bb90f282",
-      "series_id": "fr_20261216_1622",
-      "episode_num": 4,
+      "script_hash": "7987ddae47f3e5fd1fd0fe8263ac586cdcc163feb025325272e1a46a57af6941",
+      "series_id": null,
+      "episode_num": null,
       "publish_date_bdt": "2026-12-18",
-      "publish_at_utc": "2026-12-17T21:55:00+00:00",
-      "youtube_video_id": "frMhcS2e9u0",
-      "facebook_video_id": "4573388912907176",
-      "recorded_at": "2026-12-17T16:41:37.451442+00:00"
+      "publish_at_utc": "2026-12-17T21:40:00+00:00",
+      "youtube_video_id": "BjiImCSqIrc",
+      "facebook_video_id": "3095470244128972",
+      "recorded_at": "2026-12-17T16:47:06.068315+00:00"
     }
   ],
   "series_state": {

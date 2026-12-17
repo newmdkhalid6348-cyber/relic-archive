@@ -588,11 +588,11 @@
       "created_at": "2026-12-17T14:37:39.468147+00:00"
     },
     {
-      "topic": "The Anomalous Anti-Gravity Properties of India's Hanging Pillar",
-      "normalized_topic": "the anomalous anti gravity properties of india s hanging pillar",
-      "format_type": "short",
+      "topic": "The 1,800-Year-Old Anomalous Damascus Steel Nano-Structures",
+      "normalized_topic": "the 1 800 year old anomalous damascus steel nano structures",
+      "format_type": "medium",
       "region": "auto",
-      "created_at": "2026-12-17T16:28:56.662409+00:00"
+      "created_at": "2026-12-17T16:18:31.221391+00:00"
     }
   ],
   "videos": [
@@ -2101,20 +2101,20 @@
       "facebook_publish_at": "2026-12-17T19:55:00+00:00"
     },
     {
-      "id": "c031fb51-9cc6-47b1-a396-b34ad1601736",
-      "created_at": "2026-12-17T16:41:37.453341+00:00",
-      "run_id": "20261217_1628_861f37",
-      "topic": "The 3,000-Year-Old Complex Acoustic Resonance of Peru's Chankillo Solar Observatory",
-      "language": "fr",
-      "format_type": "short",
-      "title": "Chankillo : L'énigme du son perdu (Partie 4/5)",
-      "duration_seconds": 35.11,
-      "youtube_video_id": "frMhcS2e9u0",
+      "id": "053f9770-2e33-417a-8e51-49d00993b167",
+      "created_at": "2026-12-17T16:47:06.069878+00:00",
+      "run_id": "20261217_1617_92e6f2",
+      "topic": "The 1,800-Year-Old Anomalous Damascus Steel Nano-Structures",
+      "language": "es",
+      "format_type": "medium",
+      "title": "El Objeto de 1800 Años con Nanotecnología que no Debería Existir",
+      "duration_seconds": 682.58,
+      "youtube_video_id": "BjiImCSqIrc",
       "youtube_status": "scheduled",
-      "youtube_publish_at": "2026-12-17T21:55:00+00:00",
-      "facebook_video_id": "4573388912907176",
+      "youtube_publish_at": "2026-12-17T21:40:00+00:00",
+      "facebook_video_id": "3095470244128972",
       "facebook_status": "scheduled",
-      "facebook_publish_at": "2026-12-17T21:55:00+00:00"
+      "facebook_publish_at": "2026-12-17T21:40:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -3402,18 +3402,49 @@
     "pixabay:7523474",
     "pixabay:3095703",
     "pixabay:5050847",
-    "pixabay:2154660",
-    "pixabay:2708738",
-    "pixabay:9917901",
-    "pixabay:3255634",
-    "pixabay:7772450",
-    "pixabay:7997690",
-    "pixabay:5137398",
-    "pixabay:4659918",
-    "pixabay:10407209",
-    "pixabay:7976786",
-    "pixabay:1233827",
-    "pixabay:3101962"
+    "pixabay:7242341",
+    "pixabay:657712",
+    "pixabay:3745629",
+    "pixabay:67574",
+    "pixabay:2447163",
+    "pixabay:3490959",
+    "pixabay:3114729",
+    "pixabay:587138",
+    "pixabay:6788981",
+    "pixabay:563423",
+    "pixabay:1853025",
+    "pixabay:2910948",
+    "pixabay:3216243",
+    "pixabay:10049005",
+    "pixabay:509241",
+    "pixabay:716322",
+    "pixabay:3419985",
+    "pixabay:2609143",
+    "pixabay:594143",
+    "pixabay:1510592",
+    "pixabay:3049543",
+    "pixabay:1017666",
+    "pixabay:4161418",
+    "pixabay:2031021",
+    "pixabay:560435",
+    "pixabay:3010848",
+    "pixabay:2521945",
+    "pixabay:1373167",
+    "pixabay:3513611",
+    "pixabay:3397227",
+    "pixabay:4452869",
+    "pixabay:2284501",
+    "pixabay:3569938",
+    "pixabay:2967684",
+    "pixabay:8053999",
+    "pixabay:3612508",
+    "pixabay:1596606",
+    "pixabay:9658151",
+    "pixabay:2858649",
+    "pixabay:21254",
+    "pixabay:5213060",
+    "pixabay:3087790",
+    "pixabay:682171"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -4082,12 +4113,12 @@
       "created_at": "2026-12-17T14:37:39.471016+00:00"
     },
     {
-      "run_id": "20261217_1628_861f37",
+      "run_id": "20261217_1617_92e6f2",
       "level": "INFO",
       "component": "pipeline",
-      "message": "Started 20261217_1628_861f37: The Anomalous Anti-Gravity Properties of India's Hanging Pillar (short_3/short/fr)",
+      "message": "Started 20261217_1617_92e6f2: The 1,800-Year-Old Anomalous Damascus Steel Nano-Structures (long/medium/es)",
       "metadata": {},
-      "created_at": "2026-12-17T16:28:56.664610+00:00"
+      "created_at": "2026-12-17T16:18:31.223385+00:00"
     }
   ]
 }
