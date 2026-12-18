@@ -2250,6 +2250,31 @@
       "youtube_video_id": "jbQREcEWYvk",
       "facebook_video_id": "1159709706649715",
       "recorded_at": "2026-12-18T04:40:05.858037+00:00"
+    },
+    {
+      "language": "ko",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The 2,000-Year-Old Complex Subterranean Hydraulic Aqueducts of Iran",
+      "normalized_title": "사막 지하의 미스터리한 초고대 수로 4부 5부",
+      "title": "사막 지하의 미스터리한 초고대 수로, 4부/5부",
+      "description": "2,000년 전 사막 아래 건설된 정교한 수로 시스템, 카나트. 현대 공학으로도 설명 불가능한 이 거대 건축물의 숨겨진 목적은 무엇일까요? 지상에는 없는 미스터리를 파헤칩니다.\n\n고대 문명의 흔적을 추적하는 렐릭 아카이브. 사라진 기술의 진실이 곧 공개됩니다.\n\n#카나트 #고대지하수로 #잊혀진기술 #이란고대유적 #고대미스터리",
+      "description_signature": "e0def63443e28fc0",
+      "hashtags": [
+        "#카나트",
+        "#고대지하수로",
+        "#잊혀진기술",
+        "#이란고대유적",
+        "#고대미스터리"
+      ],
+      "script_hash": "e04b339af409ad88ff3bfd119af5f5d594ef4cd0763416aeb1c2e1d6f3b2d9c5",
+      "series_id": "ko_20261217_0448",
+      "episode_num": 4,
+      "publish_date_bdt": "2026-12-18",
+      "publish_at_utc": "2026-12-18T10:10:00+00:00",
+      "youtube_video_id": "gW-Asywf_gc",
+      "facebook_video_id": "1149830207669492",
+      "recorded_at": "2026-12-18T04:59:05.360018+00:00"
     }
   ],
   "series_state": {
@@ -2285,9 +2310,9 @@
     },
     "ko": {
       "series_id": "ko_20261217_0448",
-      "episode": 3,
+      "episode": 4,
       "theme": "The Prehistoric Acoustical Resonance and Subterranean Chambers of Bulgaria's Thracian Tomb of Aleksandrovo",
-      "updated_at": "2026-12-17T22:53:13.762350+00:00"
+      "updated_at": "2026-12-18T04:59:05.360027+00:00"
     },
     "de": {
       "series_id": "de_20261217_1214",
