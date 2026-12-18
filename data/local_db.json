@@ -747,6 +747,13 @@
       "format_type": "medium",
       "region": "auto",
       "created_at": "2026-12-18T18:04:21.863610+00:00"
+    },
+    {
+      "topic": "The 1,200-Year-Old Mysterious Phonetic Lead Slates of Merovingian France",
+      "normalized_topic": "the 1 200 year old mysterious phonetic lead slates of merovingian france",
+      "format_type": "short",
+      "region": "auto",
+      "created_at": "2026-12-18T19:25:40.930554+00:00"
     }
   ],
   "videos": [
@@ -2621,6 +2628,22 @@
       "facebook_video_id": "2244853263102845",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-18T23:40:00+00:00"
+    },
+    {
+      "id": "8e5324f0-2940-488d-96a3-3098703b83e5",
+      "created_at": "2026-12-18T19:32:33.205628+00:00",
+      "run_id": "20261218_1924_bc041a",
+      "topic": "The 1,500-Year-Old Seismic Protection System of the Maya City of Copán",
+      "language": "es",
+      "format_type": "short",
+      "title": "¿Ingeniería del futuro hace 1500 años? Parte 2/5",
+      "duration_seconds": 40.13,
+      "youtube_video_id": "4593p729zDc",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-19T00:40:00+00:00",
+      "facebook_video_id": "1650669090195147",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-19T00:40:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -4305,7 +4328,17 @@
     "pixabay:1051884",
     "pixabay:9053945",
     "pixabay:4639945",
-    "pixabay:1579915"
+    "pixabay:1579915",
+    "pixabay:4861931",
+    "pixabay:1461992",
+    "pixabay:8587940",
+    "pixabay:4446608",
+    "pixabay:3823530",
+    "pixabay:2571416",
+    "pixabay:936620",
+    "pixabay:1867229",
+    "pixabay:6061472",
+    "pixabay:3628923"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -5156,6 +5189,14 @@
       "message": "Started 20261218_1804_eaa1d8: The 1,700-Year-Old Mysterious Gold-Foil Glass Medallions of the Roman Catacombs (long/medium/pt)",
       "metadata": {},
       "created_at": "2026-12-18T18:04:21.866015+00:00"
+    },
+    {
+      "run_id": "20261218_1924_bc041a",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261218_1924_bc041a: The 1,200-Year-Old Mysterious Phonetic Lead Slates of Merovingian France (short_3/short/es)",
+      "metadata": {},
+      "created_at": "2026-12-18T19:25:40.933395+00:00"
     }
   ]
 }

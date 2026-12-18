@@ -2575,6 +2575,31 @@
       "youtube_video_id": "xUsd--4GNgc",
       "facebook_video_id": "2244853263102845",
       "recorded_at": "2026-12-18T18:32:08.994474+00:00"
+    },
+    {
+      "language": "es",
+      "slot_type": "short_3",
+      "format_type": "short",
+      "topic": "The 1,500-Year-Old Seismic Protection System of the Maya City of Copán",
+      "normalized_title": "ingeniería del futuro hace 1500 años parte 2 5",
+      "title": "¿Ingeniería del futuro hace 1500 años? Parte 2/5",
+      "description": "🎬 Mira la investigación completa aquí: https://www.youtube.com/watch?v=V515WpQcqxA\n\n¿Podrían las pirámides mayas esconder el secreto de la arquitectura moderna? En Copán, los arqueólogos han descubierto estructuras que no deberían existir: un sistema de amortiguación sísmica que protege la ciudad desde hace siglos. \n\nDescubre cómo esta civilización dominó la energía de la tierra sin herramientas industriales. Analizamos el misterio del mortero flexible y las capas de piedra diseñadas para oscilar. ¿Es posible que los mayas tuvieran acceso a planos de una tecnología perdida? #Mayas #Arqueología",
+      "description_signature": "0d489cb60b4389de",
+      "hashtags": [
+        "#Mayas",
+        "#ArqueologíaProhibida",
+        "#Copán",
+        "#TecnologíaAntigua",
+        "#MisteriosHistóricos"
+      ],
+      "script_hash": "45e99d21916889d05dced0fe28447b32f86841e39e553fce6d455bd1b01a7321",
+      "series_id": "es_20261218_1425",
+      "episode_num": 2,
+      "publish_date_bdt": "2026-12-19",
+      "publish_at_utc": "2026-12-19T00:40:00+00:00",
+      "youtube_video_id": "4593p729zDc",
+      "facebook_video_id": "1650669090195147",
+      "recorded_at": "2026-12-18T19:32:33.203643+00:00"
     }
   ],
   "series_state": {
@@ -2586,9 +2611,9 @@
     },
     "es": {
       "series_id": "es_20261218_1425",
-      "episode": 1,
+      "episode": 2,
       "theme": "The 3,500-Year-Old Micro-Carved Precision of the Pylos Combat Agate",
-      "updated_at": "2026-12-18T14:36:51.828782+00:00"
+      "updated_at": "2026-12-18T19:32:33.203649+00:00"
     },
     "pt": {
       "series_id": "pt_20261217_1023",
