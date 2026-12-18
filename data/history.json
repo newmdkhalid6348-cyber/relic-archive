@@ -2700,6 +2700,31 @@
       "youtube_video_id": "PtaMU4BSpi8",
       "facebook_video_id": "1114321245037815",
       "recorded_at": "2026-12-18T22:26:54.972639+00:00"
+    },
+    {
+      "language": "ko",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The Anachronistic 1,200-Year-Old Baghdad Silk-Road 'Magic' Light-Reflecting Bowls",
+      "normalized_title": "1 200년 전 바그다드의 빛 반사 그릇은 현대 광학 기술일까 1부 5부",
+      "title": "1,200년 전 바그다드의 빛 반사 그릇은 현대 광학 기술일까? 1부/5부",
+      "description": "1,200년 전 실크로드의 중심 바그다드에서 출토된 기묘한 '빛 반사 그릇'은 현대 광학 기술로도 설명할 수 없는 기하학적 정밀함을 숨기고 있습니다. 고대 이슬람 황금기의 과학 기술을 뛰어넘는 이 미스터리한 유물의 정체는 무엇일까요?\n\n이 그릇이 품고 있는 빛의 비밀과 고대 실크로드의 숨겨진 기술력의 진실을 파헤쳐 봅니다. 다음 편에서 이어질 충격적인 발견을 놓치지 마세요.\n\n#바그다드그릇 #실크로드비밀 #고대광학 #오버테크놀로지 #미스터리유물",
+      "description_signature": "dc3e5fcf1ef739a3",
+      "hashtags": [
+        "#바그다드그릇",
+        "#실크로드비밀",
+        "#고대광학",
+        "#오버테크놀로지",
+        "#미스터리유물"
+      ],
+      "script_hash": "00794aa1fd02e16457b3042d586b9ff15a7df1ae0fbd6d6c444d520d69f87265",
+      "series_id": "ko_20261218_2241",
+      "episode_num": 1,
+      "publish_date_bdt": "2026-12-19",
+      "publish_at_utc": "2026-12-19T04:10:00+00:00",
+      "youtube_video_id": "1FJjxR_kSoQ",
+      "facebook_video_id": "5681319565427517",
+      "recorded_at": "2026-12-18T22:50:46.438009+00:00"
     }
   ],
   "series_state": {
@@ -2734,10 +2759,10 @@
       "updated_at": "2026-12-18T22:26:54.972646+00:00"
     },
     "ko": {
-      "series_id": "ko_20261217_0448",
-      "episode": 5,
-      "theme": "The Prehistoric Acoustical Resonance and Subterranean Chambers of Bulgaria's Thracian Tomb of Aleksandrovo",
-      "updated_at": "2026-12-18T09:00:23.157309+00:00"
+      "series_id": "ko_20261218_2241",
+      "episode": 1,
+      "theme": "The Anachronistic 1,200-Year-Old Baghdad Silk-Road 'Magic' Light-Reflecting Bowls",
+      "updated_at": "2026-12-18T22:50:46.438018+00:00"
     },
     "de": {
       "series_id": "de_20261217_1214",

@@ -782,6 +782,13 @@
       "format_type": "short",
       "region": "auto",
       "created_at": "2026-12-18T22:13:39.131255+00:00"
+    },
+    {
+      "topic": "The Anachronistic 1,200-Year-Old Baghdad Silk-Road 'Magic' Light-Reflecting Bowls",
+      "normalized_topic": "the anachronistic 1 200 year old baghdad silk road magic light reflecting bowls",
+      "format_type": "short",
+      "region": "auto",
+      "created_at": "2026-12-18T22:41:07.982966+00:00"
     }
   ],
   "videos": [
@@ -2736,6 +2743,22 @@
       "facebook_video_id": "1114321245037815",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-19T03:40:00+00:00"
+    },
+    {
+      "id": "f874c224-461b-473f-8359-0aefb113c0e2",
+      "created_at": "2026-12-18T22:50:46.440912+00:00",
+      "run_id": "20261218_2241_a838e1",
+      "topic": "The Anachronistic 1,200-Year-Old Baghdad Silk-Road 'Magic' Light-Reflecting Bowls",
+      "language": "ko",
+      "format_type": "short",
+      "title": "1,200년 전 바그다드의 빛 반사 그릇은 현대 광학 기술일까? 1부/5부",
+      "duration_seconds": 39.5,
+      "youtube_video_id": "1FJjxR_kSoQ",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-19T04:10:00+00:00",
+      "facebook_video_id": "5681319565427517",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-19T04:10:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -4491,7 +4514,17 @@
     "pixabay:8204368",
     "pixabay:10412513",
     "pixabay:5269158",
-    "pixabay:4478793"
+    "pixabay:4478793",
+    "pixabay:4441991",
+    "pixabay:10278659",
+    "pixabay:8493592",
+    "pixabay:7571255",
+    "pixabay:17832",
+    "pixabay:4954551",
+    "pixabay:219983",
+    "pixabay:3095672",
+    "pixabay:7601031",
+    "pixabay:2743295"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -5382,6 +5415,14 @@
       "message": "Started 20261218_2212_586b49: The 3,000-Year-Old Anomalous Glass Beads of the Hallstatt Culture (short_1/short/ja)",
       "metadata": {},
       "created_at": "2026-12-18T22:13:39.134966+00:00"
+    },
+    {
+      "run_id": "20261218_2241_a838e1",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261218_2241_a838e1: The Anachronistic 1,200-Year-Old Baghdad Silk-Road 'Magic' Light-Reflecting Bowls (short_1/short/ko)",
+      "metadata": {},
+      "created_at": "2026-12-18T22:41:07.991856+00:00"
     }
   ]
 }
