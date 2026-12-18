@@ -2350,6 +2350,31 @@
       "youtube_video_id": "QXvbkcU9sOU",
       "facebook_video_id": "1166730955966932",
       "recorded_at": "2026-12-18T08:05:50.783350+00:00"
+    },
+    {
+      "language": "es",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 2,000-Year-Old Electrum 'Sky-Disk' of the Scythian Kurgan",
+      "normalized_title": "tecnología estelar antigua el disco escita parte 5 5",
+      "title": "¿Tecnología estelar antigua? El disco escita Parte 5/5",
+      "description": "El misterio del disco de electrum llega a su clímax. ¿Fue este artefacto un mapa astral o una pieza de ingeniería imposible para su tiempo? Analizamos las evidencias que la arqueología oficial intenta ignorar.\n\nSuscríbete ahora para descubrir qué otros secretos ocultos en los kurgans escitas desafían nuestra historia moderna.\n\n#MisteriosEscitas #ArqueologiaProhibida #Oopart #CivilizacionesPerdidas #LegadoAntiguo",
+      "description_signature": "9f8934f8c8924101",
+      "hashtags": [
+        "#MisteriosEscitas",
+        "#ArqueologiaProhibida",
+        "#Oopart",
+        "#CivilizacionesPerdidas",
+        "#LegadoAntiguo"
+      ],
+      "script_hash": "22d7bbc453846f72b13664b25fb0ceb8c2bf581a54ca431ee40fb4b68449d2c1",
+      "series_id": "es_20261216_1921",
+      "episode_num": 5,
+      "publish_date_bdt": "2026-12-18",
+      "publish_at_utc": "2026-12-18T13:10:00+00:00",
+      "youtube_video_id": "pCH5a1vNWRU",
+      "facebook_video_id": "942336218870424",
+      "recorded_at": "2026-12-18T08:26:11.528816+00:00"
     }
   ],
   "series_state": {
@@ -2361,9 +2386,9 @@
     },
     "es": {
       "series_id": "es_20261216_1921",
-      "episode": 4,
+      "episode": 5,
       "theme": "The Forbidden Roman Head of Tecaxic-Calixtlahuaca",
-      "updated_at": "2026-12-17T19:30:28.245248+00:00"
+      "updated_at": "2026-12-18T08:26:11.528824+00:00"
     },
     "pt": {
       "series_id": "pt_20261217_1023",

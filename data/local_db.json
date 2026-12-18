@@ -684,6 +684,13 @@
       "format_type": "short",
       "region": "auto",
       "created_at": "2026-12-18T07:52:09.004253+00:00"
+    },
+    {
+      "topic": "The 2,000-Year-Old Electrum 'Sky-Disk' of the Scythian Kurgan",
+      "normalized_topic": "the 2 000 year old electrum sky disk of the scythian kurgan",
+      "format_type": "short",
+      "region": "auto",
+      "created_at": "2026-12-18T08:12:52.232276+00:00"
     }
   ],
   "videos": [
@@ -2414,6 +2421,22 @@
       "facebook_video_id": "1166730955966932",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-18T12:55:00+00:00"
+    },
+    {
+      "id": "94f4911b-436d-48b8-b1a2-8164d5f822a7",
+      "created_at": "2026-12-18T08:26:11.531578+00:00",
+      "run_id": "20261218_0812_2531c6",
+      "topic": "The 2,000-Year-Old Electrum 'Sky-Disk' of the Scythian Kurgan",
+      "language": "es",
+      "format_type": "short",
+      "title": "¿Tecnología estelar antigua? El disco escita Parte 5/5",
+      "duration_seconds": 34.82,
+      "youtube_video_id": "pCH5a1vNWRU",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-18T13:10:00+00:00",
+      "facebook_video_id": "942336218870424",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-18T13:10:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -3959,7 +3982,18 @@
     "pixabay:5690175",
     "pixabay:8398532",
     "pixabay:8859843",
-    "pixabay:268151"
+    "pixabay:268151",
+    "pixabay:4947355",
+    "pixabay:1073330",
+    "pixabay:7132149",
+    "pixabay:1863755",
+    "pixabay:8831277",
+    "pixabay:6899543",
+    "pixabay:4008375",
+    "pixabay:10217381",
+    "pixabay:4050182",
+    "pixabay:2933621",
+    "pixabay:10321791"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -4738,6 +4772,14 @@
       "message": "Started 20261218_0752_3f0839: The 1,700-Year-Old Nanometre Carbon Nanotube Coating of Maya Blue Pigment (short_1/short/fr)",
       "metadata": {},
       "created_at": "2026-12-18T07:52:09.007556+00:00"
+    },
+    {
+      "run_id": "20261218_0812_2531c6",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261218_0812_2531c6: The 2,000-Year-Old Electrum 'Sky-Disk' of the Scythian Kurgan (short_1/short/es)",
+      "metadata": {},
+      "created_at": "2026-12-18T08:12:52.235828+00:00"
     }
   ]
 }
