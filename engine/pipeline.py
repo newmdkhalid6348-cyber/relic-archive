@@ -79,6 +79,10 @@ def _process_single_language(
     publish_at = compute_publish_time_utc(
         slot_name, batch_index, now_utc=now_utc, channel=channel
     )
+    if format_type == "short":
+        publish_at = history.enforce_short_rolling_cap_and_gap(
+            lang, publish_at, min_gap_hours=4.0, max_per_24h=3
+        )
     publish_date_bdt = publish_at.astimezone(BDT_TZ).strftime("%Y-%m-%d")
 
     series_id: Optional[str] = None
@@ -197,6 +201,7 @@ def _process_single_language(
         work_dir=work_dir,
         language=lang,
         series_badge=script_data.get("series_badge") if format_type == "short" else None,
+        hook_text=script_data.get("thumbnail_text"),
     )
     shutil.rmtree(work_dir, ignore_errors=True)
 

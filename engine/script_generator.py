@@ -54,6 +54,13 @@ END_DOC_TEASERS: Dict[str, str] = {
     "ko": "다음 다큐멘터리에서는 깊은 바다 아래 가라앉은 기하학적 고대 구조물이 인류의 연대기를 어떻게 뒤집는지 추적합니다.",
 }
 
+HOOK_ANGLES: List[str] = [
+    "Angle A (Astonishing Number): Lead with a concrete, mind-bending number, age, weight, or measurement.",
+    "Angle B (Direct Question): Lead with a sharp, provocative question that challenges mainstream history.",
+    "Angle C (Comparison / What-If Twist): Compare this ancient anomaly to modern engineering or ask 'What if...' to reframe the mystery.",
+    "Angle D (Hidden Little-Known Fact): Reveal an obscure forensic or archival detail almost nobody knows.",
+]
+
 
 class ScriptGenerator:
     def __init__(
@@ -333,12 +340,22 @@ Return JSON only:
             )
         )
 
+        recent_titles = self.history.get_recent_titles(lang, limit=6)
+        hook_angle = HOOK_ANGLES[len(recent_titles) % len(HOOK_ANGLES)]
+        recent_block = (
+            "\nRECENT TITLES ON THIS CHANNEL (DO NOT reuse their opening verbs, adjectives, or phrasing):\n"
+            + "\n".join(f"- {t}" for t in recent_titles)
+            if recent_titles
+            else ""
+        )
+
         extra_avoid = ""
         for attempt in range(3):
             prompt = f"""You are the Head Scriptwriter for "{brand_name}" ({lang_name}, target audience: {target_country}).
 Niche: {NICHE_DESCRIPTION}.
 Master Topic: "{master_topic}"
 Format: short ({length_guidance}).
+REQUIRED HOOK ANGLE: {hook_angle}{recent_block}
 {funnel_rules}
 {extra_avoid}
 
@@ -346,10 +363,11 @@ LANGUAGE & HASHTAG RULES:
 1. Write ALL narration, title, description, hashtags, tags, and thumbnail_text natively in {lang_name} ({lang}) — idiomatic, gripping storytelling.
 2. STRICT DURATION CAP: Keep each scene narration crisp (1 short punchy sentence) so total spoken audio stays strictly 30-40 seconds (NEVER exceed 42 seconds!).
 3. TITLE RULE: Clean curiosity-gap title under 70 characters (including '{series_badge}'); NEVER put any URL or link in the title.
-4. Generate 5 FRESH, topic-specific hashtags in {lang_name} tailored strictly to "{master_topic}" (DO NOT reuse generic static templates).
-5. Keep "visual_prompt" in English.
-6. {STYLE_RULES}
-7. "thumbnail_text" MUST be 2-4 punchy high-contrast words in {lang_name}.
+4. RE-WATCH & COMMENT ENDING: Close the final scene with a natural, thought-provoking question or perspective shift that invites viewers to share their theory (NO spammy bait).
+5. Generate 5 FRESH, topic-specific hashtags in {lang_name} tailored strictly to "{master_topic}" (DO NOT reuse generic static templates).
+6. Keep "visual_prompt" in English, matching the exact relic/site of "{master_topic}".
+7. {STYLE_RULES}
+8. "thumbnail_text" MUST be 2-4 punchy high-contrast words in {lang_name}.
 
 Return valid JSON only:
 {{
@@ -421,9 +439,19 @@ Return valid JSON only:
         num_chapters = 2 if spec.name == "medium" else 4
         target_min_label = "10-minute" if spec.name == "medium" else "35-minute"
 
+        recent_titles = self.history.get_recent_titles(lang, limit=6)
+        hook_angle = HOOK_ANGLES[len(recent_titles) % len(HOOK_ANGLES)]
+        recent_block = (
+            "\nRECENT TITLES ON THIS CHANNEL (DO NOT repeat their opening verbs or phrasing):\n"
+            + "\n".join(f"- {t}" for t in recent_titles)
+            if recent_titles
+            else ""
+        )
+
         outline_prompt = f"""You are the Executive Producer of "{brand_name}" ({lang_name}).
 Master Topic: "{master_topic}"
 Niche: {NICHE_DESCRIPTION}.
+REQUIRED HOOK ANGLE: {hook_angle}{recent_block}
 
 Create a {num_chapters}-chapter documentary outline for a {target_min_label} archaeological mystery film.
 For a 30-40 minute film, plant escalating narrative twists and curiosity re-hooks every ~4-5 minutes.

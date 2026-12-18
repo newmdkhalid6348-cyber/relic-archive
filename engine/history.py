@@ -6,7 +6,7 @@ import hashlib
 import json
 import re
 import threading
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from difflib import SequenceMatcher
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple
@@ -234,3 +234,65 @@ class HistoryManager:
             ):
                 out[entry.get("slot_type", "")] = entry
         return out
+
+    def get_recent_titles(self, language: str, limit: int = 8) -> List[str]:
+        """Return recent titles for a language to rotate hook angles and avoid repetitive phrasing."""
+        data = self._read()
+        titles = [
+            str(e.get("title", "")).strip()
+            for e in reversed(data.get("entries", []))
+            if e.get("language") == language and e.get("title")
+        ]
+        return titles[:limit]
+
+    def enforce_short_rolling_cap_and_gap(
+        self,
+        language: str,
+        target_publish_utc: datetime,
+        min_gap_hours: float = 4.0,
+        max_per_24h: int = 3,
+    ) -> datetime:
+        """
+        Safeguard: never exceed `max_per_24h` Shorts/Reels in any rolling 24h window
+        and guarantee at least `min_gap_hours` between consecutive Shorts/Reels.
+        """
+        data = self._read()
+        short_dts: List[datetime] = []
+        for entry in data.get("entries", []):
+            if entry.get("language") != language or entry.get("format_type") != "short":
+                continue
+            raw_pub = str(entry.get("publish_at_utc", "")).strip()
+            if not raw_pub:
+                continue
+            try:
+                dt = datetime.fromisoformat(raw_pub.replace("Z", "+00:00"))
+                if dt.tzinfo is None:
+                    dt = dt.replace(tzinfo=timezone.utc)
+                short_dts.append(dt.astimezone(timezone.utc))
+            except Exception:
+                continue
+
+        if not short_dts:
+            return target_publish_utc
+
+        short_dts.sort()
+        candidate = target_publish_utc.astimezone(timezone.utc)
+        min_gap = timedelta(hours=min_gap_hours, minutes=5)
+
+        for _ in range(12):
+            # 1. Enforce minimum gap after any prior Short within < min_gap_hours
+            bumped = False
+            for dt in short_dts:
+                if abs((candidate - dt).total_seconds()) < min_gap_hours * 3600:
+                    candidate = max(candidate, dt + min_gap)
+                    bumped = True
+            # 2. Enforce <= max_per_24h in rolling 24h window ending at candidate
+            win_start = candidate - timedelta(hours=24)
+            in_window = [dt for dt in short_dts if win_start < dt <= candidate]
+            if len(in_window) >= max_per_24h:
+                oldest = min(in_window)
+                candidate = max(candidate, oldest + timedelta(hours=24, minutes=5))
+                bumped = True
+            if not bumped:
+                break
+        return candidate

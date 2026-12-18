@@ -624,6 +624,34 @@ def test_private_or_scheduled_video_stays_pending_never_dropped(tmp_path: Path) 
     assert len(load_pending_comments(queue_path)) == 1
 
 
+def test_rolling_24h_short_cap_4h_gap_and_lowres_filter(tmp_path: Path) -> None:
+    hist = HistoryManager(history_path=tmp_path / "history.json")
+    for idx, hr in enumerate((1, 7, 13)):
+        hist.record_entry(
+            language="en",
+            slot_type=f"short_{idx + 1}",
+            format_type="short",
+            topic=f"Topic {idx}",
+            title=f"Title {idx}",
+            description="Desc",
+            hashtags=["#Tag"],
+            scenes=[{"narration": f"Scene {idx}", "visual_prompt": "stone"}],
+            publish_date_bdt="2026-12-18",
+            publish_at_utc=f"2026-12-18T{hr:02d}:40:00+00:00",
+        )
+    # 4th short attempted at 15:00 (< 4h after 13:40 AND would be 4th in rolling 24h)
+    adjusted = hist.enforce_short_rolling_cap_and_gap(
+        "en", datetime(2026, 12, 18, 15, 0, tzinfo=timezone.utc), min_gap_hours=4.0, max_per_24h=3
+    )
+    assert adjusted >= datetime(2026, 12, 19, 1, 45, tzinfo=timezone.utc)
+    assert len(hist.get_recent_titles("en")) == 3
+
+    # Low-resolution stock photo rejected
+    assert not is_clean_inanimate_hit({"tags": "ancient temple", "imageWidth": 640, "imageHeight": 480})
+    assert is_clean_inanimate_hit({"tags": "ancient temple", "imageWidth": 1920, "imageHeight": 1080})
+
+
+
 
 
 

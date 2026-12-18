@@ -102,7 +102,11 @@ def sanitize_flux_prompt(raw_prompt: str) -> str:
 
 
 def is_clean_inanimate_hit(hit: Dict[str, Any]) -> bool:
-    """Reject any stock clip/photo whose metadata or URL contains human/portrait terms."""
+    """Reject low-resolution or human/portrait stock items."""
+    w = int(hit.get("imageWidth") or 0)
+    h = int(hit.get("imageHeight") or 0)
+    if (w and w < 800) or (h and h < 800):
+        return False
     parts = [
         str(hit.get("alt", "")),
         str(hit.get("tags", "")),

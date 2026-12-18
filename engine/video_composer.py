@@ -47,6 +47,7 @@ def compose_video(
     work_dir: Path,
     language: str = "en",
     series_badge: Optional[str] = None,
+    hook_text: Optional[str] = None,
 ) -> Path:
     """
     Render each scene with Ken Burns motion (frame 0.0s bright, zero fade-from-black),
@@ -125,6 +126,24 @@ def compose_video(
             f"drawtext=text='{safe_badge}'{font_arg}:fontcolor=0x0B0C10:fontsize={badge_fs}:"
             f"box=1:boxcolor=0xD4AF37@0.94:boxborderw=14:x=48:y=215:enable='between(t,0,3.5)'"
         )
+
+    # First-1.5s bold scroll-stopping on-screen hook (0.0s to 1.8s) strictly inside 80% safe-zone
+    if hook_text and hook_text.strip():
+        hook_wrapped, hook_fs = fit_text_to_safe_box(
+            hook_text.strip().upper() if language not in {"ja", "ko"} else hook_text.strip(),
+            language,
+            base_font_size=64 if is_portrait else 70,
+            max_box_px=int(spec.width * 0.78),
+            max_lines=2,
+        )
+        hook_lines = [ln.replace("'", "").replace(":", "").strip() for ln in hook_wrapped.split("\\N") if ln.strip()]
+        base_y = 320 if is_portrait else 96
+        for h_idx, h_line in enumerate(hook_lines[:2]):
+            line_y = base_y + h_idx * int(hook_fs * 1.28)
+            vf_parts.append(
+                f"drawtext=text='{h_line}'{font_arg}:fontcolor=0xF5F2EB:fontsize={hook_fs}:"
+                f"box=1:boxcolor=0x0B0C10@0.78:boxborderw=16:x=(w-text_w)/2:y={line_y}:enable='between(t,0,1.8)'"
+            )
 
     out_video.parent.mkdir(parents=True, exist_ok=True)
     subprocess.run(
