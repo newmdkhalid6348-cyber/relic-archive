@@ -728,11 +728,11 @@
       "created_at": "2026-12-18T14:36:21.581194+00:00"
     },
     {
-      "topic": "The 2,000-Year-Old Precision Geodesy of the Piave River Roman Bridge",
-      "normalized_topic": "the 2 000 year old precision geodesy of the piave river roman bridge",
+      "topic": "The 1,500-Year-Old Interlocking Precision Engineering of Pumapunku's H-Blocks",
+      "normalized_topic": "the 1 500 year old interlocking precision engineering of pumapunku s h blocks",
       "format_type": "short",
       "region": "auto",
-      "created_at": "2026-12-18T16:14:25.469280+00:00"
+      "created_at": "2026-12-18T16:24:27.740595+00:00"
     }
   ],
   "videos": [
@@ -2561,20 +2561,20 @@
       "facebook_publish_at": "2026-12-18T19:55:00+00:00"
     },
     {
-      "id": "d05a1133-8b21-4dac-9ce9-4f40529cef5f",
-      "created_at": "2026-12-18T16:25:32.089269+00:00",
-      "run_id": "20261218_1614_fe37de",
-      "topic": "The 2,000-Year-Old Precision Geodesy of the Piave River Roman Bridge",
-      "language": "pt",
+      "id": "1c732ca6-0b47-4332-af62-c2800de7c163",
+      "created_at": "2026-12-18T16:41:05.807650+00:00",
+      "run_id": "20261218_1623_fa4588",
+      "topic": "The 2,300-Year-Old Complex Mercury-Filled Rivers of Qin Shi Huang’s Tomb",
+      "language": "fr",
       "format_type": "short",
-      "title": "O Eixo Estelar Oculto Sob o Rio Piave (Parte 5/5)",
-      "duration_seconds": 35.09,
-      "youtube_video_id": "7U57MBSBMoU",
+      "title": "Le piège mortel de Qin Shi Huang Partie 2/5",
+      "duration_seconds": 30.02,
+      "youtube_video_id": "AUYWL21Tdyw",
       "youtube_status": "scheduled",
-      "youtube_publish_at": "2026-12-18T21:40:00+00:00",
-      "facebook_video_id": "4455998728045175",
+      "youtube_publish_at": "2026-12-18T21:55:00+00:00",
+      "facebook_video_id": "1195924969441192",
       "facebook_status": "scheduled",
-      "facebook_publish_at": "2026-12-18T21:40:00+00:00"
+      "facebook_publish_at": "2026-12-18T21:55:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -4176,17 +4176,16 @@
     "pixabay:11146",
     "pixabay:8041247",
     "pixabay:1395982",
-    "pixabay:4416194",
-    "pixabay:11165",
-    "pixabay:7054927",
-    "pixabay:6901266",
-    "pixabay:8083009",
-    "pixabay:1902260",
-    "pixabay:6876159",
-    "pixabay:7186678",
-    "pixabay:3081461",
-    "pixabay:4332862",
-    "pixabay:8175062"
+    "pixabay:698560",
+    "pixabay:4055838",
+    "pixabay:11145",
+    "pixabay:4576072",
+    "pixabay:5512634",
+    "pixabay:4396563",
+    "pixabay:11183",
+    "pixabay:5529802",
+    "pixabay:11142",
+    "pixabay:11127"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -5015,12 +5014,12 @@
       "created_at": "2026-12-18T14:36:21.584850+00:00"
     },
     {
-      "run_id": "20261218_1614_fe37de",
+      "run_id": "20261218_1623_fa4588",
       "level": "INFO",
       "component": "pipeline",
-      "message": "Started 20261218_1614_fe37de: The 2,000-Year-Old Precision Geodesy of the Piave River Roman Bridge (short_2/short/pt)",
+      "message": "Started 20261218_1623_fa4588: The 1,500-Year-Old Interlocking Precision Engineering of Pumapunku's H-Blocks (short_3/short/fr)",
       "metadata": {},
-      "created_at": "2026-12-18T16:14:25.472808+00:00"
+      "created_at": "2026-12-18T16:24:27.743062+00:00"
     }
   ]
 }

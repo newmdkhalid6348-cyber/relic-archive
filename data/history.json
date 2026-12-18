@@ -2502,37 +2502,37 @@
       "recorded_at": "2026-12-18T15:05:23.974822+00:00"
     },
     {
-      "language": "pt",
-      "slot_type": "short_2",
+      "language": "fr",
+      "slot_type": "short_3",
       "format_type": "short",
-      "topic": "The 2,000-Year-Old Precision Geodesy of the Piave River Roman Bridge",
-      "normalized_title": "o eixo estelar oculto sob o rio piave parte 5 5",
-      "title": "O Eixo Estelar Oculto Sob o Rio Piave (Parte 5/5)",
-      "description": "Por milênios, acreditou-se que a ponte romana sobre o Rio Piave servia apenas ao avanço militar, mas suas fundações submersas contam uma história proibida. Análises modernas revelam um alinhamento geodésico de precisão milimétrica, impossível sem instrumentos óticos avançados ou mapeamento orbital.\n\nNesta conclusão de série, as camadas mais profundas revelam que Roma apenas reconstruiu sobre marcos de uma malha planetária muito anterior ao império. O enigma do último pilar aponta para fora da Europa e conecta todo esse código ao ponto zero da Parte 1.\n\n#RioPiave #GeodesiaAntiga #PonteRomana #A",
-      "description_signature": "1198a401ec82e393",
+      "topic": "The 2,300-Year-Old Complex Mercury-Filled Rivers of Qin Shi Huang’s Tomb",
+      "normalized_title": "le piège mortel de qin shi huang partie 2 5",
+      "title": "Le piège mortel de Qin Shi Huang Partie 2/5",
+      "description": "🎬 Regardez l'enquête complète ici : https://www.youtube.com/watch?v=30l8tTtCMjQ\n\nSous le tumulte de la Chine ancienne, le premier empereur repose dans une forteresse impénétrable gardée par des rivières de métal liquide. Pourquoi avoir scellé ce poison mortel pour l'éternité ?\n\nDécouvrez l'enquête complète sur notre chaîne pour percer le secret de ce labyrinthe souterrain légendaire.\n\n#QinShiHuang #ArchéologieInterdite #ChineAntique #MystèreHistorique #TrésorPerdu",
+      "description_signature": "d2ce4ad1e4e8b6c4",
       "hashtags": [
-        "#RioPiave",
-        "#GeodesiaAntiga",
-        "#PonteRomana",
-        "#ArqueologiaProibida",
-        "#MeridianosPerdidos"
+        "#QinShiHuang",
+        "#ArchéologieInterdite",
+        "#ChineAntique",
+        "#MystèreHistorique",
+        "#TrésorPerdu"
       ],
-      "script_hash": "fa5d8467a720f33357820b5403bebf40cf87a0659df938cb361b8850dc498556",
-      "series_id": "pt_20261217_1023",
-      "episode_num": 5,
+      "script_hash": "80cd8ebfa361d9887b2650b4c7e05294c2bd4703e6a151965e9362c988adc721",
+      "series_id": "fr_20261218_1225",
+      "episode_num": 2,
       "publish_date_bdt": "2026-12-19",
-      "publish_at_utc": "2026-12-18T21:40:00+00:00",
-      "youtube_video_id": "7U57MBSBMoU",
-      "facebook_video_id": "4455998728045175",
-      "recorded_at": "2026-12-18T16:25:32.086503+00:00"
+      "publish_at_utc": "2026-12-18T21:55:00+00:00",
+      "youtube_video_id": "AUYWL21Tdyw",
+      "facebook_video_id": "1195924969441192",
+      "recorded_at": "2026-12-18T16:41:05.805657+00:00"
     }
   ],
   "series_state": {
     "fr": {
       "series_id": "fr_20261218_1225",
-      "episode": 1,
+      "episode": 2,
       "theme": "The 2,000-Year-Old Astronomical Precision of the Gundestrup Cauldron",
-      "updated_at": "2026-12-18T12:41:13.359746+00:00"
+      "updated_at": "2026-12-18T16:41:05.805666+00:00"
     },
     "es": {
       "series_id": "es_20261218_1425",
