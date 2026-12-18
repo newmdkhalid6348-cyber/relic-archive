@@ -2225,6 +2225,31 @@
       "youtube_video_id": "MB1wrfSBab4",
       "facebook_video_id": "2648756605564149",
       "recorded_at": "2026-12-17T22:53:13.762341+00:00"
+    },
+    {
+      "language": "ja",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The 2,000-Year-Old Complex Chemical Composition of Roman Portland Cement",
+      "normalized_title": "2000年経っても強くなる ローマ コンクリートの化学的謎 第4話 全5回",
+      "title": "2000年経っても強くなる？ローマ・コンクリートの化学的謎 第4話/全5回",
+      "description": "現代のコンクリートがわずか数十年で劣化する中、なぜ古代ローマの建築物は2000年以上も耐え続けているのでしょうか？その鍵は、海水と反応して成長し続ける「アルミノ・トバモライト」という未知の鉱物にありました。\n\n自然界の力を利用し、時が経つほど強固になるという驚異の自己修復システム。古代人が到達していた、現代科学すら凌駕する「永劫の化学」の真実に迫ります。\n\n#古代ローマ #オーパーツ #ロマンコンクリート #考古学 #失われた技術",
+      "description_signature": "556d0d4d7a335135",
+      "hashtags": [
+        "#古代ローマ",
+        "#オーパーツ",
+        "#ロマンコンクリート",
+        "#考古学",
+        "#失われた技術"
+      ],
+      "script_hash": "4e8f722491c435140dc87acc2ce051df0de761f5fffe5e7b5591c48457ea6d4a",
+      "series_id": "ja_20261217_0423",
+      "episode_num": 4,
+      "publish_date_bdt": "2026-12-18",
+      "publish_at_utc": "2026-12-18T09:40:00+00:00",
+      "youtube_video_id": "jbQREcEWYvk",
+      "facebook_video_id": "1159709706649715",
+      "recorded_at": "2026-12-18T04:40:05.858037+00:00"
     }
   ],
   "series_state": {
@@ -2254,9 +2279,9 @@
     },
     "ja": {
       "series_id": "ja_20261217_0423",
-      "episode": 3,
+      "episode": 4,
       "theme": "The Prehistoric Sonorous Acoustic Stones of India's Hire Benakal Megaliths",
-      "updated_at": "2026-12-17T22:21:29.956495+00:00"
+      "updated_at": "2026-12-18T04:40:05.858049+00:00"
     },
     "ko": {
       "series_id": "ko_20261217_0448",
