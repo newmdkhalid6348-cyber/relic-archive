@@ -1,14 +1,5 @@
 [
   {
-    "id": "7c04d50c952c",
-    "platform": "facebook",
-    "lang": "ko",
-    "video_id": "4744428912546929",
-    "publish_at_utc": "2026-12-18T14:10:00+00:00",
-    "comment_text": "'2,000년 전 만리장성이 지진을 견딘 이유'은(는) 잊혀진 고대 공학의 흔적일까요? 여러분의 생각을 댓글로 남기고 페이지를 팔로우해 다음 미스터리도 확인하세요!",
-    "retry_count": 0
-  },
-  {
     "id": "623dc19d55af",
     "platform": "facebook",
     "lang": "pt",
@@ -24,6 +15,15 @@
     "video_id": "1365472872301394",
     "publish_at_utc": "2026-12-18T17:55:00+00:00",
     "comment_text": "Pensez-vous que Le Chaudron de Gundestrup révèle une ingénierie antique oubliée ? Donnez votre avis ci-dessous et abonnez-vous à la page pour la prochaine enquête !",
+    "retry_count": 0
+  },
+  {
+    "id": "16dfffb27b59",
+    "platform": "facebook",
+    "lang": "es",
+    "video_id": "2707519896372795",
+    "publish_at_utc": "2026-12-18T19:40:00+00:00",
+    "comment_text": "¿Crees que El Misterio Imposible del Ágata de Pilos revela una ingeniería antigua olvidada? Cuéntanos tu opinión abajo y sigue la página para descubrir el próximo misterio.",
     "retry_count": 0
   }
 ]

@@ -2475,6 +2475,31 @@
       "youtube_video_id": "X9il8HAcUds",
       "facebook_video_id": "1365472872301394",
       "recorded_at": "2026-12-18T12:41:13.359740+00:00"
+    },
+    {
+      "language": "es",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The 3,500-Year-Old Micro-Carved Precision of the Pylos Combat Agate",
+      "normalized_title": "el misterio imposible del ágata de pilos parte 1 5",
+      "title": "El Misterio Imposible del Ágata de Pilos | Parte 1/5",
+      "description": "Explora la asombrosa precisión del Ágata de Pilos, una gema minúscula que desafía todo lo que sabemos sobre la tecnología antigua. Con detalles tan pequeños que requieren microscopía para ser vistos, este artefacto de 3,500 años sugiere un conocimiento técnico que no debería existir.\n\n¿Cómo lograron los antiguos maestros micénicos tal nivel de perfección sin herramientas modernas? La respuesta podría cambiar nuestra visión de la historia para siempre. #AgataDePilos #ArqueologiaProhibida #MisteriosAntiguos #GreciaMicenica #ReliquiasPerdidas",
+      "description_signature": "2416ef70509ef41f",
+      "hashtags": [
+        "#AgataDePilos",
+        "#ArqueologiaProhibida",
+        "#MisteriosAntiguos",
+        "#GreciaMicenica",
+        "#ReliquiasPerdidas"
+      ],
+      "script_hash": "0aa70e73e0aa3219d3148a78bf467ee07a24073a90f580f63914e0d416944c02",
+      "series_id": "es_20261218_1425",
+      "episode_num": 1,
+      "publish_date_bdt": "2026-12-19",
+      "publish_at_utc": "2026-12-18T19:40:00+00:00",
+      "youtube_video_id": "iUmJvpHzXl0",
+      "facebook_video_id": "2707519896372795",
+      "recorded_at": "2026-12-18T14:36:51.828772+00:00"
     }
   ],
   "series_state": {
@@ -2485,10 +2510,10 @@
       "updated_at": "2026-12-18T12:41:13.359746+00:00"
     },
     "es": {
-      "series_id": "es_20261216_1921",
-      "episode": 5,
-      "theme": "The Forbidden Roman Head of Tecaxic-Calixtlahuaca",
-      "updated_at": "2026-12-18T08:26:11.528824+00:00"
+      "series_id": "es_20261218_1425",
+      "episode": 1,
+      "theme": "The 3,500-Year-Old Micro-Carved Precision of the Pylos Combat Agate",
+      "updated_at": "2026-12-18T14:36:51.828782+00:00"
     },
     "pt": {
       "series_id": "pt_20261217_1023",
