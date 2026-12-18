@@ -712,6 +712,13 @@
       "format_type": "short",
       "region": "auto",
       "created_at": "2026-12-18T10:22:39.200810+00:00"
+    },
+    {
+      "topic": "The 2,500-Year-Old Corrosion-Resistant Chromium Plating of Goujian's Sword",
+      "normalized_topic": "the 2 500 year old corrosion resistant chromium plating of goujian s sword",
+      "format_type": "short",
+      "region": "auto",
+      "created_at": "2026-12-18T12:16:30.737962+00:00"
     }
   ],
   "videos": [
@@ -2506,6 +2513,22 @@
       "facebook_video_id": "4844683155768201",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-18T15:40:00+00:00"
+    },
+    {
+      "id": "48734e8e-c879-4c46-a4ae-cfaa183cbe89",
+      "created_at": "2026-12-18T12:27:28.726629+00:00",
+      "run_id": "20261218_1215_b06280",
+      "topic": "The 2,500-Year-Old Corrosion-Resistant Chromium Plating of Goujian's Sword",
+      "language": "en",
+      "format_type": "short",
+      "title": "Impossible 2,500-Year-Old Chrome Tech on Goujian’s Sword | Part 4/5",
+      "duration_seconds": 34.97,
+      "youtube_video_id": "YZunaWLBRNA",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-18T17:40:00+00:00",
+      "facebook_video_id": "2681066525748774",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-18T17:40:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -4094,7 +4117,18 @@
     "pixabay:11084",
     "pixabay:6807690",
     "pixabay:7784756",
-    "pixabay:83550"
+    "pixabay:83550",
+    "pixabay:7605414",
+    "pixabay:271388",
+    "pixabay:5452722",
+    "pixabay:2525249",
+    "pixabay:6295286",
+    "pixabay:6929852",
+    "pixabay:6952834",
+    "pixabay:2000785",
+    "pixabay:10427641",
+    "pixabay:1784292",
+    "pixabay:3030466"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -4905,6 +4939,14 @@
       "message": "Started 20261218_1021_3dacc1: The 1,800-Year-Old Mysterious Optically Engineered Pharan Crystal Lenses of Sri Lanka (short_1/short/pt)",
       "metadata": {},
       "created_at": "2026-12-18T10:22:39.203437+00:00"
+    },
+    {
+      "run_id": "20261218_1215_b06280",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261218_1215_b06280: The 2,500-Year-Old Corrosion-Resistant Chromium Plating of Goujian's Sword (short_1/short/en)",
+      "metadata": {},
+      "created_at": "2026-12-18T12:16:30.741114+00:00"
     }
   ]
 }

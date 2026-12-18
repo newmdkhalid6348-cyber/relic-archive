@@ -1,23 +1,5 @@
 [
   {
-    "id": "2cce43a169d1",
-    "platform": "youtube",
-    "lang": "ko",
-    "video_id": "wLclkSFN3kM",
-    "publish_at_utc": "2026-12-18T12:10:00Z",
-    "comment_text": "'2,000년 전 진시황의 비밀: 만리장성 모르타르가 지진을 버티는 충격적 이유'에서 가장 설명하기 어렵다고 느낀 단서는 무엇인가요? 여러분의 가설을 댓글로 남겨주세요!\n시리즈 전체 다큐멘터리 모아보기:\nhttps://www.youtube.com/playlist?list=PLMx5M9yDwiFs",
-    "retry_count": 0
-  },
-  {
-    "id": "097b372a28ce",
-    "platform": "facebook",
-    "lang": "ko",
-    "video_id": "1469745171483664",
-    "publish_at_utc": "2026-12-18T12:10:00+00:00",
-    "comment_text": "'2,000년 전 진시황의 비밀: 만리장성 모르타르가 지진을 버티는 충격적 이유'은(는) 잊혀진 고대 공학의 흔적일까요? 여러분의 생각을 댓글로 남기고 페이지를 팔로우해 다음 미스터리도 확인하세요!",
-    "retry_count": 0
-  },
-  {
     "id": "0a4ea6c93f06",
     "platform": "facebook",
     "lang": "fr",
@@ -60,6 +42,15 @@
     "video_id": "4844683155768201",
     "publish_at_utc": "2026-12-18T15:40:00+00:00",
     "comment_text": "Você acha que Lentes Impossíveis do Sri Lanka Reveladas! revela uma engenharia antiga esquecida? Deixe sua opinião abaixo e siga a página para acompanhar o próximo mistério!",
+    "retry_count": 0
+  },
+  {
+    "id": "2fa144002203",
+    "platform": "facebook",
+    "lang": "en",
+    "video_id": "2681066525748774",
+    "publish_at_utc": "2026-12-18T17:40:00+00:00",
+    "comment_text": "Do you think The 2,500-Year-Old Corrosion-Resistant Chromium Plating of Goujian's Sword points to forgotten ancient engineering or something even older? Tell us what you think below, and follow the page for the next mystery!",
     "retry_count": 0
   }
 ]

@@ -2450,6 +2450,31 @@
       "youtube_video_id": "WKKLs37vJN8",
       "facebook_video_id": "4844683155768201",
       "recorded_at": "2026-12-18T10:29:03.296853+00:00"
+    },
+    {
+      "language": "en",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 2,500-Year-Old Corrosion-Resistant Chromium Plating of Goujian's Sword",
+      "normalized_title": "impossible 2 500 year old chrome tech on goujian s sword part 4 5",
+      "title": "Impossible 2,500-Year-Old Chrome Tech on Goujian’s Sword | Part 4/5",
+      "description": "In 1924, modern industry patented chromium plating to stop metal from rusting—yet an ancient bronze sword forged 2,500 years ago already possessed an invisible, corrosion-proof chemical shield. Even after sitting submerged inside a flooded tomb for millennia, the Sword of Goujian emerged razor-sharp with zero decay.\n\nIn Part 4/5 of our Relic Archive investigation, we examine the microscopic sulfur-rich barrier locked onto the blade's diamond-patterned surface. Could ancient metallurgists have mastered extreme chemical plating far ahead of history, or did nature forge a fluke miracle undergroun",
+      "description_signature": "68802c6f66c00a4d",
+      "hashtags": [
+        "#GoujianSword",
+        "#AncientMetallurgy",
+        "#SwordOfGoujian",
+        "#AntiCorrosionTech",
+        "#WarringStatesMystery"
+      ],
+      "script_hash": "88d8da9d4d2f0eedfa49c33218b2c44ecb1b30e3a716f86bb9f665d9902aab05",
+      "series_id": "en_20261217_1214",
+      "episode_num": 4,
+      "publish_date_bdt": "2026-12-18",
+      "publish_at_utc": "2026-12-18T17:40:00+00:00",
+      "youtube_video_id": "YZunaWLBRNA",
+      "facebook_video_id": "2681066525748774",
+      "recorded_at": "2026-12-18T12:27:28.724109+00:00"
     }
   ],
   "series_state": {
@@ -2473,9 +2498,9 @@
     },
     "en": {
       "series_id": "en_20261217_1214",
-      "episode": 3,
+      "episode": 4,
       "theme": "The Prehistoric Lake Michigan Megalith with Mastodon Carving",
-      "updated_at": "2026-12-17T21:55:14.316494+00:00"
+      "updated_at": "2026-12-18T12:27:28.724115+00:00"
     },
     "ja": {
       "series_id": "ja_20261217_0423",
