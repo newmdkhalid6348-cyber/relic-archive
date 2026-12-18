@@ -2375,6 +2375,31 @@
       "youtube_video_id": "pCH5a1vNWRU",
       "facebook_video_id": "942336218870424",
       "recorded_at": "2026-12-18T08:26:11.528816+00:00"
+    },
+    {
+      "language": "ja",
+      "slot_type": "short_3",
+      "format_type": "short",
+      "topic": "The 2,000-Year-Old Anomalous Silver-Mercury Amalgam Gilding of China's Mancheng Han Tombs",
+      "normalized_title": "2000年前の 失われた超技術 満城漢墓の銀水銀アマルガムの謎 第5話 全5回",
+      "title": "2000年前の「失われた超技術」：満城漢墓の銀水銀アマルガムの謎 第5話/全5回",
+      "description": "🎬 本編の完全調査動画はこちら: https://www.youtube.com/watch?v=ZwT2xaA3DrA\n\n2000年前の中国、満城漢墓から発見された異常な銀水銀アマルガム鍍金。現代科学でも再現困難なこの技術は、果たして古代人の知恵か、それとも失われた異文明の産物なのか。\n\n本編では、成分分析から浮かび上がった驚愕の数値と、歴史の教科書が隠し続ける「技術の空白」に切り込みます。真相の全貌は、以下のリンクから。\n\n#満城漢墓 #オーパーツ #古代技術 #考古学ミステリー #歴史の闇",
+      "description_signature": "63539e4046326177",
+      "hashtags": [
+        "#満城漢墓",
+        "#オーパーツ",
+        "#古代技術",
+        "#考古学ミステリー",
+        "#歴史の闇"
+      ],
+      "script_hash": "1b07a6340aafc764080f4134f3ed3d3f4dc9a6a97231690896f99d25811aeabf",
+      "series_id": "ja_20261217_0423",
+      "episode_num": 5,
+      "publish_date_bdt": "2026-12-18",
+      "publish_at_utc": "2026-12-18T13:40:00+00:00",
+      "youtube_video_id": "-jyTyHhgJpY",
+      "facebook_video_id": "1123348704057827",
+      "recorded_at": "2026-12-18T08:43:20.506662+00:00"
     }
   ],
   "series_state": {
@@ -2404,9 +2429,9 @@
     },
     "ja": {
       "series_id": "ja_20261217_0423",
-      "episode": 4,
+      "episode": 5,
       "theme": "The Prehistoric Sonorous Acoustic Stones of India's Hire Benakal Megaliths",
-      "updated_at": "2026-12-18T04:40:05.858049+00:00"
+      "updated_at": "2026-12-18T08:43:20.506670+00:00"
     },
     "ko": {
       "series_id": "ko_20261217_0448",
