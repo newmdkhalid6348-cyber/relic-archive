@@ -2525,6 +2525,31 @@
       "youtube_video_id": "V515WpQcqxA",
       "facebook_video_id": "1468901691980464",
       "recorded_at": "2026-12-18T16:44:40.802867+00:00"
+    },
+    {
+      "language": "en",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The 1,800-Year-Old Mysterious Roman Hydro-Powered Sawmill of Hierapolis",
+      "normalized_title": "roman technology that shouldn t exist part 5 5",
+      "title": "Roman Technology That Shouldn't Exist Part 5/5",
+      "description": "The Hierapolis sawmill is a mechanical anomaly that challenges everything we know about ancient engineering. How did 3rd-century Romans master the crank and connecting rod over a millennium before the Renaissance? \n\nThis final chapter explores the lost legacy of a hydro-powered wonder that disappeared into the shadows of history, leaving only a stone ghost behind. #RomanEngineering #HierapolisSawmill #AncientGears #LostTechnology #ForbiddenHistory",
+      "description_signature": "d4ad1e89fd6ada24",
+      "hashtags": [
+        "#RomanEngineering",
+        "#HierapolisSawmill",
+        "#AncientGears",
+        "#LostTechnology",
+        "#ForbiddenHistory"
+      ],
+      "script_hash": "a992e2cf24d1fc3e608136567f9edcb805b63c6f5492bc5f81533185f178e2be",
+      "series_id": "en_20261217_1214",
+      "episode_num": 5,
+      "publish_date_bdt": "2026-12-19",
+      "publish_at_utc": "2026-12-18T22:40:00+00:00",
+      "youtube_video_id": "Gs4DqEwRhXM",
+      "facebook_video_id": "1487926959362366",
+      "recorded_at": "2026-12-18T17:29:30.784430+00:00"
     }
   ],
   "series_state": {
@@ -2548,9 +2573,9 @@
     },
     "en": {
       "series_id": "en_20261217_1214",
-      "episode": 4,
+      "episode": 5,
       "theme": "The Prehistoric Lake Michigan Megalith with Mastodon Carving",
-      "updated_at": "2026-12-18T12:27:28.724115+00:00"
+      "updated_at": "2026-12-18T17:29:30.784438+00:00"
     },
     "ja": {
       "series_id": "ja_20261217_0423",
