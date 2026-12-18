@@ -2327,37 +2327,37 @@
       "recorded_at": "2026-12-18T07:30:46.455171+00:00"
     },
     {
-      "language": "de",
+      "language": "fr",
       "slot_type": "short_1",
       "format_type": "short",
-      "topic": "The 6,500-Year-Old Precision Gold Metallurgy of Varna Necropolis",
-      "normalized_title": "verbotenes gold von warna teil 3 5",
-      "title": "Verbotenes Gold von Warna Teil 3/5",
-      "description": "Wie konnte eine Zivilisation vor 6.500 Jahren Gold mit solcher Perfektion bearbeiten? Im Varna-Nekropolen-Komplex tauchen Artefakte auf, die modernes Werkzeug erfordern würden. Erfahre das Rätsel um die prähistorische Hochtechnologie.\n\n#VarnaGold #VerboteneArchäologie #PrähistorischeTechnologie #Goldmetallurgie #AntikeMysterien",
-      "description_signature": "3abeba63b7f31315",
+      "topic": "The 1,700-Year-Old Nanometre Carbon Nanotube Coating of Maya Blue Pigment",
+      "normalized_title": "l impossible nanotech du bleu maya partie 5 5",
+      "title": "L'Impossible Nanotech du Bleu Maya. Partie 5/5",
+      "description": "Découvrez comment une civilisation ancienne a maîtrisé la nanotechnologie 1 700 ans avant notre ère moderne. Le Bleu Maya n'est pas qu'une simple couleur, c'est un exploit moléculaire qui défie toute explication logique.\n\nCette structure indestructible aux nanotubes de carbone pose une question terrifiante : comment les Mayas ont-ils manipulé la matière à l'échelle atomique sans outils contemporains ? #BleuMaya #NanotechnologieAntique #ArcheologieMysterieuse #SecretMaya #ChimieAncienne",
+      "description_signature": "1294e9ab0c7e4c4d",
       "hashtags": [
-        "#VarnaGold",
-        "#VerboteneArchäologie",
-        "#PrähistorischeTechnologie",
-        "#Goldmetallurgie",
-        "#AntikeMysterien"
+        "#BleuMaya",
+        "#NanotechnologieAntique",
+        "#ArcheologieMysterieuse",
+        "#SecretMaya",
+        "#ChimieAncienne"
       ],
-      "script_hash": "c9fb78e59c184260ddd838b6e46194ce06d04bbda62c85a75fad2305a325141f",
-      "series_id": "de_20261217_1214",
-      "episode_num": 3,
+      "script_hash": "76de42963bf4d3dd6d89fc4743f53654f025c56b7d1fd9fff546b80c98666a2f",
+      "series_id": "fr_20261216_1622",
+      "episode_num": 5,
       "publish_date_bdt": "2026-12-18",
-      "publish_at_utc": "2026-12-18T12:40:00+00:00",
-      "youtube_video_id": "fN-5SCrLtbg",
-      "facebook_video_id": "1862472268298286",
-      "recorded_at": "2026-12-18T07:55:30.567410+00:00"
+      "publish_at_utc": "2026-12-18T12:55:00+00:00",
+      "youtube_video_id": "QXvbkcU9sOU",
+      "facebook_video_id": "1166730955966932",
+      "recorded_at": "2026-12-18T08:05:50.783350+00:00"
     }
   ],
   "series_state": {
     "fr": {
       "series_id": "fr_20261216_1622",
-      "episode": 4,
+      "episode": 5,
       "theme": "The Megalithic Floating Basalt City of Nan Madol",
-      "updated_at": "2026-12-17T16:41:37.451452+00:00"
+      "updated_at": "2026-12-18T08:05:50.783359+00:00"
     },
     "es": {
       "series_id": "es_20261216_1921",
