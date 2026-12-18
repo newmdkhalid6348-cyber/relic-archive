@@ -714,11 +714,11 @@
       "created_at": "2026-12-18T10:22:39.200810+00:00"
     },
     {
-      "topic": "The 2,000-Year-Old Astronomical Precision of the Berlin Gold Hat",
-      "normalized_topic": "the 2 000 year old astronomical precision of the berlin gold hat",
+      "topic": "The 2,000-Year-Old Astronomical Precision of the Gundestrup Cauldron",
+      "normalized_topic": "the 2 000 year old astronomical precision of the gundestrup cauldron",
       "format_type": "short",
       "region": "auto",
-      "created_at": "2026-12-18T12:16:19.988749+00:00"
+      "created_at": "2026-12-18T12:25:31.139384+00:00"
     }
   ],
   "videos": [
@@ -2515,20 +2515,20 @@
       "facebook_publish_at": "2026-12-18T15:40:00+00:00"
     },
     {
-      "id": "6c715632-04dc-4212-ba83-41089aeeb79e",
-      "created_at": "2026-12-18T12:30:48.240643+00:00",
-      "run_id": "20261218_1215_17375d",
-      "topic": "The 2,000-Year-Old Astronomical Precision of the Berlin Gold Hat",
-      "language": "de",
+      "id": "10ea51e4-1b30-4607-b56b-5bf6058ea5f6",
+      "created_at": "2026-12-18T12:41:13.361636+00:00",
+      "run_id": "20261218_1224_cf8514",
+      "topic": "The 2,000-Year-Old Astronomical Precision of the Gundestrup Cauldron",
+      "language": "fr",
       "format_type": "short",
-      "title": "Geheime Kalender im Goldhut Teil 4/5",
-      "duration_seconds": 38.54,
-      "youtube_video_id": "nm1U3sVywlw",
+      "title": "Le Chaudron de Gundestrup Partie 1/5",
+      "duration_seconds": 41.86,
+      "youtube_video_id": "X9il8HAcUds",
       "youtube_status": "scheduled",
-      "youtube_publish_at": "2026-12-18T17:40:00+00:00",
-      "facebook_video_id": "1516612137054711",
+      "youtube_publish_at": "2026-12-18T17:55:00+00:00",
+      "facebook_video_id": "1365472872301394",
       "facebook_status": "scheduled",
-      "facebook_publish_at": "2026-12-18T17:40:00+00:00"
+      "facebook_publish_at": "2026-12-18T17:55:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -4118,17 +4118,17 @@
     "pixabay:6807690",
     "pixabay:7784756",
     "pixabay:83550",
-    "pixabay:11171",
-    "pixabay:5550764",
-    "pixabay:6803696",
-    "pixabay:8474135",
-    "pixabay:1979951",
-    "pixabay:4319223",
-    "pixabay:8433579",
-    "pixabay:271388",
-    "pixabay:6538786",
-    "pixabay:9968062",
-    "pixabay:6087675"
+    "pixabay:8258264",
+    "pixabay:1656071",
+    "pixabay:5203789",
+    "pixabay:8908843",
+    "pixabay:11152",
+    "pixabay:11658",
+    "pixabay:3023131",
+    "pixabay:9059825",
+    "pixabay:10324870",
+    "pixabay:11146",
+    "pixabay:8041247"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -4941,12 +4941,12 @@
       "created_at": "2026-12-18T10:22:39.203437+00:00"
     },
     {
-      "run_id": "20261218_1215_17375d",
+      "run_id": "20261218_1224_cf8514",
       "level": "INFO",
       "component": "pipeline",
-      "message": "Started 20261218_1215_17375d: The 2,000-Year-Old Astronomical Precision of the Berlin Gold Hat (short_2/short/de)",
+      "message": "Started 20261218_1224_cf8514: The 2,000-Year-Old Astronomical Precision of the Gundestrup Cauldron (short_2/short/fr)",
       "metadata": {},
-      "created_at": "2026-12-18T12:16:19.991379+00:00"
+      "created_at": "2026-12-18T12:25:31.141744+00:00"
     }
   ]
 }
