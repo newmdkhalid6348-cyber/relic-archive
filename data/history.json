@@ -2502,29 +2502,29 @@
       "recorded_at": "2026-12-18T15:05:23.974822+00:00"
     },
     {
-      "language": "de",
-      "slot_type": "short_3",
+      "language": "pt",
+      "slot_type": "short_2",
       "format_type": "short",
-      "topic": "The Prehistoric Seismic and Acoustic Engineering of Malta's Skorba Temples",
-      "normalized_title": "skorbas geheime akustik das rätsel von malta teil 5 5",
-      "title": "Skorbas geheime Akustik: Das Rätsel von Malta (Teil 5/5)",
-      "description": "🎬 Sieh dir hier die vollständige Analyse an: https://www.youtube.com/watch?v=4cBInhS5q68\n\nDie Skorba-Tempel auf Malta bergen ein Geheimnis, das unsere Geschichte infrage stellt. Sind diese Megalithen tatsächlich prähistorische Klangmaschinen mit integriertem seismischem Schutz? \n\nBegleiten Sie uns in die Tiefen einer vergessenen Technologie, die weit über das Verständnis primitiver Völker hinausgeht. Das Rätsel der akustischen Frequenzen wartet.\n\n#Skorba #MaltaRätsel #Prähistorik #Archäologie #MegalithTechnik\n\n#SkorbaTempel #MegalithGeheimnis #ArchäologieMalta #AntikeTechnologie #VerlorenesWis",
-      "description_signature": "13ba515730a8859d",
+      "topic": "The 2,000-Year-Old Precision Geodesy of the Piave River Roman Bridge",
+      "normalized_title": "o eixo estelar oculto sob o rio piave parte 5 5",
+      "title": "O Eixo Estelar Oculto Sob o Rio Piave (Parte 5/5)",
+      "description": "Por milênios, acreditou-se que a ponte romana sobre o Rio Piave servia apenas ao avanço militar, mas suas fundações submersas contam uma história proibida. Análises modernas revelam um alinhamento geodésico de precisão milimétrica, impossível sem instrumentos óticos avançados ou mapeamento orbital.\n\nNesta conclusão de série, as camadas mais profundas revelam que Roma apenas reconstruiu sobre marcos de uma malha planetária muito anterior ao império. O enigma do último pilar aponta para fora da Europa e conecta todo esse código ao ponto zero da Parte 1.\n\n#RioPiave #GeodesiaAntiga #PonteRomana #A",
+      "description_signature": "1198a401ec82e393",
       "hashtags": [
-        "#SkorbaTempel",
-        "#MegalithGeheimnis",
-        "#ArchäologieMalta",
-        "#AntikeTechnologie",
-        "#VerlorenesWissen"
+        "#RioPiave",
+        "#GeodesiaAntiga",
+        "#PonteRomana",
+        "#ArqueologiaProibida",
+        "#MeridianosPerdidos"
       ],
-      "script_hash": "7dcdd8928e025a3aaf59c5def58f472e0658590e15ccc4c25880f679e4affbfb",
-      "series_id": "de_20261217_1214",
+      "script_hash": "fa5d8467a720f33357820b5403bebf40cf87a0659df938cb361b8850dc498556",
+      "series_id": "pt_20261217_1023",
       "episode_num": 5,
       "publish_date_bdt": "2026-12-19",
       "publish_at_utc": "2026-12-18T21:40:00+00:00",
-      "youtube_video_id": "Bzv-_LfeKis",
-      "facebook_video_id": "1931132808049581",
-      "recorded_at": "2026-12-18T16:22:57.555233+00:00"
+      "youtube_video_id": "7U57MBSBMoU",
+      "facebook_video_id": "4455998728045175",
+      "recorded_at": "2026-12-18T16:25:32.086503+00:00"
     }
   ],
   "series_state": {
@@ -2542,9 +2542,9 @@
     },
     "pt": {
       "series_id": "pt_20261217_1023",
-      "episode": 4,
+      "episode": 5,
       "theme": "The 2,000-Year-Old Complex Antifriction Bearings of Lake Nemi's Roman Ships",
-      "updated_at": "2026-12-18T10:29:03.296862+00:00"
+      "updated_at": "2026-12-18T16:25:32.086511+00:00"
     },
     "en": {
       "series_id": "en_20261217_1214",
