@@ -721,11 +721,11 @@
       "created_at": "2026-12-18T12:25:31.139384+00:00"
     },
     {
-      "topic": "The 1,200-Year-Old Nanometre-Scale Glaze Technology of Islamic Lusterware",
-      "normalized_topic": "the 1 200 year old nanometre scale glaze technology of islamic lusterware",
+      "topic": "The 2,300-Year-Old Complex Mercury-Filled Rivers of Qin Shi Huang’s Tomb",
+      "normalized_topic": "the 2 300 year old complex mercury filled rivers of qin shi huang s tomb",
       "format_type": "medium",
       "region": "auto",
-      "created_at": "2026-12-18T14:26:32.012043+00:00"
+      "created_at": "2026-12-18T14:36:21.581194+00:00"
     }
   ],
   "videos": [
@@ -2538,20 +2538,20 @@
       "facebook_publish_at": "2026-12-18T17:55:00+00:00"
     },
     {
-      "id": "ee07434d-9f0e-46e5-af6a-9e53d77afe14",
-      "created_at": "2026-12-18T14:56:37.956031+00:00",
-      "run_id": "20261218_1425_7d209a",
-      "topic": "The 1,200-Year-Old Nanometre-Scale Glaze Technology of Islamic Lusterware",
-      "language": "de",
+      "id": "983f0457-efb4-48ec-93b6-40e394624165",
+      "created_at": "2026-12-18T15:05:23.978018+00:00",
+      "run_id": "20261218_1435_64ae61",
+      "topic": "The 2,300-Year-Old Complex Mercury-Filled Rivers of Qin Shi Huang’s Tomb",
+      "language": "fr",
       "format_type": "medium",
-      "title": "Die unmögliche Nanotechnik: Das 1200 Jahre alte Rätsel gelöst?",
-      "duration_seconds": 801.65,
-      "youtube_video_id": "n1lMMVkLRXo",
+      "title": "L'effroyable secret des rivières de mercure de Qin Shi Huang",
+      "duration_seconds": 608.62,
+      "youtube_video_id": "30l8tTtCMjQ",
       "youtube_status": "scheduled",
-      "youtube_publish_at": "2026-12-18T19:40:00+00:00",
-      "facebook_video_id": "2136428957002804",
+      "youtube_publish_at": "2026-12-18T19:55:00+00:00",
+      "facebook_video_id": "2243555069918944",
       "facebook_status": "scheduled",
-      "facebook_publish_at": "2026-12-18T19:40:00+00:00"
+      "facebook_publish_at": "2026-12-18T19:55:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -4151,7 +4151,8 @@
     "pixabay:9059825",
     "pixabay:10324870",
     "pixabay:11146",
-    "pixabay:8041247"
+    "pixabay:8041247",
+    "pixabay:1395982"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -4972,12 +4973,12 @@
       "created_at": "2026-12-18T12:25:31.141744+00:00"
     },
     {
-      "run_id": "20261218_1425_7d209a",
+      "run_id": "20261218_1435_64ae61",
       "level": "INFO",
       "component": "pipeline",
-      "message": "Started 20261218_1425_7d209a: The 1,200-Year-Old Nanometre-Scale Glaze Technology of Islamic Lusterware (long/medium/de)",
+      "message": "Started 20261218_1435_64ae61: The 2,300-Year-Old Complex Mercury-Filled Rivers of Qin Shi Huang’s Tomb (long/medium/fr)",
       "metadata": {},
-      "created_at": "2026-12-18T14:26:32.015011+00:00"
+      "created_at": "2026-12-18T14:36:21.584850+00:00"
     }
   ]
 }
