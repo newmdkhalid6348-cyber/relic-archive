@@ -754,6 +754,13 @@
       "format_type": "short",
       "region": "auto",
       "created_at": "2026-12-18T19:25:40.930554+00:00"
+    },
+    {
+      "topic": "The 2,000-Year-Old Electrically Sensitive Artifacts of the Paracas Culture",
+      "normalized_topic": "the 2 000 year old electrically sensitive artifacts of the paracas culture",
+      "format_type": "medium",
+      "region": "auto",
+      "created_at": "2026-12-18T19:48:34.191112+00:00"
     }
   ],
   "videos": [
@@ -2644,6 +2651,22 @@
       "facebook_video_id": "1650669090195147",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-19T00:40:00+00:00"
+    },
+    {
+      "id": "9559bd7a-b742-482c-bb47-1eebd7c7cd40",
+      "created_at": "2026-12-18T20:07:24.245476+00:00",
+      "run_id": "20261218_1945_0ea23d",
+      "topic": "The 2,000-Year-Old Electrically Sensitive Artifacts of the Paracas Culture",
+      "language": "en",
+      "format_type": "medium",
+      "title": "The Paracas Artifacts: Ancient Tech or Alien Circuitry?",
+      "duration_seconds": 619.75,
+      "youtube_video_id": "ElGCW-PTnzc",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-19T01:10:00+00:00",
+      "facebook_video_id": "2691082034666374",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-19T01:10:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -4338,7 +4361,35 @@
     "pixabay:936620",
     "pixabay:1867229",
     "pixabay:6061472",
-    "pixabay:3628923"
+    "pixabay:3628923",
+    "pixabay:1037806",
+    "pixabay:1952382",
+    "pixabay:1834286",
+    "pixabay:498525",
+    "pixabay:824558",
+    "pixabay:4645980",
+    "pixabay:4032951",
+    "pixabay:826831",
+    "pixabay:4932607",
+    "pixabay:7660302",
+    "pixabay:2048727",
+    "pixabay:8002792",
+    "pixabay:4913309",
+    "pixabay:5590668",
+    "pixabay:9746119",
+    "pixabay:2653228",
+    "pixabay:4934930",
+    "pixabay:1147815",
+    "pixabay:3517247",
+    "pixabay:7833800",
+    "pixabay:1642514",
+    "pixabay:1846033",
+    "pixabay:8550749",
+    "pixabay:1435726",
+    "pixabay:5531919",
+    "pixabay:1850424",
+    "pixabay:5551641",
+    "pixabay:5366496"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -5197,6 +5248,14 @@
       "message": "Started 20261218_1924_bc041a: The 1,200-Year-Old Mysterious Phonetic Lead Slates of Merovingian France (short_3/short/es)",
       "metadata": {},
       "created_at": "2026-12-18T19:25:40.933395+00:00"
+    },
+    {
+      "run_id": "20261218_1945_0ea23d",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261218_1945_0ea23d: The 2,000-Year-Old Electrically Sensitive Artifacts of the Paracas Culture (long/medium/en)",
+      "metadata": {},
+      "created_at": "2026-12-18T19:48:34.194758+00:00"
     }
   ]
 }
