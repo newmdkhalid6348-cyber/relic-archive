@@ -2500,6 +2500,31 @@
       "youtube_video_id": "30l8tTtCMjQ",
       "facebook_video_id": "2243555069918944",
       "recorded_at": "2026-12-18T15:05:23.974822+00:00"
+    },
+    {
+      "language": "de",
+      "slot_type": "short_3",
+      "format_type": "short",
+      "topic": "The Prehistoric Seismic and Acoustic Engineering of Malta's Skorba Temples",
+      "normalized_title": "skorbas geheime akustik das rätsel von malta teil 5 5",
+      "title": "Skorbas geheime Akustik: Das Rätsel von Malta (Teil 5/5)",
+      "description": "🎬 Sieh dir hier die vollständige Analyse an: https://www.youtube.com/watch?v=4cBInhS5q68\n\nDie Skorba-Tempel auf Malta bergen ein Geheimnis, das unsere Geschichte infrage stellt. Sind diese Megalithen tatsächlich prähistorische Klangmaschinen mit integriertem seismischem Schutz? \n\nBegleiten Sie uns in die Tiefen einer vergessenen Technologie, die weit über das Verständnis primitiver Völker hinausgeht. Das Rätsel der akustischen Frequenzen wartet.\n\n#Skorba #MaltaRätsel #Prähistorik #Archäologie #MegalithTechnik\n\n#SkorbaTempel #MegalithGeheimnis #ArchäologieMalta #AntikeTechnologie #VerlorenesWis",
+      "description_signature": "13ba515730a8859d",
+      "hashtags": [
+        "#SkorbaTempel",
+        "#MegalithGeheimnis",
+        "#ArchäologieMalta",
+        "#AntikeTechnologie",
+        "#VerlorenesWissen"
+      ],
+      "script_hash": "7dcdd8928e025a3aaf59c5def58f472e0658590e15ccc4c25880f679e4affbfb",
+      "series_id": "de_20261217_1214",
+      "episode_num": 5,
+      "publish_date_bdt": "2026-12-19",
+      "publish_at_utc": "2026-12-18T21:40:00+00:00",
+      "youtube_video_id": "Bzv-_LfeKis",
+      "facebook_video_id": "1931132808049581",
+      "recorded_at": "2026-12-18T16:22:57.555233+00:00"
     }
   ],
   "series_state": {
@@ -2541,9 +2566,9 @@
     },
     "de": {
       "series_id": "de_20261217_1214",
-      "episode": 4,
+      "episode": 5,
       "theme": "The 2,000-Year-Old Anomalous Copper-Alloy Roman Dodecahedra",
-      "updated_at": "2026-12-18T12:30:48.238347+00:00"
+      "updated_at": "2026-12-18T16:22:57.555241+00:00"
     }
   }
 }

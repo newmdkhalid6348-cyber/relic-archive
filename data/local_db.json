@@ -726,6 +726,13 @@
       "format_type": "medium",
       "region": "auto",
       "created_at": "2026-12-18T14:36:21.581194+00:00"
+    },
+    {
+      "topic": "The 2,000-Year-Old Electrically Conductive Lead-Acid Batteries of Khujut Rabu",
+      "normalized_topic": "the 2 000 year old electrically conductive lead acid batteries of khujut rabu",
+      "format_type": "short",
+      "region": "auto",
+      "created_at": "2026-12-18T16:14:57.260262+00:00"
     }
   ],
   "videos": [
@@ -2552,6 +2559,22 @@
       "facebook_video_id": "2243555069918944",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-18T19:55:00+00:00"
+    },
+    {
+      "id": "05c66dae-d691-4f40-bcdd-51a03ee597bc",
+      "created_at": "2026-12-18T16:22:57.558464+00:00",
+      "run_id": "20261218_1614_3062ce",
+      "topic": "The Prehistoric Seismic and Acoustic Engineering of Malta's Skorba Temples",
+      "language": "de",
+      "format_type": "short",
+      "title": "Skorbas geheime Akustik: Das Rätsel von Malta (Teil 5/5)",
+      "duration_seconds": 38.11,
+      "youtube_video_id": "Bzv-_LfeKis",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-18T21:40:00+00:00",
+      "facebook_video_id": "1931132808049581",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-18T21:40:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -4152,7 +4175,19 @@
     "pixabay:10324870",
     "pixabay:11146",
     "pixabay:8041247",
-    "pixabay:1395982"
+    "pixabay:1395982",
+    "pixabay:11000",
+    "pixabay:2137974",
+    "pixabay:4263036",
+    "pixabay:6539949",
+    "pixabay:2610751",
+    "pixabay:6819620",
+    "pixabay:4484113",
+    "pixabay:7924558",
+    "pixabay:6220977",
+    "pixabay:1120459",
+    "pixabay:4050535",
+    "pixabay:7374959"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -4979,6 +5014,14 @@
       "message": "Started 20261218_1435_64ae61: The 2,300-Year-Old Complex Mercury-Filled Rivers of Qin Shi Huang’s Tomb (long/medium/fr)",
       "metadata": {},
       "created_at": "2026-12-18T14:36:21.584850+00:00"
+    },
+    {
+      "run_id": "20261218_1614_3062ce",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261218_1614_3062ce: The 2,000-Year-Old Electrically Conductive Lead-Acid Batteries of Khujut Rabu (short_3/short/de)",
+      "metadata": {},
+      "created_at": "2026-12-18T16:14:57.263913+00:00"
     }
   ]
 }
