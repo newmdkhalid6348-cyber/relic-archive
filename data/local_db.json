@@ -768,6 +768,13 @@
       "format_type": "short",
       "region": "auto",
       "created_at": "2026-12-18T20:17:55.339017+00:00"
+    },
+    {
+      "topic": "The 11,000-Year-Old Geometric Encryption of the Shigir Idol",
+      "normalized_topic": "the 11 000 year old geometric encryption of the shigir idol",
+      "format_type": "short",
+      "region": "auto",
+      "created_at": "2026-12-18T21:43:15.153309+00:00"
     }
   ],
   "videos": [
@@ -2690,6 +2697,22 @@
       "facebook_video_id": "2660033694424586",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-19T01:40:00+00:00"
+    },
+    {
+      "id": "3275f84a-49ba-489b-84d4-4ed5999c07c7",
+      "created_at": "2026-12-18T21:56:52.191903+00:00",
+      "run_id": "20261218_2142_693a1c",
+      "topic": "The 2,000-Year-Old Electrically Sensitive Artifacts of the Paracas Culture",
+      "language": "en",
+      "format_type": "short",
+      "title": "Ancient Paracas Tech: Circuits from 2000 Years Ago? Part 1/5",
+      "duration_seconds": 41.35,
+      "youtube_video_id": "j7-F4gf0twg",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-19T03:10:00+00:00",
+      "facebook_video_id": "1695912765411412",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-19T03:10:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -4424,7 +4447,19 @@
     "pixabay:9500830",
     "pixabay:6469128",
     "pixabay:1422402",
-    "pixabay:2141596"
+    "pixabay:2141596",
+    "pixabay:2563383",
+    "pixabay:6370393",
+    "pixabay:2779443",
+    "pixabay:10498158",
+    "pixabay:780193",
+    "pixabay:470798",
+    "pixabay:7180565",
+    "pixabay:1523106",
+    "pixabay:189657",
+    "pixabay:10182034",
+    "pixabay:2049877",
+    "pixabay:5651847"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -5299,6 +5334,14 @@
       "message": "Started 20261218_2016_366c3e: The 6,000-Year-Old Undeciphered Inga Stone Celestial Map (short_3/short/pt)",
       "metadata": {},
       "created_at": "2026-12-18T20:17:55.341817+00:00"
+    },
+    {
+      "run_id": "20261218_2142_693a1c",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261218_2142_693a1c: The 11,000-Year-Old Geometric Encryption of the Shigir Idol (short_3/short/en)",
+      "metadata": {},
+      "created_at": "2026-12-18T21:43:15.157109+00:00"
     }
   ]
 }

@@ -2650,6 +2650,31 @@
       "youtube_video_id": "FQjvsIDExq4",
       "facebook_video_id": "2660033694424586",
       "recorded_at": "2026-12-18T20:31:39.571808+00:00"
+    },
+    {
+      "language": "en",
+      "slot_type": "short_3",
+      "format_type": "short",
+      "topic": "The 2,000-Year-Old Electrically Sensitive Artifacts of the Paracas Culture",
+      "normalized_title": "ancient paracas tech circuits from 2000 years ago part 1 5",
+      "title": "Ancient Paracas Tech: Circuits from 2000 Years Ago? Part 1/5",
+      "description": "🎬 Watch the full investigation here: https://www.youtube.com/watch?v=ElGCW-PTnzc\n\nDeep within the Peruvian desert, the Paracas culture left behind artifacts that defy every rule of ancient history. These relics don't just look ornamental; they react to electricity, suggesting a level of engineering thousands of years ahead of its time. Could an advanced civilization have walked these sands long before the modern era?\n\nJoin us as we decode the forbidden schematics hidden in stone. Watch the full investigation now to see the evidence that mainstream history books refuse to acknowledge.\n\n#Paracas",
+      "description_signature": "949c97fb33473f21",
+      "hashtags": [
+        "#ParacasMystery",
+        "#ForbiddenArchaeology",
+        "#AncientTechnology",
+        "#LostCivilizations",
+        "#UnsolvedArtifacts"
+      ],
+      "script_hash": "cf7dea96224af1810ca191a1ef14bd37ca6bd434859bef7bd959a6ea13779d63",
+      "series_id": "en_20261218_2143",
+      "episode_num": 1,
+      "publish_date_bdt": "2026-12-19",
+      "publish_at_utc": "2026-12-19T03:10:00+00:00",
+      "youtube_video_id": "j7-F4gf0twg",
+      "facebook_video_id": "1695912765411412",
+      "recorded_at": "2026-12-18T21:56:52.188996+00:00"
     }
   ],
   "series_state": {
@@ -2672,10 +2697,10 @@
       "updated_at": "2026-12-18T20:31:39.571821+00:00"
     },
     "en": {
-      "series_id": "en_20261217_1214",
-      "episode": 5,
-      "theme": "The Prehistoric Lake Michigan Megalith with Mastodon Carving",
-      "updated_at": "2026-12-18T17:29:30.784438+00:00"
+      "series_id": "en_20261218_2143",
+      "episode": 1,
+      "theme": "The 11,000-Year-Old Geometric Encryption of the Shigir Idol",
+      "updated_at": "2026-12-18T21:56:52.189004+00:00"
     },
     "ja": {
       "series_id": "ja_20261217_0423",
