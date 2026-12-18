@@ -2400,6 +2400,31 @@
       "youtube_video_id": "-jyTyHhgJpY",
       "facebook_video_id": "1123348704057827",
       "recorded_at": "2026-12-18T08:43:20.506662+00:00"
+    },
+    {
+      "language": "ko",
+      "slot_type": "short_3",
+      "format_type": "short",
+      "topic": "The 2,000-Year-Old Seismic Engineering of China's Great Wall Friction Mortar",
+      "normalized_title": "2 000년 전 만리장성이 지진을 견딘 이유 5부 5부",
+      "title": "2,000년 전 만리장성이 지진을 견딘 이유 (5부/5부)",
+      "description": "🎬 전체 심층 다큐멘터리 보기: https://www.youtube.com/watch?v=wLclkSFN3kM\n\n진시황의 만리장성이 2천 년 동안 무너지지 않은 기적, 그 중심에는 현대 과학도 놀라는 비밀 성분이 숨겨져 있습니다. 고대 건축의 미스터리를 지금 바로 확인하세요.\n\n본편 영상에서 공개되는 모르타르의 충격적인 정체를 통해 잃어버린 고대 기술의 실체를 파헤쳐 봅니다.\n\n#만리장성 #고대건축 #진시황 #미스터리 #지진공학",
+      "description_signature": "d39e98470f4f03e4",
+      "hashtags": [
+        "#만리장성",
+        "#고대건축",
+        "#진시황",
+        "#미스터리",
+        "#지진공학"
+      ],
+      "script_hash": "456fe2069963720901b4aad8b897609f59fd6fa4224b8dc52b91130b75bf8440",
+      "series_id": "ko_20261217_0448",
+      "episode_num": 5,
+      "publish_date_bdt": "2026-12-18",
+      "publish_at_utc": "2026-12-18T14:10:00+00:00",
+      "youtube_video_id": "STVFQN0iiEA",
+      "facebook_video_id": "4744428912546929",
+      "recorded_at": "2026-12-18T09:00:23.157295+00:00"
     }
   ],
   "series_state": {
@@ -2435,9 +2460,9 @@
     },
     "ko": {
       "series_id": "ko_20261217_0448",
-      "episode": 4,
+      "episode": 5,
       "theme": "The Prehistoric Acoustical Resonance and Subterranean Chambers of Bulgaria's Thracian Tomb of Aleksandrovo",
-      "updated_at": "2026-12-18T04:59:05.360027+00:00"
+      "updated_at": "2026-12-18T09:00:23.157309+00:00"
     },
     "de": {
       "series_id": "de_20261217_1214",

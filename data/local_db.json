@@ -698,6 +698,13 @@
       "format_type": "short",
       "region": "auto",
       "created_at": "2026-12-18T08:29:38.596226+00:00"
+    },
+    {
+      "topic": "The Anomalous 3,200-Year-Old Platinum-Coated Gold Artifacts of Peru's Tumaco-La Tolita Culture",
+      "normalized_topic": "the anomalous 3 200 year old platinum coated gold artifacts of peru s tumaco la tolita culture",
+      "format_type": "short",
+      "region": "auto",
+      "created_at": "2026-12-18T08:54:14.875711+00:00"
     }
   ],
   "videos": [
@@ -2460,6 +2467,22 @@
       "facebook_video_id": "1123348704057827",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-18T13:40:00+00:00"
+    },
+    {
+      "id": "99d0f661-a4a9-4c33-8a72-f0118fc18552",
+      "created_at": "2026-12-18T09:00:23.160335+00:00",
+      "run_id": "20261218_0853_fdc5a7",
+      "topic": "The 2,000-Year-Old Seismic Engineering of China's Great Wall Friction Mortar",
+      "language": "ko",
+      "format_type": "short",
+      "title": "2,000년 전 만리장성이 지진을 견딘 이유 (5부/5부)",
+      "duration_seconds": 41.9,
+      "youtube_video_id": "STVFQN0iiEA",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-18T14:10:00+00:00",
+      "facebook_video_id": "4744428912546929",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-18T14:10:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -4027,7 +4050,17 @@
     "pixabay:684694",
     "pixabay:6975865",
     "pixabay:4368774",
-    "pixabay:143943"
+    "pixabay:143943",
+    "pixabay:9432600",
+    "pixabay:906144",
+    "pixabay:2771516",
+    "pixabay:8770681",
+    "pixabay:4601478",
+    "pixabay:419084",
+    "pixabay:7758389",
+    "pixabay:4515578",
+    "pixabay:2673625",
+    "pixabay:2849104"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -4822,6 +4855,14 @@
       "message": "Started 20261218_0829_9bca7c: The 5,300-Year-Old Micro-Drilled Jade Plaque of Lingjiatan (short_3/short/ja)",
       "metadata": {},
       "created_at": "2026-12-18T08:29:38.600121+00:00"
+    },
+    {
+      "run_id": "20261218_0853_fdc5a7",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261218_0853_fdc5a7: The Anomalous 3,200-Year-Old Platinum-Coated Gold Artifacts of Peru's Tumaco-La Tolita Culture (short_3/short/ko)",
+      "metadata": {},
+      "created_at": "2026-12-18T08:54:14.879313+00:00"
     }
   ]
 }
