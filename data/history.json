@@ -2675,6 +2675,31 @@
       "youtube_video_id": "j7-F4gf0twg",
       "facebook_video_id": "1695912765411412",
       "recorded_at": "2026-12-18T21:56:52.188996+00:00"
+    },
+    {
+      "language": "ja",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 3,000-Year-Old Anomalous Glass Beads of the Hallstatt Culture",
+      "normalized_title": "3000年前の超高精度ガラス ハルシュ塔ト文化の奇妙なオーパーツ 第1話 全5回",
+      "title": "3000年前の超高精度ガラス？ハルシュ塔ト文化の奇妙なオーパーツ 第1話/全5回",
+      "description": "3000年前のヨーロッパに、現代のレーザー加工すら凌駕する超高精度なガラス玉が存在したとしたら？ハルシュタット文化が残したオーパーツの謎に迫ります。失われた古代テクノロジーの真相とは。\n\n#ハルシュタット文化 #古代ガラス #オーパーツ #失われた技術 #古代文明の謎",
+      "description_signature": "b74c4f8f39c526a4",
+      "hashtags": [
+        "#ハルシュ塔ト文化",
+        "#古代ガラス",
+        "#オーパーツ",
+        "#失われた技術",
+        "#古代文明の謎"
+      ],
+      "script_hash": "c9a325e703ca6cda2a663517a5af27d3b55f8f460fbf410a1be26a1c58c75fcd",
+      "series_id": "ja_20261218_2213",
+      "episode_num": 1,
+      "publish_date_bdt": "2026-12-19",
+      "publish_at_utc": "2026-12-19T03:40:00+00:00",
+      "youtube_video_id": "PtaMU4BSpi8",
+      "facebook_video_id": "1114321245037815",
+      "recorded_at": "2026-12-18T22:26:54.972639+00:00"
     }
   ],
   "series_state": {
@@ -2703,10 +2728,10 @@
       "updated_at": "2026-12-18T21:56:52.189004+00:00"
     },
     "ja": {
-      "series_id": "ja_20261217_0423",
-      "episode": 5,
-      "theme": "The Prehistoric Sonorous Acoustic Stones of India's Hire Benakal Megaliths",
-      "updated_at": "2026-12-18T08:43:20.506670+00:00"
+      "series_id": "ja_20261218_2213",
+      "episode": 1,
+      "theme": "The 3,000-Year-Old Anomalous Glass Beads of the Hallstatt Culture",
+      "updated_at": "2026-12-18T22:26:54.972646+00:00"
     },
     "ko": {
       "series_id": "ko_20261217_0448",
