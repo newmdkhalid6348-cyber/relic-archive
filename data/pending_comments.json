@@ -1,14 +1,5 @@
 [
   {
-    "id": "e4559be21648",
-    "platform": "facebook",
-    "lang": "ko",
-    "video_id": "1149830207669492",
-    "publish_at_utc": "2026-12-18T10:10:00+00:00",
-    "comment_text": "'사막 지하의 미스터리한 초고대 수로,'은(는) 잊혀진 고대 공학의 흔적일까요? 여러분의 생각을 댓글로 남기고 페이지를 팔로우해 다음 미스터리도 확인하세요!",
-    "retry_count": 0
-  },
-  {
     "id": "26264387ac60",
     "platform": "youtube",
     "lang": "ja",
@@ -78,6 +69,15 @@
     "video_id": "4744428912546929",
     "publish_at_utc": "2026-12-18T14:10:00+00:00",
     "comment_text": "'2,000년 전 만리장성이 지진을 견딘 이유'은(는) 잊혀진 고대 공학의 흔적일까요? 여러분의 생각을 댓글로 남기고 페이지를 팔로우해 다음 미스터리도 확인하세요!",
+    "retry_count": 0
+  },
+  {
+    "id": "623dc19d55af",
+    "platform": "facebook",
+    "lang": "pt",
+    "video_id": "4844683155768201",
+    "publish_at_utc": "2026-12-18T15:40:00+00:00",
+    "comment_text": "Você acha que Lentes Impossíveis do Sri Lanka Reveladas! revela uma engenharia antiga esquecida? Deixe sua opinião abaixo e siga a página para acompanhar o próximo mistério!",
     "retry_count": 0
   }
 ]

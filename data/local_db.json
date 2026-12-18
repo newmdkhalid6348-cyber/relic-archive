@@ -705,6 +705,13 @@
       "format_type": "short",
       "region": "auto",
       "created_at": "2026-12-18T08:54:14.875711+00:00"
+    },
+    {
+      "topic": "The 1,800-Year-Old Mysterious Optically Engineered Pharan Crystal Lenses of Sri Lanka",
+      "normalized_topic": "the 1 800 year old mysterious optically engineered pharan crystal lenses of sri lanka",
+      "format_type": "short",
+      "region": "auto",
+      "created_at": "2026-12-18T10:22:39.200810+00:00"
     }
   ],
   "videos": [
@@ -2483,6 +2490,22 @@
       "facebook_video_id": "4744428912546929",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-18T14:10:00+00:00"
+    },
+    {
+      "id": "ad2adfe1-d194-4a0a-ba71-671f9e4b1ccb",
+      "created_at": "2026-12-18T10:29:03.299028+00:00",
+      "run_id": "20261218_1021_3dacc1",
+      "topic": "The 1,800-Year-Old Mysterious Optically Engineered Pharan Crystal Lenses of Sri Lanka",
+      "language": "pt",
+      "format_type": "short",
+      "title": "Lentes Impossíveis do Sri Lanka Reveladas! Parte 4/5",
+      "duration_seconds": 34.94,
+      "youtube_video_id": "WKKLs37vJN8",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-18T15:40:00+00:00",
+      "facebook_video_id": "4844683155768201",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-18T15:40:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -4060,7 +4083,18 @@
     "pixabay:7758389",
     "pixabay:4515578",
     "pixabay:2673625",
-    "pixabay:2849104"
+    "pixabay:2849104",
+    "pixabay:1834713",
+    "pixabay:2383996",
+    "pixabay:9889582",
+    "pixabay:10588675",
+    "pixabay:11176",
+    "pixabay:7980556",
+    "pixabay:1130021",
+    "pixabay:11084",
+    "pixabay:6807690",
+    "pixabay:7784756",
+    "pixabay:83550"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -4863,6 +4897,14 @@
       "message": "Started 20261218_0853_fdc5a7: The Anomalous 3,200-Year-Old Platinum-Coated Gold Artifacts of Peru's Tumaco-La Tolita Culture (short_3/short/ko)",
       "metadata": {},
       "created_at": "2026-12-18T08:54:14.879313+00:00"
+    },
+    {
+      "run_id": "20261218_1021_3dacc1",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261218_1021_3dacc1: The 1,800-Year-Old Mysterious Optically Engineered Pharan Crystal Lenses of Sri Lanka (short_1/short/pt)",
+      "metadata": {},
+      "created_at": "2026-12-18T10:22:39.203437+00:00"
     }
   ]
 }

@@ -2425,6 +2425,31 @@
       "youtube_video_id": "STVFQN0iiEA",
       "facebook_video_id": "4744428912546929",
       "recorded_at": "2026-12-18T09:00:23.157295+00:00"
+    },
+    {
+      "language": "pt",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 1,800-Year-Old Mysterious Optically Engineered Pharan Crystal Lenses of Sri Lanka",
+      "normalized_title": "lentes impossíveis do sri lanka reveladas parte 4 5",
+      "title": "Lentes Impossíveis do Sri Lanka Reveladas! Parte 4/5",
+      "description": "O mistério das lentes de cristal de 1.800 anos encontradas no Sri Lanka alcança um nível inacreditável: projeções astronômicas precisas séculos antes da invenção formal do telescópio.\n\nAnalisamos a curvatura geométrica milimétrica que desafia a ciência tradicional e aponta para um complexo observatório ancestral esquecido nas profundezas da ilha.\n\n#LentesDoSriLanka #ArqueologiaProibida #AstronomiaAncestral #ReliquiasPerdidas #MisteriosAntigos",
+      "description_signature": "b01f27624d2be30a",
+      "hashtags": [
+        "#LentesDoSriLanka",
+        "#ArqueologiaProibida",
+        "#AstronomiaAncestral",
+        "#ReliquiasPerdidas",
+        "#MisteriosAntigos"
+      ],
+      "script_hash": "49dbdae0bf155d43211d023020f30be5f41a759c6f18b1e347a08efe065d8f4b",
+      "series_id": "pt_20261217_1023",
+      "episode_num": 4,
+      "publish_date_bdt": "2026-12-18",
+      "publish_at_utc": "2026-12-18T15:40:00+00:00",
+      "youtube_video_id": "WKKLs37vJN8",
+      "facebook_video_id": "4844683155768201",
+      "recorded_at": "2026-12-18T10:29:03.296853+00:00"
     }
   ],
   "series_state": {
@@ -2442,9 +2467,9 @@
     },
     "pt": {
       "series_id": "pt_20261217_1023",
-      "episode": 3,
+      "episode": 4,
       "theme": "The 2,000-Year-Old Complex Antifriction Bearings of Lake Nemi's Roman Ships",
-      "updated_at": "2026-12-17T20:21:05.191790+00:00"
+      "updated_at": "2026-12-18T10:29:03.296862+00:00"
     },
     "en": {
       "series_id": "en_20261217_1214",
