@@ -2452,29 +2452,29 @@
       "recorded_at": "2026-12-18T10:29:03.296853+00:00"
     },
     {
-      "language": "en",
-      "slot_type": "short_1",
+      "language": "de",
+      "slot_type": "short_2",
       "format_type": "short",
-      "topic": "The 2,500-Year-Old Corrosion-Resistant Chromium Plating of Goujian's Sword",
-      "normalized_title": "impossible 2 500 year old chrome tech on goujian s sword part 4 5",
-      "title": "Impossible 2,500-Year-Old Chrome Tech on Goujian’s Sword | Part 4/5",
-      "description": "In 1924, modern industry patented chromium plating to stop metal from rusting—yet an ancient bronze sword forged 2,500 years ago already possessed an invisible, corrosion-proof chemical shield. Even after sitting submerged inside a flooded tomb for millennia, the Sword of Goujian emerged razor-sharp with zero decay.\n\nIn Part 4/5 of our Relic Archive investigation, we examine the microscopic sulfur-rich barrier locked onto the blade's diamond-patterned surface. Could ancient metallurgists have mastered extreme chemical plating far ahead of history, or did nature forge a fluke miracle undergroun",
-      "description_signature": "68802c6f66c00a4d",
+      "topic": "The 2,000-Year-Old Astronomical Precision of the Berlin Gold Hat",
+      "normalized_title": "geheime kalender im goldhut teil 4 5",
+      "title": "Geheime Kalender im Goldhut Teil 4/5",
+      "description": "Wie konnte ein prähistorisches Artefakt präzisere Kalenderdaten berechnen als die gesamte antike Welt? Im vierten Teil unserer Serie enthüllen wir die mathematischen Formeln, die in das dünne Goldblech graviert sind. Abonniere unseren Kanal, um das Finale in Teil 5 nicht zu verpassen.\n\n#Goldhut #Archäologie #Kalender #AntikeWissenschaft #Geheimnis",
+      "description_signature": "385f35900e2e240b",
       "hashtags": [
-        "#GoujianSword",
-        "#AncientMetallurgy",
-        "#SwordOfGoujian",
-        "#AntiCorrosionTech",
-        "#WarringStatesMystery"
+        "#Goldhut",
+        "#Archäologie",
+        "#Kalender",
+        "#AntikeWissenschaft",
+        "#Geheimnis"
       ],
-      "script_hash": "88d8da9d4d2f0eedfa49c33218b2c44ecb1b30e3a716f86bb9f665d9902aab05",
-      "series_id": "en_20261217_1214",
+      "script_hash": "efb026f9fc1f92c702a2a1c9937f0605f5e093b0972590d7707d79412837879e",
+      "series_id": "de_20261217_1214",
       "episode_num": 4,
       "publish_date_bdt": "2026-12-18",
       "publish_at_utc": "2026-12-18T17:40:00+00:00",
-      "youtube_video_id": "YZunaWLBRNA",
-      "facebook_video_id": "2681066525748774",
-      "recorded_at": "2026-12-18T12:27:28.724109+00:00"
+      "youtube_video_id": "nm1U3sVywlw",
+      "facebook_video_id": "1516612137054711",
+      "recorded_at": "2026-12-18T12:30:48.238336+00:00"
     }
   ],
   "series_state": {
@@ -2516,9 +2516,9 @@
     },
     "de": {
       "series_id": "de_20261217_1214",
-      "episode": 3,
+      "episode": 4,
       "theme": "The 2,000-Year-Old Anomalous Copper-Alloy Roman Dodecahedra",
-      "updated_at": "2026-12-18T07:55:30.567418+00:00"
+      "updated_at": "2026-12-18T12:30:48.238347+00:00"
     }
   }
 }
