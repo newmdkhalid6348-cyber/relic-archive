@@ -2477,29 +2477,29 @@
       "recorded_at": "2026-12-18T12:41:13.359740+00:00"
     },
     {
-      "language": "es",
-      "slot_type": "short_2",
-      "format_type": "short",
-      "topic": "The 3,500-Year-Old Micro-Carved Precision of the Pylos Combat Agate",
-      "normalized_title": "el misterio imposible del ágata de pilos parte 1 5",
-      "title": "El Misterio Imposible del Ágata de Pilos | Parte 1/5",
-      "description": "Explora la asombrosa precisión del Ágata de Pilos, una gema minúscula que desafía todo lo que sabemos sobre la tecnología antigua. Con detalles tan pequeños que requieren microscopía para ser vistos, este artefacto de 3,500 años sugiere un conocimiento técnico que no debería existir.\n\n¿Cómo lograron los antiguos maestros micénicos tal nivel de perfección sin herramientas modernas? La respuesta podría cambiar nuestra visión de la historia para siempre. #AgataDePilos #ArqueologiaProhibida #MisteriosAntiguos #GreciaMicenica #ReliquiasPerdidas",
-      "description_signature": "2416ef70509ef41f",
+      "language": "de",
+      "slot_type": "long",
+      "format_type": "medium",
+      "topic": "The 1,200-Year-Old Nanometre-Scale Glaze Technology of Islamic Lusterware",
+      "normalized_title": "die unmögliche nanotechnik das 1200 jahre alte rätsel gelöst",
+      "title": "Die unmögliche Nanotechnik: Das 1200 Jahre alte Rätsel gelöst?",
+      "description": "Jahrhunderte bevor die moderne Wissenschaft die Welt der Atome entdeckte, manipulierten Töpfer im 9. Jahrhundert Materie bereits auf der Nanoskala. Diese Meister schufen die sogenannte „Lüsterware“ – Keramiken mit einem metallischen Glanz, der bei Lichteinfall seine Farbe veränderte. Wie konnten sie ohne Mikroskope eine solche Präzision erreichen? Diese Dokumentation erforscht die vergessene Alchemie einer Zivilisation, die eine Technologie beherrschte, die wir erst heute wirklich verstehen.\n\nWir tauchen tief in die chemischen Geheimnisse des Abbasiden-Kalifats ein, wo Silber- und Kupfernano-P",
+      "description_signature": "98646182eb7b6b45",
       "hashtags": [
-        "#AgataDePilos",
-        "#ArqueologiaProhibida",
-        "#MisteriosAntiguos",
-        "#GreciaMicenica",
-        "#ReliquiasPerdidas"
+        "#Nanotechnologie",
+        "#Archäologie",
+        "#Lüsterware",
+        "#RelicArchive",
+        "#AntikeGeheimnisse"
       ],
-      "script_hash": "0aa70e73e0aa3219d3148a78bf467ee07a24073a90f580f63914e0d416944c02",
-      "series_id": "es_20261218_1425",
-      "episode_num": 1,
+      "script_hash": "4d57a50ff48dee10768628f0e37e54554af18536deeb6ef3acc9a428e385f5e4",
+      "series_id": null,
+      "episode_num": null,
       "publish_date_bdt": "2026-12-19",
       "publish_at_utc": "2026-12-18T19:40:00+00:00",
-      "youtube_video_id": "iUmJvpHzXl0",
-      "facebook_video_id": "2707519896372795",
-      "recorded_at": "2026-12-18T14:36:51.828772+00:00"
+      "youtube_video_id": "n1lMMVkLRXo",
+      "facebook_video_id": "2136428957002804",
+      "recorded_at": "2026-12-18T14:56:37.953581+00:00"
     }
   ],
   "series_state": {
