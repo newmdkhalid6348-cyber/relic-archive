@@ -2625,6 +2625,31 @@
       "youtube_video_id": "ElGCW-PTnzc",
       "facebook_video_id": "2691082034666374",
       "recorded_at": "2026-12-18T20:07:24.242426+00:00"
+    },
+    {
+      "language": "pt",
+      "slot_type": "short_3",
+      "format_type": "short",
+      "topic": "The 1,700-Year-Old Mysterious Gold-Foil Glass Medallions of the Roman Catacombs",
+      "normalized_title": "vidro com ouro tecnologia perdida em roma parte 1 5",
+      "title": "Vidro com Ouro: Tecnologia Perdida em Roma? Parte 1/5",
+      "description": "🎬 Assista à investigação completa aqui: https://www.youtube.com/watch?v=xUsd--4GNgc\n\nImagine encontrar um vidro de 1.700 anos com detalhes em ouro que desafiam a precisão moderna. Como artesãos romanos conseguiram fundir folhas microscópicas de ouro puro dentro de camadas de vidro sem a tecnologia de hoje?\n\nEsta descoberta nas catacumbas sugere um conhecimento alquímico ou técnico que a história oficial insiste em ignorar. A verdade sobre esses medalhões está escondida em nossa investigação completa. Confira a análise técnica no vídeo relacionado abaixo.\n\n#ArqueologiaProibida #MistériosRomanos",
+      "description_signature": "87d02cd21d83448b",
+      "hashtags": [
+        "#ArqueologiaProibida",
+        "#MistériosRomanos",
+        "#OuroAntigo",
+        "#TecnologiaPerdida",
+        "#Catacumbas"
+      ],
+      "script_hash": "4dd3f1492bb0b3754c8ce67d1fb58b39512ec4d6f940f13ca3a6e17089e57309",
+      "series_id": "pt_20261218_2017",
+      "episode_num": 1,
+      "publish_date_bdt": "2026-12-19",
+      "publish_at_utc": "2026-12-19T01:40:00+00:00",
+      "youtube_video_id": "FQjvsIDExq4",
+      "facebook_video_id": "2660033694424586",
+      "recorded_at": "2026-12-18T20:31:39.571808+00:00"
     }
   ],
   "series_state": {
@@ -2641,10 +2666,10 @@
       "updated_at": "2026-12-18T19:32:33.203649+00:00"
     },
     "pt": {
-      "series_id": "pt_20261217_1023",
-      "episode": 5,
-      "theme": "The 2,000-Year-Old Complex Antifriction Bearings of Lake Nemi's Roman Ships",
-      "updated_at": "2026-12-18T16:25:32.086511+00:00"
+      "series_id": "pt_20261218_2017",
+      "episode": 1,
+      "theme": "The 6,000-Year-Old Undeciphered Inga Stone Celestial Map",
+      "updated_at": "2026-12-18T20:31:39.571821+00:00"
     },
     "en": {
       "series_id": "en_20261217_1214",
