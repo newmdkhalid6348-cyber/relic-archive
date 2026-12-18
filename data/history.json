@@ -2325,6 +2325,31 @@
       "youtube_video_id": "wLclkSFN3kM",
       "facebook_video_id": "1469745171483664",
       "recorded_at": "2026-12-18T07:30:46.455171+00:00"
+    },
+    {
+      "language": "de",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 6,500-Year-Old Precision Gold Metallurgy of Varna Necropolis",
+      "normalized_title": "verbotenes gold von warna teil 3 5",
+      "title": "Verbotenes Gold von Warna Teil 3/5",
+      "description": "Wie konnte eine Zivilisation vor 6.500 Jahren Gold mit solcher Perfektion bearbeiten? Im Varna-Nekropolen-Komplex tauchen Artefakte auf, die modernes Werkzeug erfordern würden. Erfahre das Rätsel um die prähistorische Hochtechnologie.\n\n#VarnaGold #VerboteneArchäologie #PrähistorischeTechnologie #Goldmetallurgie #AntikeMysterien",
+      "description_signature": "3abeba63b7f31315",
+      "hashtags": [
+        "#VarnaGold",
+        "#VerboteneArchäologie",
+        "#PrähistorischeTechnologie",
+        "#Goldmetallurgie",
+        "#AntikeMysterien"
+      ],
+      "script_hash": "c9fb78e59c184260ddd838b6e46194ce06d04bbda62c85a75fad2305a325141f",
+      "series_id": "de_20261217_1214",
+      "episode_num": 3,
+      "publish_date_bdt": "2026-12-18",
+      "publish_at_utc": "2026-12-18T12:40:00+00:00",
+      "youtube_video_id": "fN-5SCrLtbg",
+      "facebook_video_id": "1862472268298286",
+      "recorded_at": "2026-12-18T07:55:30.567410+00:00"
     }
   ],
   "series_state": {
@@ -2366,9 +2391,9 @@
     },
     "de": {
       "series_id": "de_20261217_1214",
-      "episode": 2,
+      "episode": 3,
       "theme": "The 2,000-Year-Old Anomalous Copper-Alloy Roman Dodecahedra",
-      "updated_at": "2026-12-17T16:29:09.186752+00:00"
+      "updated_at": "2026-12-18T07:55:30.567418+00:00"
     }
   }
 }
