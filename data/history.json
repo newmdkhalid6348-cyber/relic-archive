@@ -2300,6 +2300,31 @@
       "youtube_video_id": "ZwT2xaA3DrA",
       "facebook_video_id": "1173608002128680",
       "recorded_at": "2026-12-18T06:42:05.692471+00:00"
+    },
+    {
+      "language": "ko",
+      "slot_type": "long",
+      "format_type": "medium",
+      "topic": "The 2,000-Year-Old Seismic Engineering of China's Great Wall Friction Mortar",
+      "normalized_title": "2 000년 전 진시황의 비밀 만리장성 모르타르가 지진을 버티는 충격적 이유",
+      "title": "2,000년 전 진시황의 비밀: 만리장성 모르타르가 지진을 버티는 충격적 이유",
+      "description": "현대 공학으로도 풀리지 않는 미스터리, 만리장성이 2,000년 동안 거대한 지진을 견뎌낸 비밀을 파헤칩니다. 단순히 돌을 쌓은 것이 아니라, 고대 중국인들이 모르타르에 숨겨놓은 '생체 고분자 화합물'의 놀라운 정체가 밝혀집니다. 과학자들조차 경악하게 만든 이 물질의 존재는 과연 우연일까요, 아니면 잊혀진 고대 문명의 초고도 공학 기술일까요? \n\n단순한 벽이 아닌, 하나의 거대한 방어 기계처럼 작동하는 장성의 구조를 추적합니다. 지금껏 우리가 알고 있던 고대 역사의 상식을 뒤흔들 놀라운 발견과, 아직도 숨겨진 모르타르의 성분 속에 담긴 2,000년 전의 잃어버린 기술을 통해 고대 문명의 진실에 다가갑니다. #만리장성비밀 #고대공학미스터리 #지진방어기술 #잃어버린기술 #중국고대유적",
+      "description_signature": "299d58e8956394a9",
+      "hashtags": [
+        "#만리장성비밀",
+        "#고대공학미스터리",
+        "#지진방어기술",
+        "#잃어버린기술",
+        "#중국고대유적"
+      ],
+      "script_hash": "6d7488965fce7191986f662f46fc60a650e9fc30384b40dcd1378a908c6c6214",
+      "series_id": null,
+      "episode_num": null,
+      "publish_date_bdt": "2026-12-18",
+      "publish_at_utc": "2026-12-18T12:10:00+00:00",
+      "youtube_video_id": "wLclkSFN3kM",
+      "facebook_video_id": "1469745171483664",
+      "recorded_at": "2026-12-18T07:30:46.455171+00:00"
     }
   ],
   "series_state": {

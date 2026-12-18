@@ -670,6 +670,13 @@
       "format_type": "medium",
       "region": "auto",
       "created_at": "2026-12-18T06:19:35.260284+00:00"
+    },
+    {
+      "topic": "The 2,000-Year-Old Seismic Engineering of China's Great Wall Friction Mortar",
+      "normalized_topic": "the 2 000 year old seismic engineering of china s great wall friction mortar",
+      "format_type": "medium",
+      "region": "auto",
+      "created_at": "2026-12-18T07:00:10.669109+00:00"
     }
   ],
   "videos": [
@@ -2368,6 +2375,22 @@
       "facebook_video_id": "1173608002128680",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-18T11:40:00+00:00"
+    },
+    {
+      "id": "e3eb6c94-8453-4a1f-a44c-46c6cc5622ca",
+      "created_at": "2026-12-18T07:30:46.457176+00:00",
+      "run_id": "20261218_0659_f1cff2",
+      "topic": "The 2,000-Year-Old Seismic Engineering of China's Great Wall Friction Mortar",
+      "language": "ko",
+      "format_type": "medium",
+      "title": "2,000년 전 진시황의 비밀: 만리장성 모르타르가 지진을 버티는 충격적 이유",
+      "duration_seconds": 601.03,
+      "youtube_video_id": "wLclkSFN3kM",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-18T12:10:00+00:00",
+      "facebook_video_id": "1469745171483664",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-18T12:10:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -3872,7 +3895,36 @@
     "pixabay:1845128",
     "pixabay:2212771",
     "pixabay:6709160",
-    "pixabay:252885"
+    "pixabay:252885",
+    "pixabay:1653689",
+    "pixabay:6544509",
+    "pixabay:2797578",
+    "pixabay:2823526",
+    "pixabay:3790439",
+    "pixabay:6660782",
+    "pixabay:2855666",
+    "pixabay:60609",
+    "pixabay:2947500",
+    "pixabay:2688937",
+    "pixabay:67469",
+    "pixabay:7693324",
+    "pixabay:2942261",
+    "pixabay:3657",
+    "pixabay:9826328",
+    "pixabay:7090994",
+    "pixabay:2569573",
+    "pixabay:1797416",
+    "pixabay:5135499",
+    "pixabay:171653",
+    "pixabay:185456",
+    "pixabay:1204029",
+    "pixabay:7283103",
+    "pixabay:2005066",
+    "pixabay:4854656",
+    "pixabay:1559612",
+    "pixabay:450106",
+    "pixabay:5526265",
+    "pixabay:7106655"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -4635,6 +4687,14 @@
       "message": "Started 20261218_0618_9f1480: The 2,000-Year-Old Anomalous Silver-Mercury Amalgam Gilding of China's Mancheng Han Tombs (long/medium/ja)",
       "metadata": {},
       "created_at": "2026-12-18T06:19:35.328806+00:00"
+    },
+    {
+      "run_id": "20261218_0659_f1cff2",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261218_0659_f1cff2: The 2,000-Year-Old Seismic Engineering of China's Great Wall Friction Mortar (long/medium/ko)",
+      "metadata": {},
+      "created_at": "2026-12-18T07:00:10.671599+00:00"
     }
   ]
 }
