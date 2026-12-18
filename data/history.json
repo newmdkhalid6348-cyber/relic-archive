@@ -2502,29 +2502,29 @@
       "recorded_at": "2026-12-18T15:05:23.974822+00:00"
     },
     {
-      "language": "fr",
-      "slot_type": "short_3",
-      "format_type": "short",
-      "topic": "The 2,300-Year-Old Complex Mercury-Filled Rivers of Qin Shi Huang’s Tomb",
-      "normalized_title": "le piège mortel de qin shi huang partie 2 5",
-      "title": "Le piège mortel de Qin Shi Huang Partie 2/5",
-      "description": "🎬 Regardez l'enquête complète ici : https://www.youtube.com/watch?v=30l8tTtCMjQ\n\nSous le tumulte de la Chine ancienne, le premier empereur repose dans une forteresse impénétrable gardée par des rivières de métal liquide. Pourquoi avoir scellé ce poison mortel pour l'éternité ?\n\nDécouvrez l'enquête complète sur notre chaîne pour percer le secret de ce labyrinthe souterrain légendaire.\n\n#QinShiHuang #ArchéologieInterdite #ChineAntique #MystèreHistorique #TrésorPerdu",
-      "description_signature": "d2ce4ad1e4e8b6c4",
+      "language": "es",
+      "slot_type": "long",
+      "format_type": "medium",
+      "topic": "The 1,500-Year-Old Seismic Protection System of the Maya City of Copán",
+      "normalized_title": "el enigma sísmico oculto en las ruinas de copán tecnología perdida",
+      "title": "El enigma sísmico oculto en las ruinas de Copán: ¿Tecnología perdida?",
+      "description": "Adéntrate en los secretos mejor guardados de la civilización Maya, donde la arquitectura de Copán desafía las leyes de la física moderna. Exploramos cómo, hace más de 1,500 años, los antiguos constructores diseñaron complejos sistemas de cimentación capaces de disipar energía sísmica, una hazaña que los arqueólogos apenas comienzan a comprender. ¿Fue este conocimiento resultado de una observación astronómica avanzada o de una tecnología olvidada por la historia oficial? A medida que las capas de piedra revelan sus secretos, nos preguntamos si los Mayas poseían una comprensión de la geología qu",
+      "description_signature": "d5d0b0a5bf80b83e",
       "hashtags": [
-        "#QinShiHuang",
-        "#ArchéologieInterdite",
-        "#ChineAntique",
-        "#MystèreHistorique",
-        "#TrésorPerdu"
+        "#ArquitecturaMaya",
+        "#MisteriosDeCopan",
+        "#ArqueologiaProhibida",
+        "#IngenieriaAntigua",
+        "#CivilizacionesPerdidas"
       ],
-      "script_hash": "80cd8ebfa361d9887b2650b4c7e05294c2bd4703e6a151965e9362c988adc721",
-      "series_id": "fr_20261218_1225",
-      "episode_num": 2,
+      "script_hash": "f8cdac69ba2af2866efb843a1d18652a7a7eefbe47d5064618daf2a1b05750af",
+      "series_id": null,
+      "episode_num": null,
       "publish_date_bdt": "2026-12-19",
-      "publish_at_utc": "2026-12-18T21:55:00+00:00",
-      "youtube_video_id": "AUYWL21Tdyw",
-      "facebook_video_id": "1195924969441192",
-      "recorded_at": "2026-12-18T16:41:05.805657+00:00"
+      "publish_at_utc": "2026-12-18T21:40:00+00:00",
+      "youtube_video_id": "V515WpQcqxA",
+      "facebook_video_id": "1468901691980464",
+      "recorded_at": "2026-12-18T16:44:40.802867+00:00"
     }
   ],
   "series_state": {

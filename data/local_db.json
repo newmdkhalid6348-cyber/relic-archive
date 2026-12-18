@@ -728,11 +728,11 @@
       "created_at": "2026-12-18T14:36:21.581194+00:00"
     },
     {
-      "topic": "The 1,500-Year-Old Interlocking Precision Engineering of Pumapunku's H-Blocks",
-      "normalized_topic": "the 1 500 year old interlocking precision engineering of pumapunku s h blocks",
-      "format_type": "short",
+      "topic": "The 1,500-Year-Old Seismic Protection System of the Maya City of Copán",
+      "normalized_topic": "the 1 500 year old seismic protection system of the maya city of cop n",
+      "format_type": "medium",
       "region": "auto",
-      "created_at": "2026-12-18T16:24:27.740595+00:00"
+      "created_at": "2026-12-18T16:15:06.401615+00:00"
     }
   ],
   "videos": [
@@ -2561,20 +2561,20 @@
       "facebook_publish_at": "2026-12-18T19:55:00+00:00"
     },
     {
-      "id": "1c732ca6-0b47-4332-af62-c2800de7c163",
-      "created_at": "2026-12-18T16:41:05.807650+00:00",
-      "run_id": "20261218_1623_fa4588",
-      "topic": "The 2,300-Year-Old Complex Mercury-Filled Rivers of Qin Shi Huang’s Tomb",
-      "language": "fr",
-      "format_type": "short",
-      "title": "Le piège mortel de Qin Shi Huang Partie 2/5",
-      "duration_seconds": 30.02,
-      "youtube_video_id": "AUYWL21Tdyw",
+      "id": "7bb5fe74-5120-47ea-97a0-8b9c60def00c",
+      "created_at": "2026-12-18T16:44:40.805778+00:00",
+      "run_id": "20261218_1614_a2cfcb",
+      "topic": "The 1,500-Year-Old Seismic Protection System of the Maya City of Copán",
+      "language": "es",
+      "format_type": "medium",
+      "title": "El enigma sísmico oculto en las ruinas de Copán: ¿Tecnología perdida?",
+      "duration_seconds": 650.59,
+      "youtube_video_id": "V515WpQcqxA",
       "youtube_status": "scheduled",
-      "youtube_publish_at": "2026-12-18T21:55:00+00:00",
-      "facebook_video_id": "1195924969441192",
+      "youtube_publish_at": "2026-12-18T21:40:00+00:00",
+      "facebook_video_id": "1468901691980464",
       "facebook_status": "scheduled",
-      "facebook_publish_at": "2026-12-18T21:55:00+00:00"
+      "facebook_publish_at": "2026-12-18T21:40:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -4176,16 +4176,35 @@
     "pixabay:11146",
     "pixabay:8041247",
     "pixabay:1395982",
-    "pixabay:698560",
-    "pixabay:4055838",
-    "pixabay:11145",
-    "pixabay:4576072",
-    "pixabay:5512634",
-    "pixabay:4396563",
-    "pixabay:11183",
-    "pixabay:5529802",
-    "pixabay:11142",
-    "pixabay:11127"
+    "pixabay:1880045",
+    "pixabay:11180",
+    "pixabay:7734792",
+    "pixabay:7071801",
+    "pixabay:8335254",
+    "pixabay:7682504",
+    "pixabay:1759703",
+    "pixabay:275950",
+    "pixabay:6674441",
+    "pixabay:3864564",
+    "pixabay:164964",
+    "pixabay:6122257",
+    "pixabay:880462",
+    "pixabay:3007467",
+    "pixabay:4905474",
+    "pixabay:1080589",
+    "pixabay:3371835",
+    "pixabay:9641574",
+    "pixabay:8392121",
+    "pixabay:9868046",
+    "pixabay:3710509",
+    "pixabay:5438987",
+    "pixabay:3213924",
+    "pixabay:3069032",
+    "pixabay:4416038",
+    "pixabay:816434",
+    "pixabay:4909171",
+    "pixabay:7461792",
+    "pixabay:321524"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -5014,12 +5033,12 @@
       "created_at": "2026-12-18T14:36:21.584850+00:00"
     },
     {
-      "run_id": "20261218_1623_fa4588",
+      "run_id": "20261218_1614_a2cfcb",
       "level": "INFO",
       "component": "pipeline",
-      "message": "Started 20261218_1623_fa4588: The 1,500-Year-Old Interlocking Precision Engineering of Pumapunku's H-Blocks (short_3/short/fr)",
+      "message": "Started 20261218_1614_a2cfcb: The 1,500-Year-Old Seismic Protection System of the Maya City of Copán (long/medium/es)",
       "metadata": {},
-      "created_at": "2026-12-18T16:24:27.743062+00:00"
+      "created_at": "2026-12-18T16:15:06.405291+00:00"
     }
   ]
 }
