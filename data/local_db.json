@@ -740,6 +740,13 @@
       "format_type": "short",
       "region": "auto",
       "created_at": "2026-12-18T17:16:24.471859+00:00"
+    },
+    {
+      "topic": "The 1,700-Year-Old Mysterious Gold-Foil Glass Medallions of the Roman Catacombs",
+      "normalized_topic": "the 1 700 year old mysterious gold foil glass medallions of the roman catacombs",
+      "format_type": "medium",
+      "region": "auto",
+      "created_at": "2026-12-18T18:04:21.863610+00:00"
     }
   ],
   "videos": [
@@ -2598,6 +2605,22 @@
       "facebook_video_id": "1487926959362366",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-18T22:40:00+00:00"
+    },
+    {
+      "id": "00383efd-e3d4-40de-ab3b-e12ab850fe3e",
+      "created_at": "2026-12-18T18:32:08.996419+00:00",
+      "run_id": "20261218_1804_eaa1d8",
+      "topic": "The 1,700-Year-Old Mysterious Gold-Foil Glass Medallions of the Roman Catacombs",
+      "language": "pt",
+      "format_type": "medium",
+      "title": "Nanotecnologia Romana? O Enigma dos Cristais de Ouro",
+      "duration_seconds": 741.5,
+      "youtube_video_id": "xUsd--4GNgc",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-18T23:40:00+00:00",
+      "facebook_video_id": "2244853263102845",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-18T23:40:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -4239,7 +4262,50 @@
     "pixabay:1242201",
     "pixabay:11015",
     "pixabay:8096155",
-    "pixabay:2596801"
+    "pixabay:2596801",
+    "pixabay:2301646",
+    "pixabay:3464777",
+    "pixabay:9983510",
+    "pixabay:10313",
+    "pixabay:209466",
+    "pixabay:4032736",
+    "pixabay:7224817",
+    "pixabay:4476776",
+    "pixabay:6911495",
+    "pixabay:513062",
+    "pixabay:583163",
+    "pixabay:1005727",
+    "pixabay:1756150",
+    "pixabay:729510",
+    "pixabay:1882395",
+    "pixabay:7232418",
+    "pixabay:8192852",
+    "pixabay:1392750",
+    "pixabay:714523",
+    "pixabay:3599450",
+    "pixabay:1497227",
+    "pixabay:1867135",
+    "pixabay:3611277",
+    "pixabay:7427144",
+    "pixabay:453758",
+    "pixabay:3116883",
+    "pixabay:2670527",
+    "pixabay:428310",
+    "pixabay:4661102",
+    "pixabay:4043223",
+    "pixabay:4956789",
+    "pixabay:6908461",
+    "pixabay:7767900",
+    "pixabay:8520928",
+    "pixabay:8436227",
+    "pixabay:8288890",
+    "pixabay:1851077",
+    "pixabay:10415017",
+    "pixabay:1595847",
+    "pixabay:1051884",
+    "pixabay:9053945",
+    "pixabay:4639945",
+    "pixabay:1579915"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -5082,6 +5148,14 @@
       "message": "Started 20261218_1715_d38095: The 1,800-Year-Old Mysterious Roman Hydro-Powered Sawmill of Hierapolis (short_2/short/en)",
       "metadata": {},
       "created_at": "2026-12-18T17:16:24.476453+00:00"
+    },
+    {
+      "run_id": "20261218_1804_eaa1d8",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261218_1804_eaa1d8: The 1,700-Year-Old Mysterious Gold-Foil Glass Medallions of the Roman Catacombs (long/medium/pt)",
+      "metadata": {},
+      "created_at": "2026-12-18T18:04:21.866015+00:00"
     }
   ]
 }

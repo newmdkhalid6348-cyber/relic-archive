@@ -2550,6 +2550,31 @@
       "youtube_video_id": "Gs4DqEwRhXM",
       "facebook_video_id": "1487926959362366",
       "recorded_at": "2026-12-18T17:29:30.784430+00:00"
+    },
+    {
+      "language": "pt",
+      "slot_type": "long",
+      "format_type": "medium",
+      "topic": "The 1,700-Year-Old Mysterious Gold-Foil Glass Medallions of the Roman Catacombs",
+      "normalized_title": "nanotecnologia romana o enigma dos cristais de ouro",
+      "title": "Nanotecnologia Romana? O Enigma dos Cristais de Ouro",
+      "description": "Nas profundezas das catacumbas romanas, arqueólogos tropeçaram em algo que desafia a cronologia da engenharia humana: os medalhões de vidro com folhas de ouro. Estas delicadas peças exibem uma precisão técnica que remete à fabricação de semicondutores modernos, apresentando uma fusão perfeita entre metal e cristal que a ciência oficial ainda luta para explicar totalmente. Como os artesãos do século IV conseguiram selar folhas de ouro microscópicas sem criar bolhas ou fissuras, utilizando técnicas que só seriam replicadas com o advento da tecnologia industrial?\n\nImagine que esses artefatos não ",
+      "description_signature": "5ad7de70207c6389",
+      "hashtags": [
+        "#ArqueologiaRomana",
+        "#VidroDeOuro",
+        "#Catacumbas",
+        "#ArtefatosMisteriosos",
+        "#TecnologiaAntiga"
+      ],
+      "script_hash": "065181a2a20a0c97de2ad9efcbe5a475c8bc3a3fc3a68b662c824dd637d87f24",
+      "series_id": null,
+      "episode_num": null,
+      "publish_date_bdt": "2026-12-19",
+      "publish_at_utc": "2026-12-18T23:40:00+00:00",
+      "youtube_video_id": "xUsd--4GNgc",
+      "facebook_video_id": "2244853263102845",
+      "recorded_at": "2026-12-18T18:32:08.994474+00:00"
     }
   ],
   "series_state": {
