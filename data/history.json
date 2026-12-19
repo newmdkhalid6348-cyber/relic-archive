@@ -3077,29 +3077,29 @@
       "recorded_at": "2026-12-19T19:09:33.829338+00:00"
     },
     {
-      "language": "es",
-      "slot_type": "short_3",
-      "format_type": "short",
-      "topic": "The 50,000-Year-Old Precision-Drilled Chlorite Bracelet of Denisova Cave",
-      "normalized_title": "taladro láser en la prehistoria el brazalete de denisova parte 5 5",
-      "title": "¿Taladro láser en la prehistoria? El brazalete de Denisova Parte 5/5",
-      "description": "🎬 Mira la investigación completa aquí: https://www.youtube.com/watch?v=qyFGgV0X-5A\n\n¿Imagina una máquina CNC operando hace cincuenta mil años? La cueva de Denisova ocultaba una joya de clorita verde pulida a una velocidad imposible para la Edad de Piedra. Descubre la verdad sobre este misterio ancestral en nuestro video completo.\n\n#BrazaleteDenisova #ArqueologiaProhibida #MisteriosAntiguos #Paleolitico #OOPArt",
-      "description_signature": "0fe082e9b97ae5f3",
+      "language": "en",
+      "slot_type": "long",
+      "format_type": "deep_dive",
+      "topic": "The 3,000-Year-Old Anomalous Glass-Like 'Tektite' Ornaments of King Tutankhamun",
+      "normalized_title": "tut s glass scarab defies modern tech what if it fell from space",
+      "title": "Tut's Glass Scarab Defies Modern Tech? What If It Fell From Space?",
+      "description": "Imagine a piece of jewelry forged from material that requires temperatures hotter than any known furnace of the ancient world. At the center of King Tutankhamun's iconic pectoral lies a carved scarab made not of traditional gemstone, but of high-purity silica glass born from a cataclysmic desert event. Mainstream archaeology attributes this anomaly to an ancient meteorite impact, but metallurgical anomalies and forbidden alignments challenge everything we know about Bronze Age capabilities. Join us as we peel back the layers of desert glass, celestial impacts, and royal artifacts that hint at ",
+      "description_signature": "4c06b2b91b2c2b41",
       "hashtags": [
-        "#BrazaleteDenisova",
-        "#ArqueologiaProhibida",
-        "#MisteriosAntiguos",
-        "#Paleolitico",
-        "#OOPArt"
+        "#KingTut",
+        "#DesertGlass",
+        "#ForbiddenArchaeology",
+        "#AncientMysteries",
+        "#Tektite"
       ],
-      "script_hash": "d5e8a9b0e0e785429c98f0473dec2a46cf3e54cb01992002203fe216fddf76c5",
-      "series_id": "es_20261218_1425",
-      "episode_num": 5,
+      "script_hash": "46496128891e8fe72754c5cb88cece276d244c56b70524351e872c57d686f13c",
+      "series_id": null,
+      "episode_num": null,
       "publish_date_bdt": "2026-12-20",
-      "publish_at_utc": "2026-12-20T00:40:00+00:00",
-      "youtube_video_id": "LbjQDoUhswI",
-      "facebook_video_id": "2721766834920043",
-      "recorded_at": "2026-12-19T19:37:53.940867+00:00"
+      "publish_at_utc": "2026-12-20T01:10:00+00:00",
+      "youtube_video_id": "BmypBEjjpYU",
+      "facebook_video_id": "2198402454094551",
+      "recorded_at": "2026-12-19T20:17:02.670625+00:00"
     }
   ],
   "series_state": {
