@@ -880,6 +880,13 @@
       "format_type": "short",
       "region": "auto",
       "created_at": "2026-12-19T17:11:49.121457+00:00"
+    },
+    {
+      "topic": "The 3,000-Year-Old Anomalous Vitrified Stone Forts of Scotland",
+      "normalized_topic": "the 3 000 year old anomalous vitrified stone forts of scotland",
+      "format_type": "deep_dive",
+      "region": "auto",
+      "created_at": "2026-12-19T18:00:07.574846+00:00"
     }
   ],
   "videos": [
@@ -3058,6 +3065,22 @@
       "facebook_video_id": "2450518359087187",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-19T22:40:00+00:00"
+    },
+    {
+      "id": "4ab7f6ca-c47d-4072-ad5b-13c918e9ed72",
+      "created_at": "2026-12-19T19:09:33.832147+00:00",
+      "run_id": "20261219_1759_ead067",
+      "topic": "The 3,000-Year-Old Anomalous Vitrified Stone Forts of Scotland",
+      "language": "pt",
+      "format_type": "deep_dive",
+      "title": "Fortalezas Vitrificadas: Tecnologia Laser na Escócia Antiga?",
+      "duration_seconds": 2055.43,
+      "youtube_video_id": "LOC37pMjcQ8",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-19T23:40:00+00:00",
+      "facebook_video_id": "1493624066217580",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-19T23:40:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -5072,7 +5095,60 @@
     "pixabay:877834",
     "pixabay:4803148",
     "pixabay:7397336",
-    "pixabay:8105722"
+    "pixabay:8105722",
+    "pixabay:3093206",
+    "pixabay:7329573",
+    "pixabay:3820620",
+    "pixabay:5135429",
+    "pixabay:6835469",
+    "pixabay:7857833",
+    "pixabay:518584",
+    "pixabay:6899648",
+    "pixabay:4839805",
+    "pixabay:4657867",
+    "pixabay:9500808",
+    "pixabay:5766754",
+    "pixabay:7627473",
+    "pixabay:4746555",
+    "pixabay:81175",
+    "pixabay:7515253",
+    "pixabay:1442029",
+    "pixabay:8121969",
+    "pixabay:2357504",
+    "pixabay:15712",
+    "pixabay:6930536",
+    "pixabay:5208348",
+    "pixabay:7846558",
+    "pixabay:8803583",
+    "pixabay:10265145",
+    "pixabay:4940131",
+    "pixabay:4633209",
+    "pixabay:184172",
+    "pixabay:2529252",
+    "pixabay:4647774",
+    "pixabay:5992294",
+    "pixabay:2956",
+    "pixabay:6988556",
+    "pixabay:6977700",
+    "pixabay:164355",
+    "pixabay:4903920",
+    "pixabay:4697807",
+    "pixabay:4706037",
+    "pixabay:246214",
+    "pixabay:2289451",
+    "pixabay:70506",
+    "pixabay:1866642",
+    "pixabay:7696621",
+    "pixabay:7244828",
+    "pixabay:9698815",
+    "pixabay:10596428",
+    "pixabay:5808316",
+    "pixabay:2852007",
+    "pixabay:21668",
+    "pixabay:8568913",
+    "pixabay:9856755",
+    "pixabay:5974372",
+    "pixabay:2710439"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -6075,6 +6151,14 @@
       "message": "Started 20261219_1711_88ba6c: The 1,800-Year-Old Cryptic Zinc-Alpha-Alloy Statues of Dacia (short_2/short/en)",
       "metadata": {},
       "created_at": "2026-12-19T17:11:49.124496+00:00"
+    },
+    {
+      "run_id": "20261219_1759_ead067",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261219_1759_ead067: The 3,000-Year-Old Anomalous Vitrified Stone Forts of Scotland (long/deep_dive/pt)",
+      "metadata": {},
+      "created_at": "2026-12-19T18:00:07.578496+00:00"
     }
   ]
 }
