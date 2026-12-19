@@ -2750,6 +2750,31 @@
       "youtube_video_id": "wacK7K5rf24",
       "facebook_video_id": "3214903912181184",
       "recorded_at": "2026-12-19T04:29:45.238110+00:00"
+    },
+    {
+      "language": "ko",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The 2,200-Year-Old Cryptic Subterranean Chambers of the Longyou Caves",
+      "normalized_title": "현대 공학도 불가능한 롱유 동굴의 미스터리 2부 5부",
+      "title": "현대 공학도 불가능한 롱유 동굴의 미스터리, 2부/5부",
+      "description": "2,200년 전, 현대의 정밀 기계로도 재현하기 어려운 거대 지하 공간이 갑자기 나타났습니다. 도대체 누가, 어떤 기술로 이 거대한 돌산을 조각했을까요? \n\n기록조차 없는 이 지하 세계의 미스터리를 파헤칩니다. 다음 편에서는 이 거대한 동굴이 가진 소름 돋는 기하학적 비밀을 공개합니다. 여러분은 이 기술이 고대의 것일까요, 아니면 잊힌 외계의 유산일까요?\n\n#롱유동굴 #초고대문명 #미스터리 #오파츠 #고대건축",
+      "description_signature": "7c0b556cd22264b6",
+      "hashtags": [
+        "#롱유동굴",
+        "#초고대문명",
+        "#미스터리",
+        "#오파츠",
+        "#고대건축"
+      ],
+      "script_hash": "f6c2d99b41056fe78b9f96fba59a5bd69b084cedfdb110c9f31521164a7b5abf",
+      "series_id": "ko_20261218_2241",
+      "episode_num": 2,
+      "publish_date_bdt": "2026-12-19",
+      "publish_at_utc": "2026-12-19T10:10:00+00:00",
+      "youtube_video_id": "mIprxO35OQE",
+      "facebook_video_id": "2143921416330110",
+      "recorded_at": "2026-12-19T04:54:28.278020+00:00"
     }
   ],
   "series_state": {
@@ -2785,9 +2810,9 @@
     },
     "ko": {
       "series_id": "ko_20261218_2241",
-      "episode": 1,
+      "episode": 2,
       "theme": "The Anachronistic 1,200-Year-Old Baghdad Silk-Road 'Magic' Light-Reflecting Bowls",
-      "updated_at": "2026-12-18T22:50:46.438018+00:00"
+      "updated_at": "2026-12-19T04:54:28.278033+00:00"
     },
     "de": {
       "series_id": "de_20261217_1214",

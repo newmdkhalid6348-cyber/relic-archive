@@ -796,6 +796,13 @@
       "format_type": "short",
       "region": "auto",
       "created_at": "2026-12-19T04:19:44.713365+00:00"
+    },
+    {
+      "topic": "The 2,200-Year-Old Cryptic Subterranean Chambers of the Longyou Caves",
+      "normalized_topic": "the 2 200 year old cryptic subterranean chambers of the longyou caves",
+      "format_type": "short",
+      "region": "auto",
+      "created_at": "2026-12-19T04:43:53.090196+00:00"
     }
   ],
   "videos": [
@@ -2782,6 +2789,22 @@
       "facebook_video_id": "3214903912181184",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-19T09:40:00+00:00"
+    },
+    {
+      "id": "8159cd4f-5fc0-48fe-8a66-6f13e26f0047",
+      "created_at": "2026-12-19T04:54:28.280535+00:00",
+      "run_id": "20261219_0443_a40eda",
+      "topic": "The 2,200-Year-Old Cryptic Subterranean Chambers of the Longyou Caves",
+      "language": "ko",
+      "format_type": "short",
+      "title": "현대 공학도 불가능한 롱유 동굴의 미스터리, 2부/5부",
+      "duration_seconds": 45.58,
+      "youtube_video_id": "mIprxO35OQE",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-19T10:10:00+00:00",
+      "facebook_video_id": "2143921416330110",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-19T10:10:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -4558,7 +4581,19 @@
     "pixabay:7705780",
     "pixabay:7474695",
     "pixabay:5136188",
-    "pixabay:2590003"
+    "pixabay:2590003",
+    "pixabay:3784946",
+    "pixabay:7593264",
+    "pixabay:4931340",
+    "pixabay:6528080",
+    "pixabay:841434",
+    "pixabay:5230513",
+    "pixabay:6222849",
+    "pixabay:4654803",
+    "pixabay:6007988",
+    "pixabay:1283478",
+    "pixabay:10520849",
+    "pixabay:4352732"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -5465,6 +5500,14 @@
       "message": "Started 20261219_0419_9eea38: The 1,800-Year-Old Mysterious Gold-Inlaid Bronze Fibulae of Pannonia (short_2/short/ja)",
       "metadata": {},
       "created_at": "2026-12-19T04:19:44.716429+00:00"
+    },
+    {
+      "run_id": "20261219_0443_a40eda",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261219_0443_a40eda: The 2,200-Year-Old Cryptic Subterranean Chambers of the Longyou Caves (short_2/short/ko)",
+      "metadata": {},
+      "created_at": "2026-12-19T04:43:53.093245+00:00"
     }
   ]
 }
