@@ -3002,37 +3002,37 @@
       "recorded_at": "2026-12-19T15:30:10.179801+00:00"
     },
     {
-      "language": "pt",
-      "slot_type": "short_2",
+      "language": "fr",
+      "slot_type": "short_3",
       "format_type": "short",
-      "topic": "The 1,800-Year-Old Anomalous Non-Reactive Roman 'Flexile' Glass Vases",
-      "normalized_title": "vidro inquebrável o pesadelo de tibério parte 3 5",
-      "title": "Vidro Inquebrável: O Pesadelo de Tibério? Parte 3/5",
-      "description": "Imagine um material tão avançado que o imperador romano preferiu executar o inventor a permitir que a tecnologia existisse. O 'Vitrum Flexile' não era apenas vidro, era um enigma de engenharia que desafiava a fragilidade e ameaçava a economia do ouro imperial.\n\nSeria possível que os antigos dominassem polímeros ou ligas metálicas transparentes milênios antes da nossa ciência moderna? Explore os vestígios dessa alquimia proibida que foi apagada dos livros de história por puro medo político.\n\n#ArqueologiaProibida #ImperioRomano #VitrumFlexile #MistériosDaHistória #TecnologiaPerdida",
-      "description_signature": "ed38d053854d3f30",
+      "topic": "The 3,000-Year-Old Sanxingdui Bronze Masks with Protruding Eyes",
+      "normalized_title": "sanxingdui des yeux télescopiques impossibles partie 5 5",
+      "title": "Sanxingdui : Des yeux télescopiques impossibles ? Partie 5/5",
+      "description": "🎬 Regardez l'enquête complète ici : https://www.youtube.com/watch?v=RPEuOQolduk\n\nCes masques aux yeux proéminents ne correspondent à aucune culture connue de l'Âge du Bronze. Comment une civilisation vieille de 3 000 ans a-t-elle pu concevoir des artefacts défiant autant les lois de l'optique que de la métallurgie ?\n\nPlongez dans l'analyse technique complète de cette anomalie archéologique majeure. Entre ingénierie de précision et mystères rituels, découvrez pourquoi ces objets fascinent les experts mondiaux. Regardez la vidéo complète pour percer le secret.\n\n#Sanxingdui #ArcheologieInterdite ",
+      "description_signature": "3add02630efff1dd",
       "hashtags": [
-        "#ArqueologiaProibida",
-        "#ImperioRomano",
-        "#VitrumFlexile",
-        "#MistériosDaHistória",
-        "#TecnologiaPerdida"
+        "#Sanxingdui",
+        "#ArcheologieInterdite",
+        "#MysteresAntiques",
+        "#BronzeMysterieux",
+        "#RelicArchive"
       ],
-      "script_hash": "5d54a6ad47781fc1aff726d35903c52cd4c6200685c1bae7640a3ad64a54d636",
-      "series_id": "pt_20261218_2017",
-      "episode_num": 3,
+      "script_hash": "6d7878a73ad79c885d157378a3bf69f35f6bc563a2a186891edab4eca37e7d1d",
+      "series_id": "fr_20261218_1225",
+      "episode_num": 5,
       "publish_date_bdt": "2026-12-20",
-      "publish_at_utc": "2026-12-19T21:40:00+00:00",
-      "youtube_video_id": "dsgige29YLQ",
-      "facebook_video_id": "4556970741229394",
-      "recorded_at": "2026-12-19T16:20:33.865344+00:00"
+      "publish_at_utc": "2026-12-19T21:55:00+00:00",
+      "youtube_video_id": "eLiCOpDcVUo",
+      "facebook_video_id": "1136347285829948",
+      "recorded_at": "2026-12-19T16:33:13.297832+00:00"
     }
   ],
   "series_state": {
     "fr": {
       "series_id": "fr_20261218_1225",
-      "episode": 4,
+      "episode": 5,
       "theme": "The 2,000-Year-Old Astronomical Precision of the Gundestrup Cauldron",
-      "updated_at": "2026-12-19T12:34:38.437858+00:00"
+      "updated_at": "2026-12-19T16:33:13.297839+00:00"
     },
     "es": {
       "series_id": "es_20261218_1425",
