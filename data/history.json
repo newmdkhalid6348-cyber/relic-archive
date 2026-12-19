@@ -2825,6 +2825,31 @@
       "youtube_video_id": "aTJe6tE7RoQ",
       "facebook_video_id": "1166359736264342",
       "recorded_at": "2026-12-19T07:26:18.347069+00:00"
+    },
+    {
+      "language": "de",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 2,000-Year-Old Precision-Cut 'Mystery' Spheroids of the Indus Valley",
+      "normalized_title": "indus sphäroiden perfekt wie moderne laser schnitte teil 1 5",
+      "title": "Indus-Sphäroiden: Perfekt wie moderne Laser-Schnitte? Teil 1/5",
+      "description": "Was wäre, wenn die Indus-Kultur vor 2.000 Jahren Werkzeuge besaß, die unserer heutigen Präzision in nichts nachstehen? Entdecke das Rätsel um perfekt geschliffene Steinsphäroiden, deren Geometrie moderne Ingenieure vor ein unlösbares Rätsel stellt. \n\nFolge uns für Teil 2, um die geheime Bearbeitungstechnik dieser antiken Artefakte zu enthüllen.\n\n#IndusTal #VerboteneArchäologie #Steinsphäroiden #AntikeTechnologie #GeheimnisvolleArtefakte",
+      "description_signature": "4b783b0924d981b5",
+      "hashtags": [
+        "#IndusTal",
+        "#VerboteneArchäologie",
+        "#Steinsphäroiden",
+        "#AntikeTechnologie",
+        "#GeheimnisvolleArtefakte"
+      ],
+      "script_hash": "047d0b71e52da2a2ee9b2126fe435c3ebb3e06ba4db0df327cc5c4aebd8615f5",
+      "series_id": "de_20261219_0730",
+      "episode_num": 1,
+      "publish_date_bdt": "2026-12-19",
+      "publish_at_utc": "2026-12-19T12:40:00+00:00",
+      "youtube_video_id": "FjXwqY2i5wA",
+      "facebook_video_id": "29449919861331866",
+      "recorded_at": "2026-12-19T07:45:41.781018+00:00"
     }
   ],
   "series_state": {
@@ -2865,10 +2890,10 @@
       "updated_at": "2026-12-19T04:54:28.278033+00:00"
     },
     "de": {
-      "series_id": "de_20261217_1214",
-      "episode": 5,
-      "theme": "The 2,000-Year-Old Anomalous Copper-Alloy Roman Dodecahedra",
-      "updated_at": "2026-12-18T16:22:57.555241+00:00"
+      "series_id": "de_20261219_0730",
+      "episode": 1,
+      "theme": "The 2,000-Year-Old Precision-Cut 'Mystery' Spheroids of the Indus Valley",
+      "updated_at": "2026-12-19T07:45:41.781030+00:00"
     }
   }
 }
