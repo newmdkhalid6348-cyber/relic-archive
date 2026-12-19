@@ -2850,6 +2850,31 @@
       "youtube_video_id": "sfu7SmrremE",
       "facebook_video_id": "1830622135360851",
       "recorded_at": "2026-12-19T07:48:39.411364+00:00"
+    },
+    {
+      "language": "es",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 25,000-Year-Old Buried Pyramid of Gunung Padang",
+      "normalized_title": "pirámide de 25 000 años gunung padang parte 3 5",
+      "title": "¿Pirámide de 25.000 años? Gunung Padang Parte 3/5",
+      "description": "¿Y si la civilización avanzada surgió decenas de miles de años antes de lo registrado? Bajo la colina de Gunung Padang en Indonesia descansa una megaestructura megalítica enterrada intencionalmente, cuyas capas más profundas desafían por completo los límites de la ingeniería antigua.\n\nLos escaneos geológicos han revelado cavidades artificiales y dataciones de radiocarbono que anteceden a la última glaciación. Descubre los misterios ocultos en el corazón de esta misteriosa colina sagrada en este nuevo episodio.\n\n#GunungPadang #ArqueologiaProhibida #CivilizacionesPerdidas #MisteriosAntiguos #Pir",
+      "description_signature": "09d34944b9f201e7",
+      "hashtags": [
+        "#GunungPadang",
+        "#ArqueologiaProhibida",
+        "#CivilizacionesPerdidas",
+        "#MisteriosAntiguos",
+        "#PiramidesOcultas"
+      ],
+      "script_hash": "20fc1ce2fb765a2cf1b6666bf5185e93a3fb32bca542849ece40b268ce2b382d",
+      "series_id": "es_20261218_1425",
+      "episode_num": 3,
+      "publish_date_bdt": "2026-12-19",
+      "publish_at_utc": "2026-12-19T13:10:00+00:00",
+      "youtube_video_id": "HJ_uoKslNow",
+      "facebook_video_id": "2234685007449429",
+      "recorded_at": "2026-12-19T08:03:37.275755+00:00"
     }
   ],
   "series_state": {
@@ -2861,9 +2886,9 @@
     },
     "es": {
       "series_id": "es_20261218_1425",
-      "episode": 2,
+      "episode": 3,
       "theme": "The 3,500-Year-Old Micro-Carved Precision of the Pylos Combat Agate",
-      "updated_at": "2026-12-18T19:32:33.203649+00:00"
+      "updated_at": "2026-12-19T08:03:37.275763+00:00"
     },
     "pt": {
       "series_id": "pt_20261218_2017",
