@@ -3096,10 +3096,35 @@
       "series_id": null,
       "episode_num": null,
       "publish_date_bdt": "2026-12-20",
-      "publish_at_utc": "2026-12-20T01:10:00+00:00",
-      "youtube_video_id": "BmypBEjjpYU",
-      "facebook_video_id": "2198402454094551",
-      "recorded_at": "2026-12-19T20:17:02.670625+00:00"
+      "publish_at_utc": "2026-12-20T00:40:00+00:00",
+      "youtube_video_id": "LbjQDoUhswI",
+      "facebook_video_id": "2721766834920043",
+      "recorded_at": "2026-12-19T19:37:53.940867+00:00"
+    },
+    {
+      "language": "pt",
+      "slot_type": "short_3",
+      "format_type": "short",
+      "topic": "The 3,000-Year-Old Anomalous Vitrified Stone Forts of Scotland",
+      "normalized_title": "muralhas que derreteram o mistério da escócia parte 4 5",
+      "title": "Muralhas que derreteram? O mistério da Escócia Parte 4/5",
+      "description": "🎬 Assista à investigação completa aqui: https://www.youtube.com/watch?v=LOC37pMjcQ8\n\nComo pedras maciças teriam sido fundidas sem tecnologia moderna? As fortalezas da Escócia guardam segredos de uma era esquecida.\n\nInvestigamos o calor impossível que transformou granito em vidro. Veja a análise completa no link abaixo.\n\n#FortalezasVitrificadas #EscociaAntiga #ArqueologiaProibida #MisteriosEscoceses #TecnologiaPerdida",
+      "description_signature": "543614ab45423c9b",
+      "hashtags": [
+        "#FortalezasVitrificadas",
+        "#EscociaAntiga",
+        "#ArqueologiaProibida",
+        "#MisteriosEscoceses",
+        "#TecnologiaPerdida"
+      ],
+      "script_hash": "1a74ad9969d17778b89c0688bb8f56d6b913d760a4a48d83ed19318981540d8d",
+      "series_id": "pt_20261218_2017",
+      "episode_num": 4,
+      "publish_date_bdt": "2026-12-20",
+      "publish_at_utc": "2026-12-20T01:40:00+00:00",
+      "youtube_video_id": "fJlnD1FVvU0",
+      "facebook_video_id": "1087685154374016",
+      "recorded_at": "2026-12-19T20:18:10.302325+00:00"
     }
   ],
   "series_state": {
@@ -3117,9 +3142,9 @@
     },
     "pt": {
       "series_id": "pt_20261218_2017",
-      "episode": 3,
+      "episode": 4,
       "theme": "The 6,000-Year-Old Undeciphered Inga Stone Celestial Map",
-      "updated_at": "2026-12-19T16:20:33.865356+00:00"
+      "updated_at": "2026-12-19T20:18:10.302337+00:00"
     },
     "en": {
       "series_id": "en_20261218_2143",
