@@ -2977,29 +2977,29 @@
       "recorded_at": "2026-12-19T12:34:38.437846+00:00"
     },
     {
-      "language": "es",
-      "slot_type": "short_2",
-      "format_type": "short",
-      "topic": "The 7,000-Year-Old Cryptic Lizard-Headed Figurines of Al-Ubaid",
-      "normalized_title": "entidades reptilianas hace 7 000 años al ubaid parte 4 5",
-      "title": "¿Entidades reptilianas hace 7.000 años? Al-Ubaid Parte 4/5",
-      "description": "Exploramos el misterio de las figuras de Al-Ubaid, piezas de hace 7.000 años que desafían nuestra comprensión arqueológica. ¿Eran solo representaciones artísticas o estamos ante el rastro de una presencia no humana en la antigua Mesopotamia? \n\nAnalizamos la anatomía imposible de estos objetos hallados en tumbas sumerias. ¿Cómo pudieron civilizaciones primitivas concebir rasgos biológicos tan específicos antes de la tecnología moderna? La respuesta podría cambiar la historia oficial para siempre.\n\n#AlUbaid #MisteriosSumerios #ArqueologiaProhibida #CivilizacionesPerdidas #EnigmasAncestrales",
-      "description_signature": "01902b60cb92be3f",
+      "language": "de",
+      "slot_type": "long",
+      "format_type": "deep_dive",
+      "topic": "The 2,300-Year-Old Electrum-Inlaid Solar Calendar of the Kothar-Hasis Ritual Tablets",
+      "normalized_title": "hätte unsere atomuhr diesen 2 300 jahre alten kalender geklaut",
+      "title": "Hätte unsere Atomuhr diesen 2.300 Jahre alten Kalender geklaut?",
+      "description": "Was wäre, wenn die Präzision unserer heutigen Zeitmessung nicht auf moderner Ingenieurskunst beruht, sondern auf dem technologischen Erbe einer vergessenen Zivilisation? Wir untersuchen den spektakulären Fund der Kothar-Hasis Ritual-Tafeln, deren elektromechanisch anmutende, elektromechanisch eingelegte Sonnenkalender den technologischen Wissensstand der Antike sprengen. Begleiten Sie uns auf eine archäologische Spurensuche jenseits der offiziellen Geschichtsschreibung, die grundlegende Fragen über das wahre Ausmaß verlorenen antiken Wissens aufwirft.\n\nErleben Sie eine packende Dokumentation ü",
+      "description_signature": "27de81cfbdd43022",
       "hashtags": [
-        "#AlUbaid",
-        "#MisteriosSumerios",
-        "#ArqueologiaProhibida",
-        "#CivilizacionesPerdidas",
-        "#EnigmasAncestrales"
+        "#KotharHasis",
+        "#VerboteneArchäologie",
+        "#ElektrumKalender",
+        "#VerloreneZivilisationen",
+        "#AntikeTechnologie"
       ],
-      "script_hash": "0d8b58291e290da7540a0da88b835360962bb7cc6eeeedc6a017e68da64811fa",
-      "series_id": "es_20261218_1425",
-      "episode_num": 4,
+      "script_hash": "00cc5bcd0c72a247f2b34681481a4d0b08adbd44e5cb6c7b3dd12f66c5ec2291",
+      "series_id": null,
+      "episode_num": null,
       "publish_date_bdt": "2026-12-20",
       "publish_at_utc": "2026-12-19T19:40:00+00:00",
-      "youtube_video_id": "0jcU7YpJORM",
-      "facebook_video_id": "1179361538348695",
-      "recorded_at": "2026-12-19T14:20:36.952859+00:00"
+      "youtube_video_id": "ecHunGR5TAo",
+      "facebook_video_id": "2474374566667907",
+      "recorded_at": "2026-12-19T15:17:06.637774+00:00"
     }
   ],
   "series_state": {
