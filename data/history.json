@@ -2950,6 +2950,31 @@
       "youtube_video_id": "Vjtqe742dfE",
       "facebook_video_id": "2313344852542954",
       "recorded_at": "2026-12-19T10:20:57.639098+00:00"
+    },
+    {
+      "language": "de",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The 1,800-Year-Old Mysterious Magnetic Hematite Rings of Roman Britain",
+      "normalized_title": "magnetische ringe aus rom antike hochtechnologie teil 2 5",
+      "title": "Magnetische Ringe aus Rom: Antike Hochtechnologie? Teil 2/5",
+      "description": "Waren die Römer in der Lage, magnetisches Gestein mit Präzision zu bearbeiten, die erst unsere heutige Industrie erreicht? In Teil 2 untersuchen wir die physikalische Anomalie der Hematit-Ringe aus Britannien.\n\nWarum ignorieren offizielle Geschichtsbücher diese magnetischen Artefakte? Tauche ein in die verbotene Archäologie und entdecke, was wirklich in den Ruinen von Britannien verborgen liegt.\n\n#VerboteneArchäologie #RömischesReich #MagnetischeRinge #UnbekannteGeschichte #RelicArchive",
+      "description_signature": "55336745ed7aca0a",
+      "hashtags": [
+        "#VerboteneArchäologie",
+        "#RömischesReich",
+        "#MagnetischeRinge",
+        "#UnbekannteGeschichte",
+        "#RelicArchive"
+      ],
+      "script_hash": "ea4d13a8476f2787ec7226b395d74b3a57feefe3e3c0aa0d8ec076158715b21a",
+      "series_id": "de_20261219_0730",
+      "episode_num": 2,
+      "publish_date_bdt": "2026-12-19",
+      "publish_at_utc": "2026-12-19T17:40:00+00:00",
+      "youtube_video_id": "y_jN4WKriZ0",
+      "facebook_video_id": "2400119977487045",
+      "recorded_at": "2026-12-19T12:19:38.762112+00:00"
     }
   ],
   "series_state": {
@@ -2991,9 +3016,9 @@
     },
     "de": {
       "series_id": "de_20261219_0730",
-      "episode": 1,
+      "episode": 2,
       "theme": "The 2,000-Year-Old Precision-Cut 'Mystery' Spheroids of the Indus Valley",
-      "updated_at": "2026-12-19T07:45:41.781030+00:00"
+      "updated_at": "2026-12-19T12:19:38.762120+00:00"
     }
   }
 }
