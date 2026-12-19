@@ -3175,6 +3175,31 @@
       "youtube_video_id": "XnStmgWjrzY",
       "facebook_video_id": "3305361916327768",
       "recorded_at": "2026-12-19T22:26:11.636006+00:00"
+    },
+    {
+      "language": "ko",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 2,000-Year-Old Molecular Water-Filtration System of Tikal",
+      "normalized_title": "티칼의 2 000년 된 제올라이트 필터 현대 정수 공학의 원점일까 4부 5부",
+      "title": "티칼의 2,000년 된 제올라이트 필터, 현대 정수 공학의 원점일까? 4부/5부",
+      "description": "마야 문명 티칼 유적에서 발굴된 2,000년 전 제올라이트 분자 정수 시스템의 충격적인 비밀을 파헤칩니다. 현대 정수 공학을 뛰어넘는 고대 과학의 진실은 무엇일까요?\n\n#티칼유적 #마야과학 #고대정수기 #제올라이트 #미스터리고고학",
+      "description_signature": "0a507f96ce776629",
+      "hashtags": [
+        "#티칼유적",
+        "#마야과학",
+        "#고대정수기",
+        "#제올라이트",
+        "#미스터리고고학"
+      ],
+      "script_hash": "cc7768fbff146fd16c768db56ffd39fb230c7e9083c7d4b9f138ee28d4a25999",
+      "series_id": "ko_20261218_2241",
+      "episode_num": 4,
+      "publish_date_bdt": "2026-12-20",
+      "publish_at_utc": "2026-12-20T04:10:00+00:00",
+      "youtube_video_id": "HzOt-UtoKQc",
+      "facebook_video_id": "2674093846387465",
+      "recorded_at": "2026-12-19T22:52:49.269372+00:00"
     }
   ],
   "series_state": {
@@ -3210,9 +3235,9 @@
     },
     "ko": {
       "series_id": "ko_20261218_2241",
-      "episode": 3,
+      "episode": 4,
       "theme": "The Anachronistic 1,200-Year-Old Baghdad Silk-Road 'Magic' Light-Reflecting Bowls",
-      "updated_at": "2026-12-19T08:48:50.533158+00:00"
+      "updated_at": "2026-12-19T22:52:49.269379+00:00"
     },
     "de": {
       "series_id": "de_20261219_0730",
