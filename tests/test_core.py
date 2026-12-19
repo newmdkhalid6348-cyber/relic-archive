@@ -678,6 +678,23 @@ def test_viral_pop_subtitles_gold_numbers_and_whoosh_sfx(tmp_path: Path) -> None
     assert whoosh_path.stat().st_size > 1000
 
 
+def test_sixty_fps_shorts_and_motion_hud_assets(tmp_path: Path) -> None:
+    from engine.video_composer import _generate_motion_hud_assets, _ken_burns_expr
+
+    assert FORMAT_SPECS["short"].fps == 60
+    assert FORMAT_SPECS["medium"].fps == 30
+    assert FORMAT_SPECS["deep_dive"].fps == 30
+
+    expr_60 = _ken_burns_expr(0, 180, 1080, 1920, fps=60)
+    assert "fps=60" in expr_60
+    assert "0.0004" in expr_60
+
+    frame_p, bar_p, bar_y = _generate_motion_hud_assets(tmp_path, 1080, 1920, is_portrait=True)
+    assert frame_p.exists() and bar_p.exists()
+    assert bar_y == 116
+
+
+
 
 
 

@@ -4,35 +4,83 @@ from __future__ import annotations
 
 import subprocess
 from pathlib import Path
-from typing import List, Optional
+from typing import List, Optional, Tuple
 
-from engine.config import FORMAT_SPECS, resolve_font_for_language
+from PIL import Image, ImageDraw
+
+from engine.config import FORMAT_SPECS, THEME_GOLD_RGB, resolve_font_for_language
 from engine.voice_synthesizer import TimedScene, fit_text_to_safe_box
 
 
-def _ken_burns_expr(motion_id: int, frames: int, width: int, height: int) -> str:
-    """Return 4 distinct smooth Ken Burns zoompan filter expressions (no black fade-in)."""
+def _ken_burns_expr(
+    motion_id: int, frames: int, width: int, height: int, fps: int = 30
+) -> str:
+    """Return 4 distinct smooth Ken Burns zoompan filter expressions scaled cleanly for target FPS."""
     frames = max(30, frames)
+    zoom_step = round(0.0008 * (30.0 / max(1, fps)), 6)
     variant = motion_id % 4
     if variant == 0:
         return (
-            f"zoompan=z='min(zoom+0.0008,1.18)':x='iw/2-(iw/zoom/2)':"
-            f"y='ih/2-(ih/zoom/2)':d={frames}:s={width}x{height}:fps=30"
+            f"zoompan=z='min(zoom+{zoom_step},1.18)':x='iw/2-(iw/zoom/2)':"
+            f"y='ih/2-(ih/zoom/2)':d={frames}:s={width}x{height}:fps={fps}"
         )
     if variant == 1:
         return (
-            f"zoompan=z='if(lte(zoom,1.0),1.18,max(1.0,zoom-0.0008))':"
-            f"x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={frames}:s={width}x{height}:fps=30"
+            f"zoompan=z='if(lte(zoom,1.0),1.18,max(1.0,zoom-{zoom_step}))':"
+            f"x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={frames}:s={width}x{height}:fps={fps}"
         )
     if variant == 2:
         return (
             f"zoompan=z='1.12':x='(iw-iw/zoom)*on/{frames}':"
-            f"y='ih/2-(ih/zoom/2)':d={frames}:s={width}x{height}:fps=30"
+            f"y='ih/2-(ih/zoom/2)':d={frames}:s={width}x{height}:fps={fps}"
         )
     return (
         f"zoompan=z='1.12':x='(iw-iw/zoom)*(1-on/{frames})':"
-        f"y='ih/2-(ih/zoom/2)':d={frames}:s={width}x{height}:fps=30"
+        f"y='ih/2-(ih/zoom/2)':d={frames}:s={width}x{height}:fps={fps}"
     )
+
+
+def _generate_motion_hud_assets(
+    work_dir: Path, width: int, height: int, is_portrait: bool
+) -> Tuple[Path, Path, int]:
+    """Generate programmatic Antique Gold corner HUD frame & animated progress bar strip."""
+    bar_y = 116 if is_portrait else 0
+    frame_path = work_dir / "hud_frame.png"
+    bar_path = work_dir / "hud_bar.png"
+
+    hud = Image.new("RGBA", (width, height), (0, 0, 0, 0))
+    draw = ImageDraw.Draw(hud)
+    gold_soft = (*THEME_GOLD_RGB, 125)
+    track_col = (255, 255, 255, 45)
+
+    # Progress bar track + 25%/50%/75% tick markers
+    draw.rectangle((0, bar_y, width, bar_y + 5), fill=track_col)
+    for frac in (0.25, 0.5, 0.75):
+        tx = int(width * frac)
+        draw.line([(tx, bar_y - 2), (tx, bar_y + 7)], fill=gold_soft, width=2)
+
+    # Minimal Antique Gold corner archive brackets inside safe zone
+    pad_x = 36
+    top_y = 136 if is_portrait else 24
+    bot_y = height - 470 if is_portrait else height - 24
+    arm = 32
+    draw.line([(pad_x, top_y + arm), (pad_x, top_y), (pad_x + arm, top_y)], fill=gold_soft, width=3)
+    draw.line(
+        [(width - pad_x - arm, top_y), (width - pad_x, top_y), (width - pad_x, top_y + arm)],
+        fill=gold_soft,
+        width=3,
+    )
+    draw.line([(pad_x, bot_y - arm), (pad_x, bot_y), (pad_x + arm, bot_y)], fill=gold_soft, width=3)
+    draw.line(
+        [(width - pad_x - arm, bot_y), (width - pad_x, bot_y), (width - pad_x, bot_y - arm)],
+        fill=gold_soft,
+        width=3,
+    )
+    hud.save(frame_path, format="PNG")
+
+    bar = Image.new("RGBA", (width, 5), (*THEME_GOLD_RGB, 240))
+    bar.save(bar_path, format="PNG")
+    return frame_path, bar_path, bar_y
 
 
 def compose_video(
@@ -58,8 +106,8 @@ def compose_video(
 
     for idx, (img_path, sc) in enumerate(zip(scene_images, timed_scenes)):
         dur = max(1.0, sc.end_sec - sc.start_sec)
-        frames = int(round(dur * spec.fps))
-        zp = _ken_burns_expr(idx + language_index, frames, spec.width, spec.height)
+        frames = max(spec.fps, int(round(dur * spec.fps)))
+        zp = _ken_burns_expr(idx + language_index, frames, spec.width, spec.height, fps=spec.fps)
         clip_path = work_dir / f"clip_{idx:03d}.mp4"
         subprocess.run(
             [
@@ -180,6 +228,26 @@ def compose_video(
             )
             last_badge_end = b_end + 1.2
 
+    total_dur = max(1.0, timed_scenes[-1].end_sec if timed_scenes else 30.0)
+    hud_frame_path, hud_bar_path, bar_y = _generate_motion_hud_assets(
+        work_dir, spec.width, spec.height, is_portrait
+    )
+
+    # Live ticking archive completion percentage HUD (0% -> 100%)
+    pct_x = "w-148" if is_portrait else "48"
+    pct_y = "162" if is_portrait else "34"
+    vf_parts.append(
+        f"drawtext=text='%{{eif\\:min(100,floor(100*t/{total_dur:.2f}))\\:d}}%'{font_arg}:"
+        f"fontcolor=0xD4AF37@0.85:fontsize=24:x={pct_x}:y={pct_y}"
+    )
+
+    base_chain = ",".join(vf_parts)
+    filter_complex = (
+        f"[0:v]{base_chain}[vbase];"
+        f"[vbase][2:v]overlay=0:0:shortest=1[vhud];"
+        f"[vhud][3:v]overlay=x='-w+(w*min(1,t/{total_dur:.2f}))':y={bar_y}:shortest=1[outv]"
+    )
+
     out_video.parent.mkdir(parents=True, exist_ok=True)
     subprocess.run(
         [
@@ -193,8 +261,20 @@ def compose_video(
             str(concat_txt),
             "-i",
             str(mixed_audio),
-            "-vf",
-            ",".join(vf_parts),
+            "-loop",
+            "1",
+            "-i",
+            str(hud_frame_path),
+            "-loop",
+            "1",
+            "-i",
+            str(hud_bar_path),
+            "-filter_complex",
+            filter_complex,
+            "-map",
+            "[outv]",
+            "-map",
+            "1:a",
             "-c:v",
             "libx264",
             "-preset",
