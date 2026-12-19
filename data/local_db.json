@@ -845,6 +845,13 @@
       "format_type": "short",
       "region": "auto",
       "created_at": "2026-12-19T08:42:31.207606+00:00"
+    },
+    {
+      "topic": "The 2,000-Year-Old Anomalous Lead-Isotope Origin of the Roman-Era 'Viking' Sunstone",
+      "normalized_topic": "the 2 000 year old anomalous lead isotope origin of the roman era viking sunstone",
+      "format_type": "short",
+      "region": "auto",
+      "created_at": "2026-12-19T10:10:37.737824+00:00"
     }
   ],
   "videos": [
@@ -2943,6 +2950,22 @@
       "facebook_video_id": "1843317423409827",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-19T14:10:00+00:00"
+    },
+    {
+      "id": "7b6b0440-ba9b-47a3-a07b-2d569f738f89",
+      "created_at": "2026-12-19T10:20:57.642275+00:00",
+      "run_id": "20261219_1010_fdec4c",
+      "topic": "The 2,000-Year-Old Anomalous Lead-Isotope Origin of the Roman-Era 'Viking' Sunstone",
+      "language": "pt",
+      "format_type": "short",
+      "title": "A Pedra do Sol Viking Veio de Roma? Parte 2/5",
+      "duration_seconds": 38.4,
+      "youtube_video_id": "Vjtqe742dfE",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-19T15:40:00+00:00",
+      "facebook_video_id": "2313344852542954",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-19T15:40:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -4870,7 +4893,15 @@
     "pixabay:4896486",
     "pixabay:2913000",
     "pixabay:2827859",
-    "pixabay:8544672"
+    "pixabay:8544672",
+    "pixabay:7855153",
+    "pixabay:7539264",
+    "pixabay:3354067",
+    "pixabay:6245981",
+    "pixabay:168132",
+    "pixabay:4887642",
+    "pixabay:1868416",
+    "pixabay:5106327"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -5833,6 +5864,14 @@
       "message": "Started 20261219_0842_c7b9d9: The 2,000-Year-Old Anomalous Roman-Era Water-Repellent 'Lotus Effect' Pottery (short_3/short/ko)",
       "metadata": {},
       "created_at": "2026-12-19T08:42:31.210402+00:00"
+    },
+    {
+      "run_id": "20261219_1010_fdec4c",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261219_1010_fdec4c: The 2,000-Year-Old Anomalous Lead-Isotope Origin of the Roman-Era 'Viking' Sunstone (short_1/short/pt)",
+      "metadata": {},
+      "created_at": "2026-12-19T10:10:37.741812+00:00"
     }
   ]
 }

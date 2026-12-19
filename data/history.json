@@ -2925,6 +2925,31 @@
       "youtube_video_id": "H_GpqYNBnnk",
       "facebook_video_id": "1843317423409827",
       "recorded_at": "2026-12-19T08:48:50.533152+00:00"
+    },
+    {
+      "language": "pt",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 2,000-Year-Old Anomalous Lead-Isotope Origin of the Roman-Era 'Viking' Sunstone",
+      "normalized_title": "a pedra do sol viking veio de roma parte 2 5",
+      "title": "A Pedra do Sol Viking Veio de Roma? Parte 2/5",
+      "description": "E se a famosa pedra de navegação viking escondesse uma assinatura mineral idêntica a artefatos romanos antigos de dois milênios atrás? Analisamos a isoto-anomalia do chumbo que desafia a cronologia oficial da exploração marítima antiga.\n\nDescubra os segredos por trás dessa tecnologia óptica perdida que une impérios distantes. Siga nossa investigação na Parte 3.\n\n#PedraSolarViking #ArqueologiaProibida #IsotoposDeChumbo #MisteriosRomanos #TecnologiaAntiga",
+      "description_signature": "5d13b961b1965302",
+      "hashtags": [
+        "#PedraSolarViking",
+        "#ArqueologiaProibida",
+        "#IsotoposDeChumbo",
+        "#MisteriosRomanos",
+        "#TecnologiaAntiga"
+      ],
+      "script_hash": "b142af5f73db47f42a1be0e4f074ce27bdc37062346f9a77afaa78a415ade387",
+      "series_id": "pt_20261218_2017",
+      "episode_num": 2,
+      "publish_date_bdt": "2026-12-19",
+      "publish_at_utc": "2026-12-19T15:40:00+00:00",
+      "youtube_video_id": "Vjtqe742dfE",
+      "facebook_video_id": "2313344852542954",
+      "recorded_at": "2026-12-19T10:20:57.639098+00:00"
     }
   ],
   "series_state": {
@@ -2942,9 +2967,9 @@
     },
     "pt": {
       "series_id": "pt_20261218_2017",
-      "episode": 1,
+      "episode": 2,
       "theme": "The 6,000-Year-Old Undeciphered Inga Stone Celestial Map",
-      "updated_at": "2026-12-18T20:31:39.571821+00:00"
+      "updated_at": "2026-12-19T10:20:57.639106+00:00"
     },
     "en": {
       "series_id": "en_20261218_2143",
