@@ -2952,37 +2952,37 @@
       "recorded_at": "2026-12-19T10:20:57.639098+00:00"
     },
     {
-      "language": "en",
-      "slot_type": "short_1",
+      "language": "fr",
+      "slot_type": "short_2",
       "format_type": "short",
-      "topic": "The 1,800-Year-Old Mysterious Magnetic Hematite Rings of Roman Britain",
-      "normalized_title": "roman magnetic tech part 2 5",
-      "title": "Roman Magnetic Tech? Part 2/5",
-      "description": "Were the Romans utilizing bio-magnetic technology 1,800 years before modern medicine? These mysterious hematite rings found in high-status British burials possess a physical pull that defies the metallurgical knowledge of the era.\n\nDiscover how these 'simple' accessories interact with magnetic fields with surgical precision, suggesting a forgotten understanding of frequency and the human body. #RomanBritain #MagneticRings #AncientTech #ForbiddenArchaeology #HematiteMystery",
-      "description_signature": "59ae210d4bd7a364",
+      "topic": "The 5,000-Year-Old Sumerian Script of the Bolivian Fuente Magna Bowl",
+      "normalized_title": "fuente magna écriture sumérienne en bolivie partie 4 5",
+      "title": "Fuente Magna : Écriture sumérienne en Bolivie ? Partie 4/5",
+      "description": "Une écriture sumérienne gravée sur une céramique bolivienne retrouvée à 4 000 mètres d'altitude. Comment un artefact mésopotamien a-t-il pu traverser l'Atlantique 5 000 ans avant Christophe Colomb ?\n\nNous plongeons dans l'analyse épigraphique de la Fuente Magna. Une anomalie archéologique qui défie toute logique historique connue. La suite demain pour le dénouement final.\n\n#FuenteMagna #ArchéologieInterdite #MystèresBolivie #Sumériens #EnigmesAntiques",
+      "description_signature": "fc9e14f2da563a2f",
       "hashtags": [
-        "#RomanBritain",
-        "#MagneticRings",
-        "#AncientTech",
-        "#ForbiddenArchaeology",
-        "#HematiteMystery"
+        "#FuenteMagna",
+        "#ArchéologieInterdite",
+        "#MystèresBolivie",
+        "#Sumériens",
+        "#EnigmesAntiques"
       ],
-      "script_hash": "82e7c9752e5ba560e8afd7dc8d15c04a6fcbb7bef2a66d642dbf569c1e6bb868",
-      "series_id": "en_20261218_2143",
-      "episode_num": 2,
+      "script_hash": "32f5e750c8bdda8bbf3206ba8d125eecff6559e4d2bb83385c1f8fdfe22ca1e2",
+      "series_id": "fr_20261218_1225",
+      "episode_num": 4,
       "publish_date_bdt": "2026-12-19",
-      "publish_at_utc": "2026-12-19T17:40:00+00:00",
-      "youtube_video_id": "N1SccKyKBBU",
-      "facebook_video_id": "1038709522644061",
-      "recorded_at": "2026-12-19T12:22:40.553806+00:00"
+      "publish_at_utc": "2026-12-19T17:55:00+00:00",
+      "youtube_video_id": "Vr506HJ97Fk",
+      "facebook_video_id": "1239165298466570",
+      "recorded_at": "2026-12-19T12:34:38.437846+00:00"
     }
   ],
   "series_state": {
     "fr": {
       "series_id": "fr_20261218_1225",
-      "episode": 3,
+      "episode": 4,
       "theme": "The 2,000-Year-Old Astronomical Precision of the Gundestrup Cauldron",
-      "updated_at": "2026-12-19T07:48:39.411371+00:00"
+      "updated_at": "2026-12-19T12:34:38.437858+00:00"
     },
     "es": {
       "series_id": "es_20261218_1425",
