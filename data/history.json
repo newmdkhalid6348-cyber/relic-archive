@@ -3025,6 +3025,31 @@
       "youtube_video_id": "qyFGgV0X-5A",
       "facebook_video_id": "4286831024941477",
       "recorded_at": "2026-12-19T17:03:06.597921+00:00"
+    },
+    {
+      "language": "en",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The 1,800-Year-Old Cryptic Zinc-Alpha-Alloy Statues of Dacia",
+      "normalized_title": "dacia s impossible zinc alloy part 3 5",
+      "title": "Dacia’s Impossible Zinc Alloy: Part 3/5",
+      "description": "How did an ancient civilization master advanced zinc-alpha-alloys nearly two millennia ago? These metallurgical anomalies defy traditional historical timelines, suggesting lost industrial knowledge far beyond the capabilities of the Roman era.\n\nWe analyze the chemical composition of these artifacts, questioning if they represent a forgotten technological leap or something far more enigmatic. Stay tuned as we unravel the origins of this strange metallurgical mystery.\n\n#AncientMetallurgy #ForbiddenArchaeology #DacianMystery #ZincAlloyAnomaly #LostTechnology",
+      "description_signature": "f07c441765ce5b5a",
+      "hashtags": [
+        "#AncientMetallurgy",
+        "#ForbiddenArchaeology",
+        "#DacianMystery",
+        "#ZincAlloyAnomaly",
+        "#LostTechnology"
+      ],
+      "script_hash": "439a11ae5082e0dfe4f6a3da58aa9031c6792c1419d226738a696ba9a8ebef89",
+      "series_id": "en_20261218_2143",
+      "episode_num": 3,
+      "publish_date_bdt": "2026-12-20",
+      "publish_at_utc": "2026-12-19T22:40:00+00:00",
+      "youtube_video_id": "43l9uNPaLYU",
+      "facebook_video_id": "2450518359087187",
+      "recorded_at": "2026-12-19T17:24:39.086684+00:00"
     }
   ],
   "series_state": {
@@ -3048,9 +3073,9 @@
     },
     "en": {
       "series_id": "en_20261218_2143",
-      "episode": 2,
+      "episode": 3,
       "theme": "The 11,000-Year-Old Geometric Encryption of the Shigir Idol",
-      "updated_at": "2026-12-19T12:22:40.553815+00:00"
+      "updated_at": "2026-12-19T17:24:39.086695+00:00"
     },
     "ja": {
       "series_id": "ja_20261218_2213",

@@ -873,6 +873,13 @@
       "format_type": "deep_dive",
       "region": "auto",
       "created_at": "2026-12-19T16:06:13.768683+00:00"
+    },
+    {
+      "topic": "The 1,800-Year-Old Cryptic Zinc-Alpha-Alloy Statues of Dacia",
+      "normalized_topic": "the 1 800 year old cryptic zinc alpha alloy statues of dacia",
+      "format_type": "short",
+      "region": "auto",
+      "created_at": "2026-12-19T17:11:49.121457+00:00"
     }
   ],
   "videos": [
@@ -3035,6 +3042,22 @@
       "facebook_video_id": "4286831024941477",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-19T21:40:00+00:00"
+    },
+    {
+      "id": "eb0cc095-e234-4dfd-a464-57d7ac8a6c29",
+      "created_at": "2026-12-19T17:24:39.089350+00:00",
+      "run_id": "20261219_1711_88ba6c",
+      "topic": "The 1,800-Year-Old Cryptic Zinc-Alpha-Alloy Statues of Dacia",
+      "language": "en",
+      "format_type": "short",
+      "title": "Dacia’s Impossible Zinc Alloy: Part 3/5",
+      "duration_seconds": 36.89,
+      "youtube_video_id": "43l9uNPaLYU",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-19T22:40:00+00:00",
+      "facebook_video_id": "2450518359087187",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-19T22:40:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -5037,7 +5060,19 @@
     "pixabay:887443",
     "pixabay:4384897",
     "pixabay:3702674",
-    "pixabay:8105949"
+    "pixabay:8105949",
+    "pixabay:9653850",
+    "pixabay:2109202",
+    "pixabay:4853352",
+    "pixabay:8004990",
+    "pixabay:2006115",
+    "pixabay:1635657",
+    "pixabay:5252372",
+    "pixabay:550636",
+    "pixabay:877834",
+    "pixabay:4803148",
+    "pixabay:7397336",
+    "pixabay:8105722"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -6032,6 +6067,14 @@
       "message": "Started 20261219_1605_98cf49: The 50,000-Year-Old Precision-Drilled Chlorite Bracelet of Denisova Cave (long/deep_dive/es)",
       "metadata": {},
       "created_at": "2026-12-19T16:06:13.772831+00:00"
+    },
+    {
+      "run_id": "20261219_1711_88ba6c",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261219_1711_88ba6c: The 1,800-Year-Old Cryptic Zinc-Alpha-Alloy Statues of Dacia (short_2/short/en)",
+      "metadata": {},
+      "created_at": "2026-12-19T17:11:49.124496+00:00"
     }
   ]
 }
