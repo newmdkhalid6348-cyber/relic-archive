@@ -868,11 +868,11 @@
       "created_at": "2026-12-19T14:18:48.503561+00:00"
     },
     {
-      "topic": "The 2,000-Year-Old Anomalous Non-Refractive Properties of the Roman Lycurgus Cup",
-      "normalized_topic": "the 2 000 year old anomalous non refractive properties of the roman lycurgus cup",
-      "format_type": "short",
+      "topic": "The 50,000-Year-Old Precision-Drilled Chlorite Bracelet of Denisova Cave",
+      "normalized_topic": "the 50 000 year old precision drilled chlorite bracelet of denisova cave",
+      "format_type": "deep_dive",
       "region": "auto",
-      "created_at": "2026-12-19T16:21:39.114415+00:00"
+      "created_at": "2026-12-19T16:06:13.768683+00:00"
     }
   ],
   "videos": [
@@ -3021,20 +3021,20 @@
       "facebook_publish_at": "2026-12-19T19:55:00+00:00"
     },
     {
-      "id": "82f55de4-0405-4b90-826a-b903854db413",
-      "created_at": "2026-12-19T16:33:13.301056+00:00",
-      "run_id": "20261219_1619_a833c7",
-      "topic": "The 3,000-Year-Old Sanxingdui Bronze Masks with Protruding Eyes",
-      "language": "fr",
-      "format_type": "short",
-      "title": "Sanxingdui : Des yeux télescopiques impossibles ? Partie 5/5",
-      "duration_seconds": 31.94,
-      "youtube_video_id": "eLiCOpDcVUo",
+      "id": "4a7e2ad7-1699-4765-ae34-5b6e5c8e6fa8",
+      "created_at": "2026-12-19T17:03:06.601398+00:00",
+      "run_id": "20261219_1605_98cf49",
+      "topic": "The 50,000-Year-Old Precision-Drilled Chlorite Bracelet of Denisova Cave",
+      "language": "es",
+      "format_type": "deep_dive",
+      "title": "¿Tecnología de precisión hace 50.000 años? El brazalete de Denisova",
+      "duration_seconds": 2207.71,
+      "youtube_video_id": "qyFGgV0X-5A",
       "youtube_status": "scheduled",
-      "youtube_publish_at": "2026-12-19T21:55:00+00:00",
-      "facebook_video_id": "1136347285829948",
+      "youtube_publish_at": "2026-12-19T21:40:00+00:00",
+      "facebook_video_id": "4286831024941477",
       "facebook_status": "scheduled",
-      "facebook_publish_at": "2026-12-19T21:55:00+00:00"
+      "facebook_publish_at": "2026-12-19T21:40:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -5035,7 +5035,9 @@
     "pixabay:7720090",
     "pixabay:2149140",
     "pixabay:887443",
-    "pixabay:4384897"
+    "pixabay:4384897",
+    "pixabay:3702674",
+    "pixabay:8105949"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -6024,12 +6026,12 @@
       "created_at": "2026-12-19T14:18:48.507600+00:00"
     },
     {
-      "run_id": "20261219_1619_a833c7",
+      "run_id": "20261219_1605_98cf49",
       "level": "INFO",
       "component": "pipeline",
-      "message": "Started 20261219_1619_a833c7: The 2,000-Year-Old Anomalous Non-Refractive Properties of the Roman Lycurgus Cup (short_3/short/fr)",
+      "message": "Started 20261219_1605_98cf49: The 50,000-Year-Old Precision-Drilled Chlorite Bracelet of Denisova Cave (long/deep_dive/es)",
       "metadata": {},
-      "created_at": "2026-12-19T16:21:39.118419+00:00"
+      "created_at": "2026-12-19T16:06:13.772831+00:00"
     }
   ]
 }

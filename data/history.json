@@ -3002,29 +3002,29 @@
       "recorded_at": "2026-12-19T15:30:10.179801+00:00"
     },
     {
-      "language": "fr",
-      "slot_type": "short_3",
-      "format_type": "short",
-      "topic": "The 3,000-Year-Old Sanxingdui Bronze Masks with Protruding Eyes",
-      "normalized_title": "sanxingdui des yeux télescopiques impossibles partie 5 5",
-      "title": "Sanxingdui : Des yeux télescopiques impossibles ? Partie 5/5",
-      "description": "🎬 Regardez l'enquête complète ici : https://www.youtube.com/watch?v=RPEuOQolduk\n\nCes masques aux yeux proéminents ne correspondent à aucune culture connue de l'Âge du Bronze. Comment une civilisation vieille de 3 000 ans a-t-elle pu concevoir des artefacts défiant autant les lois de l'optique que de la métallurgie ?\n\nPlongez dans l'analyse technique complète de cette anomalie archéologique majeure. Entre ingénierie de précision et mystères rituels, découvrez pourquoi ces objets fascinent les experts mondiaux. Regardez la vidéo complète pour percer le secret.\n\n#Sanxingdui #ArcheologieInterdite ",
-      "description_signature": "3add02630efff1dd",
+      "language": "es",
+      "slot_type": "long",
+      "format_type": "deep_dive",
+      "topic": "The 50,000-Year-Old Precision-Drilled Chlorite Bracelet of Denisova Cave",
+      "normalized_title": "tecnología de precisión hace 50 000 años el brazalete de denisova",
+      "title": "¿Tecnología de precisión hace 50.000 años? El brazalete de Denisova",
+      "description": "Imagina una civilización capaz de realizar perforaciones de alta precisión milenios antes de la invención de la rueda. En las profundidades de la cueva de Denisova, los arqueólogos hallaron un brazalete de clorita que desafía toda lógica académica, presentando marcas de rotación a alta velocidad y simetría geométrica avanzada que, según la historia oficial, no deberían haber existido hace 50.000 años. ¿Es posible que estemos ante una herramienta de precisión diseñada con tecnología que la arqueología convencional se niega a reconocer?\n\nEste documental analiza la anomalía técnica de un objeto q",
+      "description_signature": "99c32aeb69869e6b",
       "hashtags": [
-        "#Sanxingdui",
-        "#ArcheologieInterdite",
-        "#MysteresAntiques",
-        "#BronzeMysterieux",
-        "#RelicArchive"
+        "#Denisova",
+        "#ArqueologíaProhibida",
+        "#MisteriosAncestrales",
+        "#HistoriaOculta",
+        "#TecnologíaAnómala"
       ],
-      "script_hash": "6d7878a73ad79c885d157378a3bf69f35f6bc563a2a186891edab4eca37e7d1d",
-      "series_id": "fr_20261218_1225",
-      "episode_num": 5,
+      "script_hash": "f9018e51d3e4bae1ec649d7fa9f51ed98a39281f587a1e476ce2c6ded0640a41",
+      "series_id": null,
+      "episode_num": null,
       "publish_date_bdt": "2026-12-20",
-      "publish_at_utc": "2026-12-19T21:55:00+00:00",
-      "youtube_video_id": "eLiCOpDcVUo",
-      "facebook_video_id": "1136347285829948",
-      "recorded_at": "2026-12-19T16:33:13.297832+00:00"
+      "publish_at_utc": "2026-12-19T21:40:00+00:00",
+      "youtube_video_id": "qyFGgV0X-5A",
+      "facebook_video_id": "4286831024941477",
+      "recorded_at": "2026-12-19T17:03:06.597921+00:00"
     }
   ],
   "series_state": {
