@@ -2875,6 +2875,31 @@
       "youtube_video_id": "HJ_uoKslNow",
       "facebook_video_id": "2234685007449429",
       "recorded_at": "2026-12-19T08:03:37.275755+00:00"
+    },
+    {
+      "language": "ja",
+      "slot_type": "short_3",
+      "format_type": "short",
+      "topic": "The 2,000-Year-Old Astronomical Precision of the Bronze Age Indus Valley Seals",
+      "normalized_title": "もし青銅器時代の印章が天体計算機だったら インダス文明の謎 第3話 全5回",
+      "title": "もし青銅器時代の印章が天体計算機だったら？インダス文明の謎 第3話/全5回",
+      "description": "🎬 本編の完全調査動画はこちら: https://www.youtube.com/watch?v=HcLYKNBrolo\n\nインダス文明の出土品に隠された、現代のスーパーコンピューターをも凌駕する驚異的な天体観測コードとは？失われた古代文明の謎に迫る長編本編への入り口となるティーザー映像です。\n\n本編の全貌と詳細な検証は、動画下のリンクよりご覧ください。\n\n#インダス文明 #オーパーツ #古代の謎 #失われた技術 #考古学の謎",
+      "description_signature": "33edcb86b3018d0a",
+      "hashtags": [
+        "#インダス文明",
+        "#オーパーツ",
+        "#古代の謎",
+        "#失われた技術",
+        "#考古学の謎"
+      ],
+      "script_hash": "230f175fb9b4c4b7e662d048d93dc87d456aab2193920e62c9ad724eb811ec5a",
+      "series_id": "ja_20261218_2213",
+      "episode_num": 3,
+      "publish_date_bdt": "2026-12-19",
+      "publish_at_utc": "2026-12-19T13:40:00+00:00",
+      "youtube_video_id": "nHQR80SaP1A",
+      "facebook_video_id": "1703583314692853",
+      "recorded_at": "2026-12-19T08:29:18.761837+00:00"
     }
   ],
   "series_state": {
@@ -2904,9 +2929,9 @@
     },
     "ja": {
       "series_id": "ja_20261218_2213",
-      "episode": 2,
+      "episode": 3,
       "theme": "The 3,000-Year-Old Anomalous Glass Beads of the Hallstatt Culture",
-      "updated_at": "2026-12-19T04:29:45.238121+00:00"
+      "updated_at": "2026-12-19T08:29:18.761844+00:00"
     },
     "ko": {
       "series_id": "ko_20261218_2241",
