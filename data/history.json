@@ -2827,37 +2827,37 @@
       "recorded_at": "2026-12-19T07:26:18.347069+00:00"
     },
     {
-      "language": "de",
+      "language": "fr",
       "slot_type": "short_1",
       "format_type": "short",
-      "topic": "The 2,000-Year-Old Precision-Cut 'Mystery' Spheroids of the Indus Valley",
-      "normalized_title": "indus sphäroiden perfekt wie moderne laser schnitte teil 1 5",
-      "title": "Indus-Sphäroiden: Perfekt wie moderne Laser-Schnitte? Teil 1/5",
-      "description": "Was wäre, wenn die Indus-Kultur vor 2.000 Jahren Werkzeuge besaß, die unserer heutigen Präzision in nichts nachstehen? Entdecke das Rätsel um perfekt geschliffene Steinsphäroiden, deren Geometrie moderne Ingenieure vor ein unlösbares Rätsel stellt. \n\nFolge uns für Teil 2, um die geheime Bearbeitungstechnik dieser antiken Artefakte zu enthüllen.\n\n#IndusTal #VerboteneArchäologie #Steinsphäroiden #AntikeTechnologie #GeheimnisvolleArtefakte",
-      "description_signature": "4b783b0924d981b5",
+      "topic": "The 2,000-Year-Old Anomalous Hydraulic Refinement of the Antikythera-Style Gearwork Found in the Roman-Era Wrecks of the Aegean",
+      "normalized_title": "l hydraulique impossible d anticythère partie 3 5",
+      "title": "L'Hydraulique Impossible d'Anticythère Partie 3/5",
+      "description": "Découvrez le secret hydraulique qui propulse le mécanisme d'Anticythère au-delà de l'horlogerie classique. Une technologie digne de l'ère spatiale, perdue au fond de la mer Égée depuis deux millénaires.\n\nPourquoi cette ingénierie surpasse-t-elle nos propres alliages modernes ? La réponse pourrait redéfinir toute l'histoire des sciences antiques. #ArchéologieInterdite #MécanismeAnticythère #HydrauliqueAntique #MystèreMaritime #GénieAncien",
+      "description_signature": "45ee2699370cffee",
       "hashtags": [
-        "#IndusTal",
-        "#VerboteneArchäologie",
-        "#Steinsphäroiden",
-        "#AntikeTechnologie",
-        "#GeheimnisvolleArtefakte"
+        "#ArchéologieInterdite",
+        "#MécanismeAnticythère",
+        "#HydrauliqueAntique",
+        "#MystèreMaritime",
+        "#GénieAncien"
       ],
-      "script_hash": "047d0b71e52da2a2ee9b2126fe435c3ebb3e06ba4db0df327cc5c4aebd8615f5",
-      "series_id": "de_20261219_0730",
-      "episode_num": 1,
+      "script_hash": "68b90e0f8a47fd93406d17b48297b19de04f5bce6bf6dd4502f7e00ca24234af",
+      "series_id": "fr_20261218_1225",
+      "episode_num": 3,
       "publish_date_bdt": "2026-12-19",
-      "publish_at_utc": "2026-12-19T12:40:00+00:00",
-      "youtube_video_id": "FjXwqY2i5wA",
-      "facebook_video_id": "29449919861331866",
-      "recorded_at": "2026-12-19T07:45:41.781018+00:00"
+      "publish_at_utc": "2026-12-19T12:55:00+00:00",
+      "youtube_video_id": "sfu7SmrremE",
+      "facebook_video_id": "1830622135360851",
+      "recorded_at": "2026-12-19T07:48:39.411364+00:00"
     }
   ],
   "series_state": {
     "fr": {
       "series_id": "fr_20261218_1225",
-      "episode": 2,
+      "episode": 3,
       "theme": "The 2,000-Year-Old Astronomical Precision of the Gundestrup Cauldron",
-      "updated_at": "2026-12-18T16:41:05.805666+00:00"
+      "updated_at": "2026-12-19T07:48:39.411371+00:00"
     },
     "es": {
       "series_id": "es_20261218_1425",
