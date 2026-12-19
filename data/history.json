@@ -3150,6 +3150,31 @@
       "youtube_video_id": "he0YfZGVkn8",
       "facebook_video_id": "1214297687799354",
       "recorded_at": "2026-12-19T21:55:26.177098+00:00"
+    },
+    {
+      "language": "ja",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 900-Year-Old Precision-Machined Lathe Pillars of India",
+      "normalized_title": "もし現代の旋盤加工なら インド900年前の謎の柱 第4話 全5回",
+      "title": "もし現代の旋盤加工なら？インド900年前の謎の柱 第4話/全5回",
+      "description": "インドの寺院に残された、現代の工作機械で作ったかのような高精度な石柱。もしこれが900年前に存在していたとしたら、どのような失われた技術が使われていたのでしょうか。古代オーパーツの謎に迫ります。\n\n#古代のオーパーツ #インド遺跡 #失われた技術 #オーパーツ #古代文明",
+      "description_signature": "f9522b683ce3a927",
+      "hashtags": [
+        "#古代のオーパーツ",
+        "#インド遺跡",
+        "#失われた技術",
+        "#オーパーツ",
+        "#古代文明"
+      ],
+      "script_hash": "6673656245715c5f1748e3128311b47cf7b38416256edef44f0d0d156eca1915",
+      "series_id": "ja_20261218_2213",
+      "episode_num": 4,
+      "publish_date_bdt": "2026-12-20",
+      "publish_at_utc": "2026-12-20T03:40:00+00:00",
+      "youtube_video_id": "XnStmgWjrzY",
+      "facebook_video_id": "3305361916327768",
+      "recorded_at": "2026-12-19T22:26:11.636006+00:00"
     }
   ],
   "series_state": {
@@ -3179,9 +3204,9 @@
     },
     "ja": {
       "series_id": "ja_20261218_2213",
-      "episode": 3,
+      "episode": 4,
       "theme": "The 3,000-Year-Old Anomalous Glass Beads of the Hallstatt Culture",
-      "updated_at": "2026-12-19T08:29:18.761844+00:00"
+      "updated_at": "2026-12-19T22:26:11.636019+00:00"
     },
     "ko": {
       "series_id": "ko_20261218_2241",

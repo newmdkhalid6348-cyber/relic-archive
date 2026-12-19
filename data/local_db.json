@@ -908,6 +908,13 @@
       "format_type": "short",
       "region": "auto",
       "created_at": "2026-12-19T21:38:00.358327+00:00"
+    },
+    {
+      "topic": "The 900-Year-Old Precision-Machined Lathe Pillars of India",
+      "normalized_topic": "the 900 year old precision machined lathe pillars of india",
+      "format_type": "short",
+      "region": "auto",
+      "created_at": "2026-12-19T22:09:49.167308+00:00"
     }
   ],
   "videos": [
@@ -3150,6 +3157,22 @@
       "facebook_video_id": "1214297687799354",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-20T03:10:00+00:00"
+    },
+    {
+      "id": "fab04eb9-30ce-4590-aa33-88f7113aeb1d",
+      "created_at": "2026-12-19T22:26:11.638953+00:00",
+      "run_id": "20261219_2209_3055cd",
+      "topic": "The 900-Year-Old Precision-Machined Lathe Pillars of India",
+      "language": "ja",
+      "format_type": "short",
+      "title": "もし現代の旋盤加工なら？インド900年前の謎の柱 第4話/全5回",
+      "duration_seconds": 28.85,
+      "youtube_video_id": "XnStmgWjrzY",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-20T03:40:00+00:00",
+      "facebook_video_id": "3305361916327768",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-20T03:40:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -5247,7 +5270,13 @@
     "pixabay:2137982",
     "pixabay:7960981",
     "pixabay:2499773",
-    "pixabay:469275"
+    "pixabay:469275",
+    "pixabay:2681021",
+    "pixabay:1051378",
+    "pixabay:2154597",
+    "pixabay:1175825",
+    "pixabay:1002909",
+    "pixabay:2016792"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -6282,6 +6311,14 @@
       "message": "Started 20261219_2137_1f7bcc: The 1,800-Year-Old Anomalous High-Frequency Piezoelectric Stress Sensors of Roman Britain (short_3/short/en)",
       "metadata": {},
       "created_at": "2026-12-19T21:38:00.362700+00:00"
+    },
+    {
+      "run_id": "20261219_2209_3055cd",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261219_2209_3055cd: The 900-Year-Old Precision-Machined Lathe Pillars of India (short_1/short/ja)",
+      "metadata": {},
+      "created_at": "2026-12-19T22:09:49.170563+00:00"
     }
   ]
 }
