@@ -2775,6 +2775,31 @@
       "youtube_video_id": "mIprxO35OQE",
       "facebook_video_id": "2143921416330110",
       "recorded_at": "2026-12-19T04:54:28.278020+00:00"
+    },
+    {
+      "language": "ja",
+      "slot_type": "long",
+      "format_type": "medium",
+      "topic": "The 2,000-Year-Old Astronomical Precision of the Bronze Age Indus Valley Seals",
+      "normalized_title": "インダス印章が 古代の天文計算機 だとしたら 現代工学に迫る青銅器時代の謎",
+      "title": "インダス印章が「古代の天文計算機」だとしたら？現代工学に迫る青銅器時代の謎",
+      "description": "もし、青銅器時代のインダス文明が残した数センチ角の「印章」が、単なる商取引のハンコではなく、現代の天文計算機にも匹敵する精密な宇宙の観測記録だったとしたらどうでしょうか。肉眼の限界に迫る微細彫刻の幾何学的な精度を現代の精密工学の視点で検証すると、紀元前2000年頃から連綿と受け継がれた驚異的な天文学的知識の痕跡が浮かび上がります。\n\n未解読のインダス文字と聖獣の配置に隠された春分・秋分や星辰の周期、そして数千年の歳差運動をも見据えたかのような設計思想とは何なのか。近代の測定技術によって再評価され始めた失われた科学の断片と、歴史の常識を覆すオーパーツ級の謎に迫ります。\n\n#インダス文明 #古代天文学 #オーパーツ #失われた超技術 #考古学ミステリー",
+      "description_signature": "309f677603bd8cc4",
+      "hashtags": [
+        "#インダス文明",
+        "#古代天文学",
+        "#オーパーツ",
+        "#失われた超技術",
+        "#考古学ミステリー"
+      ],
+      "script_hash": "0cd8f94fc2e61473c85d08852b7449c64ee9e6615435f27742eb51fe4549341b",
+      "series_id": null,
+      "episode_num": null,
+      "publish_date_bdt": "2026-12-19",
+      "publish_at_utc": "2026-12-19T11:40:00+00:00",
+      "youtube_video_id": "HcLYKNBrolo",
+      "facebook_video_id": "1824013968867683",
+      "recorded_at": "2026-12-19T06:49:22.717709+00:00"
     }
   ],
   "series_state": {
