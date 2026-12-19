@@ -2725,6 +2725,31 @@
       "youtube_video_id": "1FJjxR_kSoQ",
       "facebook_video_id": "5681319565427517",
       "recorded_at": "2026-12-18T22:50:46.438009+00:00"
+    },
+    {
+      "language": "ja",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The 1,800-Year-Old Mysterious Gold-Inlaid Bronze Fibulae of Pannonia",
+      "normalized_title": "もし現代のレーザー加工なら パンノニア金象嵌留め具の謎 第2話 全5回",
+      "title": "もし現代のレーザー加工なら？パンノニア金象嵌留め具の謎 第2話/全5回",
+      "description": "古代ローマの辺境パンノニアで出土した、驚異的な金象嵌が施された青銅製フィビュラ（留め具）。肉眼では不可能なほどの極細の溝と完璧な幾何学模様は、本当に古代の原始的な手作業で作られたものなのでしょうか？現代精密機械をも凌駕するそのオーパーツの製造プロセスの謎に迫ります。\n\n次回の第3話ではさらに深まる素材分析の秘密を公開。あなたはこの精巧な工芸技術をどう見ますか？コメント欄で教えてください。\n\n#パンノニアの遺物 #金象嵌フィビュラ #古代オーパーツ #失われた技術 #オーパーツの謎",
+      "description_signature": "f2265dba39c330be",
+      "hashtags": [
+        "#パンノニアの遺物",
+        "#金象嵌フィビュラ",
+        "#古代オーパーツ",
+        "#失われた技術",
+        "#オーパーツの謎"
+      ],
+      "script_hash": "b5f2b67f5f3845b84f9e58f7d820d7e03cef3881ec7ca9bca8c89071f4a82558",
+      "series_id": "ja_20261218_2213",
+      "episode_num": 2,
+      "publish_date_bdt": "2026-12-19",
+      "publish_at_utc": "2026-12-19T09:40:00+00:00",
+      "youtube_video_id": "wacK7K5rf24",
+      "facebook_video_id": "3214903912181184",
+      "recorded_at": "2026-12-19T04:29:45.238110+00:00"
     }
   ],
   "series_state": {
@@ -2754,9 +2779,9 @@
     },
     "ja": {
       "series_id": "ja_20261218_2213",
-      "episode": 1,
+      "episode": 2,
       "theme": "The 3,000-Year-Old Anomalous Glass Beads of the Hallstatt Culture",
-      "updated_at": "2026-12-18T22:26:54.972646+00:00"
+      "updated_at": "2026-12-19T04:29:45.238121+00:00"
     },
     "ko": {
       "series_id": "ko_20261218_2241",

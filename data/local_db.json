@@ -789,6 +789,13 @@
       "format_type": "short",
       "region": "auto",
       "created_at": "2026-12-18T22:41:07.982966+00:00"
+    },
+    {
+      "topic": "The 1,800-Year-Old Mysterious Gold-Inlaid Bronze Fibulae of Pannonia",
+      "normalized_topic": "the 1 800 year old mysterious gold inlaid bronze fibulae of pannonia",
+      "format_type": "short",
+      "region": "auto",
+      "created_at": "2026-12-19T04:19:44.713365+00:00"
     }
   ],
   "videos": [
@@ -2759,6 +2766,22 @@
       "facebook_video_id": "5681319565427517",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-19T04:10:00+00:00"
+    },
+    {
+      "id": "764c5173-0dd4-4249-acb7-0ed95cebcae7",
+      "created_at": "2026-12-19T04:29:45.240488+00:00",
+      "run_id": "20261219_0419_9eea38",
+      "topic": "The 1,800-Year-Old Mysterious Gold-Inlaid Bronze Fibulae of Pannonia",
+      "language": "ja",
+      "format_type": "short",
+      "title": "もし現代のレーザー加工なら？パンノニア金象嵌留め具の謎 第2話/全5回",
+      "duration_seconds": 31.75,
+      "youtube_video_id": "wacK7K5rf24",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-19T09:40:00+00:00",
+      "facebook_video_id": "3214903912181184",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-19T09:40:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -4524,7 +4547,18 @@
     "pixabay:219983",
     "pixabay:3095672",
     "pixabay:7601031",
-    "pixabay:2743295"
+    "pixabay:2743295",
+    "pixabay:7505208",
+    "pixabay:10119351",
+    "pixabay:339344",
+    "pixabay:9573417",
+    "pixabay:8863513",
+    "pixabay:5971599",
+    "pixabay:5436762",
+    "pixabay:7705780",
+    "pixabay:7474695",
+    "pixabay:5136188",
+    "pixabay:2590003"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -5423,6 +5457,14 @@
       "message": "Started 20261218_2241_a838e1: The Anachronistic 1,200-Year-Old Baghdad Silk-Road 'Magic' Light-Reflecting Bowls (short_1/short/ko)",
       "metadata": {},
       "created_at": "2026-12-18T22:41:07.991856+00:00"
+    },
+    {
+      "run_id": "20261219_0419_9eea38",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261219_0419_9eea38: The 1,800-Year-Old Mysterious Gold-Inlaid Bronze Fibulae of Pannonia (short_2/short/ja)",
+      "metadata": {},
+      "created_at": "2026-12-19T04:19:44.716429+00:00"
     }
   ]
 }
