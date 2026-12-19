@@ -810,6 +810,13 @@
       "format_type": "medium",
       "region": "auto",
       "created_at": "2026-12-19T06:13:16.598691+00:00"
+    },
+    {
+      "topic": "The 2,500-Year-Old Precision Engineering of the Etruscan Bronze Votive Lung",
+      "normalized_topic": "the 2 500 year old precision engineering of the etruscan bronze votive lung",
+      "format_type": "medium",
+      "region": "auto",
+      "created_at": "2026-12-19T06:54:37.824439+00:00"
     }
   ],
   "videos": [
@@ -2828,6 +2835,22 @@
       "facebook_video_id": "1824013968867683",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-19T11:40:00+00:00"
+    },
+    {
+      "id": "ea235181-4930-469f-b3b8-f3dcd874c7fd",
+      "created_at": "2026-12-19T07:26:18.349575+00:00",
+      "run_id": "20261219_0652_c7cfab",
+      "topic": "The 2,500-Year-Old Precision Engineering of the Etruscan Bronze Votive Lung",
+      "language": "ko",
+      "format_type": "medium",
+      "title": "현대 3D 프린터가 굴복한 2,500년 전 에트루리아 청동 폐의 비밀",
+      "duration_seconds": 657.55,
+      "youtube_video_id": "aTJe6tE7RoQ",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-19T12:10:00+00:00",
+      "facebook_video_id": "1166359736264342",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-19T12:10:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -4659,7 +4682,64 @@
     "pixabay:6734478",
     "pixabay:7297671",
     "pixabay:90781",
-    "pixabay:164963"
+    "pixabay:164963",
+    "pixabay:1866661",
+    "pixabay:3284639",
+    "pixabay:3092920",
+    "pixabay:1850055",
+    "pixabay:3374462",
+    "pixabay:1841158",
+    "pixabay:2434041",
+    "pixabay:2083986",
+    "pixabay:1374448",
+    "pixabay:2226780",
+    "pixabay:197334",
+    "pixabay:4043866",
+    "pixabay:6826697",
+    "pixabay:7913270",
+    "pixabay:5183469",
+    "pixabay:4932842",
+    "pixabay:7782438",
+    "pixabay:1281247",
+    "pixabay:6771145",
+    "pixabay:6509617",
+    "pixabay:1048722",
+    "pixabay:5237839",
+    "pixabay:4158155",
+    "pixabay:4583029",
+    "pixabay:1287253",
+    "pixabay:180116",
+    "pixabay:4990912",
+    "pixabay:1956155",
+    "pixabay:1343606",
+    "pixabay:1028100",
+    "pixabay:6651202",
+    "pixabay:1854199",
+    "pixabay:2438799",
+    "pixabay:3711082",
+    "pixabay:4890369",
+    "pixabay:2260",
+    "pixabay:1859616",
+    "pixabay:4572410",
+    "pixabay:2515650",
+    "pixabay:384385",
+    "pixabay:2900064",
+    "pixabay:3022907",
+    "pixabay:4645249",
+    "pixabay:4907329",
+    "pixabay:4667143",
+    "pixabay:219958",
+    "pixabay:2703778",
+    "pixabay:3092201",
+    "pixabay:7558887",
+    "pixabay:1283358",
+    "pixabay:5552303",
+    "pixabay:518838",
+    "pixabay:1562183",
+    "pixabay:8259184",
+    "pixabay:4762210",
+    "pixabay:1283963",
+    "pixabay:4412523"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -5582,6 +5662,14 @@
       "message": "Started 20261219_0611_0acb86: The 2,000-Year-Old Astronomical Precision of the Bronze Age Indus Valley Seals (long/medium/ja)",
       "metadata": {},
       "created_at": "2026-12-19T06:13:16.601271+00:00"
+    },
+    {
+      "run_id": "20261219_0652_c7cfab",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261219_0652_c7cfab: The 2,500-Year-Old Precision Engineering of the Etruscan Bronze Votive Lung (long/medium/ko)",
+      "metadata": {},
+      "created_at": "2026-12-19T06:54:37.827443+00:00"
     }
   ]
 }

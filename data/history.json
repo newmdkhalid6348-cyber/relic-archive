@@ -2800,6 +2800,31 @@
       "youtube_video_id": "HcLYKNBrolo",
       "facebook_video_id": "1824013968867683",
       "recorded_at": "2026-12-19T06:49:22.717709+00:00"
+    },
+    {
+      "language": "ko",
+      "slot_type": "long",
+      "format_type": "medium",
+      "topic": "The 2,500-Year-Old Precision Engineering of the Etruscan Bronze Votive Lung",
+      "normalized_title": "현대 3d 프린터가 굴복한 2 500년 전 에트루리아 청동 폐의 비밀",
+      "title": "현대 3D 프린터가 굴복한 2,500년 전 에트루리아 청동 폐의 비밀",
+      "description": "만약 현대 첨단 의학 기술로도 재현하기 힘든 극한의 미세 공학이 2,500년 전 고대 유물 속에 숨겨져 있었다면 믿으시겠습니까? 에트루리아 문명이 남긴 청동 보조물인 이 '청동 폐'는 현대 주조 기술의 한계를 비웃듯 인체 내부의 미세한 기관지 구조와 혈관까지 완벽하게 구현해 낸 기적의 유물입니다. 이번 다큐멘터리에서는 철저한 금속학적 분석을 통해 고대인들이 어떻게 현대의 3D 스캐닝과 마이크로 캐스팅 기술을 뛰어넘는 정밀도를 가질 수 있었는지 그 충격적인 진실을 추적합니다. 잊혀진 고대 문명의 미스터리와 금속 공학의 금지된 기술 속으로 여러분을 초대합니다. #에트루리아 #청동폐 #고대오아츠 #금속공학미스터리 #초고대정밀기술",
+      "description_signature": "3149dbfe5d555f9e",
+      "hashtags": [
+        "#에트루리아",
+        "#청동폐",
+        "#고대오아츠",
+        "#금속공학미스터리",
+        "#초고대정밀기술"
+      ],
+      "script_hash": "542322324c7329827d932402f34e8abc3b74e58c016299556617f43174d3951d",
+      "series_id": null,
+      "episode_num": null,
+      "publish_date_bdt": "2026-12-19",
+      "publish_at_utc": "2026-12-19T12:10:00+00:00",
+      "youtube_video_id": "aTJe6tE7RoQ",
+      "facebook_video_id": "1166359736264342",
+      "recorded_at": "2026-12-19T07:26:18.347069+00:00"
     }
   ],
   "series_state": {
