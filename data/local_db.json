@@ -866,6 +866,13 @@
       "format_type": "deep_dive",
       "region": "auto",
       "created_at": "2026-12-19T14:18:48.503561+00:00"
+    },
+    {
+      "topic": "The 4,000-Year-Old 3D Cartography of the Saint-Bélec Slab",
+      "normalized_topic": "the 4 000 year old 3d cartography of the saint b lec slab",
+      "format_type": "short",
+      "region": "auto",
+      "created_at": "2026-12-19T16:07:45.963467+00:00"
     }
   ],
   "videos": [
@@ -3012,6 +3019,22 @@
       "facebook_video_id": "1529733679023044",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-19T19:55:00+00:00"
+    },
+    {
+      "id": "1e23006e-051c-47df-89c5-602bc877337f",
+      "created_at": "2026-12-19T16:17:56.282766+00:00",
+      "run_id": "20261219_1605_b66772",
+      "topic": "The Prehistoric Seismic and Acoustic Engineering of Malta's Skorba Temples",
+      "language": "de",
+      "format_type": "short",
+      "title": "Skorba: Erdbeben-Technik vor 5.000 Jahren? Teil 3/5",
+      "duration_seconds": 35.23,
+      "youtube_video_id": "lxB2heFxBok",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-19T21:40:00+00:00",
+      "facebook_video_id": "1042287032254188",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-19T21:40:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -5999,6 +6022,14 @@
       "message": "Started 20261219_1417_1d6e7b: The 3,000-Year-Old Sanxingdui Bronze Masks with Protruding Eyes (long/deep_dive/fr)",
       "metadata": {},
       "created_at": "2026-12-19T14:18:48.507600+00:00"
+    },
+    {
+      "run_id": "20261219_1605_b66772",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261219_1605_b66772: The 4,000-Year-Old 3D Cartography of the Saint-Bélec Slab (short_3/short/de)",
+      "metadata": {},
+      "created_at": "2026-12-19T16:07:45.966774+00:00"
     }
   ]
 }

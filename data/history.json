@@ -3000,6 +3000,31 @@
       "youtube_video_id": "RPEuOQolduk",
       "facebook_video_id": "1529733679023044",
       "recorded_at": "2026-12-19T15:30:10.179801+00:00"
+    },
+    {
+      "language": "de",
+      "slot_type": "short_3",
+      "format_type": "short",
+      "topic": "The Prehistoric Seismic and Acoustic Engineering of Malta's Skorba Temples",
+      "normalized_title": "skorba erdbeben technik vor 5 000 jahren teil 3 5",
+      "title": "Skorba: Erdbeben-Technik vor 5.000 Jahren? Teil 3/5",
+      "description": "🎬 Sieh dir hier die vollständige Analyse an: https://www.youtube.com/watch?v=4cBInhS5q68\n\nWas wäre, wenn die Megalithen von Skorba nicht nur Tempel, sondern komplexe Maschinen zur Schwingungskontrolle wären? Wir untersuchen die seismischen Geheimnisse Maltas.\n\nDie Präzision der Skorba-Anlagen deutet auf ein technologisches Verständnis hin, das unsere heutige Ingenieurskunst in den Schatten stellt. Entdecke im Hauptvideo, warum diese Steine wie ein riesiges, akustisches Instrument fungieren könnten.\n\n#SkorbaMysterium #MegalithTechnik #MaltaArchäologie #AntikeIngenieure #SchallArchitektur",
+      "description_signature": "d3feb38e891adcf6",
+      "hashtags": [
+        "#SkorbaMysterium",
+        "#MegalithTechnik",
+        "#MaltaArchäologie",
+        "#AntikeIngenieure",
+        "#SchallArchitektur"
+      ],
+      "script_hash": "d0b3d8890de6ce7d8da2e00e01e189638ce17736d24e4bb735e0bcd401bd3ef4",
+      "series_id": "de_20261219_0730",
+      "episode_num": 3,
+      "publish_date_bdt": "2026-12-20",
+      "publish_at_utc": "2026-12-19T21:40:00+00:00",
+      "youtube_video_id": "lxB2heFxBok",
+      "facebook_video_id": "1042287032254188",
+      "recorded_at": "2026-12-19T16:17:56.280075+00:00"
     }
   ],
   "series_state": {
@@ -3041,9 +3066,9 @@
     },
     "de": {
       "series_id": "de_20261219_0730",
-      "episode": 2,
+      "episode": 3,
       "theme": "The 2,000-Year-Old Precision-Cut 'Mystery' Spheroids of the Indus Valley",
-      "updated_at": "2026-12-19T12:19:38.762120+00:00"
+      "updated_at": "2026-12-19T16:17:56.280086+00:00"
     }
   }
 }
