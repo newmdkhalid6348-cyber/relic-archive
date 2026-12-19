@@ -858,7 +858,7 @@
       "normalized_topic": "the 1 800 year old mysterious magnetic hematite rings of roman britain",
       "format_type": "short",
       "region": "auto",
-      "created_at": "2026-12-19T12:08:05.347310+00:00"
+      "created_at": "2026-12-19T12:08:07.533747+00:00"
     }
   ],
   "videos": [
@@ -2975,18 +2975,18 @@
       "facebook_publish_at": "2026-12-19T15:40:00+00:00"
     },
     {
-      "id": "ce3bbf01-9504-4b30-8c3f-a73a537f6fad",
-      "created_at": "2026-12-19T12:19:38.765370+00:00",
-      "run_id": "20261219_1207_62db38",
+      "id": "accbbf60-feb3-468d-a070-0f0874ce98a7",
+      "created_at": "2026-12-19T12:22:40.556984+00:00",
+      "run_id": "20261219_1207_71457d",
       "topic": "The 1,800-Year-Old Mysterious Magnetic Hematite Rings of Roman Britain",
-      "language": "de",
+      "language": "en",
       "format_type": "short",
-      "title": "Magnetische Ringe aus Rom: Antike Hochtechnologie? Teil 2/5",
-      "duration_seconds": 35.06,
-      "youtube_video_id": "y_jN4WKriZ0",
+      "title": "Roman Magnetic Tech? Part 2/5",
+      "duration_seconds": 35.78,
+      "youtube_video_id": "N1SccKyKBBU",
       "youtube_status": "scheduled",
       "youtube_publish_at": "2026-12-19T17:40:00+00:00",
-      "facebook_video_id": "2400119977487045",
+      "facebook_video_id": "1038709522644061",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-19T17:40:00+00:00"
     }
@@ -4925,17 +4925,16 @@
     "pixabay:4887642",
     "pixabay:1868416",
     "pixabay:5106327",
-    "pixabay:1584711",
-    "pixabay:6558404",
-    "pixabay:870726",
-    "pixabay:4059473",
-    "pixabay:8462354",
-    "pixabay:2676981",
-    "pixabay:6718121",
-    "pixabay:2553992",
-    "pixabay:202552",
-    "pixabay:2922339",
-    "pixabay:835629"
+    "pixabay:2501117",
+    "pixabay:3686990",
+    "pixabay:2796707",
+    "pixabay:4844501",
+    "pixabay:5176961",
+    "pixabay:5827544",
+    "pixabay:2170110",
+    "pixabay:5083644",
+    "pixabay:4608749",
+    "pixabay:10530544"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -5908,12 +5907,12 @@
       "created_at": "2026-12-19T10:10:37.741812+00:00"
     },
     {
-      "run_id": "20261219_1207_62db38",
+      "run_id": "20261219_1207_71457d",
       "level": "INFO",
       "component": "pipeline",
-      "message": "Started 20261219_1207_62db38: The 1,800-Year-Old Mysterious Magnetic Hematite Rings of Roman Britain (short_2/short/de)",
+      "message": "Started 20261219_1207_71457d: The 1,800-Year-Old Mysterious Magnetic Hematite Rings of Roman Britain (short_1/short/en)",
       "metadata": {},
-      "created_at": "2026-12-19T12:08:05.351375+00:00"
+      "created_at": "2026-12-19T12:08:07.537761+00:00"
     }
   ]
 }

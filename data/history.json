@@ -2952,29 +2952,29 @@
       "recorded_at": "2026-12-19T10:20:57.639098+00:00"
     },
     {
-      "language": "de",
-      "slot_type": "short_2",
+      "language": "en",
+      "slot_type": "short_1",
       "format_type": "short",
       "topic": "The 1,800-Year-Old Mysterious Magnetic Hematite Rings of Roman Britain",
-      "normalized_title": "magnetische ringe aus rom antike hochtechnologie teil 2 5",
-      "title": "Magnetische Ringe aus Rom: Antike Hochtechnologie? Teil 2/5",
-      "description": "Waren die Römer in der Lage, magnetisches Gestein mit Präzision zu bearbeiten, die erst unsere heutige Industrie erreicht? In Teil 2 untersuchen wir die physikalische Anomalie der Hematit-Ringe aus Britannien.\n\nWarum ignorieren offizielle Geschichtsbücher diese magnetischen Artefakte? Tauche ein in die verbotene Archäologie und entdecke, was wirklich in den Ruinen von Britannien verborgen liegt.\n\n#VerboteneArchäologie #RömischesReich #MagnetischeRinge #UnbekannteGeschichte #RelicArchive",
-      "description_signature": "55336745ed7aca0a",
+      "normalized_title": "roman magnetic tech part 2 5",
+      "title": "Roman Magnetic Tech? Part 2/5",
+      "description": "Were the Romans utilizing bio-magnetic technology 1,800 years before modern medicine? These mysterious hematite rings found in high-status British burials possess a physical pull that defies the metallurgical knowledge of the era.\n\nDiscover how these 'simple' accessories interact with magnetic fields with surgical precision, suggesting a forgotten understanding of frequency and the human body. #RomanBritain #MagneticRings #AncientTech #ForbiddenArchaeology #HematiteMystery",
+      "description_signature": "59ae210d4bd7a364",
       "hashtags": [
-        "#VerboteneArchäologie",
-        "#RömischesReich",
-        "#MagnetischeRinge",
-        "#UnbekannteGeschichte",
-        "#RelicArchive"
+        "#RomanBritain",
+        "#MagneticRings",
+        "#AncientTech",
+        "#ForbiddenArchaeology",
+        "#HematiteMystery"
       ],
-      "script_hash": "ea4d13a8476f2787ec7226b395d74b3a57feefe3e3c0aa0d8ec076158715b21a",
-      "series_id": "de_20261219_0730",
+      "script_hash": "82e7c9752e5ba560e8afd7dc8d15c04a6fcbb7bef2a66d642dbf569c1e6bb868",
+      "series_id": "en_20261218_2143",
       "episode_num": 2,
       "publish_date_bdt": "2026-12-19",
       "publish_at_utc": "2026-12-19T17:40:00+00:00",
-      "youtube_video_id": "y_jN4WKriZ0",
-      "facebook_video_id": "2400119977487045",
-      "recorded_at": "2026-12-19T12:19:38.762112+00:00"
+      "youtube_video_id": "N1SccKyKBBU",
+      "facebook_video_id": "1038709522644061",
+      "recorded_at": "2026-12-19T12:22:40.553806+00:00"
     }
   ],
   "series_state": {
@@ -2998,9 +2998,9 @@
     },
     "en": {
       "series_id": "en_20261218_2143",
-      "episode": 1,
+      "episode": 2,
       "theme": "The 11,000-Year-Old Geometric Encryption of the Shigir Idol",
-      "updated_at": "2026-12-18T21:56:52.189004+00:00"
+      "updated_at": "2026-12-19T12:22:40.553815+00:00"
     },
     "ja": {
       "series_id": "ja_20261218_2213",
