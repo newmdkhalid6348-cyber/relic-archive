@@ -651,6 +651,34 @@ def test_rolling_24h_short_cap_4h_gap_and_lowres_filter(tmp_path: Path) -> None:
     assert is_clean_inanimate_hit({"tags": "ancient temple", "imageWidth": 1920, "imageHeight": 1080})
 
 
+def test_viral_pop_subtitles_gold_numbers_and_whoosh_sfx(tmp_path: Path) -> None:
+    from engine.audio_mixer import _ensure_procedural_sfx
+
+    bounds = [
+        (0.0, 0.3, "12000"),
+        (0.3, 0.2, "years"),
+        (0.5, 0.3, "ago"),
+        (0.8, 0.3, "stone"),
+        (1.1, 0.3, "boxes"),
+        (1.4, 0.3, "stood"),
+    ]
+    groups = _group_boundaries(bounds, is_portrait=True, language="en")
+    # Portrait shorts split into punchy <=3 word chunks
+    assert all(len(txt.split()) <= 3 for _, _, txt in groups)
+
+    ass_file = tmp_path / "pop.ass"
+    scenes = [TimedScene(0, "12000 years ago stone boxes stood", "temple", 0.0, 2.0, fact_badge="12,000 YEARS")]
+    _write_ass_subtitles(ass_file, bounds, scenes, 1080, 1920, "en")
+    ass_txt = ass_file.read_text(encoding="utf-8")
+    assert "&H0037AFD4&" in ass_txt  # Gold numeric highlight
+    assert "\\fscx92\\fscy92" in ass_txt  # Pop-in animation
+
+    whoosh_path = _ensure_procedural_sfx("whoosh")
+    assert whoosh_path.exists()
+    assert whoosh_path.stat().st_size > 1000
+
+
+
 
 
 

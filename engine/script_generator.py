@@ -363,11 +363,12 @@ LANGUAGE & HASHTAG RULES:
 1. Write ALL narration, title, description, hashtags, tags, and thumbnail_text natively in {lang_name} ({lang}) — idiomatic, gripping storytelling.
 2. STRICT DURATION CAP: Keep each scene narration crisp (1 short punchy sentence) so total spoken audio stays strictly 30-40 seconds (NEVER exceed 42 seconds!).
 3. TITLE RULE: Clean curiosity-gap title under 70 characters (including '{series_badge}'); NEVER put any URL or link in the title.
-4. RE-WATCH & COMMENT ENDING: Close the final scene with a natural, thought-provoking question or perspective shift that invites viewers to share their theory (NO spammy bait).
+4. FAST OPENING & SEAMLESS LOOP ENDING: Cut quickly in the first 15 seconds (1.8s-2.5s per scene). Close the final scene with a thought-provoking question or seamless loop-back phrase that connects right back to scene 1 (NO spammy bait).
 5. Generate 5 FRESH, topic-specific hashtags in {lang_name} tailored strictly to "{master_topic}" (DO NOT reuse generic static templates).
 6. Keep "visual_prompt" in English, matching the exact relic/site of "{master_topic}".
-7. {STYLE_RULES}
-8. "thumbnail_text" MUST be 2-4 punchy high-contrast words in {lang_name}.
+7. Include an optional short "fact_badge" (2-3 words max in {lang_name}, e.g. "12,000 YEARS", "100 TONS") on scenes with striking numbers/dates/places.
+8. {STYLE_RULES}
+9. "thumbnail_text" MUST be 2-4 punchy high-contrast words in {lang_name}.
 
 Return valid JSON only:
 {{
@@ -380,6 +381,7 @@ Return valid JSON only:
   "scenes": [
     {{
       "narration": "Spoken narration for this scene in {lang_name}",
+      "fact_badge": "2-3 word number/date callout (or empty)",
       "visual_prompt": "Bright high-contrast stylized dark cinematic digital illustration..."
     }}
   ]
@@ -538,6 +540,7 @@ Return JSON only:
                         {
                             "narration": str(sc["narration"]).strip(),
                             "visual_prompt": str(sc["visual_prompt"]).strip(),
+                            "fact_badge": str(sc.get("fact_badge", "")).strip(),
                         }
                     )
 
@@ -633,6 +636,7 @@ Return JSON only:
             {
                 "narration": str(s.get("narration", "")).strip(),
                 "visual_prompt": str(s.get("visual_prompt", "")).strip(),
+                "fact_badge": str(s.get("fact_badge", "")).strip(),
             }
             for s in data.get("scenes", [])
             if str(s.get("narration", "")).strip()

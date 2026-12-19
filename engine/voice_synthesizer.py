@@ -22,6 +22,7 @@ class TimedScene:
     visual_prompt: str
     start_sec: float
     end_sec: float
+    fact_badge: str = ""
 
 
 def _split_text_sentence_safe(text: str, max_chars: int = 2400) -> List[str]:
@@ -296,6 +297,7 @@ def synthesize_voice_and_subtitles(
                 visual_prompt=s["visual_prompt"],
                 start_sec=cursor,
                 end_sec=end,
+                fact_badge=str(s.get("fact_badge", "")).strip(),
             )
         )
         cursor = end
@@ -317,10 +319,10 @@ def _group_boundaries(
     is_portrait: bool,
     language: str,
 ) -> List[Tuple[float, float, str]]:
-    """Group word boundaries into bold, balanced 2-line safe-zone caption slices."""
+    """Group word boundaries into fast, punchy 1-3 word portrait or 2-line landscape caption slices."""
     is_cjk = language in {"ja", "ko"}
-    max_words = 5 if is_portrait else 8
-    max_chars = (16 if is_cjk else 30) if is_portrait else (24 if is_cjk else 48)
+    max_words = 3 if is_portrait else 7
+    max_chars = (12 if is_cjk else 20) if is_portrait else (24 if is_cjk else 46)
     sep = "" if language == "ja" else " "
 
     groups: List[Tuple[float, float, str]] = []
@@ -398,15 +400,26 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """
     lines: List[str] = [header]
 
+    def _highlight_numbers_ass(txt: str) -> str:
+        """Highlight digits/years/percentages in Antique Gold for higher visual retention."""
+        return re.sub(
+            r"(\d+(?:[.,]\d+)?%?)",
+            r"{\\c&H0037AFD4&}\1{\\c&H00FFFFFF&}",
+            txt,
+        )
+
     def _emit_dialogue(s_t: float, e_t: float, raw_txt: str) -> None:
         wrapped, eff_fs = fit_text_to_safe_box(
             raw_txt, language, base_font_size, safe_box_px, max_lines=2
         )
         if not wrapped:
             return
-        prefix = f"{{\\fs{eff_fs}}}" if eff_fs != base_font_size else ""
+        styled = _highlight_numbers_ass(wrapped)
+        fs_tag = f"\\fs{eff_fs}" if eff_fs != base_font_size else ""
+        pop_tag = "\\fscx92\\fscy92\\t(0,65,\\fscx100\\fscy100)" if is_portrait else ""
+        prefix = f"{{{fs_tag}{pop_tag}}}" if (fs_tag or pop_tag) else ""
         lines.append(
-            f"Dialogue: 0,{_format_ass_time(s_t)},{_format_ass_time(e_t)},Default,,0,0,0,,{prefix}{wrapped}\n"
+            f"Dialogue: 0,{_format_ass_time(s_t)},{_format_ass_time(e_t)},Default,,0,0,0,,{prefix}{styled}\n"
         )
 
     if boundaries:

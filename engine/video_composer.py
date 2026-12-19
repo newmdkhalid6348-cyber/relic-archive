@@ -145,6 +145,41 @@ def compose_video(
                 f"box=1:boxcolor=0x0B0C10@0.78:boxborderw=16:x=(w-text_w)/2:y={line_y}:enable='between(t,0,1.8)'"
             )
 
+    # Dynamic scene-by-scene data/fact callout badges (e.g. '12,000 YEARS', '100 TONS') after 2.0s
+    badge_y = 290 if is_portrait else 56
+    last_badge_end = 2.0
+    for sc in timed_scenes:
+        if sc.start_sec < last_badge_end or sc.end_sec - sc.start_sec < 1.4:
+            continue
+        raw_fact = (sc.fact_badge or "").strip()
+        if not raw_fact:
+            # Auto-extract striking numeric callout if scene narration contains one
+            import re as _re
+            m_num = _re.search(r"\b(\d[\d,\.]*\s*(?:%|tons?|years?|km|m|ft|kg|bc|bce)?)\b", sc.narration, flags=_re.IGNORECASE)
+            if m_num and len(m_num.group(1).strip()) >= 2:
+                raw_fact = m_num.group(1).strip().upper()
+        if not raw_fact:
+            continue
+        fact_txt, fact_fs = fit_text_to_safe_box(
+            raw_fact.upper() if language not in {"ja", "ko"} else raw_fact,
+            language,
+            base_font_size=34 if is_portrait else 32,
+            max_box_px=int(spec.width * 0.68),
+            max_lines=1,
+        )
+        safe_fact = fact_txt.replace("'", "").replace(":", "").replace("\\N", " ").strip()
+        if not safe_fact:
+            continue
+        b_start = round(sc.start_sec + 0.15, 2)
+        b_end = round(min(sc.end_sec - 0.1, b_start + 2.6), 2)
+        if b_end > b_start + 0.8:
+            vf_parts.append(
+                f"drawtext=text='{safe_fact}'{font_arg}:fontcolor=0xD4AF37:fontsize={fact_fs}:"
+                f"box=1:boxcolor=0x0B0C10@0.86:boxborderw=14:x=(w-text_w)/2:y={badge_y}:"
+                f"enable='between(t,{b_start},{b_end})'"
+            )
+            last_badge_end = b_end + 1.2
+
     out_video.parent.mkdir(parents=True, exist_ok=True)
     subprocess.run(
         [

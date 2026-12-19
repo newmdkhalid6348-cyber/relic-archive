@@ -133,9 +133,14 @@ def _process_single_language(
         work_dir=work_dir,
     )
 
-    # 3. Ambient audio mix (-14 LUFS, zero music)
+    # 3. Ambient audio mix (-14 LUFS, zero music) + subtle scene-cut whoosh punches
     mixed_audio = work_dir / "mixed_audio.m4a"
-    mix_voice_with_ambient(voice_mp3, script_data["sfx_mood"], total_dur, mixed_audio)
+    cut_times = [sc.start_sec for sc in timed_scenes[1:]] if format_type == "short" else [
+        sc.start_sec for sc in timed_scenes[1:9]
+    ]
+    mix_voice_with_ambient(
+        voice_mp3, script_data["sfx_mood"], total_dur, mixed_audio, cut_times=cut_times
+    )
 
     # 4. Scene visuals (shared across languages in same run to preserve Flux neurons)
     scene_images: List[Path] = []
