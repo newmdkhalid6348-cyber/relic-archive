@@ -2975,6 +2975,31 @@
       "youtube_video_id": "Vr506HJ97Fk",
       "facebook_video_id": "1239165298466570",
       "recorded_at": "2026-12-19T12:34:38.437846+00:00"
+    },
+    {
+      "language": "es",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The 7,000-Year-Old Cryptic Lizard-Headed Figurines of Al-Ubaid",
+      "normalized_title": "entidades reptilianas hace 7 000 años al ubaid parte 4 5",
+      "title": "¿Entidades reptilianas hace 7.000 años? Al-Ubaid Parte 4/5",
+      "description": "Exploramos el misterio de las figuras de Al-Ubaid, piezas de hace 7.000 años que desafían nuestra comprensión arqueológica. ¿Eran solo representaciones artísticas o estamos ante el rastro de una presencia no humana en la antigua Mesopotamia? \n\nAnalizamos la anatomía imposible de estos objetos hallados en tumbas sumerias. ¿Cómo pudieron civilizaciones primitivas concebir rasgos biológicos tan específicos antes de la tecnología moderna? La respuesta podría cambiar la historia oficial para siempre.\n\n#AlUbaid #MisteriosSumerios #ArqueologiaProhibida #CivilizacionesPerdidas #EnigmasAncestrales",
+      "description_signature": "01902b60cb92be3f",
+      "hashtags": [
+        "#AlUbaid",
+        "#MisteriosSumerios",
+        "#ArqueologiaProhibida",
+        "#CivilizacionesPerdidas",
+        "#EnigmasAncestrales"
+      ],
+      "script_hash": "0d8b58291e290da7540a0da88b835360962bb7cc6eeeedc6a017e68da64811fa",
+      "series_id": "es_20261218_1425",
+      "episode_num": 4,
+      "publish_date_bdt": "2026-12-20",
+      "publish_at_utc": "2026-12-19T19:40:00+00:00",
+      "youtube_video_id": "0jcU7YpJORM",
+      "facebook_video_id": "1179361538348695",
+      "recorded_at": "2026-12-19T14:20:36.952859+00:00"
     }
   ],
   "series_state": {
@@ -2986,9 +3011,9 @@
     },
     "es": {
       "series_id": "es_20261218_1425",
-      "episode": 3,
+      "episode": 4,
       "theme": "The 3,500-Year-Old Micro-Carved Precision of the Pylos Combat Agate",
-      "updated_at": "2026-12-19T08:03:37.275763+00:00"
+      "updated_at": "2026-12-19T14:20:36.952869+00:00"
     },
     "pt": {
       "series_id": "pt_20261218_2017",

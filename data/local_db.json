@@ -859,6 +859,13 @@
       "format_type": "short",
       "region": "auto",
       "created_at": "2026-12-19T12:20:01.995015+00:00"
+    },
+    {
+      "topic": "The 7,000-Year-Old Cryptic Lizard-Headed Figurines of Al-Ubaid",
+      "normalized_topic": "the 7 000 year old cryptic lizard headed figurines of al ubaid",
+      "format_type": "short",
+      "region": "auto",
+      "created_at": "2026-12-19T14:08:49.870521+00:00"
     }
   ],
   "videos": [
@@ -2989,6 +2996,22 @@
       "facebook_video_id": "1239165298466570",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-19T17:55:00+00:00"
+    },
+    {
+      "id": "e07f123e-90f7-4ba7-aa1a-13ab09b8a3c4",
+      "created_at": "2026-12-19T14:20:36.955791+00:00",
+      "run_id": "20261219_1407_1b52f0",
+      "topic": "The 7,000-Year-Old Cryptic Lizard-Headed Figurines of Al-Ubaid",
+      "language": "es",
+      "format_type": "short",
+      "title": "¿Entidades reptilianas hace 7.000 años? Al-Ubaid Parte 4/5",
+      "duration_seconds": 35.02,
+      "youtube_video_id": "0jcU7YpJORM",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-19T19:40:00+00:00",
+      "facebook_video_id": "1179361538348695",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-19T19:40:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -4936,7 +4959,18 @@
     "pixabay:7878054",
     "pixabay:6849825",
     "pixabay:105770",
-    "pixabay:4931911"
+    "pixabay:4931911",
+    "pixabay:10489999",
+    "pixabay:4265384",
+    "pixabay:5974942",
+    "pixabay:820660",
+    "pixabay:6369484",
+    "pixabay:708266",
+    "pixabay:10021805",
+    "pixabay:5587706",
+    "pixabay:288837",
+    "pixabay:8054174",
+    "pixabay:7147074"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -5915,6 +5949,14 @@
       "message": "Started 20261219_1218_73b7dd: The 5,000-Year-Old Sumerian Script of the Bolivian Fuente Magna Bowl (short_2/short/fr)",
       "metadata": {},
       "created_at": "2026-12-19T12:20:01.999091+00:00"
+    },
+    {
+      "run_id": "20261219_1407_1b52f0",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261219_1407_1b52f0: The 7,000-Year-Old Cryptic Lizard-Headed Figurines of Al-Ubaid (short_2/short/es)",
+      "metadata": {},
+      "created_at": "2026-12-19T14:08:49.873761+00:00"
     }
   ]
 }
