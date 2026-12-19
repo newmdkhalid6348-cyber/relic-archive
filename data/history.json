@@ -3075,6 +3075,31 @@
       "youtube_video_id": "LOC37pMjcQ8",
       "facebook_video_id": "1493624066217580",
       "recorded_at": "2026-12-19T19:09:33.829338+00:00"
+    },
+    {
+      "language": "es",
+      "slot_type": "short_3",
+      "format_type": "short",
+      "topic": "The 50,000-Year-Old Precision-Drilled Chlorite Bracelet of Denisova Cave",
+      "normalized_title": "taladro láser en la prehistoria el brazalete de denisova parte 5 5",
+      "title": "¿Taladro láser en la prehistoria? El brazalete de Denisova Parte 5/5",
+      "description": "🎬 Mira la investigación completa aquí: https://www.youtube.com/watch?v=qyFGgV0X-5A\n\n¿Imagina una máquina CNC operando hace cincuenta mil años? La cueva de Denisova ocultaba una joya de clorita verde pulida a una velocidad imposible para la Edad de Piedra. Descubre la verdad sobre este misterio ancestral en nuestro video completo.\n\n#BrazaleteDenisova #ArqueologiaProhibida #MisteriosAntiguos #Paleolitico #OOPArt",
+      "description_signature": "0fe082e9b97ae5f3",
+      "hashtags": [
+        "#BrazaleteDenisova",
+        "#ArqueologiaProhibida",
+        "#MisteriosAntiguos",
+        "#Paleolitico",
+        "#OOPArt"
+      ],
+      "script_hash": "d5e8a9b0e0e785429c98f0473dec2a46cf3e54cb01992002203fe216fddf76c5",
+      "series_id": "es_20261218_1425",
+      "episode_num": 5,
+      "publish_date_bdt": "2026-12-20",
+      "publish_at_utc": "2026-12-20T00:40:00+00:00",
+      "youtube_video_id": "LbjQDoUhswI",
+      "facebook_video_id": "2721766834920043",
+      "recorded_at": "2026-12-19T19:37:53.940867+00:00"
     }
   ],
   "series_state": {
@@ -3086,9 +3111,9 @@
     },
     "es": {
       "series_id": "es_20261218_1425",
-      "episode": 4,
+      "episode": 5,
       "theme": "The 3,500-Year-Old Micro-Carved Precision of the Pylos Combat Agate",
-      "updated_at": "2026-12-19T14:20:36.952869+00:00"
+      "updated_at": "2026-12-19T19:37:53.940876+00:00"
     },
     "pt": {
       "series_id": "pt_20261218_2017",
