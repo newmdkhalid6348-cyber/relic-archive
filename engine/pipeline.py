@@ -114,7 +114,9 @@ def _process_single_language(
     # Facebook Reels captions NEVER contain URLs (strictly 2-line curiosity hook).
     yt_desc = script_data["description"]
     if format_type == "short":
-        fb_desc = sanitize_facebook_reel_caption(script_data["title"], script_data["description"])
+        fb_desc = sanitize_facebook_reel_caption(
+            script_data["title"], script_data["description"], language=lang
+        )
     else:
         fb_desc = script_data["description"]
 

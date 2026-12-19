@@ -57,12 +57,26 @@ def strip_video_chapters(description: str) -> str:
     return re.sub(r"\n{3,}", "\n\n", "\n".join(lines)).strip()
 
 
-def sanitize_facebook_reel_caption(title: str, description: str) -> str:
-    """Build a strictly 2-line intriguing Facebook Reels caption with ZERO URLs/links."""
+def sanitize_facebook_reel_caption(
+    title: str,
+    description: str,
+    language: str = "en",
+) -> str:
+    """
+    Build a strictly 2-line intriguing Facebook Reels caption with ZERO URLs/links,
+    preserving 4-5 topic-specific/viral #hashtags on Line 2 for Reels discovery.
+    """
     clean_title = _URL_RE.sub("", title or "").strip()
     clean_title = re.sub(r"\s{2,}", " ", clean_title).strip(" -|:")
 
     clean_desc = _URL_RE.sub("", description or "")
+    extracted_tags: list[str] = []
+    seen_tags: set[str] = set()
+    for tag in re.findall(r"#[^\s#]+", clean_desc):
+        if tag.lower() not in seen_tags:
+            extracted_tags.append(tag)
+            seen_tags.add(tag.lower())
+
     candidate_lines: list[str] = []
     for raw_line in clean_desc.splitlines():
         line = re.sub(r"#\S+", "", raw_line).strip()
@@ -74,7 +88,6 @@ def sanitize_facebook_reel_caption(title: str, description: str) -> str:
         candidate_lines.append(line)
 
     line1 = clean_title or (candidate_lines[0] if candidate_lines else "Ancient Unsolved Mystery")
-    # Pick a distinct second hook sentence/line
     line2 = ""
     for cand in candidate_lines:
         if cand.lower() != line1.lower():
@@ -83,6 +96,10 @@ def sanitize_facebook_reel_caption(title: str, description: str) -> str:
             break
     if not line2:
         line2 = clean_title[:160]
+
+    if extracted_tags:
+        tag_block = " ".join(extracted_tags[:5])
+        line2 = f"{line2} {tag_block}".strip()
     return f"{line1[:120]}\n{line2}".strip()
 
 
@@ -290,7 +307,9 @@ class Publisher:
         self._apply_api_jitter()
         sched_ts = self._ensure_fb_schedule_ts(publish_at_utc)
         if format_type == "short":
-            reel_caption = sanitize_facebook_reel_caption(title, description)
+            reel_caption = sanitize_facebook_reel_caption(
+                title, description, language=channel.get("language", "en")
+            )
             clean_title = _URL_RE.sub("", title or "").strip()[:70]
             try:
                 result = self._publish_fb_reel(

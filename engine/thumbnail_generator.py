@@ -61,33 +61,44 @@ def generate_thumbnail(
         except Exception:
             return ImageFont.load_default()
 
-    # Brand badge auto-sized inside left panel
+    # Brand badge auto-sized tightly around text inside left panel
     badge_text = brand_name.upper() if language not in {"ja", "ko"} else brand_name
     badge_wrapped, badge_fs = fit_text_to_safe_box(badge_text, language, 40, 620, max_lines=1)
     badge_font = _font(badge_fs)
-    draw.rectangle((86, 86, 86 + 640, 156), fill=(*THEME_GOLD_RGB, 240))
-    draw.text((110, 98), badge_wrapped, font=badge_font, fill=(*THEME_OBSIDIAN_RGB, 255))
+    try:
+        badge_w = int(badge_font.getlength(badge_wrapped))
+    except Exception:
+        badge_w = 560
+    draw.rectangle((86, 86, 86 + max(260, badge_w + 52), 154), fill=(*THEME_GOLD_RGB, 245))
+    draw.text((112, 98), badge_wrapped, font=badge_font, fill=(*THEME_OBSIDIAN_RGB, 255))
 
-    # Dynamic safe-zone down-scaled 2-4 word curiosity-gap headline (max 58% width = 1110px)
+    # Dynamic safe-zone down-scaled 2-4 word curiosity-gap headline with crisp stroke
     thumb_words = (thumbnail_text or "LOST RELIC").strip().split()
     clean_thumb_text = " ".join(thumb_words[:4]) if len(thumb_words) > 4 else " ".join(thumb_words)
     wrapped, main_fs = fit_text_to_safe_box(
         clean_thumb_text or "LOST RELIC",
         language,
-        base_font_size=136,
-        max_box_px=1100,
+        base_font_size=142,
+        max_box_px=1120,
         max_lines=2,
     )
     main_font = _font(main_fs)
     lines = wrapped.split("\\N")
 
-    y_cursor = 310
+    y_cursor = 300
     for idx, line in enumerate(lines[:2]):
         color: Tuple[int, int, int, int] = (
             (*THEME_GOLD_RGB, 255) if idx == 0 else (*THEME_TEXT_RGB, 255)
         )
-        draw.text((98, y_cursor + 8), line, font=main_font, fill=(0, 0, 0, 235))
-        draw.text((90, y_cursor), line, font=main_font, fill=color)
+        draw.text((98, y_cursor + 10), line, font=main_font, fill=(0, 0, 0, 235))
+        draw.text(
+            (90, y_cursor),
+            line,
+            font=main_font,
+            fill=color,
+            stroke_width=4,
+            stroke_fill=(0, 0, 0, 255),
+        )
         y_cursor += int(main_fs * 1.28)
 
     out_path.parent.mkdir(parents=True, exist_ok=True)

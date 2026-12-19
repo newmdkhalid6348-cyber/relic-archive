@@ -694,6 +694,34 @@ def test_sixty_fps_shorts_and_motion_hud_assets(tmp_path: Path) -> None:
     assert bar_y == 116
 
 
+def test_facebook_reels_keeps_five_hashtags_and_zero_urls(tmp_path: Path) -> None:
+    fb_cap = sanitize_facebook_reel_caption(
+        "Ancient Paracas Circuits (Part 1/5)",
+        "🎬 Watch here: https://www.youtube.com/watch?v=abc\n\nHidden deep in Peru lies a paradox.\n#Paracas #AncientTech #ForbiddenHistory #Peru #Reels",
+        language="en",
+    )
+    assert "http" not in fb_cap.lower()
+    assert len([ln for ln in fb_cap.splitlines() if ln.strip()]) == 2
+    for tag in ("#Paracas", "#AncientTech", "#ForbiddenHistory", "#Peru", "#Reels"):
+        assert tag in fb_cap
+
+    # Script normalization always fills up to 5 viral localized hashtags
+    db = DatabaseClient(local_path=tmp_path / "local_db.json", use_supabase=False)
+    hist = HistoryManager(history_path=tmp_path / "history.json")
+    sg = ScriptGenerator.__new__(ScriptGenerator)
+    sg.db = db
+    sg.history = hist
+    ch_es = [c for c in get_channels("all") if c["language"] == "es"][0]
+    norm = sg._normalize_script_payload(
+        {"title": "Misterio", "description": "Texto", "hashtags": ["#Unico"], "scenes": [{"narration": "Hola", "visual_prompt": "stone"}]},
+        ch_es,
+        FORMAT_SPECS["short"],
+    )
+    assert len(norm["hashtags"]) == 5
+    assert all(h in norm["description"] for h in norm["hashtags"])
+
+
+
 
 
 

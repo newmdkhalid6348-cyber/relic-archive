@@ -61,6 +61,16 @@ HOOK_ANGLES: List[str] = [
     "Angle D (Hidden Little-Known Fact): Reveal an obscure forensic or archival detail almost nobody knows.",
 ]
 
+LOCALIZED_VIRAL_HASHTAGS: Dict[str, List[str]] = {
+    "en": ["#AncientMysteries", "#ForbiddenHistory", "#LostCivilizations", "#Archaeology", "#HiddenHistory"],
+    "es": ["#MisteriosAntiguos", "#HistoriaOculta", "#CivilizacionesPerdidas", "#Arqueologia", "#Enigmas"],
+    "de": ["#AntikeRätsel", "#VerboteneGeschichte", "#VerloreneZivilisationen", "#Archäologie", "#Mysterium"],
+    "fr": ["#MystèresAntiques", "#HistoireInterdite", "#CivilisationsPerdues", "#Archéologie", "#Énigme"],
+    "pt": ["#MistériosAntigos", "#HistóriaOculta", "#CivilizaçõesPerdidas", "#Arqueologia", "#Enigma"],
+    "ja": ["#古代ミステリー", "#オーパーツ", "#失われた文明", "#禁断の考古学", "#歴史の謎"],
+    "ko": ["#고대미스터리", "#오파츠", "#잃어버린문명", "#금지된고고학", "#역사미스터리"],
+}
+
 
 class ScriptGenerator:
     def __init__(
@@ -655,11 +665,22 @@ Return JSON only:
         if not raw_hashtags:
             raw_hashtags = re.findall(r"#\S+", str(data.get("description", "")))
 
+        # Guarantee 4-5 viral localized hashtags on every video
+        seen_tags = {t.lower() for t in raw_hashtags}
+        for fallback_tag in LOCALIZED_VIRAL_HASHTAGS.get(channel["language"], LOCALIZED_VIRAL_HASHTAGS["en"]):
+            if len(raw_hashtags) >= 5:
+                break
+            if fallback_tag.lower() not in seen_tags:
+                raw_hashtags.append(fallback_tag)
+                seen_tags.add(fallback_tag.lower())
+        raw_hashtags = raw_hashtags[:5]
+
         desc = self._strip_chapters_timestamps(
             str(data.get("description", channel.get("channel_description", ""))).strip()
         )
-        if raw_hashtags and not any(h.lower() in desc.lower() for h in raw_hashtags):
-            desc = f"{desc}\n\n{' '.join(raw_hashtags[:5])}"
+        missing_in_desc = [h for h in raw_hashtags if h.lower() not in desc.lower()]
+        if missing_in_desc:
+            desc = f"{desc}\n\n{' '.join(missing_in_desc)}".strip()
 
         thumb_words = str(data.get("thumbnail_text", "LOST RELIC")).strip().split()
         thumb_text = " ".join(thumb_words[:4]) if len(thumb_words) > 4 else " ".join(thumb_words)
