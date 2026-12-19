@@ -2900,6 +2900,31 @@
       "youtube_video_id": "nHQR80SaP1A",
       "facebook_video_id": "1703583314692853",
       "recorded_at": "2026-12-19T08:29:18.761837+00:00"
+    },
+    {
+      "language": "ko",
+      "slot_type": "short_3",
+      "format_type": "short",
+      "topic": "The 2,500-Year-Old Precision Engineering of the Etruscan Bronze Votive Lung",
+      "normalized_title": "2 500년 전 설계된 완벽한 인체 부품 3부 5부",
+      "title": "2,500년 전 설계된 완벽한 인체 부품, 3부/5부",
+      "description": "🎬 전체 심층 다큐멘터리 보기: https://www.youtube.com/watch?v=aTJe6tE7RoQ\n\n2,500년 전 에트루리아인들은 어떻게 현대 공학을 앞선 정교한 청동 폐를 만들었을까요? \n\nX선 촬영으로 드러난 기포 없는 금속의 비밀과 해부학적 완벽함을 지금 본문 영상에서 확인하세요.\n\n#에트루리아 #고대공학 #청동폐 #오파츠 #고고학미스터리",
+      "description_signature": "190f3a8fb07e30e7",
+      "hashtags": [
+        "#에트루리아",
+        "#고대공학",
+        "#청동폐",
+        "#오파츠",
+        "#고고학미스터리"
+      ],
+      "script_hash": "cd406616b978aa82545877cb0ea376767c19112fba8b5da858e6a3616513f467",
+      "series_id": "ko_20261218_2241",
+      "episode_num": 3,
+      "publish_date_bdt": "2026-12-19",
+      "publish_at_utc": "2026-12-19T14:10:00+00:00",
+      "youtube_video_id": "H_GpqYNBnnk",
+      "facebook_video_id": "1843317423409827",
+      "recorded_at": "2026-12-19T08:48:50.533152+00:00"
     }
   ],
   "series_state": {
@@ -2935,9 +2960,9 @@
     },
     "ko": {
       "series_id": "ko_20261218_2241",
-      "episode": 2,
+      "episode": 3,
       "theme": "The Anachronistic 1,200-Year-Old Baghdad Silk-Road 'Magic' Light-Reflecting Bowls",
-      "updated_at": "2026-12-19T04:54:28.278033+00:00"
+      "updated_at": "2026-12-19T08:48:50.533158+00:00"
     },
     "de": {
       "series_id": "de_20261219_0730",
