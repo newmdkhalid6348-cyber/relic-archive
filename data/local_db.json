@@ -901,6 +901,13 @@
       "format_type": "short",
       "region": "auto",
       "created_at": "2026-12-19T20:06:13.231706+00:00"
+    },
+    {
+      "topic": "The 1,800-Year-Old Anomalous High-Frequency Piezoelectric Stress Sensors of Roman Britain",
+      "normalized_topic": "the 1 800 year old anomalous high frequency piezoelectric stress sensors of roman britain",
+      "format_type": "short",
+      "region": "auto",
+      "created_at": "2026-12-19T21:38:00.358327+00:00"
     }
   ],
   "videos": [
@@ -3127,6 +3134,22 @@
       "facebook_video_id": "1087685154374016",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-20T01:40:00+00:00"
+    },
+    {
+      "id": "cb27e670-d493-4b63-a426-cee203b84c92",
+      "created_at": "2026-12-19T21:55:26.180837+00:00",
+      "run_id": "20261219_2137_1f7bcc",
+      "topic": "The 3,000-Year-Old Anomalous Glass-Like 'Tektite' Ornaments of King Tutankhamun",
+      "language": "en",
+      "format_type": "short",
+      "title": "Tut’s Silica Glass: Alien Tech or Impact Relic? Part 4/5",
+      "duration_seconds": 30.62,
+      "youtube_video_id": "he0YfZGVkn8",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-20T03:10:00+00:00",
+      "facebook_video_id": "1214297687799354",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-20T03:10:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -5215,7 +5238,16 @@
     "pixabay:5245325",
     "pixabay:1029361",
     "pixabay:1346430",
-    "pixabay:4386922"
+    "pixabay:4386922",
+    "pixabay:4967176",
+    "pixabay:5487268",
+    "pixabay:5314651",
+    "pixabay:7976219",
+    "pixabay:1083248",
+    "pixabay:2137982",
+    "pixabay:7960981",
+    "pixabay:2499773",
+    "pixabay:469275"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -6242,6 +6274,14 @@
       "message": "Started 20261219_2005_18746d: The 2,000-Year-Old Complex Acoustic Resonance of Ireland's Newgrange Passage Tomb (short_3/short/pt)",
       "metadata": {},
       "created_at": "2026-12-19T20:06:13.234856+00:00"
+    },
+    {
+      "run_id": "20261219_2137_1f7bcc",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261219_2137_1f7bcc: The 1,800-Year-Old Anomalous High-Frequency Piezoelectric Stress Sensors of Roman Britain (short_3/short/en)",
+      "metadata": {},
+      "created_at": "2026-12-19T21:38:00.362700+00:00"
     }
   ]
 }

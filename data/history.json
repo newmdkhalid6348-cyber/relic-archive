@@ -3125,6 +3125,31 @@
       "youtube_video_id": "fJlnD1FVvU0",
       "facebook_video_id": "1087685154374016",
       "recorded_at": "2026-12-19T20:18:10.302325+00:00"
+    },
+    {
+      "language": "en",
+      "slot_type": "short_3",
+      "format_type": "short",
+      "topic": "The 3,000-Year-Old Anomalous Glass-Like 'Tektite' Ornaments of King Tutankhamun",
+      "normalized_title": "tut s silica glass alien tech or impact relic part 4 5",
+      "title": "Tut’s Silica Glass: Alien Tech or Impact Relic? Part 4/5",
+      "description": "🎬 Watch the full investigation here: https://www.youtube.com/watch?v=LbjQDoUhswI\n\nImagine cutting glass with 1920s precision three millennia early. King Tutankhamun’s famous scarab pectoral features a translucent yellow gemstone crafted from ultra-pure silica glass that defies known ancient Egyptian metallurgy. Mainstream historians claim it formed from a desert meteorite impact, but the flawless carving suggests a lost technological capability far beyond ancient tools.\n\nDive deeper into the forbidden archaeology behind Tutankhamun's mysterious desert glass in our full-length investigation lin",
+      "description_signature": "df2bd3d014fa00ef",
+      "hashtags": [
+        "#KingTut",
+        "#DesertGlass",
+        "#ForbiddenArchaeology",
+        "#AncientRelics",
+        "#LostTech"
+      ],
+      "script_hash": "4b7d53fb3b339ab90576124c176b536ede02c2772937a856b49a19ca3cdf105e",
+      "series_id": "en_20261218_2143",
+      "episode_num": 4,
+      "publish_date_bdt": "2026-12-20",
+      "publish_at_utc": "2026-12-20T03:10:00+00:00",
+      "youtube_video_id": "he0YfZGVkn8",
+      "facebook_video_id": "1214297687799354",
+      "recorded_at": "2026-12-19T21:55:26.177098+00:00"
     }
   ],
   "series_state": {
@@ -3148,9 +3173,9 @@
     },
     "en": {
       "series_id": "en_20261218_2143",
-      "episode": 3,
+      "episode": 4,
       "theme": "The 11,000-Year-Old Geometric Encryption of the Shigir Idol",
-      "updated_at": "2026-12-19T17:24:39.086695+00:00"
+      "updated_at": "2026-12-19T21:55:26.177110+00:00"
     },
     "ja": {
       "series_id": "ja_20261218_2213",
