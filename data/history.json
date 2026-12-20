@@ -3277,37 +3277,37 @@
       "recorded_at": "2026-12-20T07:02:18.925564+00:00"
     },
     {
-      "language": "de",
+      "language": "fr",
       "slot_type": "short_1",
       "format_type": "short",
-      "topic": "The 2,000-Year-Old Anomalous Non-Refractive Properties of the Roman Lycurgus Cup",
-      "normalized_title": "nanotechnologie der römer der lykurgbecher teil 4 5",
-      "title": "Nanotechnologie der Römer? Der Lykurgbecher | Teil 4/5",
-      "description": "Was wäre, wenn die Römer vor 2.000 Jahren bereits Nanotechnologie beherrschten, die moderne Labore vor ein Rätsel stellt? Der berühmte Lykurgbecher wechselt auf mysteriöse Weise seine Farbe von Grün zu Blutrot, je nach Lichteinfall. Erlebe die faszinierenden physikalischen Anomalien dieses antiken Meisterwerks.\n\nAbonniere Relic Archive für die unglaublichsten Rätsel der Menschheitsgeschichte und entdecke verborgene antike Technologie.\n\n#Lykurgbecher #AntikeTechnologie #VerboteneArchäologie #RömischesReich #RelicArchive",
-      "description_signature": "4e8f647c14a88d4f",
+      "topic": "The 9,000-Year-Old Submerged Monolith of the Sicilian Channel",
+      "normalized_title": "le monolithe englouti de sicile preuve d une civilisation partie",
+      "title": "Le Monolithe Englouti de Sicile : Preuve d'une civilisation ? Partie",
+      "description": "À 40 mètres sous le canal de Sicile gît un monolithe de 15 tonnes taillé avec une précision inexplicable il y a 9 000 ans. Cette structure massive, découverte par sonar, défie tout ce que nous pensions savoir sur les chasseurs-cueilleurs du Mésolithique.\n\nEst-ce le vestige d'une ingénierie oubliée capable de transporter des blocs monumentaux des millénaires avant les pyramides ? Plongez avec nous dans cette enquête archéologique sous-marine pour percer le secret de Pantelleria.\n\n#ArcheologieInterdite #MystereAntique #Sicile #CivilisationPerdue #RelicArchive",
+      "description_signature": "b43bc920a3b9f028",
       "hashtags": [
-        "#Lykurgbecher",
-        "#AntikeTechnologie",
-        "#VerboteneArchäologie",
-        "#RömischesReich",
+        "#ArcheologieInterdite",
+        "#MystereAntique",
+        "#Sicile",
+        "#CivilisationPerdue",
         "#RelicArchive"
       ],
-      "script_hash": "8e3df4758c7229eac53309416ac9afcc0720b0c38562a0de1a989e1d824a3a41",
-      "series_id": "de_20261219_0730",
-      "episode_num": 4,
+      "script_hash": "296126100f06cd4201d826e29e797b1dbf91cefc9d6e058510502fa5882896a5",
+      "series_id": "fr_20261220_0742",
+      "episode_num": 1,
       "publish_date_bdt": "2026-12-20",
-      "publish_at_utc": "2026-12-20T12:40:00+00:00",
-      "youtube_video_id": "sFoY-0VWuUY",
-      "facebook_video_id": "2090393081675968",
-      "recorded_at": "2026-12-20T07:43:40.518803+00:00"
+      "publish_at_utc": "2026-12-20T12:55:00+00:00",
+      "youtube_video_id": "fgGITU4cF6g",
+      "facebook_video_id": "1515112534134342",
+      "recorded_at": "2026-12-20T07:50:36.550417+00:00"
     }
   ],
   "series_state": {
     "fr": {
-      "series_id": "fr_20261218_1225",
-      "episode": 5,
-      "theme": "The 2,000-Year-Old Astronomical Precision of the Gundestrup Cauldron",
-      "updated_at": "2026-12-19T16:33:13.297839+00:00"
+      "series_id": "fr_20261220_0742",
+      "episode": 1,
+      "theme": "The 9,000-Year-Old Submerged Monolith of the Sicilian Channel",
+      "updated_at": "2026-12-20T07:50:36.550429+00:00"
     },
     "es": {
       "series_id": "es_20261218_1425",
