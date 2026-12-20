@@ -297,3 +297,26 @@ class DatabaseClient:
         if len(logs) > 300:
             local["activity_logs"] = logs[-200:]
         self._write_local(local)
+
+    # ------------------------------------------------------------------
+    # Zero-Duplicate Comment Registry (local_db.json)
+    # ------------------------------------------------------------------
+    def is_video_commented(self, platform: str, video_id: str) -> bool:
+        key = f"{str(platform).lower()}:{str(video_id).strip()}"
+        if not video_id:
+            return False
+        local = self._read_local()
+        return key in (local.get("commented_videos") or {})
+
+    def mark_video_commented(self, platform: str, video_id: str) -> None:
+        key = f"{str(platform).lower()}:{str(video_id).strip()}"
+        if not video_id:
+            return
+        local = self._read_local()
+        reg = local.setdefault("commented_videos", {})
+        reg[key] = _utc_now_iso()
+        if len(reg) > 1200:
+            # Keep newest 900 entries
+            sorted_items = sorted(reg.items(), key=lambda kv: str(kv[1]))
+            local["commented_videos"] = dict(sorted_items[-900:])
+        self._write_local(local)

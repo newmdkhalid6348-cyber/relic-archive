@@ -1,0 +1,83 @@
+name: Relic Archive — Auto First Comments
+
+on:
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: relic-post-comments
+  cancel-in-progress: false
+
+jobs:
+  post-first-comments:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+
+      - name: Install Python dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Process pending first comments
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+          YOUTUBE_REFRESH_TOKEN_ES: ${{ secrets.YOUTUBE_REFRESH_TOKEN_ES }}
+          YOUTUBE_REFRESH_TOKEN_DE: ${{ secrets.YOUTUBE_REFRESH_TOKEN_DE }}
+          YOUTUBE_REFRESH_TOKEN_FR: ${{ secrets.YOUTUBE_REFRESH_TOKEN_FR }}
+          YOUTUBE_REFRESH_TOKEN_PT: ${{ secrets.YOUTUBE_REFRESH_TOKEN_PT }}
+          YOUTUBE_REFRESH_TOKEN_JA: ${{ secrets.YOUTUBE_REFRESH_TOKEN_JA }}
+          YOUTUBE_REFRESH_TOKEN_KO: ${{ secrets.YOUTUBE_REFRESH_TOKEN_KO }}
+          YOUTUBE_PLAYLIST_ID: ${{ secrets.YOUTUBE_PLAYLIST_ID }}
+          YOUTUBE_PLAYLIST_ID_ES: ${{ secrets.YOUTUBE_PLAYLIST_ID_ES }}
+          YOUTUBE_PLAYLIST_ID_DE: ${{ secrets.YOUTUBE_PLAYLIST_ID_DE }}
+          YOUTUBE_PLAYLIST_ID_FR: ${{ secrets.YOUTUBE_PLAYLIST_ID_FR }}
+          YOUTUBE_PLAYLIST_ID_PT: ${{ secrets.YOUTUBE_PLAYLIST_ID_PT }}
+          YOUTUBE_PLAYLIST_ID_JA: ${{ secrets.YOUTUBE_PLAYLIST_ID_JA }}
+          YOUTUBE_PLAYLIST_ID_KO: ${{ secrets.YOUTUBE_PLAYLIST_ID_KO }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_ID_ES: ${{ secrets.FB_PAGE_ID_ES }}
+          FB_PAGE_ID_DE: ${{ secrets.FB_PAGE_ID_DE }}
+          FB_PAGE_ID_FR: ${{ secrets.FB_PAGE_ID_FR }}
+          FB_PAGE_ID_PT: ${{ secrets.FB_PAGE_ID_PT }}
+          FB_PAGE_ID_JA: ${{ secrets.FB_PAGE_ID_JA }}
+          FB_PAGE_ID_KO: ${{ secrets.FB_PAGE_ID_KO }}
+          FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
+          FB_PAGE_ACCESS_TOKEN_ES: ${{ secrets.FB_PAGE_ACCESS_TOKEN_ES }}
+          FB_PAGE_ACCESS_TOKEN_DE: ${{ secrets.FB_PAGE_ACCESS_TOKEN_DE }}
+          FB_PAGE_ACCESS_TOKEN_FR: ${{ secrets.FB_PAGE_ACCESS_TOKEN_FR }}
+          FB_PAGE_ACCESS_TOKEN_PT: ${{ secrets.FB_PAGE_ACCESS_TOKEN_PT }}
+          FB_PAGE_ACCESS_TOKEN_JA: ${{ secrets.FB_PAGE_ACCESS_TOKEN_JA }}
+          FB_PAGE_ACCESS_TOKEN_KO: ${{ secrets.FB_PAGE_ACCESS_TOKEN_KO }}
+        run: python scripts/process_comments.py || true
+
+      - name: Safe git sync and push queue updates
+        run: |
+          git config user.name "Relic Archive Bot"
+          git config user.email "bot@relic-archive.local"
+          git add data/local_db.json data/pending_comments.json data/playlists_cache.json data/comment_scope_alerts.json data/recent_comments.json 2>/dev/null || true
+          if ! git diff --staged --quiet; then
+            git commit -m "chore(comments): update pending comments queue [skip ci]"
+            for i in 1 2 3; do
+              git fetch origin main || true
+              git pull --rebase -X theirs origin main || { git rebase --abort || true; git pull --no-rebase -X ours origin main; }
+              if git push; then
+                break
+              fi
+              sleep 4
+            done
+          fi

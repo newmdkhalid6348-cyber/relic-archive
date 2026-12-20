@@ -29,6 +29,15 @@ GRAPH_VIDEO_URL = f"https://graph-video.facebook.com/{GRAPH_VERSION}"
 
 _URL_RE = re.compile(r"https?://\S+|www\.\S+", re.IGNORECASE)
 _TIMESTAMP_LINE_RE = re.compile(r"^\s*(?:\d{1,2}:)?\d{1,2}:\d{2}\b")
+_CAPTION_LABEL_RE = re.compile(
+    r"^\s*(?:line\s*[12]|caption|hook|title)\s*:\s*", re.IGNORECASE | re.MULTILINE
+)
+
+
+def _strip_caption_artifacts(text: str) -> str:
+    """Remove accidental prompt-label prefixes such as 'Line 1:', 'Line 2:', or URLs."""
+    clean = _CAPTION_LABEL_RE.sub("", text or "")
+    return _URL_RE.sub("", clean).strip()
 
 
 def sanitize_youtube_title(
@@ -96,11 +105,11 @@ def sanitize_facebook_reel_caption(
     Build a strictly 2-line intriguing Facebook Reels caption with ZERO URLs/links,
     putting 4-5 localized viral #hashtags right at the start on Line 1 alongside the title.
     """
-    clean_title = _URL_RE.sub("", title or "").strip()
+    clean_title = _strip_caption_artifacts(title or "")
     clean_title = re.sub(r"#\S+", "", clean_title).strip()
     clean_title = re.sub(r"\s{2,}", " ", clean_title).strip(" -|:")
 
-    clean_desc = _URL_RE.sub("", description or "")
+    clean_desc = _strip_caption_artifacts(description or "")
     extracted_tags: list[str] = []
     seen_tags: set[str] = set()
     for tag in re.findall(r"#[^\s#]+", clean_desc):
@@ -364,8 +373,10 @@ class Publisher:
                 )
         else:
             # 16:9 horizontal videos strictly use standard horizontal /videos endpoint
+            clean_fb_title = _CAPTION_LABEL_RE.sub("", title or "").strip()
+            clean_fb_desc = _CAPTION_LABEL_RE.sub("", description or "").strip()
             result = self._publish_fb_resumable_video(
-                page_id, page_token, video_path, title, description, sched_ts
+                page_id, page_token, video_path, clean_fb_title, clean_fb_desc, sched_ts
             )
         self._api_calls_done += 1
         return result

@@ -2,15 +2,9 @@ name: Relic Archive — Alternating Long Videos Factory
 
 on:
   schedule:
-    # 6h early pre-rendering (UTC) for BDT country prime-time Long Videos
-    # Sat/Mon/Wed/Fri (BDT) = 8-12m medium | Sun/Tue/Thu (BDT) = 30-40m deep_dive
-    - cron: '40 5 * * *'  # ja long (11:40 BDT render -> 17:40 BDT pub)
-    - cron: '10 6 * * *'  # ko long (12:10 BDT render -> 18:10 BDT pub)
-    - cron: '40 13 * * *' # de long (19:40 BDT render -> 01:40 BDT pub)
-    - cron: '55 13 * * *' # fr long (19:55 BDT render -> 01:55 BDT pub)
-    - cron: '40 15 * * *' # es long (21:40 BDT render -> 03:40 BDT pub)
-    - cron: '40 17 * * *' # pt long (23:40 BDT render -> 05:40 BDT pub)
-    - cron: '10 19 * * *' # en long (01:10 BDT render -> 07:10 BDT pub)
+    # Batch 3: Daily Long Video (8-12m or 30-40m alternating) across all 7 languages
+    # 12:30 PM BST = 06:30 UTC -> 1 Telegram summary per batch
+    - cron: '30 6 * * *'
   workflow_dispatch:
     inputs:
       mode:
@@ -23,9 +17,9 @@ on:
           - medium
           - deep_dive
       language:
-        description: 'Language (or all)'
+        description: 'Language (all = 7-channel batch)'
         required: true
-        default: 'en'
+        default: 'all'
         type: choice
         options:
           - all
@@ -54,6 +48,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: relic-long-batch
+  cancel-in-progress: false
+
 jobs:
   resolve-language:
     runs-on: ubuntu-latest
@@ -66,16 +64,7 @@ jobs:
           import os
           cron = "${{ github.event.schedule }}"
           manual_lang = "${{ github.event.inputs.language }}"
-          CRON_LANG = {
-            "40 5 * * *": "ja",
-            "10 6 * * *": "ko",
-            "40 13 * * *": "de",
-            "55 13 * * *": "fr",
-            "40 15 * * *": "es",
-            "40 17 * * *": "pt",
-            "10 19 * * *": "en",
-          }
-          lang = CRON_LANG.get(cron, manual_lang or "en")
+          lang = "all" if cron else (manual_lang or "all")
           with open(os.environ["GITHUB_OUTPUT"], "a") as f:
             f.write(f"language={lang}\n")
           EOF
@@ -114,8 +103,10 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
-      - name: Run Alternating Long Video Factory (${{ needs.resolve-language.outputs.language }})
+      - name: Run Alternating Long Video Batch (${{ needs.resolve-language.outputs.language }})
         env:
+          API_JITTER_MIN_SEC: "15"
+          API_JITTER_MAX_SEC: "35"
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}

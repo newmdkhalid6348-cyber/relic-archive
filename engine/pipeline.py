@@ -10,6 +10,7 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any, Dict, List, Optional
+from zoneinfo import ZoneInfo
 
 import requests
 
@@ -318,9 +319,9 @@ def run_pipeline(
         )
 
         summary_lines = [
-            f"⏰ <b>PRE-SCHEDULED ({slot_name.upper()} / {format_type.upper()}) READY!</b>",
-            f"🎯 Launch: {first_pub_bst.strftime('%I:%M %p')} BST ({first_pub_utc.strftime('%I:%M %p')} UTC)",
-            f"✨ {len(rendered)} Channel(s) Locked &amp; Subtitled!",
+            f"⏰ <b>BATCH ({slot_name.upper()} / {format_type.upper()}) SCHEDULED!</b>",
+            f"🎯 First Launch: {first_pub_bst.strftime('%I:%M %p')} BST ({first_pub_utc.strftime('%H:%M')} UTC)",
+            f"✨ {len(rendered)} Channel(s) / {len(rendered) * 2} Platforms Locked!",
             "",
             f"📌 Title: {display_title}",
             f"⏱ Duration: {dur_str}",
@@ -425,15 +426,21 @@ def run_pipeline(
             )
 
             pub_bst = item["publish_at"].astimezone(BDT_TZ).strftime("%I:%M %p BST")
+            tz_name = ch.get("iana_timezone")
+            if tz_name:
+                pub_local = item["publish_at"].astimezone(ZoneInfo(str(tz_name))).strftime("%I:%M %p %Z")
+                time_label = f"{pub_local} | {pub_bst}"
+            else:
+                time_label = pub_bst
             yt_link = yt_info.get("url") or yt_info.get("status", "n/a")
             fb_link = fb_info.get("url") or fb_info.get("status", "n/a")
             funnel_note = ""
             if slot_name == "short_3" and item["linked_long"] and item["linked_long"].get("youtube_video_id"):
                 funnel_note = f"\n  🔗 Funnel Long: https://www.youtube.com/watch?v={item['linked_long']['youtube_video_id']}"
             summary_lines.append(
-                f"🌐 <b>[{ch['language'].upper()}]</b> ({pub_bst}):\n"
-                f"  🔴 YouTube: {yt_link}\n"
-                f"  🔵 Facebook: {fb_link}{funnel_note}\n"
+                f"🌐 <b>[{ch['language'].upper()}]</b> ({time_label}):\n"
+                f"  🔴 YT: {yt_link}\n"
+                f"  🔵 FB: {fb_link}{funnel_note}\n"
             )
 
         send_telegram_summary("\n".join(summary_lines))

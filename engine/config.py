@@ -10,6 +10,7 @@ from dataclasses import dataclass
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any, Dict, List, Optional
+from zoneinfo import ZoneInfo
 
 from dotenv import load_dotenv
 
@@ -229,10 +230,22 @@ def compute_prime_publish_time_utc(
     now_utc: Optional[datetime] = None,
 ) -> datetime:
     """
-    Compute the exact country prime-time UTC publish timestamp for (channel, slot_type)
-    from `prime_schedule_bdt` (rendered ~6 hours early).
+    Compute the exact DST-aware UTC publish timestamp for (channel, slot_type)
+    from `iana_timezone` + `prime_schedule_local` (falling back to `prime_schedule_bdt`).
+    If target local time is already within 35 min or past, rolls safely to tomorrow's slot.
     """
     now = (now_utc or datetime.now(timezone.utc)).astimezone(timezone.utc)
+    tz_name = channel.get("iana_timezone")
+    local_hhmm = (channel.get("prime_schedule_local") or {}).get(slot_type)
+    if tz_name and local_hhmm:
+        local_tz = ZoneInfo(str(tz_name))
+        now_local = now.astimezone(local_tz)
+        hh, mm = (int(p) for p in str(local_hhmm).split(":"))
+        target_local = now_local.replace(hour=hh, minute=mm, second=0, microsecond=0)
+        if target_local <= now_local + timedelta(minutes=35):
+            target_local += timedelta(days=1)
+        return target_local.astimezone(timezone.utc)
+
     now_bdt = now.astimezone(BDT_TZ)
     bdt_hhmm = (channel.get("prime_schedule_bdt") or {}).get(slot_type)
     if not bdt_hhmm:
@@ -240,7 +253,7 @@ def compute_prime_publish_time_utc(
 
     hh, mm = (int(p) for p in bdt_hhmm.split(":"))
     target_bdt = now_bdt.replace(hour=hh, minute=mm, second=0, microsecond=0)
-    if target_bdt <= now_bdt + timedelta(minutes=30):
+    if target_bdt <= now_bdt + timedelta(minutes=35):
         target_bdt += timedelta(days=1)
     return target_bdt.astimezone(timezone.utc)
 

@@ -1,8 +1,6 @@
 name: Relic Archive — Post Scheduled First Comments
 
 on:
-  schedule:
-    - cron: '17 * * * *'
   workflow_dispatch:
 
 permissions:
@@ -49,6 +47,13 @@ jobs:
           YOUTUBE_PLAYLIST_ID_PT: ${{ secrets.YOUTUBE_PLAYLIST_ID_PT }}
           YOUTUBE_PLAYLIST_ID_JA: ${{ secrets.YOUTUBE_PLAYLIST_ID_JA }}
           YOUTUBE_PLAYLIST_ID_KO: ${{ secrets.YOUTUBE_PLAYLIST_ID_KO }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_ID_ES: ${{ secrets.FB_PAGE_ID_ES }}
+          FB_PAGE_ID_DE: ${{ secrets.FB_PAGE_ID_DE }}
+          FB_PAGE_ID_FR: ${{ secrets.FB_PAGE_ID_FR }}
+          FB_PAGE_ID_PT: ${{ secrets.FB_PAGE_ID_PT }}
+          FB_PAGE_ID_JA: ${{ secrets.FB_PAGE_ID_JA }}
+          FB_PAGE_ID_KO: ${{ secrets.FB_PAGE_ID_KO }}
           FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
           FB_PAGE_ACCESS_TOKEN_ES: ${{ secrets.FB_PAGE_ACCESS_TOKEN_ES }}
           FB_PAGE_ACCESS_TOKEN_DE: ${{ secrets.FB_PAGE_ACCESS_TOKEN_DE }}
@@ -62,7 +67,7 @@ jobs:
         run: |
           git config user.name "Relic Archive Bot"
           git config user.email "bot@relic-archive.local"
-          git add data/pending_comments.json data/playlists_cache.json data/comment_scope_alerts.json data/recent_comments.json 2>/dev/null || true
+          git add data/local_db.json data/pending_comments.json data/playlists_cache.json data/comment_scope_alerts.json data/recent_comments.json 2>/dev/null || true
           if ! git diff --staged --quiet; then
             git commit -m "chore(comments): update pending comments queue [skip ci]"
             for i in 1 2 3; do

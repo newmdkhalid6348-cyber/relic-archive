@@ -18,7 +18,8 @@ from google.auth.transport.requests import Request
 from google.oauth2.credentials import Credentials
 from googleapiclient.discovery import build
 
-from engine.config import BASE_DIR, get_channels
+from engine.config import BASE_DIR, LOCAL_DB_PATH, get_channels
+from engine.db import DatabaseClient
 from engine.playlists import get_cached_playlist_url
 
 logger = logging.getLogger(__name__)
@@ -452,6 +453,13 @@ def enqueue_pending_comment(
 
     try:
         with _QUEUE_LOCK:
+            db_client = (
+                DatabaseClient(local_path=LOCAL_DB_PATH, use_supabase=False)
+                if queue_path == PENDING_COMMENTS_PATH
+                else None
+            )
+            if db_client and db_client.is_video_commented(plat, str(video_id).strip()):
+                return False
             queue = load_pending_comments(queue_path)
             if any(
                 q.get("platform") == plat and q.get("video_id") == str(video_id).strip()
@@ -837,6 +845,11 @@ def process_pending_comments(
     now = now_utc or datetime.now(timezone.utc)
     channels_by_lang = {c["language"]: c for c in get_channels("all")}
     completed_keys: List[str] = []
+    db_client = (
+        DatabaseClient(local_path=LOCAL_DB_PATH, use_supabase=False)
+        if queue_path == PENDING_COMMENTS_PATH
+        else None
+    )
 
     with _QUEUE_LOCK:
         try:
@@ -867,6 +880,13 @@ def process_pending_comments(
                 stats["removed"] += 1
                 continue
 
+            # Zero-duplicate lock from local_db.json
+            if db_client and db_client.is_video_commented(plat, vid):
+                logger.info("DB duplicate guard: %s/%s (%s) already commented — cleaning from queue.", plat, lang, vid)
+                stats["removed"] += 1
+                completed_keys.append(f"{plat}:{vid}")
+                continue
+
             # Auto-cleanup after 72 hours past publish_at_utc
             if now - pub_dt >= timedelta(hours=72):
                 stats["expired"] += 1
@@ -894,6 +914,11 @@ def process_pending_comments(
                     continue
                 stats["posted"] += 1
                 completed_keys.append(f"{plat}:{vid}")
+                if db_client:
+                    try:
+                        db_client.mark_video_commented(plat, vid)
+                    except Exception:
+                        pass
             except Exception as exc:
                 safe_err = _scrub_secret_like_text(str(exc))
                 is_still_pending = any(

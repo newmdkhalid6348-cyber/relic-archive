@@ -62,20 +62,38 @@ def test_seven_channels_configured() -> None:
     langs = {c["language"] for c in all_ch}
     assert langs == {"en", "es", "de", "fr", "pt", "ja", "ko"}
     for ch in all_ch:
-        assert set(ch["prime_schedule_bdt"].keys()) == {"short_1", "short_2", "long", "short_3"}
+        assert set(ch["prime_schedule_local"].keys()) == {"short_1", "short_2", "long", "short_3"}
+        assert ch.get("iana_timezone")
 
 
 def test_country_prime_time_six_hour_early_conversion() -> None:
     channels = {c["language"]: c for c in get_channels("all")}
-    # Japanese short_1: Render 21:40 UTC (03:40 BDT) -> Publish 03:40 UTC (09:40 BDT)
-    now_ja = datetime(2026, 12, 13, 21, 40, tzinfo=timezone.utc)
+    # Japanese short_1: Render 17:00 UTC (23:00 BDT) -> Publish 08:00 Asia/Tokyo = 23:00 UTC
+    now_ja = datetime(2026, 12, 20, 17, 0, tzinfo=timezone.utc)
     pub_ja = compute_prime_publish_time_utc(channels["ja"], "short_1", now_utc=now_ja)
-    assert pub_ja == datetime(2026, 12, 14, 3, 40, tzinfo=timezone.utc)
+    assert pub_ja == datetime(2026, 12, 20, 23, 0, tzinfo=timezone.utc)
 
-    # German long: Render 13:40 UTC (19:40 BDT) -> Publish 19:40 UTC (01:40 BDT)
-    now_de = datetime(2026, 12, 14, 13, 40, tzinfo=timezone.utc)
+    # US/EN short_1: winter EST (UTC-5) 09:00 = 14:00 UTC vs summer EDT (UTC-4) 09:00 = 13:00 UTC (auto-DST!)
+    pub_en_winter = compute_prime_publish_time_utc(
+        channels["en"], "short_1", now_utc=datetime(2026, 12, 20, 1, 30, tzinfo=timezone.utc)
+    )
+    assert pub_en_winter == datetime(2026, 12, 20, 14, 0, tzinfo=timezone.utc)
+
+    pub_en_summer = compute_prime_publish_time_utc(
+        channels["en"], "short_1", now_utc=datetime(2026, 7, 15, 1, 30, tzinfo=timezone.utc)
+    )
+    assert pub_en_summer == datetime(2026, 7, 15, 13, 0, tzinfo=timezone.utc)
+
+    # German long: winter CET (UTC+1) 17:00 = 16:00 UTC
+    now_de = datetime(2026, 12, 20, 6, 30, tzinfo=timezone.utc)
     pub_de = compute_prime_publish_time_utc(channels["de"], "long", now_utc=now_de)
-    assert pub_de == datetime(2026, 12, 14, 19, 40, tzinfo=timezone.utc)
+    assert pub_de == datetime(2026, 12, 20, 16, 0, tzinfo=timezone.utc)
+
+    # Near-term slot within <=35m (Batch 4 at 11:30 UTC vs JP short_3 12:00 UTC) rolls safely to next day
+    pub_jp_s3 = compute_prime_publish_time_utc(
+        channels["ja"], "short_3", now_utc=datetime(2026, 12, 20, 11, 30, tzinfo=timezone.utc)
+    )
+    assert pub_jp_s3 == datetime(2026, 12, 21, 12, 0, tzinfo=timezone.utc)
 
 
 def test_alternating_long_video_rotation_by_bdt_day() -> None:
@@ -97,11 +115,11 @@ def test_legacy_slot_and_mode_resolution() -> None:
         "asia",
     )
     channels = {c["language"]: c for c in get_channels("all")}
-    # Slot long on Monday BDT target (2026-12-14 17:40 BDT = 11:40 UTC) -> medium
+    # Slot long on Monday Dec 14 2026 target (15:00 BDT = Mon -> medium)
     slot, mode, _ = resolve_slot_and_mode(
         "auto",
         "all",
-        datetime(2026, 12, 14, 5, 40, tzinfo=timezone.utc),
+        datetime(2026, 12, 14, 6, 30, tzinfo=timezone.utc),
         slot_arg="long",
         channel=channels["ja"],
     )
@@ -866,6 +884,23 @@ def test_48h_catchup_scan_and_72h_auto_cleanup(tmp_path: Path) -> None:
         )
     assert stats2["catchup_added"] == 0
     assert not mock_yt2.called and not mock_fb2.called
+
+
+def test_strip_line1_caption_bug_and_db_comment_lock(tmp_path: Path) -> None:
+    cap = sanitize_facebook_reel_caption(
+        "Line 1: Hidden Gear Found in Egypt",
+        "Line 2: Why did ancient builders seal this chamber?\n#Relic #AncientTech #Egypt #History #Mystery",
+        language="en",
+    )
+    assert "Line 1:" not in cap
+    assert "Line 2:" not in cap
+    assert "Hidden Gear Found in Egypt" in cap.splitlines()[0]
+
+    db = DatabaseClient(local_path=tmp_path / "local_db.json", use_supabase=False)
+    assert not db.is_video_commented("youtube", "yt_lock_1")
+    db.mark_video_commented("youtube", "yt_lock_1")
+    assert db.is_video_commented("youtube", "yt_lock_1")
+
 
 
 

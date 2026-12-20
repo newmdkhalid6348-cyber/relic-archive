@@ -2,26 +2,10 @@ name: Relic Archive — Shorts & Reels Factory
 
 on:
   schedule:
-    # 6h early pre-rendering (UTC) for BDT country prime-time Shorts #1, #2, #3
-    - cron: '40 21 * * *' # ja short_1 (03:40 BDT render -> 09:40 BDT pub)
-    - cron: '10 22 * * *' # ko short_1 (04:10 BDT render -> 10:10 BDT pub)
-    - cron: '40 3 * * *'  # ja short_2 (09:40 BDT render -> 15:40 BDT pub)
-    - cron: '10 4 * * *'  # ko short_2 (10:10 BDT render -> 16:10 BDT pub)
-    - cron: '40 6 * * *'  # de short_1 (12:40 BDT render -> 18:40 BDT pub)
-    - cron: '55 6 * * *'  # fr short_1 (12:55 BDT render -> 18:55 BDT pub)
-    - cron: '10 7 * * *'  # es short_1 (13:10 BDT render -> 19:10 BDT pub)
-    - cron: '40 7 * * *'  # ja short_3 (13:40 BDT render -> 19:40 BDT pub)
-    - cron: '10 8 * * *'  # ko short_3 (14:10 BDT render -> 20:10 BDT pub)
-    - cron: '40 9 * * *'  # pt short_1 (15:40 BDT render -> 21:40 BDT pub)
-    - cron: '40 11 * * *' # de short_2 + en short_1 (17:40 BDT render -> 23:40 BDT pub)
-    - cron: '55 11 * * *' # fr short_2 (17:55 BDT render -> 23:55 BDT pub)
-    - cron: '40 13 * * *' # es short_2 (19:40 BDT render -> 01:40 BDT pub)
-    - cron: '40 15 * * *' # de short_3 + pt short_2 (21:40 BDT render -> 03:40 BDT pub)
-    - cron: '55 15 * * *' # fr short_3 (21:55 BDT render -> 03:55 BDT pub)
-    - cron: '40 16 * * *' # en short_2 (22:40 BDT render -> 04:40 BDT pub)
-    - cron: '40 18 * * *' # es short_3 (00:40 BDT render -> 06:40 BDT pub)
-    - cron: '40 19 * * *' # pt short_3 (01:40 BDT render -> 07:40 BDT pub)
-    - cron: '10 21 * * *' # en short_3 (03:10 BDT render -> 09:10 BDT pub)
+    # 3 Daily Render Batches (all 7 languages per batch -> 1 Telegram summary per batch)
+    - cron: '0 17 * * *'  # Batch 1: Short #1 (11:00 PM BST render)
+    - cron: '30 1 * * *'  # Batch 2: Short #2 (07:30 AM BST render)
+    - cron: '30 11 * * *' # Batch 4: Short #3 (05:30 PM BST render)
   workflow_dispatch:
     inputs:
       slot:
@@ -34,9 +18,9 @@ on:
           - short_2
           - short_3
       language:
-        description: 'Language (or all)'
+        description: 'Language (all = 7-channel batch)'
         required: true
-        default: 'en'
+        default: 'all'
         type: choice
         options:
           - all
@@ -65,56 +49,42 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: relic-shorts-${{ github.event.schedule || github.event.inputs.slot || 'manual' }}
+  cancel-in-progress: false
+
 jobs:
-  resolve-targets:
+  resolve-batch:
     runs-on: ubuntu-latest
     outputs:
-      targets: ${{ steps.map.outputs.targets }}
+      slot: ${{ steps.map.outputs.slot }}
+      language: ${{ steps.map.outputs.language }}
     steps:
       - id: map
         run: |
           python3 - << 'EOF'
-          import json, os
+          import os
           cron = "${{ github.event.schedule }}"
-          manual_lang = "${{ github.event.inputs.language }}"
-          manual_slot = "${{ github.event.inputs.slot }}"
-          CRON_MAP = {
-            "40 21 * * *": [{"language": "ja", "slot": "short_1"}],
-            "10 22 * * *": [{"language": "ko", "slot": "short_1"}],
-            "40 3 * * *":  [{"language": "ja", "slot": "short_2"}],
-            "10 4 * * *":  [{"language": "ko", "slot": "short_2"}],
-            "40 6 * * *":  [{"language": "de", "slot": "short_1"}],
-            "55 6 * * *":  [{"language": "fr", "slot": "short_1"}],
-            "10 7 * * *":  [{"language": "es", "slot": "short_1"}],
-            "40 7 * * *":  [{"language": "ja", "slot": "short_3"}],
-            "10 8 * * *":  [{"language": "ko", "slot": "short_3"}],
-            "40 9 * * *":  [{"language": "pt", "slot": "short_1"}],
-            "40 11 * * *": [{"language": "de", "slot": "short_2"}, {"language": "en", "slot": "short_1"}],
-            "55 11 * * *": [{"language": "fr", "slot": "short_2"}],
-            "40 13 * * *": [{"language": "es", "slot": "short_2"}],
-            "40 15 * * *": [{"language": "de", "slot": "short_3"}, {"language": "pt", "slot": "short_2"}],
-            "55 15 * * *": [{"language": "fr", "slot": "short_3"}],
-            "40 16 * * *": [{"language": "en", "slot": "short_2"}],
-            "40 18 * * *": [{"language": "es", "slot": "short_3"}],
-            "40 19 * * *": [{"language": "pt", "slot": "short_3"}],
-            "10 21 * * *": [{"language": "en", "slot": "short_3"}],
+          CRON_SLOT = {
+            "0 17 * * *": "short_1",
+            "30 1 * * *": "short_2",
+            "30 11 * * *": "short_3",
           }
-          if cron in CRON_MAP:
-            targets = CRON_MAP[cron]
+          if cron in CRON_SLOT:
+            slot = CRON_SLOT[cron]
+            lang = "all"
           else:
-            targets = [{"language": manual_lang or "en", "slot": manual_slot or "short_1"}]
+            slot = "${{ github.event.inputs.slot }}" or "short_1"
+            lang = "${{ github.event.inputs.language }}" or "all"
           with open(os.environ["GITHUB_OUTPUT"], "a") as f:
-            f.write(f"targets={json.dumps(targets)}\n")
+            f.write(f"slot={slot}\n")
+            f.write(f"language={lang}\n")
           EOF
 
   render-and-schedule-shorts:
-    needs: resolve-targets
+    needs: resolve-batch
     runs-on: ubuntu-latest
-    timeout-minutes: 180
-    strategy:
-      fail-fast: false
-      matrix:
-        target: ${{ fromJson(needs.resolve-targets.outputs.targets) }}
+    timeout-minutes: 240
     steps:
       - name: Free disk space if under 18GB
         run: |
@@ -145,8 +115,10 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
-      - name: Run Shorts & Reels Factory (${{ matrix.target.language }} / ${{ matrix.target.slot }})
+      - name: Run Shorts & Reels Batch (${{ needs.resolve-batch.outputs.slot }} / ${{ needs.resolve-batch.outputs.language }})
         env:
+          API_JITTER_MIN_SEC: "15"
+          API_JITTER_MAX_SEC: "35"
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
@@ -184,9 +156,9 @@ jobs:
           TOPIC="${{ github.event.inputs.topic || '' }}"
           PLATFORM="${{ github.event.inputs.platform || 'all' }}"
           if [ -n "$TOPIC" ]; then
-            python scripts/run_factory.py --mode short --slot "${{ matrix.target.slot }}" --language "${{ matrix.target.language }}" --platform "$PLATFORM" --topic "$TOPIC"
+            python scripts/run_factory.py --mode short --slot "${{ needs.resolve-batch.outputs.slot }}" --language "${{ needs.resolve-batch.outputs.language }}" --platform "$PLATFORM" --topic "$TOPIC"
           else
-            python scripts/run_factory.py --mode short --slot "${{ matrix.target.slot }}" --language "${{ matrix.target.language }}" --platform "$PLATFORM"
+            python scripts/run_factory.py --mode short --slot "${{ needs.resolve-batch.outputs.slot }}" --language "${{ needs.resolve-batch.outputs.language }}" --platform "$PLATFORM"
           fi
           python scripts/process_comments.py || true
 
