@@ -3250,6 +3250,31 @@
       "youtube_video_id": "txxb5aw1iR0",
       "facebook_video_id": "1868277021527428",
       "recorded_at": "2026-12-20T04:55:38.110744+00:00"
+    },
+    {
+      "language": "ja",
+      "slot_type": "long",
+      "format_type": "deep_dive",
+      "topic": "The 3,500-Year-Old 'Enigmatic' Linear A Tablets of Crete",
+      "normalized_title": "もし古代クレタの未解読文字が高度な情報圧縮システムだったら 線文字aの謎",
+      "title": "もし古代クレタの未解読文字が高度な情報圧縮システムだったら？線文字Aの謎",
+      "description": "今から約3,500年前、エーゲ海のミノーパ文化で突如として使用され、そして忽然と姿を消した未解読の文字「線文字A」。現代のスーパーコンピュータによる解析でも未だに解読の糸口すら掴めないこの粘土板は、単なる記録媒体を超えた未知の情報圧縮システムだったのでしょうか。もしこれが現代の暗号理論やデータ圧縮の概念を先取りしていたとしたら、古代ミノア人が遺したメッセージの真の意味とは何なのか。最先端の考古学と情報科学の視点から、失われた文明の深淵に迫る歴史ミステリー・ドキュメンタリー。\n\n#線文字A #古代文明 #オーパーツ #ミノーパ文明 #歴史の謎",
+      "description_signature": "c1e3769a8fccd806",
+      "hashtags": [
+        "#線文字A",
+        "#古代文明",
+        "#オーパーツ",
+        "#ミノーパ文明",
+        "#歴史の謎"
+      ],
+      "script_hash": "91ea05b36837ed06fe1021e9a3ef9d517185ab8f54c804a453dba3435c6a06be",
+      "series_id": null,
+      "episode_num": null,
+      "publish_date_bdt": "2026-12-20",
+      "publish_at_utc": "2026-12-20T11:40:00+00:00",
+      "youtube_video_id": "iZF8SLb7ndg",
+      "facebook_video_id": "1884140315956290",
+      "recorded_at": "2026-12-20T07:02:18.925564+00:00"
     }
   ],
   "series_state": {
