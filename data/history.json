@@ -3225,6 +3225,31 @@
       "youtube_video_id": "7M1Ouv8TlGo",
       "facebook_video_id": "1808426190216656",
       "recorded_at": "2026-12-20T04:26:48.892736+00:00"
+    },
+    {
+      "language": "ko",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The 2,000-Year-Old Mysterious Magnetic Lodestone Turtles of Han Dynasty China",
+      "normalized_title": "현대 나침반의 원점 2 000년 전 한나라 자기 거북이의 비밀 5부 5부",
+      "title": "현대 나침반의 원점? 2,000년 전 한나라 자기 거북이의 비밀 (5부/5부)",
+      "description": "2,000년 전, 한나라 시대의 유물 속에 숨겨진 정밀한 자기 감지 기술. 현대의 최첨단 센서가 도달하지 못한 고대의 자석 배치 원리는 무엇이었을까요? 잃어버린 기술의 흔적을 추적합니다.\n\n이 작은 유물이 현대 공학의 시초인지, 아니면 잊힌 문명의 유산인지 탐구합니다. 고대 중국의 자기 기술이 현대에 던지는 질문을 확인하세요.\n\n#고대미스터리 #자기거북이 #한나라유물 #잊힌기술 #렐릭아카이브",
+      "description_signature": "e50bb57af38bc114",
+      "hashtags": [
+        "#고대미스터리",
+        "#자기거북이",
+        "#한나라유물",
+        "#잊힌기술",
+        "#렐릭아카이브"
+      ],
+      "script_hash": "6dff052d9fd37dedff71151468be679aa1b6d120d865d3107dfc1c8fe91ed35e",
+      "series_id": "ko_20261218_2241",
+      "episode_num": 5,
+      "publish_date_bdt": "2026-12-20",
+      "publish_at_utc": "2026-12-20T10:10:00+00:00",
+      "youtube_video_id": "txxb5aw1iR0",
+      "facebook_video_id": "1868277021527428",
+      "recorded_at": "2026-12-20T04:55:38.110744+00:00"
     }
   ],
   "series_state": {
@@ -3260,9 +3285,9 @@
     },
     "ko": {
       "series_id": "ko_20261218_2241",
-      "episode": 4,
+      "episode": 5,
       "theme": "The Anachronistic 1,200-Year-Old Baghdad Silk-Road 'Magic' Light-Reflecting Bowls",
-      "updated_at": "2026-12-19T22:52:49.269379+00:00"
+      "updated_at": "2026-12-20T04:55:38.110756+00:00"
     },
     "de": {
       "series_id": "de_20261219_0730",

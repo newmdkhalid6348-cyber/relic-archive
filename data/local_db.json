@@ -929,6 +929,13 @@
       "format_type": "short",
       "region": "auto",
       "created_at": "2026-12-20T04:20:19.942960+00:00"
+    },
+    {
+      "topic": "The 2,000-Year-Old Mysterious Magnetic Lodestone Turtles of Han Dynasty China",
+      "normalized_topic": "the 2 000 year old mysterious magnetic lodestone turtles of han dynasty china",
+      "format_type": "short",
+      "region": "auto",
+      "created_at": "2026-12-20T04:44:46.986738+00:00"
     }
   ],
   "videos": [
@@ -3219,6 +3226,22 @@
       "facebook_video_id": "1808426190216656",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-20T09:40:00+00:00"
+    },
+    {
+      "id": "4d9253bd-4f90-4f8d-aeab-b604d7b2d5e3",
+      "created_at": "2026-12-20T04:55:38.113581+00:00",
+      "run_id": "20261220_0444_0753a6",
+      "topic": "The 2,000-Year-Old Mysterious Magnetic Lodestone Turtles of Han Dynasty China",
+      "language": "ko",
+      "format_type": "short",
+      "title": "현대 나침반의 원점? 2,000년 전 한나라 자기 거북이의 비밀 (5부/5부)",
+      "duration_seconds": 37.63,
+      "youtube_video_id": "txxb5aw1iR0",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-20T10:10:00+00:00",
+      "facebook_video_id": "1868277021527428",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-20T10:10:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -5342,7 +5365,17 @@
     "pixabay:453783",
     "pixabay:165001",
     "pixabay:2889665",
-    "pixabay:7433863"
+    "pixabay:7433863",
+    "pixabay:2689912",
+    "pixabay:8859842",
+    "pixabay:8199770",
+    "pixabay:10138042",
+    "pixabay:2830670",
+    "pixabay:6340809",
+    "pixabay:7757101",
+    "pixabay:7741260",
+    "pixabay:2594328",
+    "pixabay:7669435"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -6401,6 +6434,14 @@
       "message": "Started 20261220_0420_9ae05b: The 1,800-Year-Old Nanoscale Thermal Coating of Roman Asbestos Cremation Cloths (short_2/short/ja)",
       "metadata": {},
       "created_at": "2026-12-20T04:20:19.993530+00:00"
+    },
+    {
+      "run_id": "20261220_0444_0753a6",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261220_0444_0753a6: The 2,000-Year-Old Mysterious Magnetic Lodestone Turtles of Han Dynasty China (short_2/short/ko)",
+      "metadata": {},
+      "created_at": "2026-12-20T04:44:46.990167+00:00"
     }
   ]
 }
