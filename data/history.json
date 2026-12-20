@@ -3325,6 +3325,31 @@
       "youtube_video_id": "oJQiHMQirgI",
       "facebook_video_id": "929588763514964",
       "recorded_at": "2026-12-20T08:57:05.662158+00:00"
+    },
+    {
+      "language": "pt",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 2,300-Year-Old Mirror-Polished Subterranean Granite of India's Barabar Caves",
+      "normalized_title": "e se lasers criaram as cavernas de barabar parte 5 5",
+      "title": "E se Lasers Criaram as Cavernas de Barabar? Parte 5/5",
+      "description": "O granito polido das Cavernas de Barabar na Índia desafia a engenharia moderna. Como uma civilização de 2.300 anos atrás alcançou precisão óptica sem ferramentas de alta tecnologia?\n\nAnalisamos a incrível acústica e o brilho impossível que continuam intrigando arqueólogos no mundo inteiro.\n\n#CavernasDeBarabar #ArqueologiaProibida #GranitoPolido #MisteriosDaIndia #TecnologiaPerdida",
+      "description_signature": "941b4905153b459c",
+      "hashtags": [
+        "#CavernasDeBarabar",
+        "#ArqueologiaProibida",
+        "#GranitoPolido",
+        "#MisteriosDaIndia",
+        "#TecnologiaPerdida"
+      ],
+      "script_hash": "ab37369a982989f3a1df56c78bf648157492d252ad44587a035c368bea4f73c9",
+      "series_id": "pt_20261218_2017",
+      "episode_num": 5,
+      "publish_date_bdt": "2026-12-20",
+      "publish_at_utc": "2026-12-20T15:40:00+00:00",
+      "youtube_video_id": "XIz-4AY-Cso",
+      "facebook_video_id": "1705968810875923",
+      "recorded_at": "2026-12-20T10:23:50.992630+00:00"
     }
   ],
   "series_state": {
@@ -3342,9 +3367,9 @@
     },
     "pt": {
       "series_id": "pt_20261218_2017",
-      "episode": 4,
+      "episode": 5,
       "theme": "The 6,000-Year-Old Undeciphered Inga Stone Celestial Map",
-      "updated_at": "2026-12-19T20:18:10.302337+00:00"
+      "updated_at": "2026-12-20T10:23:50.992637+00:00"
     },
     "en": {
       "series_id": "en_20261218_2143",
