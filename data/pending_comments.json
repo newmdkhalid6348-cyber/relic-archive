@@ -1,1 +1,65 @@
-[]
+[
+  {
+    "id": "e56f8def9d12",
+    "platform": "facebook",
+    "lang": "ja",
+    "video_id": "1176036591900388",
+    "publish_at_utc": "2026-12-21T03:45:00+00:00",
+    "comment_text": "光の透過で色が変化する70ナノメートルの金銀粒子調合は、当時の技術で偶然出来たと思いますか？それとも未知の理論があったのでしょうか？",
+    "retry_count": 0
+  },
+  {
+    "id": "c4c074820390",
+    "platform": "facebook",
+    "lang": "ko",
+    "video_id": "1219315597450716",
+    "publish_at_utc": "2026-12-21T04:15:00+00:00",
+    "comment_text": "리쿠르고스 컵의 나노 입자 비율이 현대 기술과 거의 일치한다는 점을 고려할 때, 당시 로마인들이 입자 단위의 조작 기술을 어떻게 알고 있었을까요? 여러분은 이것이 고대 지식의 전승인지, 아니면 잊혀진 기술의 재발견인지 궁금합니다.",
+    "retry_count": 0
+  },
+  {
+    "id": "a3c6cda52158",
+    "platform": "facebook",
+    "lang": "de",
+    "video_id": "2293937234526453",
+    "publish_at_utc": "2026-12-21T08:00:00+00:00",
+    "comment_text": "Glaubt ihr, die römischen Glaskünstler haben diese 50 Nanometer kleinen Partikel bewusst eingesetzt oder war es ein purer Zufall?",
+    "retry_count": 0
+  },
+  {
+    "id": "765959db9164",
+    "platform": "facebook",
+    "lang": "fr",
+    "video_id": "1145429134980891",
+    "publish_at_utc": "2026-12-21T08:30:00+00:00",
+    "comment_text": "Pensez-vous que les verriers romains maîtrisaient ce dosage par pur hasard ou possédaient-ils une formule alchimique secrète ?",
+    "retry_count": 0
+  },
+  {
+    "id": "7ade18728a15",
+    "platform": "facebook",
+    "lang": "es",
+    "video_id": "1432564378692060",
+    "publish_at_utc": "2026-12-21T12:30:00+00:00",
+    "comment_text": "¿Crees que los artesanos romanos comprendían la manipulación de metales a escala nanométrica o fue simplemente una mezcla afortunada de elementos?",
+    "retry_count": 0
+  },
+  {
+    "id": "4cd85c72b3d1",
+    "platform": "facebook",
+    "lang": "pt",
+    "video_id": "1195052952998166",
+    "publish_at_utc": "2026-12-21T13:00:00+00:00",
+    "comment_text": "Se a nanotecnologia exige lasers e microscópios modernos, como artesãos romanos manipularam partículas de ouro em escala nanométrica há 17 séculos?",
+    "retry_count": 0
+  },
+  {
+    "id": "1bd2a6682e2d",
+    "platform": "facebook",
+    "lang": "en",
+    "video_id": "1224323200124654",
+    "publish_at_utc": "2026-12-21T14:00:00+00:00",
+    "comment_text": "If the Romans truly mastered nanotechnology by mixing gold and silver dust into glass, what other 'modern' technologies might be hiding in plain sight?",
+    "retry_count": 0
+  }
+]

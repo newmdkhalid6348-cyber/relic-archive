@@ -3375,50 +3375,225 @@
       "youtube_video_id": "StGfnZe0RZY",
       "facebook_video_id": "1720908212945415",
       "recorded_at": "2026-12-20T12:41:24.072465+00:00"
+    },
+    {
+      "language": "ja",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 1,700-Year-Old Mysterious Gold-Ruby Color-Changing Lycurgus Cage Cup",
+      "normalized_title": "ナノ工学の起源か 1700年前の変色するガラス杯の謎 第2話 全5回",
+      "title": "ナノ工学の起源か？1700年前の変色するガラス杯の謎 第2話/全5回",
+      "description": "1700年前の古代ローマで作られた「ライクルゴスの杯」。光の当たる角度によって緑色から深紅へと劇的に色を変えるこのガラス杯には、現代の最先端ナノテクノロジーに匹敵する驚くべき構造が隠されていました。\n\n分析によって判明したのは、ガラス内部に精密に組み込まれたわずか70ナノメートルの金と銀の微粒子。現代の半導体技術に迫るこのナノ構造は、果たして偶然の産物なのか、それとも失われた古代技術の証なのか？第3話へ続く未知の古代科学の謎に迫ります。\n\n#ライクルゴスの杯 #オーパーツ #古代ローマ #ナノテクノロジー #歴史の謎",
+      "description_signature": "a963b8ee1a298124",
+      "hashtags": [
+        "#ライクルゴスの杯",
+        "#オーパーツ",
+        "#古代ローマ",
+        "#ナノテクノロジー",
+        "#歴史の謎"
+      ],
+      "script_hash": "6baf5ffc0357282561842a9bca3410ba4460498cdeff369f65541ee01048e64f",
+      "series_id": "ja_20261220_0822",
+      "episode_num": 2,
+      "publish_date_bdt": "2026-12-21",
+      "publish_at_utc": "2026-12-21T03:45:00+00:00",
+      "youtube_video_id": "hcVR68QFgHk",
+      "facebook_video_id": "1176036591900388",
+      "recorded_at": "2026-12-20T17:58:18.050539+00:00"
+    },
+    {
+      "language": "ko",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 1,700-Year-Old Mysterious Gold-Ruby Color-Changing Lycurgus Cage Cup",
+      "normalized_title": "빛에 따라 변하는 1 700년 전 유리컵 나노 기술의 기원인가 2부 5부",
+      "title": "빛에 따라 변하는 1,700년 전 유리컵, 나노 기술의 기원인가? 2부/5부",
+      "description": "1,700년 전 로마 시대의 리쿠르고스 컵은 빛의 방향에 따라 녹색에서 붉은색으로 변합니다. 현대의 나노 기술을 완벽하게 구현한 이 유물은 과연 고대인의 우연한 산물일까요, 아니면 잃어버린 고도의 과학 기술일까요?\n\n이 미스터리한 잔에 숨겨진 입자 조작의 비밀을 추적합니다. 현대 과학조차 흉내 내기 힘든 정교한 구조와 고대 로마의 연금술적 미스터리를 함께 파헤쳐 보겠습니다.\n\n#리쿠르고스컵 #고대미스터리 #오파츠 #나노기술 #렐릭아카이브",
+      "description_signature": "bd9a02abc9750887",
+      "hashtags": [
+        "#리쿠르고스컵",
+        "#고대미스터리",
+        "#오파츠",
+        "#나노기술",
+        "#렐릭아카이브"
+      ],
+      "script_hash": "098c5738fc25dc5e944c9dacab847fcb9d61b29c9493f25568d007e3657d7c5e",
+      "series_id": "ko_20261220_0846",
+      "episode_num": 2,
+      "publish_date_bdt": "2026-12-21",
+      "publish_at_utc": "2026-12-21T04:15:00+00:00",
+      "youtube_video_id": "KyhT_yXY6Uo",
+      "facebook_video_id": "1219315597450716",
+      "recorded_at": "2026-12-20T17:59:15.998450+00:00"
+    },
+    {
+      "language": "de",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 1,700-Year-Old Mysterious Gold-Ruby Color-Changing Lycurgus Cage Cup",
+      "normalized_title": "das rätsel des lykurgos bechers antike nanotech teil 1 5",
+      "title": "Das Rätsel des Lykurgos-Bechers: Antike Nanotech? Teil 1/5",
+      "description": "Was wäre, wenn wir die Nanotechnologie nicht erfunden, sondern nur wiederentdeckt hätten? Der 1.700 Jahre alte Lykurgos-Becher stellt die moderne Wissenschaft vor ein absolutes Rätsel.\n\nDieses antike Relikt wechselt je nach Lichteinfall die Farbe – eine Eigenschaft, die auf mikroskopisch kleinen Gold- und Silberpartikeln basiert. War dies ein Zufall oder besaßen die Handwerker der Spätantike geheimes Wissen über Materie auf Atomebene?\n\n#LykurgosBecher #AntikeRätsel #Archäologie #Nanotechnologie #RelicArchive",
+      "description_signature": "2620313fe198b7c4",
+      "hashtags": [
+        "#LykurgosBecher",
+        "#AntikeRätsel",
+        "#Archäologie",
+        "#Nanotechnologie",
+        "#RelicArchive"
+      ],
+      "script_hash": "386332f27f9d8f5a8b470a9fde0000fde71b09290afff912452a40339d137f22",
+      "series_id": "de_20261220_1749",
+      "episode_num": 1,
+      "publish_date_bdt": "2026-12-21",
+      "publish_at_utc": "2026-12-21T08:00:00+00:00",
+      "youtube_video_id": "DCpotv-i7n4",
+      "facebook_video_id": "2293937234526453",
+      "recorded_at": "2026-12-20T18:00:11.254927+00:00"
+    },
+    {
+      "language": "fr",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 1,700-Year-Old Mysterious Gold-Ruby Color-Changing Lycurgus Cage Cup",
+      "normalized_title": "nanotechnologie romaine partie 3 5",
+      "title": "Nanotechnologie Romaine ? Partie 3/5",
+      "description": "Découvrez le mystère impensable de la coupe de Lycurgue, cet artefact romain du IVe siècle capable de changer de couleur grâce à une maîtrise stupéfiante des nanoparticules d'or et d'argent. Comment des artisans antiques ont-ils pu atteindre une telle précision nanométrique sans nos équipements modernes ?\n\nRejoignez la quête de Relic Archive Français pour percer les secrets oubliés des civilisations anciennes. Suivez l'aventure pour ne manquer aucun indice.\n\n#CoupeDeLycurgue #NanotechnologieAntique #ArcheologieInterdite #VerreDichroique #MystereHistorique",
+      "description_signature": "1ff34b77a6227aea",
+      "hashtags": [
+        "#CoupeDeLycurgue",
+        "#NanotechnologieAntique",
+        "#ArcheologieInterdite",
+        "#VerreDichroique",
+        "#MystereHistorique"
+      ],
+      "script_hash": "ff260bc9469b2bd498425dda55031a60e245159308e793e4ff3aebc1256ef73f",
+      "series_id": "fr_20261220_0742",
+      "episode_num": 3,
+      "publish_date_bdt": "2026-12-21",
+      "publish_at_utc": "2026-12-21T08:30:00+00:00",
+      "youtube_video_id": "FL0nAESGiUk",
+      "facebook_video_id": "1145429134980891",
+      "recorded_at": "2026-12-20T18:01:02.659415+00:00"
+    },
+    {
+      "language": "es",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 1,700-Year-Old Mysterious Gold-Ruby Color-Changing Lycurgus Cage Cup",
+      "normalized_title": "cristal romano o sensor óptico parte 2 5",
+      "title": "¿Cristal romano o sensor óptico? Parte 2/5",
+      "description": "Descubre el misterio de la Copa de Licurgo, un artefacto romano que cambia de color mediante una técnica que la ciencia moderna tardó siglos en comprender. ¿Es posible que los antiguos artesanos dominaran la física de partículas?\n\nExploramos la conexión entre el vidrio dicroico y la ingeniería óptica avanzada en este análisis de arqueología prohibida. #CopaDeLicurgo #ArqueologiaProhibida #MisteriosHistoricos #NanotecnologiaAntigua #EnigmasRomanos",
+      "description_signature": "b5c66d0eb5296179",
+      "hashtags": [
+        "#CopaDeLicurgo",
+        "#ArqueologiaProhibida",
+        "#MisteriosHistoricos",
+        "#NanotecnologiaAntigua",
+        "#EnigmasRomanos"
+      ],
+      "script_hash": "facf23c078a565ce0df49dfdcdd92d222fd94f1cd35236f741e08ad30e44cc5a",
+      "series_id": "es_20261220_0755",
+      "episode_num": 2,
+      "publish_date_bdt": "2026-12-21",
+      "publish_at_utc": "2026-12-21T12:30:00+00:00",
+      "youtube_video_id": "n_Qvd9XBQW4",
+      "facebook_video_id": "1432564378692060",
+      "recorded_at": "2026-12-20T18:02:07.636945+00:00"
+    },
+    {
+      "language": "pt",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 1,700-Year-Old Mysterious Gold-Ruby Color-Changing Lycurgus Cage Cup",
+      "normalized_title": "cale o lycurgus nanotecnologia ou magia ancestral parte 1 5",
+      "title": "Cale o Lycurgus: Nanotecnologia ou Magia Ancestral? Parte 1/5",
+      "description": "Como uma taça romana de 1.700 anos muda de cor conforme a luz? A Taça de Licurgo desafia a lógica moderna, exibindo propriedades de nanotecnologia avançada que não deveriam existir na antiguidade. Seria este o ápice de uma civilização esquecida ou um segredo tecnológico perdido no tempo?\n\nExploramos a estrutura microscópica do vidro e do ouro que compõem este enigma proibido. Acompanhe a nossa série para desvendar a ciência oculta por trás deste artefato que a ciência convencional tenta ignorar.\n\n#TaçaDeLicurgo #NanotecnologiaAntiga #MistériosRomanos #ArqueologiaProibida #RelicArchive",
+      "description_signature": "3c4c198f627870bd",
+      "hashtags": [
+        "#TaçaDeLicurgo",
+        "#NanotecnologiaAntiga",
+        "#MistériosRomanos",
+        "#ArqueologiaProibida",
+        "#RelicArchive"
+      ],
+      "script_hash": "881c2e0015e72ef6c1431889a9f12c1076d6f7a390c3997533d8de4f16a10e28",
+      "series_id": "pt_20261220_1752",
+      "episode_num": 1,
+      "publish_date_bdt": "2026-12-21",
+      "publish_at_utc": "2026-12-21T13:00:00+00:00",
+      "youtube_video_id": "G2-vAmast9M",
+      "facebook_video_id": "1195052952998166",
+      "recorded_at": "2026-12-20T18:03:13.403783+00:00"
+    },
+    {
+      "language": "en",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 1,700-Year-Old Mysterious Gold-Ruby Color-Changing Lycurgus Cage Cup",
+      "normalized_title": "roman nanotech the lycurgus cup mystery part 1 5",
+      "title": "Roman Nanotech? The Lycurgus Cup Mystery Part 1/5",
+      "description": "How did 4th-century Roman glassmakers master quantum-level light manipulation? The Lycurgus Cup shifts from deep green to blood red, a feat requiring precision nanotechnology that shouldn't have existed for another 1,600 years. \n\nWe dive into the chemistry, the forbidden techniques, and the metallurgical anomalies that leave modern scientists baffled. This artifact isn't just art; it is a profound defiance of historical timelines. Join us as we examine if this is lost ancient brilliance or something far more impossible.\n\n#LycurgusCup #AncientTechnology #ForbiddenArchaeology #RelicArchive #Lost",
+      "description_signature": "460fa5e128d5f408",
+      "hashtags": [
+        "#LycurgusCup",
+        "#AncientTechnology",
+        "#ForbiddenArchaeology",
+        "#RelicArchive",
+        "#LostHistory"
+      ],
+      "script_hash": "2dddeb2f5f52f321beab674d7feda0bfa8a504dfeacccdb37cc81ef4b1d85076",
+      "series_id": "en_20261220_1749",
+      "episode_num": 1,
+      "publish_date_bdt": "2026-12-21",
+      "publish_at_utc": "2026-12-21T14:00:00+00:00",
+      "youtube_video_id": "3gZPYR_XaGk",
+      "facebook_video_id": "1224323200124654",
+      "recorded_at": "2026-12-20T18:04:13.113753+00:00"
     }
   ],
   "series_state": {
     "fr": {
       "series_id": "fr_20261220_0742",
-      "episode": 2,
+      "episode": 3,
       "theme": "The 9,000-Year-Old Submerged Monolith of the Sicilian Channel",
-      "updated_at": "2026-12-20T12:41:24.072474+00:00"
+      "updated_at": "2026-12-20T18:01:02.659422+00:00"
     },
     "es": {
       "series_id": "es_20261220_0755",
-      "episode": 1,
+      "episode": 2,
       "theme": "The 1,800-Year-Old Cryptic Zinc-Rich Artifacts of Switzerland's Basel-Gasfabrik",
-      "updated_at": "2026-12-20T08:05:41.568247+00:00"
+      "updated_at": "2026-12-20T18:02:07.636953+00:00"
     },
     "pt": {
-      "series_id": "pt_20261218_2017",
-      "episode": 5,
-      "theme": "The 6,000-Year-Old Undeciphered Inga Stone Celestial Map",
-      "updated_at": "2026-12-20T10:23:50.992637+00:00"
+      "series_id": "pt_20261220_1752",
+      "episode": 1,
+      "theme": "The 1,700-Year-Old Mysterious Gold-Ruby Color-Changing Lycurgus Cage Cup",
+      "updated_at": "2026-12-20T18:03:13.403791+00:00"
     },
     "en": {
-      "series_id": "en_20261218_2143",
-      "episode": 5,
-      "theme": "The 11,000-Year-Old Geometric Encryption of the Shigir Idol",
-      "updated_at": "2026-12-20T12:19:10.492105+00:00"
+      "series_id": "en_20261220_1749",
+      "episode": 1,
+      "theme": "The 1,700-Year-Old Mysterious Gold-Ruby Color-Changing Lycurgus Cage Cup",
+      "updated_at": "2026-12-20T18:04:13.113760+00:00"
     },
     "ja": {
       "series_id": "ja_20261220_0822",
-      "episode": 1,
+      "episode": 2,
       "theme": "The 1,800-Year-Old Complex Pneumatic Water Organ of Aquincum",
-      "updated_at": "2026-12-20T08:31:09.474643+00:00"
+      "updated_at": "2026-12-20T17:58:18.050546+00:00"
     },
     "ko": {
       "series_id": "ko_20261220_0846",
-      "episode": 1,
+      "episode": 2,
       "theme": "The 2,300-Year-Old Complex Acoustic Architecture of the Hypogeum of Hal Saflieni",
-      "updated_at": "2026-12-20T08:57:05.662165+00:00"
+      "updated_at": "2026-12-20T17:59:15.998457+00:00"
     },
     "de": {
-      "series_id": "de_20261219_0730",
-      "episode": 5,
-      "theme": "The 2,000-Year-Old Precision-Cut 'Mystery' Spheroids of the Indus Valley",
-      "updated_at": "2026-12-20T12:21:05.238624+00:00"
+      "series_id": "de_20261220_1749",
+      "episode": 1,
+      "theme": "The 1,700-Year-Old Mysterious Gold-Ruby Color-Changing Lycurgus Cage Cup",
+      "updated_at": "2026-12-20T18:00:11.254934+00:00"
     }
   }
 }
