@@ -3200,6 +3200,31 @@
       "youtube_video_id": "HzOt-UtoKQc",
       "facebook_video_id": "2674093846387465",
       "recorded_at": "2026-12-19T22:52:49.269372+00:00"
+    },
+    {
+      "language": "ja",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The 1,800-Year-Old Nanoscale Thermal Coating of Roman Asbestos Cremation Cloths",
+      "normalized_title": "ローマの火葬布にナノ被膜 現代工学を超える1800年前の謎 第5話 全5回",
+      "title": "ローマの火葬布にナノ被膜？現代工学を超える1800年前の謎 第5話/全5回",
+      "description": "古代ローマの墓から発見された火葬用布。そこには、現代の宇宙開発に匹敵する「ナノレベルの断熱技術」が隠されていました。単なる石綿の布が、なぜ分子レベルで加工されていたのか？\n\n現代の科学者が驚愕した、失われたオーパーツの真実とは。シリーズ完結。謎の始まりは第1話へ。\n\n#古代ローマ #オーパーツ #アミアントス #ロストテクノロジー #古代史の謎",
+      "description_signature": "0195cb1d5ac2d596",
+      "hashtags": [
+        "#古代ローマ",
+        "#オーパーツ",
+        "#アミアントス",
+        "#ロストテクノロジー",
+        "#古代史の謎"
+      ],
+      "script_hash": "0a4830586a0183836d57f10c4b75077783678dea544bfd97ee3ce80214f697ad",
+      "series_id": "ja_20261218_2213",
+      "episode_num": 5,
+      "publish_date_bdt": "2026-12-20",
+      "publish_at_utc": "2026-12-20T09:40:00+00:00",
+      "youtube_video_id": "7M1Ouv8TlGo",
+      "facebook_video_id": "1808426190216656",
+      "recorded_at": "2026-12-20T04:26:48.892736+00:00"
     }
   ],
   "series_state": {
@@ -3229,9 +3254,9 @@
     },
     "ja": {
       "series_id": "ja_20261218_2213",
-      "episode": 4,
+      "episode": 5,
       "theme": "The 3,000-Year-Old Anomalous Glass Beads of the Hallstatt Culture",
-      "updated_at": "2026-12-19T22:26:11.636019+00:00"
+      "updated_at": "2026-12-20T04:26:48.892742+00:00"
     },
     "ko": {
       "series_id": "ko_20261218_2241",
