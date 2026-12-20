@@ -3350,6 +3350,31 @@
       "youtube_video_id": "XIz-4AY-Cso",
       "facebook_video_id": "1705968810875923",
       "recorded_at": "2026-12-20T10:23:50.992630+00:00"
+    },
+    {
+      "language": "en",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 2,000-Year-Old Complex Acoustic Echo Chamber of Japan's Nara Echo Stones",
+      "normalized_title": "ancient sonic tech japan s nara echo stones part 5 5",
+      "title": "Ancient Sonic Tech? Japan's Nara Echo Stones Part 5/5",
+      "description": "Imagine a world where the Iron Age mastered the physics of sound better than we have today. These massive granite monoliths in Nara aren't just silent ruins; they are precision-engineered resonance chambers designed to manipulate frequency.\n\nCould these ancient structures have served as a prehistoric broadcast system or a forgotten sonic science? Explore the geometric secrets of Japan's most mysterious megaliths. #NaraMonoliths #AncientAcoustics #ForbiddenHistory #JapanMysteries #SonicTech",
+      "description_signature": "4fe4687070f1bf10",
+      "hashtags": [
+        "#NaraMonoliths",
+        "#AncientAcoustics",
+        "#ForbiddenHistory",
+        "#JapanMysteries",
+        "#SonicTech"
+      ],
+      "script_hash": "164063c48f42598daa67947ddf84bcaeae1a798d9d2ff9f99e2ee2f310d97b59",
+      "series_id": "en_20261218_2143",
+      "episode_num": 5,
+      "publish_date_bdt": "2026-12-20",
+      "publish_at_utc": "2026-12-20T17:40:00+00:00",
+      "youtube_video_id": "dcRwqByDNzs",
+      "facebook_video_id": "1135153069559296",
+      "recorded_at": "2026-12-20T12:19:10.492083+00:00"
     }
   ],
   "series_state": {
@@ -3373,9 +3398,9 @@
     },
     "en": {
       "series_id": "en_20261218_2143",
-      "episode": 4,
+      "episode": 5,
       "theme": "The 11,000-Year-Old Geometric Encryption of the Shigir Idol",
-      "updated_at": "2026-12-19T21:55:26.177110+00:00"
+      "updated_at": "2026-12-20T12:19:10.492105+00:00"
     },
     "ja": {
       "series_id": "ja_20261220_0822",
