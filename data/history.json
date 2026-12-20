@@ -3352,29 +3352,29 @@
       "recorded_at": "2026-12-20T10:23:50.992630+00:00"
     },
     {
-      "language": "en",
-      "slot_type": "short_1",
+      "language": "de",
+      "slot_type": "short_2",
       "format_type": "short",
-      "topic": "The 2,000-Year-Old Complex Acoustic Echo Chamber of Japan's Nara Echo Stones",
-      "normalized_title": "ancient sonic tech japan s nara echo stones part 5 5",
-      "title": "Ancient Sonic Tech? Japan's Nara Echo Stones Part 5/5",
-      "description": "Imagine a world where the Iron Age mastered the physics of sound better than we have today. These massive granite monoliths in Nara aren't just silent ruins; they are precision-engineered resonance chambers designed to manipulate frequency.\n\nCould these ancient structures have served as a prehistoric broadcast system or a forgotten sonic science? Explore the geometric secrets of Japan's most mysterious megaliths. #NaraMonoliths #AncientAcoustics #ForbiddenHistory #JapanMysteries #SonicTech",
-      "description_signature": "4fe4687070f1bf10",
+      "topic": "The 2,000-Year-Old Anomalous Roman-Era 'Star-Glass' of the Jebel Faya Site",
+      "normalized_title": "jebel faya römisches sternen glas oder hochtechnologie teil 5 5",
+      "title": "Jebel Faya: Römisches Sternen-Glas oder Hochtechnologie? Teil 5/5",
+      "description": "Was wäre, wenn die Römer bereits Glas mit quantenähnlicher Präzision herstellen konnten? Im letzten Teil unserer Mini-Serie untersuchen wir das rätselhafte Sternen-Glas vom Jebel Faya und vergleichen es mit modernster Nanotechnologie. Ist dies der ultimative Beweis für verlorenes Wissen?\n\n#JebelFaya #SternenGlas #VerboteneArchäologie #RömischesReich #AntikeMysterien",
+      "description_signature": "448d263b8f4b3693",
       "hashtags": [
-        "#NaraMonoliths",
-        "#AncientAcoustics",
-        "#ForbiddenHistory",
-        "#JapanMysteries",
-        "#SonicTech"
+        "#JebelFaya",
+        "#SternenGlas",
+        "#VerboteneArchäologie",
+        "#RömischesReich",
+        "#AntikeMysterien"
       ],
-      "script_hash": "164063c48f42598daa67947ddf84bcaeae1a798d9d2ff9f99e2ee2f310d97b59",
-      "series_id": "en_20261218_2143",
+      "script_hash": "0f1e7b2f18724d4f5e82fc2b420af494b4d9b624d7ce610be9484a2c82978bbb",
+      "series_id": "de_20261219_0730",
       "episode_num": 5,
       "publish_date_bdt": "2026-12-20",
       "publish_at_utc": "2026-12-20T17:40:00+00:00",
-      "youtube_video_id": "dcRwqByDNzs",
-      "facebook_video_id": "1135153069559296",
-      "recorded_at": "2026-12-20T12:19:10.492083+00:00"
+      "youtube_video_id": "M09Bu8MVlyA",
+      "facebook_video_id": "1041797292304098",
+      "recorded_at": "2026-12-20T12:21:05.238616+00:00"
     }
   ],
   "series_state": {
@@ -3416,9 +3416,9 @@
     },
     "de": {
       "series_id": "de_20261219_0730",
-      "episode": 4,
+      "episode": 5,
       "theme": "The 2,000-Year-Old Precision-Cut 'Mystery' Spheroids of the Indus Valley",
-      "updated_at": "2026-12-20T07:43:40.518811+00:00"
+      "updated_at": "2026-12-20T12:21:05.238624+00:00"
     }
   }
 }
