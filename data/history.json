@@ -3352,37 +3352,37 @@
       "recorded_at": "2026-12-20T10:23:50.992630+00:00"
     },
     {
-      "language": "de",
+      "language": "fr",
       "slot_type": "short_2",
       "format_type": "short",
-      "topic": "The 2,000-Year-Old Anomalous Roman-Era 'Star-Glass' of the Jebel Faya Site",
-      "normalized_title": "jebel faya römisches sternen glas oder hochtechnologie teil 5 5",
-      "title": "Jebel Faya: Römisches Sternen-Glas oder Hochtechnologie? Teil 5/5",
-      "description": "Was wäre, wenn die Römer bereits Glas mit quantenähnlicher Präzision herstellen konnten? Im letzten Teil unserer Mini-Serie untersuchen wir das rätselhafte Sternen-Glas vom Jebel Faya und vergleichen es mit modernster Nanotechnologie. Ist dies der ultimative Beweis für verlorenes Wissen?\n\n#JebelFaya #SternenGlas #VerboteneArchäologie #RömischesReich #AntikeMysterien",
-      "description_signature": "448d263b8f4b3693",
+      "topic": "The 3,000-Year-Old Acoustic Water Channels of Chavín de Huántar",
+      "normalized_title": "chavín le labyrinthe sonore interdit partie 2 5",
+      "title": "Chavín : Le labyrinthe sonore interdit. Partie 2/5",
+      "description": "Le complexe de Chavín de Huántar dissimule bien plus que de simples ruines. Ces canaux hydrauliques millénaires ne servaient pas qu'à l'eau : ils manipulaient le son pour créer des expériences sensorielles impossibles pour l'époque. \n\nPourquoi une civilisation ancienne a-t-elle conçu une ingénierie acoustique si précise ? Nous explorons les secrets de ces tunnels souterrains qui défient toute logique archéologique moderne. La suite demain.\n\n#ChavinDeHuantar #ArcheologieInterdite #MysteresAntiques #GeniePrecolombien #RelicArchive",
+      "description_signature": "bca76b98e1ad8af6",
       "hashtags": [
-        "#JebelFaya",
-        "#SternenGlas",
-        "#VerboteneArchäologie",
-        "#RömischesReich",
-        "#AntikeMysterien"
+        "#ChavinDeHuantar",
+        "#ArcheologieInterdite",
+        "#MysteresAntiques",
+        "#GeniePrecolombien",
+        "#RelicArchive"
       ],
-      "script_hash": "0f1e7b2f18724d4f5e82fc2b420af494b4d9b624d7ce610be9484a2c82978bbb",
-      "series_id": "de_20261219_0730",
-      "episode_num": 5,
+      "script_hash": "5951e338fdc7eebf1f7589b503ddb121c416b877afa7156c1cb5b03392f79f8f",
+      "series_id": "fr_20261220_0742",
+      "episode_num": 2,
       "publish_date_bdt": "2026-12-20",
-      "publish_at_utc": "2026-12-20T17:40:00+00:00",
-      "youtube_video_id": "M09Bu8MVlyA",
-      "facebook_video_id": "1041797292304098",
-      "recorded_at": "2026-12-20T12:21:05.238616+00:00"
+      "publish_at_utc": "2026-12-20T17:55:00+00:00",
+      "youtube_video_id": "StGfnZe0RZY",
+      "facebook_video_id": "1720908212945415",
+      "recorded_at": "2026-12-20T12:41:24.072465+00:00"
     }
   ],
   "series_state": {
     "fr": {
       "series_id": "fr_20261220_0742",
-      "episode": 1,
+      "episode": 2,
       "theme": "The 9,000-Year-Old Submerged Monolith of the Sicilian Channel",
-      "updated_at": "2026-12-20T07:50:36.550429+00:00"
+      "updated_at": "2026-12-20T12:41:24.072474+00:00"
     },
     "es": {
       "series_id": "es_20261220_0755",
