@@ -943,6 +943,13 @@
       "format_type": "deep_dive",
       "region": "auto",
       "created_at": "2026-12-20T06:13:23.188727+00:00"
+    },
+    {
+      "topic": "The 2,000-Year-Old Anomalous Non-Refractive Properties of the Roman Lycurgus Cup",
+      "normalized_topic": "the 2 000 year old anomalous non refractive properties of the roman lycurgus cup",
+      "format_type": "short",
+      "region": "auto",
+      "created_at": "2026-12-20T07:32:41.592700+00:00"
     }
   ],
   "videos": [
@@ -3265,6 +3272,22 @@
       "facebook_video_id": "1884140315956290",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-20T11:40:00+00:00"
+    },
+    {
+      "id": "b7425f37-c5a4-48e8-8ba7-ce18eebd6f3e",
+      "created_at": "2026-12-20T07:43:40.522299+00:00",
+      "run_id": "20261220_0731_4e92a4",
+      "topic": "The 2,000-Year-Old Anomalous Non-Refractive Properties of the Roman Lycurgus Cup",
+      "language": "de",
+      "format_type": "short",
+      "title": "Nanotechnologie der Römer? Der Lykurgbecher | Teil 4/5",
+      "duration_seconds": 31.42,
+      "youtube_video_id": "sFoY-0VWuUY",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-20T12:40:00+00:00",
+      "facebook_video_id": "2090393081675968",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-20T12:40:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -5438,7 +5461,17 @@
     "pixabay:1675729",
     "pixabay:7245470",
     "pixabay:8568544",
-    "pixabay:3332622"
+    "pixabay:3332622",
+    "pixabay:1083255",
+    "pixabay:5045063",
+    "pixabay:2166020",
+    "pixabay:3052642",
+    "pixabay:1276298",
+    "pixabay:4695256",
+    "pixabay:486",
+    "pixabay:1290820",
+    "pixabay:4796250",
+    "pixabay:1002814"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -6513,6 +6546,14 @@
       "message": "Started 20261220_0613_66b826: The 3,500-Year-Old 'Enigmatic' Linear A Tablets of Crete (long/deep_dive/ja)",
       "metadata": {},
       "created_at": "2026-12-20T06:13:23.191629+00:00"
+    },
+    {
+      "run_id": "20261220_0731_4e92a4",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261220_0731_4e92a4: The 2,000-Year-Old Anomalous Non-Refractive Properties of the Roman Lycurgus Cup (short_1/short/de)",
+      "metadata": {},
+      "created_at": "2026-12-20T07:32:41.597049+00:00"
     }
   ]
 }
