@@ -3300,6 +3300,31 @@
       "youtube_video_id": "lUOOR9mwb-o",
       "facebook_video_id": "1709185190613850",
       "recorded_at": "2026-12-20T08:31:09.474637+00:00"
+    },
+    {
+      "language": "ko",
+      "slot_type": "short_3",
+      "format_type": "short",
+      "topic": "The 1,400-Year-Old Anomalous Zinc-Copper Alloy of the 'Invisible' Statues of West Mexico",
+      "normalized_title": "서멕시코 투명 합금 현대 야금학이 흉내도 못 내는 이유는 1부 5부",
+      "title": "서멕시코 투명 합금, 현대 야금학이 흉내도 못 내는 이유는? 1부/5부",
+      "description": "🎬 전체 심층 다큐멘터리 보기: https://www.youtube.com/watch?v=35N6mgYRHK0\n\n현대 최첨단 제련소마저 손을 든 1,400년 전 서멕시코의 기이한 아연-구리 합금 기술! 빛을 왜곡하며 투명하게 빛나는 이 미지의 금속 유물은 과연 어떤 고대 문명의 유산일까요? 지금 바로 본편에서 그 충격적인 비밀을 파헤쳐 보세요.\n\n#렐릭아카이브 #서멕시코유물 #고대금속공학 #미스터리유물 #오버파츠",
+      "description_signature": "b68debcc58c96417",
+      "hashtags": [
+        "#렐릭아카이브",
+        "#서멕시코유물",
+        "#고대금속공학",
+        "#미스터리유물",
+        "#오버파츠"
+      ],
+      "script_hash": "a49064a3a8b426a9590d970c6acd3e82020b83f705a1c1436ac706a85d33058b",
+      "series_id": "ko_20261220_0846",
+      "episode_num": 1,
+      "publish_date_bdt": "2026-12-20",
+      "publish_at_utc": "2026-12-20T14:10:00+00:00",
+      "youtube_video_id": "oJQiHMQirgI",
+      "facebook_video_id": "929588763514964",
+      "recorded_at": "2026-12-20T08:57:05.662158+00:00"
     }
   ],
   "series_state": {
@@ -3334,10 +3359,10 @@
       "updated_at": "2026-12-20T08:31:09.474643+00:00"
     },
     "ko": {
-      "series_id": "ko_20261218_2241",
-      "episode": 5,
-      "theme": "The Anachronistic 1,200-Year-Old Baghdad Silk-Road 'Magic' Light-Reflecting Bowls",
-      "updated_at": "2026-12-20T04:55:38.110756+00:00"
+      "series_id": "ko_20261220_0846",
+      "episode": 1,
+      "theme": "The 2,300-Year-Old Complex Acoustic Architecture of the Hypogeum of Hal Saflieni",
+      "updated_at": "2026-12-20T08:57:05.662165+00:00"
     },
     "de": {
       "series_id": "de_20261219_0730",

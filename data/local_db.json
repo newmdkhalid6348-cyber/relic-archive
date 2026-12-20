@@ -950,6 +950,13 @@
       "format_type": "short",
       "region": "auto",
       "created_at": "2026-12-20T08:22:04.172606+00:00"
+    },
+    {
+      "topic": "The 2,300-Year-Old Complex Acoustic Architecture of the Hypogeum of Hal Saflieni",
+      "normalized_topic": "the 2 300 year old complex acoustic architecture of the hypogeum of hal saflieni",
+      "format_type": "short",
+      "region": "auto",
+      "created_at": "2026-12-20T08:45:59.336797+00:00"
     }
   ],
   "videos": [
@@ -3288,6 +3295,22 @@
       "facebook_video_id": "1709185190613850",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-20T13:40:00+00:00"
+    },
+    {
+      "id": "27bc4983-8e21-4ae6-aee1-aa0dbe997d1b",
+      "created_at": "2026-12-20T08:57:05.665169+00:00",
+      "run_id": "20261220_0845_ddd476",
+      "topic": "The 1,400-Year-Old Anomalous Zinc-Copper Alloy of the 'Invisible' Statues of West Mexico",
+      "language": "ko",
+      "format_type": "short",
+      "title": "서멕시코 투명 합금, 현대 야금학이 흉내도 못 내는 이유는? 1부/5부",
+      "duration_seconds": 34.1,
+      "youtube_video_id": "oJQiHMQirgI",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-20T14:10:00+00:00",
+      "facebook_video_id": "929588763514964",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-20T14:10:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -5457,7 +5480,13 @@
     "pixabay:8121062",
     "pixabay:4618043",
     "pixabay:2933623",
-    "pixabay:4387636"
+    "pixabay:4387636",
+    "pixabay:487",
+    "pixabay:615220",
+    "pixabay:5818602",
+    "pixabay:1002722",
+    "pixabay:1002598",
+    "pixabay:4922290"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -6540,6 +6569,14 @@
       "message": "Started 20261220_0821_a3eaf0: The 1,800-Year-Old Complex Pneumatic Water Organ of Aquincum (short_3/short/ja)",
       "metadata": {},
       "created_at": "2026-12-20T08:22:04.175519+00:00"
+    },
+    {
+      "run_id": "20261220_0845_ddd476",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261220_0845_ddd476: The 2,300-Year-Old Complex Acoustic Architecture of the Hypogeum of Hal Saflieni (short_3/short/ko)",
+      "metadata": {},
+      "created_at": "2026-12-20T08:45:59.340689+00:00"
     }
   ]
 }
