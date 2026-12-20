@@ -345,6 +345,7 @@ def run_pipeline(
                     format_type=format_type,
                     platform_override=platform,
                     fb_description=item["fb_description"],
+                    hashtags=sd.get("hashtags"),
                 )
                 item["video_path"].unlink(missing_ok=True)
                 if item["thumbnail_path"]:

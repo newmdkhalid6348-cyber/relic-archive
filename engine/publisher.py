@@ -31,18 +31,48 @@ _URL_RE = re.compile(r"https?://\S+|www\.\S+", re.IGNORECASE)
 _TIMESTAMP_LINE_RE = re.compile(r"^\s*(?:\d{1,2}:)?\d{1,2}:\d{2}\b")
 
 
-def sanitize_youtube_title(title: str, format_type: str, max_chars: int = 70) -> str:
-    """Strip any URLs and enforce <= 70 character clean YouTube curiosity title."""
+def sanitize_youtube_title(
+    title: str,
+    format_type: str,
+    max_chars: int = 70,
+    hashtags: Optional[list[str]] = None,
+) -> str:
+    """
+    Strip any URLs and enforce clean YouTube title:
+    - Long/Medium: clean curiosity title <= max_chars (70 chars)
+    - Shorts: <hook title> #Shorts + up to 4 localized #hashtags smartly fit <= 100 chars without chopping words
+    """
     clean = _URL_RE.sub("", title or "").strip()
     clean = re.sub(r"\s{2,}", " ", clean).strip(" -|:")
     if not clean:
         clean = "Ancient Mystery"
-    if format_type == "short" and "#shorts" not in clean.lower():
-        suffix = " #Shorts"
-        head_limit = max(20, max_chars - len(suffix))
-        if len(clean) > head_limit:
-            clean = clean[:head_limit].rsplit(" ", 1)[0].strip(" ,.-:") or clean[:head_limit]
-        return f"{clean}{suffix}"
+    if format_type == "short":
+        if "#shorts" not in clean.lower():
+            suffix = " #Shorts"
+            head_limit = max(20, max_chars - len(suffix))
+            if len(clean) > head_limit:
+                clean = clean[:head_limit].rsplit(" ", 1)[0].strip(" ,.-:") or clean[:head_limit]
+            base = f"{clean}{suffix}"
+        else:
+            if len(clean) > max_chars:
+                clean = clean[:max_chars].rsplit(" ", 1)[0].strip(" ,.-:") or clean[:max_chars]
+            base = clean
+
+        # Smartly fit up to 4 localized hashtags inside 100 chars without cutting any word/tag
+        if hashtags:
+            added = 0
+            for raw_tag in hashtags:
+                tag = raw_tag.strip() if str(raw_tag).startswith("#") else f"#{str(raw_tag).strip()}"
+                if not tag or tag == "#" or tag.lower() == "#shorts" or tag.lower() in base.lower():
+                    continue
+                candidate = f"{base} {tag}"
+                if len(candidate) <= 100:
+                    base = candidate
+                    added += 1
+                if added >= 4:
+                    break
+        return base[:100]
+
     if len(clean) > max_chars:
         clean = clean[:max_chars].rsplit(" ", 1)[0].strip(" ,.-:") or clean[:max_chars]
     return clean
@@ -64,9 +94,10 @@ def sanitize_facebook_reel_caption(
 ) -> str:
     """
     Build a strictly 2-line intriguing Facebook Reels caption with ZERO URLs/links,
-    preserving 4-5 topic-specific/viral #hashtags on Line 2 for Reels discovery.
+    putting 4-5 localized viral #hashtags right at the start on Line 1 alongside the title.
     """
     clean_title = _URL_RE.sub("", title or "").strip()
+    clean_title = re.sub(r"#\S+", "", clean_title).strip()
     clean_title = re.sub(r"\s{2,}", " ", clean_title).strip(" -|:")
 
     clean_desc = _URL_RE.sub("", description or "")
@@ -88,19 +119,20 @@ def sanitize_facebook_reel_caption(
         candidate_lines.append(line)
 
     line1 = clean_title or (candidate_lines[0] if candidate_lines else "Ancient Unsolved Mystery")
-    line2 = ""
-    for cand in candidate_lines:
-        if cand.lower() != line1.lower():
-            first_sent = re.split(r"(?<=[.!?。！？])\s+", cand, maxsplit=1)[0].strip()
-            line2 = (first_sent or cand)[:180].strip()
-            break
-    if not line2:
-        line2 = clean_title[:160]
-
     if extracted_tags:
         tag_block = " ".join(extracted_tags[:5])
-        line2 = f"{line2} {tag_block}".strip()
-    return f"{line1[:120]}\n{line2}".strip()
+        line1 = f"{line1[:100]} {tag_block}".strip()
+
+    line2 = ""
+    for cand in candidate_lines:
+        if cand.lower() != clean_title.lower():
+            first_sent = re.split(r"(?<=[.!?。！？])\s+", cand, maxsplit=1)[0].strip()
+            line2 = (first_sent or cand)[:200].strip()
+            break
+    if not line2:
+        line2 = clean_title[:160] or "Hidden ancient mystery revealed."
+
+    return f"{line1}\n{line2}".strip()
 
 
 class Publisher:
@@ -157,6 +189,7 @@ class Publisher:
         tags: list[str],
         publish_at_utc: datetime,
         format_type: str,
+        hashtags: Optional[list[str]] = None,
     ) -> Dict[str, Any]:
         refresh_token = os.getenv(channel["youtube_token_env"], "").strip()
         if not refresh_token or not self.yt_client_id or not self.yt_client_secret:
@@ -164,14 +197,17 @@ class Publisher:
 
         self._apply_api_jitter()
         youtube = self._build_youtube_service(refresh_token)
-        yt_title = sanitize_youtube_title(title, format_type, max_chars=70)
         clean_desc = strip_video_chapters(description)
+        title_hashtags = hashtags if hashtags is not None else re.findall(r"#[^\s#]+", clean_desc)
+        yt_title = sanitize_youtube_title(
+            title, format_type, max_chars=70, hashtags=title_hashtags
+        )
 
         body = {
             "snippet": {
                 "title": yt_title,
                 "description": clean_desc,
-                "tags": tags[:15],
+                "tags": tags[:20],
                 "categoryId": "27",
                 "defaultLanguage": channel["youtube_language"],
                 "defaultAudioLanguage": channel["youtube_language"],
@@ -182,6 +218,8 @@ class Publisher:
                     "%Y-%m-%dT%H:%M:%SZ"
                 ),
                 "selfDeclaredMadeForKids": False,
+                "embeddable": True,
+                "publicStatsViewable": True,
             },
         }
 
@@ -482,13 +520,22 @@ class Publisher:
         format_type: str,
         platform_override: Optional[str] = None,
         fb_description: Optional[str] = None,
+        hashtags: Optional[list[str]] = None,
     ) -> Dict[str, Any]:
         target = (platform_override or get_target_platform()).lower()
         results: Dict[str, Any] = {}
         if target in {"all", "youtube"}:
             try:
                 results["youtube"] = self.publish_youtube(
-                    channel, video_path, thumbnail_path, title, description, tags, publish_at_utc, format_type
+                    channel,
+                    video_path,
+                    thumbnail_path,
+                    title,
+                    description,
+                    tags,
+                    publish_at_utc,
+                    format_type,
+                    hashtags=hashtags,
                 )
             except Exception as exc:
                 if self._is_youtube_quota_error(exc):

@@ -719,6 +719,39 @@ def test_facebook_reels_keeps_five_hashtags_and_zero_urls(tmp_path: Path) -> Non
     )
     assert len(norm["hashtags"]) == 5
     assert all(h in norm["description"] for h in norm["hashtags"])
+    assert len(norm["tags"]) == 20
+
+    # YouTube Shorts title smartly packs 4-5 hashtags <= 100 chars without chopping words
+    yt_short_tags = sanitize_youtube_title(
+        "Ancient Paracas Circuits Found in Peru (Part 1/5)",
+        "short",
+        hashtags=["#Paracas", "#AncientTech", "#Peru", "#LostHistory", "#Extra"],
+    )
+    assert len(yt_short_tags) <= 100
+    assert "#Shorts" in yt_short_tags
+    assert "#Paracas" in yt_short_tags
+    assert yt_short_tags.count("#") >= 4
+
+    # Facebook Reels places hashtags right at the top on Line 1 with the title
+    assert "#" in fb_cap.splitlines()[0]
+
+    # Non-English (ja) filters stray generic English tags and keeps native tags up to 20
+    ch_ja = [c for c in get_channels("all") if c["language"] == "ja"][0]
+    norm_ja = sg._normalize_script_payload(
+        {
+            "title": "失われた古代技術",
+            "description": "詳細解説",
+            "hashtags": ["#古代ミステリー", "#オーパーツ"],
+            "tags": ["ancient mystery english only", "古代の超技術", "禁断の遺跡"],
+            "scenes": [{"narration": "テスト", "visual_prompt": "stone"}],
+        },
+        ch_ja,
+        FORMAT_SPECS["medium"],
+    )
+    assert len(norm_ja["tags"]) <= 20
+    assert "ancient mystery english only" not in norm_ja["tags"]
+    assert "古代の超技術" in norm_ja["tags"]
+
 
 
 

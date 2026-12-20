@@ -63,12 +63,76 @@ HOOK_ANGLES: List[str] = [
 
 LOCALIZED_VIRAL_HASHTAGS: Dict[str, List[str]] = {
     "en": ["#AncientMysteries", "#ForbiddenHistory", "#LostCivilizations", "#Archaeology", "#HiddenHistory"],
-    "es": ["#MisteriosAntiguos", "#HistoriaOculta", "#CivilizacionesPerdidas", "#Arqueologia", "#Enigmas"],
-    "de": ["#AntikeRätsel", "#VerboteneGeschichte", "#VerloreneZivilisationen", "#Archäologie", "#Mysterium"],
-    "fr": ["#MystèresAntiques", "#HistoireInterdite", "#CivilisationsPerdues", "#Archéologie", "#Énigme"],
-    "pt": ["#MistériosAntigos", "#HistóriaOculta", "#CivilizaçõesPerdidas", "#Arqueologia", "#Enigma"],
+    "es": ["#MisteriosAntiguos", "#HistoriaOculta", "#CivilizacionesPerdidas", "#Arqueología", "#EnigmasAntiguos"],
+    "de": ["#AntikeRätsel", "#VerboteneGeschichte", "#VerloreneZivilisationen", "#Archäologie", "#GeheimeGeschichte"],
+    "fr": ["#MystèresAntiques", "#HistoireInterdite", "#CivilisationsPerdues", "#Archéologie", "#ÉnigmesAnciennes"],
+    "pt": ["#MistériosAntigos", "#HistóriaOculta", "#CivilizaçõesPerdidas", "#Arqueologia", "#EnigmasAntigos"],
     "ja": ["#古代ミステリー", "#オーパーツ", "#失われた文明", "#禁断の考古学", "#歴史の謎"],
     "ko": ["#고대미스터리", "#오파츠", "#잃어버린문명", "#금지된고고학", "#역사미스터리"],
+}
+
+LOCALIZED_SEO_KEYWORDS: Dict[str, List[str]] = {
+    "en": [
+        "ancient mysteries documentary", "lost civilizations history", "forbidden archaeology",
+        "unsolved historical artifacts", "ancient technology explained", "megalithic ruins",
+        "hidden history", "ancient engineering", "archaeological discoveries",
+        "ancient secrets", "world history mysteries", "out of place artifacts",
+        "ancient monuments", "unexplained ruins", "sunken cities",
+        "forgotten civilizations", "ancient stone structures", "history mysteries",
+        "archaeology mystery", "Relic Archive",
+    ],
+    "es": [
+        "misterios antiguos", "civilizaciones perdidas", "arqueología prohibida",
+        "artefactos imposibles", "historia oculta documental", "enigmas de la historia",
+        "tecnología antigua perdida", "ruinas megalíticas", "descubrimientos arqueológicos",
+        "secretos de la antigüedad", "documentales de historia", "objetos fuera de lugar",
+        "culturas desaparecidas", "ciudades sumergidas", "historia antigua misterios",
+        "megalitos inexplicables", "enigmas arqueológicos", "civilizaciones desaparecidas",
+        "documental misterios del pasado", "Relic Archive Español",
+    ],
+    "de": [
+        "antike rätsel", "verlorene zivilisationen", "verbotene archäologie",
+        "ungelöste artefakte", "geheime geschichte doku", "unerklärliche phänomene",
+        "antike hochkulturen", "megalithische bauwerke", "archäologische entdeckungen",
+        "rätsel der menschheit", "untergegangene kulturen", "ooparts deutsch",
+        "geschichtsdokumentation", "versunkene städte", "antike bauwerke geheimnisse",
+        "mysterien der antike", "vergessene weltgeschichte", "archäologie doku",
+        "geheimnisse der vergangenheit", "Relic Archive Deutsch",
+    ],
+    "fr": [
+        "mystères antiques", "civilisations perdues", "archéologie interdite",
+        "artefacts inexpliqués", "histoire secrète documentaire", "énigmes historiques",
+        "technologies antiques oubliées", "vestiges mégalithiques", "découvertes archéologiques",
+        "secrets de l'antiquité", "documentaire histoire ancienne", "objets impossibles",
+        "anciens bâtisseurs", "cités englouties", "mystères du passé",
+        "archéologie mystérieuse", "monuments mégalithiques", "civilisations disparues",
+        "énigmes archéologiques", "Relic Archive Français",
+    ],
+    "pt": [
+        "mistérios antigos", "civilizações perdidas", "arqueologia proibida",
+        "artefatos impossíveis", "história oculta documentário", "enigmas da antiguidade",
+        "tecnologia antiga perdida", "ruínas megalíticas", "descobertas arqueológicas",
+        "segredos da história", "documentários históricos", "objetos fora do tempo",
+        "povos desaparecidos", "cidades submersas", "mistérios da arqueologia",
+        "monumentos antigos inexplicáveis", "história antiga oculta", "enigmas históricos",
+        "civilizações esquecidas", "Relic Archive Português",
+    ],
+    "ja": [
+        "古代ミステリー", "失われた文明", "禁断の考古学", "オーパーツ",
+        "超古代文明", "歴史の謎 ドキュメンタリー", "古代テクノロジー",
+        "遺跡の謎", "未解決の遺物", "考古学の発見", "古代建築の秘密",
+        "世界の不思議", "古代史の闇", "海底遺跡の謎", "巨大石造建築",
+        "消えた古代都市", "オーパーツ解説", "未解明の歴史",
+        "古代の驚異", "Relic Archive 日本語",
+    ],
+    "ko": [
+        "고대 미스터리", "잃어버린 문명", "금지된 고고학", "오파츠",
+        "초고대 문명", "역사 다큐멘터리", "고대 공학의 비밀",
+        "유적지 미스터리", "미스터리 유물", "고고학 발견", "사라진 문명",
+        "고대 건축 비밀", "풀리지 않은 역사", "바다 속 유적",
+        "거석 문명의 비밀", "고대 기술 미스터리", "역사 미스터리 쇼츠",
+        "잊혀진 고대 도시", "미지의 고대 유물", "Relic Archive 한국어",
+    ],
 }
 
 
@@ -374,7 +438,7 @@ LANGUAGE & HASHTAG RULES:
 2. STRICT DURATION CAP: Keep each scene narration crisp (1 short punchy sentence) so total spoken audio stays strictly 30-40 seconds (NEVER exceed 42 seconds!).
 3. TITLE RULE: Clean curiosity-gap title under 70 characters (including '{series_badge}'); NEVER put any URL or link in the title.
 4. FAST OPENING & SEAMLESS LOOP ENDING: Cut quickly in the first 15 seconds (1.8s-2.5s per scene). Close the final scene with a thought-provoking question or seamless loop-back phrase that connects right back to scene 1 (NO spammy bait).
-5. Generate 5 FRESH, topic-specific hashtags in {lang_name} tailored strictly to "{master_topic}" (DO NOT reuse generic static templates).
+5. REGIONAL LOCAL-LANGUAGE SEO (CRITICAL): Generate 5 FRESH, topic-specific hashtags AND 15-20 SEO keywords in "tags" tailored strictly to "{master_topic}" in {lang_name} ({lang}) for viewers in {target_country}. For non-English channels, aside from optional #RelicArchive, ALL hashtags and tags MUST be strictly in {lang_name} native script/language — NEVER English SEO terms!
 6. Keep "visual_prompt" in English, matching the exact relic/site of "{master_topic}".
 7. Include an optional short "fact_badge" (2-3 words max in {lang_name}, e.g. "12,000 YEARS", "100 TONS") on scenes with striking numbers/dates/places.
 8. {STYLE_RULES}
@@ -386,7 +450,7 @@ Return valid JSON only:
   "thumbnail_text": "2-4 word high-CTR hook",
   "description": "Engaging 2-paragraph localized description + 5 topic-specific hashtags",
   "hashtags": ["#TopicTag1", "#TopicTag2", "#TopicTag3", "#TopicTag4", "#TopicTag5"],
-  "tags": ["tag1", "tag2", "tag3", "tag4", "tag5", "tag6", "tag7"],
+  "tags": ["15 to 20 localized native search keywords in {lang_name}"],
   "sfx_mood": "space | wind | ocean | rain",
   "scenes": [
     {{
@@ -471,7 +535,7 @@ CRITICAL RULES:
 - Title MUST be a high-CTR curiosity-gap title in {lang_name} strictly under 70 characters, with NO URLs or links.
 - "thumbnail_text" MUST be 2 to 4 punchy, curiosity-gap words in {lang_name}.
 - NEVER include video chapters or timestamps (like 00:00) in the description so documentary suspense stays intact.
-- Generate 5 fresh topic-specific hashtags in {lang_name} (not static generic templates).
+- Generate 5 fresh topic-specific hashtags AND 15-20 SEO search keywords ("tags") strictly in {lang_name} ({lang}) native script/language for local viewers in {channel['target_country']} (for non-English channels, aside from optional #RelicArchive, NEVER output English hashtags or English tags).
 Return JSON only:
 {{
   "title": "High-CTR curiosity-gap documentary title in {lang_name} (max 70 chars, zero URLs)",
@@ -479,7 +543,7 @@ Return JSON only:
   "thumbnail_prompt": "Bright high-contrast stylized dark cinematic digital illustration for 16:9 thumbnail showing {master_topic}, strictly no humans, no people, no faces, no portraits",
   "description": "Detailed 2-paragraph documentary description in {lang_name} with 5 topic-specific hashtags (NO timestamps or video chapters)",
   "hashtags": ["#Tag1", "#Tag2", "#Tag3", "#Tag4", "#Tag5"],
-  "tags": ["tag1", "tag2", "tag3", "tag4", "tag5", "tag6", "tag7"],
+  "tags": ["15 to 20 localized native search keywords in {lang_name}"],
   "sfx_mood": "space",
   "chapters": [
     {{"chapter_title": "Chapter 1 title", "focus": "What this chapter reveals"}}
@@ -685,16 +749,33 @@ Return JSON only:
         thumb_words = str(data.get("thumbnail_text", "LOST RELIC")).strip().split()
         thumb_text = " ".join(thumb_words[:4]) if len(thumb_words) > 4 else " ".join(thumb_words)
 
-        tags = list(dict.fromkeys((data.get("tags") or []) + channel.get("youtube_keywords", [])))
+        lang = channel["language"]
+        raw_tags = [str(t).strip() for t in (data.get("tags") or []) if str(t).strip()]
+        # For ja/ko, drop any stray purely-English SEO tags (except brand names) so native discovery stays 100% local
+        if lang in {"ja", "ko"}:
+            native_only = [
+                t for t in raw_tags
+                if any(ord(ch) > 127 for ch in t) or "relic" in t.lower()
+            ]
+            if native_only:
+                raw_tags = native_only
+
+        merged_tags = list(
+            dict.fromkeys(
+                raw_tags
+                + list(channel.get("youtube_keywords", []))
+                + LOCALIZED_SEO_KEYWORDS.get(lang, LOCALIZED_SEO_KEYWORDS["en"])
+            )
+        )
         return {
-            "language": channel["language"],
+            "language": lang,
             "title": raw_title,
             "series_badge": series_badge or "",
             "thumbnail_text": (thumb_text or "LOST RELIC")[:36],
             "thumbnail_prompt": str(data.get("thumbnail_prompt", "")).strip(),
             "description": desc,
-            "hashtags": raw_hashtags[:8],
-            "tags": tags[:15],
+            "hashtags": raw_hashtags[:5],
+            "tags": merged_tags[:20],
             "sfx_mood": str(data.get("sfx_mood", "space")).strip().lower(),
             "scenes": scenes,
             "target_format": spec.name,
