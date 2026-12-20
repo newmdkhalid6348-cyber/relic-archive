@@ -451,6 +451,7 @@ Return valid JSON only:
   "description": "Engaging 2-paragraph localized description + 5 topic-specific hashtags",
   "hashtags": ["#TopicTag1", "#TopicTag2", "#TopicTag3", "#TopicTag4", "#TopicTag5"],
   "tags": ["15 to 20 localized native search keywords in {lang_name}"],
+  "first_comment": "One unique, thoughtful, respectful discussion question in {lang_name} tailored strictly to a specific clue in {master_topic} (NEVER generic template, ZERO URLs, max 180 chars)",
   "sfx_mood": "space | wind | ocean | rain",
   "scenes": [
     {{
@@ -544,6 +545,7 @@ Return JSON only:
   "description": "Detailed 2-paragraph documentary description in {lang_name} with 5 topic-specific hashtags (NO timestamps or video chapters)",
   "hashtags": ["#Tag1", "#Tag2", "#Tag3", "#Tag4", "#Tag5"],
   "tags": ["15 to 20 localized native search keywords in {lang_name}"],
+  "first_comment": "One unique, thoughtful, respectful discussion question in {lang_name} tailored strictly to a specific mystery inside {master_topic} (NEVER generic template, ZERO URLs, max 180 chars)",
   "sfx_mood": "space",
   "chapters": [
     {{"chapter_title": "Chapter 1 title", "focus": "What this chapter reveals"}}
@@ -645,6 +647,7 @@ Return JSON only:
             "description": outline.get("description", channel["channel_description"]),
             "hashtags": outline.get("hashtags", []),
             "tags": outline.get("tags", channel["youtube_keywords"]),
+            "first_comment": outline.get("first_comment", ""),
             "sfx_mood": outline.get("sfx_mood", "space"),
             "scenes": all_scenes,
         }
@@ -767,6 +770,11 @@ Return JSON only:
                 + LOCALIZED_SEO_KEYWORDS.get(lang, LOCALIZED_SEO_KEYWORDS["en"])
             )
         )
+        raw_first_comment = re.sub(
+            r"https?://\S+|www\.\S+", "", str(data.get("first_comment", "")).strip()
+        ).strip()
+        raw_first_comment = re.sub(r"\s{2,}", " ", raw_first_comment)[:260]
+
         return {
             "language": lang,
             "title": raw_title,
@@ -776,6 +784,7 @@ Return JSON only:
             "description": desc,
             "hashtags": raw_hashtags[:5],
             "tags": merged_tags[:20],
+            "first_comment": raw_first_comment,
             "sfx_mood": str(data.get("sfx_mood", "space")).strip().lower(),
             "scenes": scenes,
             "target_format": spec.name,

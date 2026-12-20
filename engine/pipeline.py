@@ -371,6 +371,7 @@ def run_pipeline(
                             topic=comment_topic,
                             format_type=format_type,
                             playlist_url=yt_info.get("playlist_url"),
+                            custom_comment=sd.get("first_comment"),
                         )
                 except Exception:
                     pass
@@ -383,6 +384,7 @@ def run_pipeline(
                             publish_at_utc=fb_info.get("publish_at"),
                             topic=comment_topic,
                             format_type=format_type,
+                            custom_comment=sd.get("first_comment"),
                         )
                 except Exception:
                     pass

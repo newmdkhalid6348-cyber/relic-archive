@@ -753,6 +753,49 @@ def test_facebook_reels_keeps_five_hashtags_and_zero_urls(tmp_path: Path) -> Non
     assert "古代の超技術" in norm_ja["tags"]
 
 
+def test_unique_non_repeating_first_comments_across_consecutive_videos(tmp_path: Path) -> None:
+    queue_path = tmp_path / "pending_comments.json"
+    pub_time = datetime(2026, 12, 20, 12, 0, tzinfo=timezone.utc)
+
+    # 1. Consecutive fallback comments for Facebook must use distinct sentence structures
+    topics = ["Sacsayhuaman Stones", "Derinkuyu Tunnels", "Antikythera Gears", "Baalbek Trilithon"]
+    for i, tp in enumerate(topics):
+        assert enqueue_pending_comment(
+            platform="facebook",
+            language="en",
+            video_id=f"fb_uniq_{i}",
+            publish_at_utc=pub_time.isoformat(),
+            topic=tp,
+            format_type="short",
+            queue_path=queue_path,
+        )
+
+    fb_comments = [q["comment_text"] for q in load_pending_comments(queue_path)]
+    assert len(fb_comments) == 4
+    # Strip topic names and verify 4 distinct opening patterns
+    openings = {c[:24] for c in fb_comments}
+    assert len(openings) == 4
+    assert all("http" not in c.lower() for c in fb_comments)
+
+    # 2. AI-generated custom_comment with accidental URL gets scrubbed & used on YT Long with playlist link
+    assert enqueue_pending_comment(
+        platform="youtube",
+        language="es",
+        video_id="yt_uniq_es",
+        publish_at_utc=pub_time.isoformat(),
+        topic="Ruinas de Copán",
+        format_type="medium",
+        playlist_url="https://www.youtube.com/playlist?list=PL_ES_1",
+        queue_path=queue_path,
+        custom_comment="¿Crees que los túneles acústicos de Copán fueron diseñados como cámara de resonancia? https://spam.example",
+    )
+    yt_item = [q for q in load_pending_comments(queue_path) if q["video_id"] == "yt_uniq_es"][0]
+    assert "túneles acústicos de Copán" in yt_item["comment_text"]
+    assert "spam.example" not in yt_item["comment_text"]
+    assert "https://www.youtube.com/playlist?list=PL_ES_1" in yt_item["comment_text"]
+
+
+
 
 
 

@@ -9,6 +9,7 @@ import re
 import threading
 import uuid
 from datetime import datetime, timedelta, timezone
+from difflib import SequenceMatcher
 from pathlib import Path
 from typing import Any, Dict, List, Optional
 
@@ -23,81 +24,158 @@ from engine.playlists import get_cached_playlist_url
 logger = logging.getLogger(__name__)
 
 PENDING_COMMENTS_PATH = BASE_DIR / "data" / "pending_comments.json"
+RECENT_COMMENTS_PATH = BASE_DIR / "data" / "recent_comments.json"
 GRAPH_VERSION = "v21.0"
 GRAPH_URL = f"https://graph.facebook.com/{GRAPH_VERSION}"
 _QUEUE_LOCK = threading.Lock()
 
-# Localized YouTube Long first comments (curiosity question + internal playlist link appended)
-YT_COMMENT_TEMPLATES: Dict[str, str] = {
-    "en": (
-        "What detail about {topic} raised the biggest question for you? Share your theory below!\n"
-        "Watch every full documentary in the series:"
-    ),
-    "es": (
-        "¿Qué detalle sobre {topic} te pareció más inexplicable? ¡Comparte tu teoría abajo!\n"
-        "Mira todos los documentales completos de esta serie:"
-    ),
-    "de": (
-        "Welches Detail über {topic} wirft für dich die größte Frage auf? Schreib deine Theorie in die Kommentare!\n"
-        "Alle vollständigen Dokumentationen dieser Reihe ansehen:"
-    ),
-    "fr": (
-        "Quel détail sur {topic} vous intrigue le plus ? Partagez votre théorie ci-dessous !\n"
-        "Regardez tous les documentaires complets de la série :"
-    ),
-    "pt": (
-        "Qual detalhe sobre {topic} mais desafiou sua lógica? Deixe sua teoria nos comentários!\n"
-        "Assista a todos os documentários completos da série:"
-    ),
-    "ja": (
-        "「{topic}」の中で最も不可解だと感じた点は何ですか？ぜひコメントで考察を教えてください！\n"
-        "シリーズの完全版ドキュメンタリー一覧はこちら："
-    ),
-    "ko": (
-        "'{topic}'에서 가장 설명하기 어렵다고 느낀 단서는 무엇인가요? 여러분의 가설을 댓글로 남겨주세요!\n"
-        "시리즈 전체 다큐멘터리 모아보기:"
-    ),
-    "hi": (
-        "{topic} से जुड़ा कौन सा रहस्य आपको सबसे ज़्यादा हैरान करता है? नीचे कमेंट में अपनी राय बताएं!\n"
-        "इस सीरीज़ की सभी पूरी डॉक्यूमेंट्री यहाँ देखें:"
-    ),
+# Varied, respectful & thoughtful localized YouTube Long comment styles (playlist CTA appended)
+YT_COMMENT_VARIANTS: Dict[str, List[str]] = {
+    "en": [
+        "Which clue surrounding {topic} stands out as the hardest to explain with conventional timelines?",
+        "Could {topic} point to a lost engineering tradition, or an environmental shift history overlooked?",
+        "At what moment in {topic} did the official explanation stop adding up for you?",
+        "If archaeologists uncovered one more intact layer around {topic}, what evidence would you hope to see?",
+        "Comparing {topic} to other megalithic sites—what parallel strikes you the most?",
+    ],
+    "es": [
+        "¿Qué detalle sobre {topic} te resulta más difícil de encajar en la cronología tradicional?",
+        "¿Crees que {topic} oculta una técnica constructiva olvidada o un registro mal interpretado?",
+        "En esta investigación sobre {topic}, ¿cuál fue el dato que más cambió tu perspectiva?",
+        "Si se hallara una nueva cámara intacta vinculada a {topic}, ¿qué esperas que revele?",
+        "Al comparar {topic} con otros vestigios antiguos, ¿qué coincidencia te parece más reveladora?",
+    ],
+    "de": [
+        "Welches Detail rund um {topic} lässt sich mit der herkömmlichen Geschichtsschreibung am schwersten erklären?",
+        "Deutet {topic} auf ein vergessenes Handwerkswissen hin oder auf eine bislang übersehene Epoche?",
+        "An welchem Punkt der Analyse zu {topic} kamen dir die größten Zweifel an der Standardtheorie?",
+        "Wenn bei {topic} noch eine unberührte Kammer entdeckt würde – welchen Beweis würdest du erwarten?",
+        "Welche Parallele fällt dir beim Vergleich von {topic} mit anderen antiken Stätten am meisten auf?",
+    ],
+    "fr": [
+        "Quel indice lié à {topic} vous semble le plus difficile à concilier avec la chronologie officielle ?",
+        "Selon vous, {topic} témoigne-t-il d'un savoir-faire perdu ou d'un chapitre encore mal daté ?",
+        "À quel moment de l'enquête sur {topic} le mystère vous a-t-il paru le plus frappant ?",
+        "Si une nouvelle couche archéologique intacte était mise au jour autour de {topic}, qu'aimerais-tu y découvrir ?",
+        "En comparant {topic} à d'autres sites anciens, quelle ressemblance vous intrigue le plus ?",
+    ],
+    "pt": [
+        "Qual evidência em {topic} parece mais difícil de explicar pela linha do tempo tradicional?",
+        "Você acredita que {topic} guarda vestígios de uma engenharia esquecida ou de uma era mal datada?",
+        "Qual parte da investigação sobre {topic} mais desafiou o que você já conhecia sobre a antiguidade?",
+        "Se uma nova câmara intacta fosse encontrada em {topic}, o que você gostaria que revelasse?",
+        "Comparando {topic} com outros monumentos antigos, qual semelhança chama mais sua atenção?",
+    ],
+    "ja": [
+        "「{topic}」の検証の中で、従来の歴史観では最も説明がつかないと感じた点はどこでしたか？",
+        "「{topic}」は失われた古代技術の痕跡でしょうか、それとも私たちがまだ知らない時代の記録でしょうか？",
+        "今回の「{topic}」の調査で、最も印象に残った不可解な事実をぜひ教えてください。",
+        "もし「{topic}」の周辺から未発掘の層が見つかったら、どんな発見を期待しますか？",
+        "「{topic}」と世界の他の古代遺跡を比べたとき、どのような共通点が気になりますか？",
+    ],
+    "ko": [
+        "'{topic}'에 관한 단서 중 기존의 역사 연대기로 설명하기 가장 어려운 부분은 무엇이라고 보시나요?",
+        "'{topic}'은(는) 잊혀진 고대 공학의 산물일까요, 아니면 아직 기록되지 않은 시대의 흔적일까요?",
+        "이번 '{topic}' 탐구에서 가장 의문이 깊었던 대목을 댓글로 나눠주세요.",
+        "만약 '{topic}'에서 온전한 미공개 유구가 추가로 발견된다면 어떤 단서가 나오길 기대하시나요?",
+        "'{topic}'을(를) 다른 고대 거석 유적과 비교했을 때 가장 눈에 띄는 공통점은 무엇인가요?",
+    ],
 }
 
-# Localized Facebook Reel & Long first comments (viewer question + organic page follow, ZERO external URLs)
-FB_COMMENT_TEMPLATES: Dict[str, str] = {
-    "en": (
-        "Do you think {topic} points to forgotten ancient engineering or something even older? "
-        "Tell us what you think below, and follow the page for the next mystery!"
-    ),
-    "es": (
-        "¿Crees que {topic} revela una ingeniería antigua olvidada? "
-        "Cuéntanos tu opinión abajo y sigue la página para descubrir el próximo misterio."
-    ),
-    "de": (
-        "Glaubst du, dass {topic} auf vergessene antike Technik hinweist? "
-        "Schreib deine Meinung unten hinein und folge der Seite für das nächste Rätsel!"
-    ),
-    "fr": (
-        "Pensez-vous que {topic} révèle une ingénierie antique oubliée ? "
-        "Donnez votre avis ci-dessous et abonnez-vous à la page pour la prochaine enquête !"
-    ),
-    "pt": (
-        "Você acha que {topic} revela uma engenharia antiga esquecida? "
-        "Deixe sua opinião abaixo e siga a página para acompanhar o próximo mistério!"
-    ),
-    "ja": (
-        "「{topic}」は失われた古代技術の証拠だと思いますか？"
-        "ぜひコメントで意見を聞かせてください。次の謎も見逃さないようページのフォローをお願いします！"
-    ),
-    "ko": (
-        "'{topic}'은(는) 잊혀진 고대 공학의 흔적일까요? "
-        "여러분의 생각을 댓글로 남기고 페이지를 팔로우해 다음 미스터리도 확인하세요!"
-    ),
-    "hi": (
-        "क्या आपको लगता है कि {topic} किसी भूली हुई प्राचीन तकनीक का सबूत है? "
-        "नीचे अपनी राय लिखें और अगले रहस्य के लिए पेज को फॉलो करें!"
-    ),
+YT_PLAYLIST_CTAS: Dict[str, List[str]] = {
+    "en": [
+        "Explore the full documentary archive here:",
+        "Continue through every full investigation in this playlist:",
+        "Watch all complete episodes in the series:",
+    ],
+    "es": [
+        "Explora el archivo completo de documentales aquí:",
+        "Continúa viendo todas las investigaciones completas:",
+        "Mira la serie completa de documentales aquí:",
+    ],
+    "de": [
+        "Alle vollständigen Dokumentationen im Archiv findest du hier:",
+        "Entdecke hier alle langen Analysen dieser Reihe:",
+        "Zur kompletten Dokumentations-Playlist:",
+    ],
+    "fr": [
+        "Retrouvez toutes les enquêtes complètes dans cette playlist :",
+        "Explorez l'archive intégrale des documentaires ici :",
+        "Poursuivez la série complète ici :",
+    ],
+    "pt": [
+        "Explore o arquivo completo de documentários aqui:",
+        "Continue assistindo a todas as investigações completas:",
+        "Veja toda a série de documentários nesta playlist:",
+    ],
+    "ja": [
+        "シリーズの完全版ドキュメンタリー一覧はこちら：",
+        "全編アーカイブの再生リストはこちらからご覧いただけます：",
+        "未解決ミステリーの長編調査をまとめて視聴：",
+    ],
+    "ko": [
+        "시리즈 전체 다큐멘터리 모아보기:",
+        "완전판 미스터리 아카이브 재생목록:",
+        "전체 심층 조사 영상 이어서 보기:",
+    ],
 }
+
+# Varied, thoughtful Facebook Reel & Long first comments (strictly ZERO external URLs)
+FB_COMMENT_VARIANTS: Dict[str, List[str]] = {
+    "en": [
+        "What strikes you most about {topic}—the sheer precision involved or the unanswered timeline? Share your perspective below.",
+        "Do you lean toward a forgotten practical technique behind {topic}, or something history missed altogether? Tell us in the comments.",
+        "Looking closely at {topic}, which single detail changes how you view ancient builders?",
+        "If scientists re-examined {topic} with fresh scans today, what mystery do you think they would uncover first?",
+        "Is {topic} an isolated anomaly, or part of a much older global pattern? Let's discuss below.",
+    ],
+    "es": [
+        "¿Qué te sorprende más de {topic}: la precisión técnica o el misterio de su antigüedad? Comparte tu opinión abajo.",
+        "¿Crees que {topic} responde a un método perdido o a un capítulo olvidado de la historia? Te leemos en los comentarios.",
+        "Observando {topic} de cerca, ¿qué detalle cambia tu forma de ver a las civilizaciones antiguas?",
+        "Si hoy se volviera a analizar {topic} con tecnología moderna, ¿qué secreto crees que saldría a la luz?",
+        "¿Consideras que {topic} es un caso aislado o parte de un patrón global más antiguo? Opina abajo.",
+    ],
+    "de": [
+        "Was beeindruckt dich bei {topic} am meisten – die Präzision oder die offenen Fragen zur Datierung? Schreib deine Sichtweise unten.",
+        "Steckt hinter {topic} eher eine verlorene Handwerkstechnik oder ein übersehenes Kapitel der Menschheitsgeschichte?",
+        "Welches Detail rund um {topic} verändert deinen Blick auf die Baumeister der Antike?",
+        "Was würde man bei {topic} wohl zuerst entdecken, wenn man die Stätte heute völlig neu vermessen würde?",
+        "Ist {topic} ein einzelnes Rätsel oder Teil eines viel älteren weltweiten Musters? Diskutiere mit.",
+    ],
+    "fr": [
+        "Qu'est-ce qui vous marque le plus dans {topic} : la précision technique ou l'énigme de sa datation ? Partagez votre avis ci-dessous.",
+        "Selon vous, {topic} relève-t-il d'un savoir-faire oublié ou d'une page méconnue de l'histoire ?",
+        "En observant {topic} de plus près, quel indice remet le plus en question nos certitudes sur l'Antiquité ?",
+        "Si de nouvelles analyses étaient menées sur {topic}, quelle révélation vous semblerait la plus probable ?",
+        "Pensez-vous que {topic} soit un cas unique ou l'indice d'un héritage ancien plus vaste ?",
+    ],
+    "pt": [
+        "O que mais chama sua atenção em {topic}: a precisão envolvida ou o mistério da datação? Compartilhe sua visão abaixo.",
+        "Você acha que {topic} revela uma técnica perdida ou um capítulo esquecido da história antiga? Conte nos comentários.",
+        "Olhando de perto para {topic}, qual detalhe muda sua percepção sobre os antigos construtores?",
+        "Se novas varreduras fossem feitas hoje em {topic}, qual segredo você acredita que surgiria primeiro?",
+        "Você vê {topic} como um enigma isolado ou parte de um padrão global muito mais antigo?",
+    ],
+    "ja": [
+        "「{topic}」で最も注目すべきなのは技術の精密さでしょうか、それとも時代の謎でしょうか？ぜひご意見をお聞かせください。",
+        "「{topic}」の背景には失われた実用的技術があると思いますか、それとも歴史から抜け落ちた真実でしょうか？",
+        "「{topic}」を詳しく見ていくと、どの事実が一番これまでの歴史観を揺さぶりますか？",
+        "もし最新の技術で「{topic}」を再調査したら、最初にどんな新事実が見つかると思いますか？",
+        "「{topic}」は単独のミステリーだと思いますか、それとも世界中の古代遺跡とつながる手がかりでしょうか？",
+    ],
+    "ko": [
+        "'{topic}'에서 가장 놀라운 점은 정교한 기술일까요, 아니면 풀리지 않은 연대의 비밀일까요? 생각을 나눠주세요.",
+        "'{topic}'의 이면에는 잊혀진 고대 공법이 있을까요, 아니면 역사가 놓친 또 다른 이야기가 있을까요?",
+        "'{topic}'을(를) 자세히 들여다보면 어떤 단서가 고대 문명에 대한 시각을 가장 크게 바꾸나요?",
+        "최신 장비로 '{topic}'을(를) 다시 정밀 조사한다면 가장 먼저 어떤 비밀이 밝혀질까요?",
+        "'{topic}'은(는) 우연한 유물일까요, 아니면 더 오래된 고대 네트워크의 흔적일까요? 의견을 들려주세요.",
+    ],
+}
+
+# Keep backward-compatible dictionary names referencing first variant if imported externally
+YT_COMMENT_TEMPLATES: Dict[str, str] = {k: v[0] for k, v in YT_COMMENT_VARIANTS.items()}
+FB_COMMENT_TEMPLATES: Dict[str, str] = {k: v[0] for k, v in FB_COMMENT_VARIANTS.items()}
 
 
 def _scrub_secret_like_text(msg: str) -> str:
@@ -142,27 +220,104 @@ def clean_localized_topic(topic_or_title: str) -> str:
     return txt or "this discovery"
 
 
+def _recent_comments_file(queue_path: Path) -> Path:
+    if queue_path == PENDING_COMMENTS_PATH:
+        return RECENT_COMMENTS_PATH
+    return queue_path.parent / "recent_comments.json"
+
+
+def _load_recent_comments(queue_path: Path) -> Dict[str, List[str]]:
+    path = _recent_comments_file(queue_path)
+    try:
+        if path.exists():
+            data = json.loads(path.read_text(encoding="utf-8"))
+            if isinstance(data, dict):
+                return {str(k): [str(x) for x in v if x] for k, v in data.items() if isinstance(v, list)}
+    except Exception:
+        pass
+    return {}
+
+
+def _record_recent_comment(queue_path: Path, platform: str, language: str, text: str) -> None:
+    path = _recent_comments_file(queue_path)
+    data = _load_recent_comments(queue_path)
+    key = f"{platform}_{language}".lower()
+    entries = data.get(key, [])
+    lead = (text or "").splitlines()[0].strip()
+    entries.append(lead[:240])
+    data[key] = entries[-8:]
+    try:
+        path.parent.mkdir(parents=True, exist_ok=True)
+        tmp = path.with_suffix(".json.tmp")
+        tmp.write_text(json.dumps(data, indent=2, ensure_ascii=False), encoding="utf-8")
+        tmp.replace(path)
+    except Exception:
+        pass
+
+
+def _is_too_similar_to_recent(candidate_lead: str, recent_leads: List[str]) -> bool:
+    norm_cand = re.sub(r"[^\w\s]", " ", (candidate_lead or "").lower()).strip()
+    for prev in recent_leads[-4:]:
+        norm_prev = re.sub(r"[^\w\s]", " ", (prev or "").lower()).strip()
+        if not norm_prev:
+            continue
+        if norm_cand == norm_prev or SequenceMatcher(None, norm_cand, norm_prev).ratio() >= 0.58:
+            return True
+    return False
+
+
 def build_smart_first_comment(
     platform: str,
     language: str,
     topic: str,
     playlist_url: Optional[str] = None,
+    custom_comment: Optional[str] = None,
+    recent_comments: Optional[List[str]] = None,
 ) -> str:
-    """Build native, topic-specific first comment obeying platform link rules."""
+    """
+    Build a unique, thoughtful, topic-tailored first comment per video.
+    Uses script-generated `custom_comment` first (if distinct from recent comments),
+    otherwise rotates through 5 distinct localized structures avoiding consecutive repeats.
+    """
     lang = (language or "en").lower()
     clean_topic = clean_localized_topic(topic)
+    recent_list = recent_comments or []
+
+    # 1. Prefer topic-specific AI comment generated uniquely with this video's script
+    chosen_lead = ""
+    if custom_comment and str(custom_comment).strip():
+        cand = re.sub(r"https?://\S+|www\.\S+", "", str(custom_comment)).strip()
+        cand = re.sub(r"\s{2,}", " ", cand).strip()
+        if len(cand) >= 15 and not _is_too_similar_to_recent(cand, recent_list):
+            chosen_lead = cand
+
+    # 2. Fallback: pick first non-similar variant across 5 distinct structures
+    variants = (
+        YT_COMMENT_VARIANTS.get(lang, YT_COMMENT_VARIANTS["en"])
+        if platform == "youtube"
+        else FB_COMMENT_VARIANTS.get(lang, FB_COMMENT_VARIANTS["en"])
+    )
+    if not chosen_lead:
+        start_offset = len(recent_list) % len(variants)
+        ordered = variants[start_offset:] + variants[:start_offset]
+        for tmpl in ordered:
+            cand = tmpl.format(topic=clean_topic)
+            if not _is_too_similar_to_recent(cand, recent_list):
+                chosen_lead = cand
+                break
+        if not chosen_lead:
+            chosen_lead = ordered[0].format(topic=clean_topic)
+
     if platform == "youtube":
-        tmpl = YT_COMMENT_TEMPLATES.get(lang, YT_COMMENT_TEMPLATES["en"])
-        body = tmpl.format(topic=clean_topic)
         pl_url = playlist_url or get_cached_playlist_url(lang)
         if pl_url and pl_url.startswith("https://www.youtube.com/playlist?list="):
-            return f"{body}\n{pl_url}"
-        return body.splitlines()[0].strip()
+            ctas = YT_PLAYLIST_CTAS.get(lang, YT_PLAYLIST_CTAS["en"])
+            cta = ctas[len(recent_list) % len(ctas)]
+            return f"{chosen_lead}\n{cta}\n{pl_url}"
+        return chosen_lead
 
     # Facebook Reel & Long: strictly NO YouTube or external URLs
-    tmpl = FB_COMMENT_TEMPLATES.get(lang, FB_COMMENT_TEMPLATES["en"])
-    comment = tmpl.format(topic=clean_topic)
-    return re.sub(r"https?://\S+|www\.\S+", "", comment).strip()
+    return re.sub(r"https?://\S+|www\.\S+", "", chosen_lead).strip()
 
 
 def _parse_utc(dt_str: str) -> Optional[datetime]:
@@ -231,6 +386,7 @@ def enqueue_pending_comment(
     format_type: str,
     playlist_url: Optional[str] = None,
     queue_path: Path = PENDING_COMMENTS_PATH,
+    custom_comment: Optional[str] = None,
 ) -> bool:
     """
     Enqueue a smart first comment ONLY for successful uploads:
@@ -245,15 +401,6 @@ def enqueue_pending_comment(
     if plat not in {"youtube", "facebook"}:
         return False
 
-    comment_text = build_smart_first_comment(
-        platform=plat,
-        language=language,
-        topic=topic,
-        playlist_url=playlist_url,
-    )
-    if not comment_text:
-        return False
-
     try:
         with _QUEUE_LOCK:
             queue = load_pending_comments(queue_path)
@@ -261,6 +408,24 @@ def enqueue_pending_comment(
                 q.get("platform") == plat and q.get("video_id") == str(video_id).strip()
                 for q in queue
             ):
+                return False
+            recent_map = _load_recent_comments(queue_path)
+            key = f"{plat}_{language}".lower()
+            recent_list = list(recent_map.get(key, []))
+            recent_list.extend(
+                str(q.get("comment_text", "")).splitlines()[0]
+                for q in queue
+                if q.get("platform") == plat and q.get("lang") == language.lower()
+            )
+            comment_text = build_smart_first_comment(
+                platform=plat,
+                language=language,
+                topic=topic,
+                playlist_url=playlist_url,
+                custom_comment=custom_comment,
+                recent_comments=recent_list,
+            )
+            if not comment_text:
                 return False
             queue.append(
                 {
@@ -274,6 +439,7 @@ def enqueue_pending_comment(
                 }
             )
             save_pending_comments(queue, queue_path)
+            _record_recent_comment(queue_path, plat, language, comment_text)
         return True
     except Exception as exc:
         logger.warning("Failed enqueueing first comment for %s/%s: %s", plat, language, exc)
