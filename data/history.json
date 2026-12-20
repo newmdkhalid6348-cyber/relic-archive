@@ -3275,6 +3275,31 @@
       "youtube_video_id": "35N6mgYRHK0",
       "facebook_video_id": "1643007903995424",
       "recorded_at": "2026-12-20T08:13:35.486520+00:00"
+    },
+    {
+      "language": "ja",
+      "slot_type": "short_3",
+      "format_type": "short",
+      "topic": "The 2,000-Year-Old Astronomical Precision of the Bronze Age Indus Valley Seals",
+      "normalized_title": "インダス文明の印章は宇宙観測装置だった 青銅器時代の謎 第1話 全5回",
+      "title": "インダス文明の印章は宇宙観測装置だった？青銅器時代の謎 第1話/全5回",
+      "description": "🎬 本編の完全調査動画はこちら: https://www.youtube.com/watch?v=HcLYKNBrolo\n\n4500年前のインダス文明。ただの石印だと思われていた印章に、現代の天文学と一致する驚異的な計算精度が隠されていたとしたら？\n\n当時の技術を遥かに超えた幾何学模様の正体とは。失われた文明が空に描いた地図の謎を解き明かします。全5回の調査シリーズ、開幕。\n\n#インダス文明 #オーパーツ #古代の謎 #RelicArchive #歴史ミステリー",
+      "description_signature": "9f05d1ec716f11fd",
+      "hashtags": [
+        "#インダス文明",
+        "#オーパーツ",
+        "#古代の謎",
+        "#RelicArchive",
+        "#歴史ミステリー"
+      ],
+      "script_hash": "a43f14c98efd9d7e66d60adf3c5d4fa22336006e040a577cd927a36e735dd82e",
+      "series_id": "ja_20261220_0822",
+      "episode_num": 1,
+      "publish_date_bdt": "2026-12-20",
+      "publish_at_utc": "2026-12-20T13:40:00+00:00",
+      "youtube_video_id": "lUOOR9mwb-o",
+      "facebook_video_id": "1709185190613850",
+      "recorded_at": "2026-12-20T08:31:09.474637+00:00"
     }
   ],
   "series_state": {
@@ -3303,10 +3328,10 @@
       "updated_at": "2026-12-19T21:55:26.177110+00:00"
     },
     "ja": {
-      "series_id": "ja_20261218_2213",
-      "episode": 5,
-      "theme": "The 3,000-Year-Old Anomalous Glass Beads of the Hallstatt Culture",
-      "updated_at": "2026-12-20T04:26:48.892742+00:00"
+      "series_id": "ja_20261220_0822",
+      "episode": 1,
+      "theme": "The 1,800-Year-Old Complex Pneumatic Water Organ of Aquincum",
+      "updated_at": "2026-12-20T08:31:09.474643+00:00"
     },
     "ko": {
       "series_id": "ko_20261218_2241",
