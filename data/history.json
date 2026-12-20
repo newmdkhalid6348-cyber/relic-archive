@@ -3300,6 +3300,31 @@
       "youtube_video_id": "fgGITU4cF6g",
       "facebook_video_id": "1515112534134342",
       "recorded_at": "2026-12-20T07:50:36.550417+00:00"
+    },
+    {
+      "language": "es",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 1,800-Year-Old Cryptic Zinc-Rich Artifacts of Switzerland's Basel-Gasfabrik",
+      "normalized_title": "metalurgia imposible el secreto de basel gasfabrik parte 1 5",
+      "title": "¿Metalurgia imposible? El secreto de Basel-Gasfabrik Parte 1/5",
+      "description": "Hallazgos inexplicables en Suiza desafían la historia convencional. ¿Cómo pudieron civilizaciones antiguas manipular zinc puro con tal precisión técnica hace 18 siglos?\n\nExploramos las piezas metálicas de Basel-Gasfabrik que no deberían existir según nuestra comprensión de la arqueología moderna. ¿Es esto evidencia de una tecnología olvidada o una anomalía sin explicación científica?\n\n#ArqueologiaProhibida #MisteriosHistoricos #BaselGasfabrik #RelicArchive #MetalurgiaAntigua",
+      "description_signature": "d0f2665902b0c74a",
+      "hashtags": [
+        "#ArqueologiaProhibida",
+        "#MisteriosHistoricos",
+        "#BaselGasfabrik",
+        "#RelicArchive",
+        "#MetalurgiaAntigua"
+      ],
+      "script_hash": "087c129e060352501ca1d820f25015c3ff8f503617bd0c1bef466328c8b90509",
+      "series_id": "es_20261220_0755",
+      "episode_num": 1,
+      "publish_date_bdt": "2026-12-20",
+      "publish_at_utc": "2026-12-20T13:10:00+00:00",
+      "youtube_video_id": "X4nL3NQc3gA",
+      "facebook_video_id": "1798332001256986",
+      "recorded_at": "2026-12-20T08:05:41.568235+00:00"
     }
   ],
   "series_state": {
@@ -3310,10 +3335,10 @@
       "updated_at": "2026-12-20T07:50:36.550429+00:00"
     },
     "es": {
-      "series_id": "es_20261218_1425",
-      "episode": 5,
-      "theme": "The 3,500-Year-Old Micro-Carved Precision of the Pylos Combat Agate",
-      "updated_at": "2026-12-19T19:37:53.940876+00:00"
+      "series_id": "es_20261220_0755",
+      "episode": 1,
+      "theme": "The 1,800-Year-Old Cryptic Zinc-Rich Artifacts of Switzerland's Basel-Gasfabrik",
+      "updated_at": "2026-12-20T08:05:41.568247+00:00"
     },
     "pt": {
       "series_id": "pt_20261218_2017",
