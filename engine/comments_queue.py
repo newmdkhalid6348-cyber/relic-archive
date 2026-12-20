@@ -226,26 +226,20 @@ def _recent_comments_file(queue_path: Path) -> Path:
     return queue_path.parent / "recent_comments.json"
 
 
-def _load_recent_comments(queue_path: Path) -> Dict[str, List[str]]:
+def _load_recent_raw(queue_path: Path) -> Dict[str, Any]:
     path = _recent_comments_file(queue_path)
     try:
         if path.exists():
             data = json.loads(path.read_text(encoding="utf-8"))
             if isinstance(data, dict):
-                return {str(k): [str(x) for x in v if x] for k, v in data.items() if isinstance(v, list)}
+                return data
     except Exception:
         pass
     return {}
 
 
-def _record_recent_comment(queue_path: Path, platform: str, language: str, text: str) -> None:
+def _write_recent_raw(queue_path: Path, data: Dict[str, Any]) -> None:
     path = _recent_comments_file(queue_path)
-    data = _load_recent_comments(queue_path)
-    key = f"{platform}_{language}".lower()
-    entries = data.get(key, [])
-    lead = (text or "").splitlines()[0].strip()
-    entries.append(lead[:240])
-    data[key] = entries[-8:]
     try:
         path.parent.mkdir(parents=True, exist_ok=True)
         tmp = path.with_suffix(".json.tmp")
@@ -253,6 +247,61 @@ def _record_recent_comment(queue_path: Path, platform: str, language: str, text:
         tmp.replace(path)
     except Exception:
         pass
+
+
+def _load_recent_comments(queue_path: Path) -> Dict[str, List[str]]:
+    raw = _load_recent_raw(queue_path)
+    return {
+        str(k): [str(x) for x in v if x]
+        for k, v in raw.items()
+        if isinstance(v, list) and k != "_catchup_done"
+    }
+
+
+def _record_recent_comment(queue_path: Path, platform: str, language: str, text: str) -> None:
+    data = _load_recent_raw(queue_path)
+    key = f"{platform}_{language}".lower()
+    raw_entries = data.get(key)
+    entries = [str(x) for x in raw_entries if x] if isinstance(raw_entries, list) else []
+    lead = (text or "").splitlines()[0].strip()
+    entries.append(lead[:240])
+    data[key] = entries[-8:]
+    _write_recent_raw(queue_path, data)
+
+
+def _load_catchup_done(queue_path: Path) -> Dict[str, str]:
+    raw = _load_recent_raw(queue_path).get("_catchup_done")
+    if isinstance(raw, dict):
+        return {str(k): str(v) for k, v in raw.items()}
+    return {}
+
+
+def _mark_catchup_done_and_prune(
+    queue_path: Path,
+    completed_keys: List[str],
+    now_utc: datetime,
+    retention_hours: int = 72,
+) -> None:
+    """Record verified/commented keys and auto-clean records older than 72 hours."""
+    data = _load_recent_raw(queue_path)
+    done_raw = data.get("_catchup_done")
+    done_map: Dict[str, str] = (
+        {str(k): str(v) for k, v in done_raw.items()} if isinstance(done_raw, dict) else {}
+    )
+    now_iso = now_utc.isoformat()
+    for k in completed_keys:
+        done_map[k] = now_iso
+
+    cutoff = now_utc - timedelta(hours=retention_hours)
+    pruned: Dict[str, str] = {}
+    for k, ts_str in done_map.items():
+        dt = _parse_utc(ts_str)
+        if dt is not None and dt >= cutoff:
+            pruned[k] = ts_str
+
+    if pruned != done_map or completed_keys:
+        data["_catchup_done"] = pruned
+        _write_recent_raw(queue_path, data)
 
 
 def _is_too_similar_to_recent(candidate_lead: str, recent_leads: List[str]) -> bool:
@@ -667,21 +716,142 @@ def _post_facebook_comment(channel: Dict[str, Any], video_id: str, comment_text:
         raise RuntimeError(f"FB HTTP {resp.status_code}: {_scrub_secret_like_text(resp.text)}")
 
 
+def catchup_recent_published_comments(
+    queue_path: Path = PENDING_COMMENTS_PATH,
+    history_path: Optional[Path] = None,
+    now_utc: Optional[datetime] = None,
+    lookback_hours: int = 48,
+) -> int:
+    """
+    48-hour catch-up scan over history.json entries:
+    Finds any published entry from the last `lookback_hours` (at least 3m past publish_at_utc)
+    that is missing from both `pending_comments.json` and `_catchup_done` and enqueues it cleanly:
+    - Facebook: all formats (Reels + Long)
+    - YouTube: Long videos ONLY (medium & deep_dive; never Shorts)
+    """
+    now = now_utc or datetime.now(timezone.utc)
+    if history_path is None:
+        if queue_path != PENDING_COMMENTS_PATH:
+            return 0
+        history_path = BASE_DIR / "data" / "history.json"
+    if not history_path.exists():
+        return 0
+
+    try:
+        hist_data = json.loads(history_path.read_text(encoding="utf-8"))
+        entries = hist_data.get("entries") or []
+    except Exception:
+        return 0
+
+    queue = load_pending_comments(queue_path)
+    queued_pairs = {
+        (str(q.get("platform", "")).lower(), str(q.get("video_id", "")).strip())
+        for q in queue
+    }
+    done_map = _load_catchup_done(queue_path)
+    recent_map = _load_recent_comments(queue_path)
+    min_pub = now - timedelta(hours=lookback_hours)
+    max_pub = now - timedelta(minutes=3)
+
+    added = 0
+    for entry in entries:
+        if not isinstance(entry, dict):
+            continue
+        lang = str(entry.get("language", "")).lower().strip()
+        fmt = str(entry.get("format_type", "")).lower().strip()
+        pub_dt = _parse_utc(str(entry.get("publish_at_utc", "")))
+        if not lang or pub_dt is None or not (min_pub <= pub_dt <= max_pub):
+            continue
+
+        raw_topic = str(entry.get("topic", "")).strip()
+        raw_title = str(entry.get("title", "")).strip()
+        comment_topic = raw_topic if lang == "en" else (clean_localized_topic(raw_title) or raw_topic)
+
+        targets = []
+        fb_vid = str(entry.get("facebook_video_id") or "").strip()
+        if fb_vid:
+            targets.append(("facebook", fb_vid))
+        yt_vid = str(entry.get("youtube_video_id") or "").strip()
+        if yt_vid and fmt != "short":
+            targets.append(("youtube", yt_vid))
+
+        for plat, vid in targets:
+            done_key = f"{plat}:{vid}"
+            if (plat, vid) in queued_pairs or done_key in done_map:
+                continue
+            key = f"{plat}_{lang}"
+            recent_list = list(recent_map.get(key, []))
+            recent_list.extend(
+                str(q.get("comment_text", "")).splitlines()[0]
+                for q in queue
+                if q.get("platform") == plat and q.get("lang") == lang
+            )
+            comment_text = build_smart_first_comment(
+                platform=plat,
+                language=lang,
+                topic=comment_topic,
+                recent_comments=recent_list,
+            )
+            if not comment_text:
+                continue
+            queue.append(
+                {
+                    "id": uuid.uuid4().hex[:12],
+                    "platform": plat,
+                    "lang": lang,
+                    "video_id": vid,
+                    "publish_at_utc": pub_dt.isoformat(),
+                    "comment_text": comment_text,
+                    "retry_count": 0,
+                }
+            )
+            queued_pairs.add((plat, vid))
+            recent_map.setdefault(key, []).append(comment_text.splitlines()[0][:240])
+            _record_recent_comment(queue_path, plat, lang, comment_text)
+            added += 1
+
+    if added:
+        save_pending_comments(queue, queue_path)
+    return added
+
+
 def process_pending_comments(
     queue_path: Path = PENDING_COMMENTS_PATH,
     now_utc: Optional[datetime] = None,
+    history_path: Optional[Path] = None,
 ) -> Dict[str, int]:
     """
-    Post queued first comments >= 2 minutes after publish_at_utc.
-    Cleans up posted, >24h expired, deleted, permission-failed, and max-retried items safely.
+    1. Run 48-hour catch-up scan for any missed eligible published videos.
+    2. Post queued first comments >= 2 minutes after publish_at_utc.
+    3. Auto-clean posted, >72h expired, deleted, permission-failed, and max-retried items safely.
     """
-    stats = {"checked": 0, "posted": 0, "waiting": 0, "expired": 0, "removed": 0, "retried": 0}
+    stats = {
+        "catchup_added": 0,
+        "checked": 0,
+        "posted": 0,
+        "waiting": 0,
+        "expired": 0,
+        "removed": 0,
+        "retried": 0,
+    }
     now = now_utc or datetime.now(timezone.utc)
     channels_by_lang = {c["language"]: c for c in get_channels("all")}
+    completed_keys: List[str] = []
 
     with _QUEUE_LOCK:
+        try:
+            stats["catchup_added"] = catchup_recent_published_comments(
+                queue_path=queue_path,
+                history_path=history_path,
+                now_utc=now,
+                lookback_hours=48,
+            )
+        except Exception as cu_exc:
+            logger.warning("48h catch-up scan skipped: %s", cu_exc)
+
         queue = load_pending_comments(queue_path)
         if not queue:
+            _mark_catchup_done_and_prune(queue_path, [], now, retention_hours=72)
             return stats
 
         remaining: List[Dict[str, Any]] = []
@@ -697,9 +867,10 @@ def process_pending_comments(
                 stats["removed"] += 1
                 continue
 
-            # Drop after 24 hours past publish_at_utc
-            if now - pub_dt >= timedelta(hours=24):
+            # Auto-cleanup after 72 hours past publish_at_utc
+            if now - pub_dt >= timedelta(hours=72):
                 stats["expired"] += 1
+                completed_keys.append(f"{plat}:{vid}")
                 continue
 
             # Wait until at least 2 minutes after scheduled publish_at_utc
@@ -722,6 +893,7 @@ def process_pending_comments(
                     stats["removed"] += 1
                     continue
                 stats["posted"] += 1
+                completed_keys.append(f"{plat}:{vid}")
             except Exception as exc:
                 safe_err = _scrub_secret_like_text(str(exc))
                 is_still_pending = any(
@@ -740,6 +912,7 @@ def process_pending_comments(
                 if _is_deleted_or_unavailable_error(safe_err) and (now - pub_dt >= timedelta(hours=3) or retries >= 5):
                     logger.info("Removing deleted/unavailable %s/%s (%s) from comment queue.", plat, lang, vid)
                     stats["removed"] += 1
+                    completed_keys.append(f"{plat}:{vid}")
                     continue
 
                 if _is_permission_error(safe_err) or retries >= 5:
@@ -762,10 +935,12 @@ def process_pending_comments(
                         except Exception:
                             pass
                     stats["removed"] += 1
+                    completed_keys.append(f"{plat}:{vid}")
                     continue
 
                 stats["retried"] += 1
                 remaining.append(item)
 
         save_pending_comments(remaining, queue_path)
+        _mark_catchup_done_and_prune(queue_path, completed_keys, now, retention_hours=72)
     return stats

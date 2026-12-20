@@ -2,7 +2,8 @@
 
 from __future__ import annotations
 
-from datetime import datetime, timezone
+import json
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from unittest.mock import patch
 
@@ -793,6 +794,79 @@ def test_unique_non_repeating_first_comments_across_consecutive_videos(tmp_path:
     assert "túneles acústicos de Copán" in yt_item["comment_text"]
     assert "spam.example" not in yt_item["comment_text"]
     assert "https://www.youtube.com/playlist?list=PL_ES_1" in yt_item["comment_text"]
+
+
+def test_48h_catchup_scan_and_72h_auto_cleanup(tmp_path: Path) -> None:
+    queue_path = tmp_path / "pending_comments.json"
+    hist_path = tmp_path / "history.json"
+    now = datetime(2026, 12, 20, 12, 0, tzinfo=timezone.utc)
+
+    # Seed history.json:
+    # 1) 10h old missed FB short + YT short (YT short must NEVER be caught up!)
+    # 2) 30h old missed YT medium Long video (must be caught up!)
+    # 3) 60h old missed FB video (>48h, must NOT be caught up!)
+    hist_entries = [
+        {
+            "language": "en",
+            "format_type": "short",
+            "topic": "Baalbek Stones",
+            "title": "Baalbek Enigma Part 1/5",
+            "publish_at_utc": (now - timedelta(hours=10)).isoformat(),
+            "youtube_video_id": "yt_short_ignore",
+            "facebook_video_id": "fb_short_10h",
+        },
+        {
+            "language": "fr",
+            "format_type": "medium",
+            "topic": "Gundestrup",
+            "title": "Le mystère de Gundestrup",
+            "publish_at_utc": (now - timedelta(hours=30)).isoformat(),
+            "youtube_video_id": "yt_long_30h",
+            "facebook_video_id": "",
+        },
+        {
+            "language": "en",
+            "format_type": "short",
+            "topic": "Old Topic",
+            "title": "Old Title",
+            "publish_at_utc": (now - timedelta(hours=60)).isoformat(),
+            "facebook_video_id": "fb_old_60h",
+        },
+    ]
+    hist_path.write_text(json.dumps({"entries": hist_entries}), encoding="utf-8")
+
+    # Seed one 73h-old queued item -> must be auto-cleaned at 72h
+    assert enqueue_pending_comment(
+        platform="facebook",
+        language="de",
+        video_id="fb_expired_73h",
+        publish_at_utc=(now - timedelta(hours=73)).isoformat(),
+        topic="Old Relic",
+        format_type="short",
+        queue_path=queue_path,
+    )
+
+    with patch("engine.comments_queue._post_youtube_comment") as mock_yt, patch(
+        "engine.comments_queue._post_facebook_comment"
+    ) as mock_fb:
+        stats = process_pending_comments(queue_path=queue_path, now_utc=now, history_path=hist_path)
+
+    assert stats["catchup_added"] == 2  # fb_short_10h + yt_long_30h (not yt_short_ignore, not fb_old_60h)
+    assert stats["expired"] == 1  # fb_expired_73h cleaned at >= 72h
+    assert stats["posted"] == 2
+    assert mock_fb.called and mock_yt.called
+    assert load_pending_comments(queue_path) == []
+
+    # Second run at +5m must NOT re-enqueue already-done 10h/30h videos
+    with patch("engine.comments_queue._post_youtube_comment") as mock_yt2, patch(
+        "engine.comments_queue._post_facebook_comment"
+    ) as mock_fb2:
+        stats2 = process_pending_comments(
+            queue_path=queue_path, now_utc=now + timedelta(minutes=5), history_path=hist_path
+        )
+    assert stats2["catchup_added"] == 0
+    assert not mock_yt2.called and not mock_fb2.called
+
 
 
 
