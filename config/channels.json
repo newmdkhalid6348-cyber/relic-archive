@@ -10,9 +10,9 @@
     "stagger_minutes": 5,
     "render_batches_bdt": {
       "short_1": "23:00",
-      "short_2": "07:30",
-      "long": "12:30",
-      "short_3": "17:30"
+      "short_2": "05:40",
+      "long": "10:00",
+      "short_3": "14:30"
     }
   },
   "channels": [
