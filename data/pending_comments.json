@@ -1,14 +1,5 @@
 [
   {
-    "id": "7ade18728a15",
-    "platform": "facebook",
-    "lang": "es",
-    "video_id": "1432564378692060",
-    "publish_at_utc": "2026-12-21T12:30:00+00:00",
-    "comment_text": "¿Crees que los artesanos romanos comprendían la manipulación de metales a escala nanométrica o fue simplemente una mezcla afortunada de elementos?",
-    "retry_count": 0
-  },
-  {
     "id": "4cd85c72b3d1",
     "platform": "facebook",
     "lang": "pt",
@@ -114,15 +105,6 @@
     "video_id": "1078119621985789",
     "publish_at_utc": "2026-12-21T23:00:00+00:00",
     "comment_text": "Given the extreme hardness of diorite and the razor-thin walls of these vessels, do you believe these were hand-carved over generations, or is there evidence of a lost mechanical process we have yet to rediscover?",
-    "retry_count": 0
-  },
-  {
-    "id": "c03398fa0892",
-    "platform": "facebook",
-    "lang": "ko",
-    "video_id": "1223453150358152",
-    "publish_at_utc": "2026-12-21T12:30:00+00:00",
-    "comment_text": "이토록 정교한 석기들이 청동기 도구만으로 제작되었다는 주장이 사실일까요? 여러분은 이 석기들이 어떤 용도로 쓰였을 것이라 생각하시나요?",
     "retry_count": 0
   },
   {
