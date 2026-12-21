@@ -1,23 +1,5 @@
 [
   {
-    "id": "d7239e3cc0f7",
-    "platform": "youtube",
-    "lang": "es",
-    "video_id": "4Vs9fd4syw0",
-    "publish_at_utc": "2026-12-21T20:30:00Z",
-    "comment_text": "¿Cómo crees que pudieron lograr una simetría perfecta en diorita sin usar tornos de control numérico? ¿Es posible que la respuesta esté en una técnica sónica olvidada?\nMira la serie completa de documentales aquí:\nhttps://www.youtube.com/playlist?list=PLJ79aP-lRmCA",
-    "retry_count": 0
-  },
-  {
-    "id": "f02a345084d9",
-    "platform": "facebook",
-    "lang": "es",
-    "video_id": "1185035027248309",
-    "publish_at_utc": "2026-12-21T20:30:00+00:00",
-    "comment_text": "¿Cómo crees que pudieron lograr una simetría perfecta en diorita sin usar tornos de control numérico? ¿Es posible que la respuesta esté en una técnica sónica olvidada?",
-    "retry_count": 0
-  },
-  {
     "id": "22f03d352b14",
     "platform": "youtube",
     "lang": "pt",
@@ -51,15 +33,6 @@
     "video_id": "1078119621985789",
     "publish_at_utc": "2026-12-21T23:00:00+00:00",
     "comment_text": "Given the extreme hardness of diorite and the razor-thin walls of these vessels, do you believe these were hand-carved over generations, or is there evidence of a lost mechanical process we have yet to rediscover?",
-    "retry_count": 0
-  },
-  {
-    "id": "c4f023254a0a",
-    "platform": "facebook",
-    "lang": "fr",
-    "video_id": "1145212861748450",
-    "publish_at_utc": "2026-12-21T20:30:00+00:00",
-    "comment_text": "Selon vous, quel outil antique aurait pu vider l'intérieur de ces vases avec une telle précision millimétrée sans briser la pierre ?",
     "retry_count": 0
   },
   {
