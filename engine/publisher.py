@@ -71,8 +71,11 @@ def sanitize_youtube_title(
         if hashtags:
             added = 0
             for raw_tag in hashtags:
-                tag = raw_tag.strip() if str(raw_tag).startswith("#") else f"#{str(raw_tag).strip()}"
-                if not tag or tag == "#" or tag.lower() == "#shorts" or tag.lower() in base.lower():
+                clean_token = re.sub(r"[^\w]", "", str(raw_tag or "").strip().lstrip("#"), flags=re.UNICODE)
+                if not clean_token:
+                    continue
+                tag = f"#{clean_token}"
+                if tag.lower() == "#shorts" or tag.lower() in base.lower():
                     continue
                 candidate = f"{base} {tag}"
                 if len(candidate) <= 100:
@@ -112,7 +115,10 @@ def sanitize_facebook_reel_caption(
     clean_desc = _strip_caption_artifacts(description or "")
     extracted_tags: list[str] = []
     seen_tags: set[str] = set()
+    _fb_skip_tags = {"#shorts", "#short", "#youtubeshorts", "#fyp", "#viral", "#foryou"}
     for tag in re.findall(r"#[^\s#]+", clean_desc):
+        if tag.lower() in _fb_skip_tags:
+            continue
         if tag.lower() not in seen_tags:
             extracted_tags.append(tag)
             seen_tags.add(tag.lower())

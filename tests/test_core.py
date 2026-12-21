@@ -973,6 +973,46 @@ def test_hook_intro_stripping_and_thumbnail_anti_repetition(tmp_path: Path) -> N
     assert len(set(bg_calls)) == 4
 
 
+def test_localized_hashtags_block_english_leakage_and_fb_excludes_shorts(tmp_path: Path) -> None:
+    db = DatabaseClient(local_path=tmp_path / "local_db.json", use_supabase=False)
+    hist = HistoryManager(history_path=tmp_path / "history.json")
+    sg = ScriptGenerator.__new__(ScriptGenerator)
+    sg.db = db
+    sg.history = hist
+
+    # Non-English (ja, de, es) must strip English/spam tags like #AncientMysteries / #Shorts
+    for lang_code in ("ja", "ko", "de", "es", "fr", "pt"):
+        ch = [c for c in get_channels("all") if c["language"] == lang_code][0]
+        norm = sg._normalize_script_payload(
+            {
+                "title": "Test Local Mystery",
+                "description": "Local story text #AncientMysteries #LostCivilizations #Shorts #FYP",
+                "hashtags": ["#AncientMysteries", "#LostCivilizations", "#Shorts", "#Viral"],
+                "scenes": [{"narration": "Test opening hook line.", "visual_prompt": "ancient stone"}],
+            },
+            ch,
+            FORMAT_SPECS["short"],
+        )
+        assert 4 <= len(norm["hashtags"]) <= 5
+        lower_tags = {h.lower() for h in norm["hashtags"]}
+        assert "#ancientmysteries" not in lower_tags
+        assert "#lostcivilizations" not in lower_tags
+        assert "#shorts" not in lower_tags
+        assert "#viral" not in lower_tags
+        if lang_code in {"ja", "ko"}:
+            assert all(any(ord(c) > 127 for c in h) for h in norm["hashtags"])
+
+    # Facebook Reels caption must exclude #Shorts while keeping 3-5 niche hashtags
+    fb_cap = sanitize_facebook_reel_caption(
+        "Geheime Kammer entdeckt",
+        "Kurze Beschreibung.\n#Shorts #AntikeRätsel #Archäologie #Megalithen #GeheimeGeschichte",
+        language="de",
+    )
+    assert "#shorts" not in fb_cap.lower()
+    assert "#AntikeRätsel" in fb_cap
+    assert fb_cap.splitlines()[0].count("#") == 4
+
+
 
 
 

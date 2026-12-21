@@ -103,13 +103,53 @@ _GENERIC_INTRO_RE = re.compile(
 )
 
 LOCALIZED_VIRAL_HASHTAGS: Dict[str, List[str]] = {
-    "en": ["#AncientMysteries", "#ForbiddenHistory", "#LostCivilizations", "#Archaeology", "#HiddenHistory"],
-    "es": ["#MisteriosAntiguos", "#HistoriaOculta", "#CivilizacionesPerdidas", "#Arqueología", "#EnigmasAntiguos"],
-    "de": ["#AntikeRätsel", "#VerboteneGeschichte", "#VerloreneZivilisationen", "#Archäologie", "#GeheimeGeschichte"],
-    "fr": ["#MystèresAntiques", "#HistoireInterdite", "#CivilisationsPerdues", "#Archéologie", "#ÉnigmesAnciennes"],
-    "pt": ["#MistériosAntigos", "#HistóriaOculta", "#CivilizaçõesPerdidas", "#Arqueologia", "#EnigmasAntigos"],
-    "ja": ["#古代ミステリー", "#オーパーツ", "#失われた文明", "#禁断の考古学", "#歴史の謎"],
-    "ko": ["#고대미스터리", "#오파츠", "#잃어버린문명", "#금지된고고학", "#역사미스터리"],
+    "en": [
+        "#AncientMysteries", "#ForbiddenHistory", "#LostCivilizations", "#Archaeology", "#HiddenHistory",
+        "#Megaliths", "#OutOfPlaceArtifacts", "#AncientEngineering", "#SunkenRuins", "#UnsolvedHistory",
+        "#AncientSecrets", "#ForgottenRelics",
+    ],
+    "es": [
+        "#MisteriosAntiguos", "#HistoriaOculta", "#CivilizacionesPerdidas", "#Arqueología", "#EnigmasAntiguos",
+        "#ArqueologíaProhibida", "#Megalitos", "#RuinasAntiguas", "#ArtefactosImposibles", "#SecretosDelPasado",
+        "#CiudadesSumergidas", "#CulturasPerdidas",
+    ],
+    "de": [
+        "#AntikeRätsel", "#VerboteneGeschichte", "#VerloreneZivilisationen", "#Archäologie", "#GeheimeGeschichte",
+        "#Megalithen", "#VergesseneKulturen", "#AntikeBauwerke", "#UnerklärlicheFunde", "#MysterienDerAntike",
+        "#VersunkeneStädte", "#Geschichtsgeheimnisse",
+    ],
+    "fr": [
+        "#MystèresAntiques", "#HistoireInterdite", "#CivilisationsPerdues", "#Archéologie", "#ÉnigmesAnciennes",
+        "#ArchéologieInterdite", "#Mégalithes", "#CitésEnglouties", "#ArtefactsInexpliqués", "#HistoireSecrète",
+        "#VestigesAntiques", "#TrésorsOubliés",
+    ],
+    "pt": [
+        "#MistériosAntigos", "#HistóriaOculta", "#CivilizaçõesPerdidas", "#Arqueologia", "#EnigmasAntigos",
+        "#ArqueologiaProibida", "#Megalitos", "#CidadesSubmersas", "#ArtefatosImpossíveis", "#SegredosDaHistória",
+        "#RuínasAntigas", "#CulturasPerdidas",
+    ],
+    "ja": [
+        "#古代ミステリー", "#オーパーツ", "#失われた文明", "#禁断の考古学", "#歴史の謎",
+        "#古代遺跡", "#超古代文明", "#巨石文明", "#世界の謎", "#未解明ミステリー",
+        "#遺跡探索", "#歴史ミステリー",
+    ],
+    "ko": [
+        "#고대미스터리", "#오파츠", "#잃어버린문명", "#금지된고고학", "#역사미스터리",
+        "#고대유적", "#초고대문명", "#거석유적", "#세계미스터리", "#미스터리다큐",
+        "#유물발굴", "#숨겨진역사",
+    ],
+}
+
+_PLATFORM_SPAM_HASHTAGS = {
+    "shorts", "short", "youtubeshorts", "reels", "fbreels", "fyp", "foryou",
+    "foryoupage", "viral", "trending", "explore",
+}
+
+_GENERIC_ENGLISH_NON_EN_HASHTAGS = {
+    "ancientmysteries", "ancientmystery", "forbiddenhistory", "lostcivilizations",
+    "lostcivilization", "archaeology", "archeology", "hiddenhistory", "history",
+    "mystery", "mysteries", "ancient", "ancienthistory", "ancientsecrets",
+    "unsolvedmysteries", "ancienttechnology", "megaliths", "artifacts", "relics",
 }
 
 LOCALIZED_SEO_KEYWORDS: Dict[str, List[str]] = {
@@ -800,6 +840,54 @@ Return JSON only:
             return choices[idx]
         return candidate[:36]
 
+    @staticmethod
+    def _normalize_localized_hashtags(
+        raw_list: Any,
+        description: str,
+        language: str,
+        title: str,
+        target_count: int = 5,
+    ) -> List[str]:
+        """Keep strictly clean, single-token, native-language niche hashtags (4-5 tags, no spam/English leakage)."""
+        candidates: List[str] = []
+        for item in (raw_list or []):
+            token = re.sub(r"[^\w]", "", str(item or "").strip().lstrip("#"), flags=re.UNICODE)
+            if token:
+                candidates.append(f"#{token}")
+        if not candidates:
+            for found in re.findall(r"#([^\s#]+)", str(description or "")):
+                token = re.sub(r"[^\w]", "", found, flags=re.UNICODE)
+                if token:
+                    candidates.append(f"#{token}")
+
+        cleaned: List[str] = []
+        seen: set[str] = set()
+        for tag in candidates:
+            body = tag[1:]
+            lower_body = body.lower()
+            if not body or lower_body in _PLATFORM_SPAM_HASHTAGS:
+                continue
+            if language != "en":
+                if lower_body in _GENERIC_ENGLISH_NON_EN_HASHTAGS:
+                    continue
+                if language in {"ja", "ko"} and not any(ord(ch) > 127 for ch in body):
+                    continue
+            if lower_body not in seen:
+                cleaned.append(tag)
+                seen.add(lower_body)
+
+        pool = LOCALIZED_VIRAL_HASHTAGS.get(language, LOCALIZED_VIRAL_HASHTAGS["en"])
+        offset = sum(ord(ch) for ch in (title or language)) % len(pool)
+        rotated_pool = pool[offset:] + pool[:offset]
+        for fallback_tag in rotated_pool:
+            if len(cleaned) >= target_count:
+                break
+            fb_lower = fallback_tag[1:].lower()
+            if fb_lower not in seen:
+                cleaned.append(fallback_tag)
+                seen.add(fb_lower)
+        return cleaned[:target_count]
+
     def _normalize_script_payload(
         self,
         data: Dict[str, Any],
@@ -824,32 +912,22 @@ Return JSON only:
             max_chars=70,
         )
 
-        raw_hashtags = [
-            (h if str(h).startswith("#") else f"#{str(h).strip()}")
-            for h in (data.get("hashtags") or [])
-            if str(h).strip()
-        ]
-        if not raw_hashtags:
-            raw_hashtags = re.findall(r"#\S+", str(data.get("description", "")))
-
-        # Guarantee 4-5 viral localized hashtags on every video
-        seen_tags = {t.lower() for t in raw_hashtags}
-        for fallback_tag in LOCALIZED_VIRAL_HASHTAGS.get(channel["language"], LOCALIZED_VIRAL_HASHTAGS["en"]):
-            if len(raw_hashtags) >= 5:
-                break
-            if fallback_tag.lower() not in seen_tags:
-                raw_hashtags.append(fallback_tag)
-                seen_tags.add(fallback_tag.lower())
-        raw_hashtags = raw_hashtags[:5]
+        lang = channel["language"]
+        raw_hashtags = self._normalize_localized_hashtags(
+            data.get("hashtags"),
+            str(data.get("description", "")),
+            lang,
+            raw_title,
+            target_count=5,
+        )
 
         desc = self._strip_chapters_timestamps(
             str(data.get("description", channel.get("channel_description", ""))).strip()
         )
-        missing_in_desc = [h for h in raw_hashtags if h.lower() not in desc.lower()]
-        if missing_in_desc:
-            desc = f"{desc}\n\n{' '.join(missing_in_desc)}".strip()
+        # Strip any leftover raw hashtag line at the end so only clean localized hashtags remain
+        desc_no_tags = re.sub(r"(?:\s*#[^\s#]+)+", "", desc).strip()
+        desc = f"{desc_no_tags}\n\n{' '.join(raw_hashtags)}".strip() if desc_no_tags else " ".join(raw_hashtags)
 
-        lang = channel["language"]
         thumb_text = self._ensure_complementary_thumbnail_text(
             str(data.get("thumbnail_text", "")),
             raw_title,
