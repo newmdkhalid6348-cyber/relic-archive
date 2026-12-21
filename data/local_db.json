@@ -978,6 +978,13 @@
       "format_type": "short",
       "region": "auto",
       "created_at": "2026-12-20T17:49:21.743772+00:00"
+    },
+    {
+      "topic": "The 4,500-Year-Old Precision Hard-Stone Vases of Saqqara",
+      "normalized_topic": "the 4 500 year old precision hard stone vases of saqqara",
+      "format_type": "deep_dive",
+      "region": "auto",
+      "created_at": "2026-12-21T04:51:15.898393+00:00"
     }
   ],
   "videos": [
@@ -3476,6 +3483,118 @@
       "facebook_video_id": "1224323200124654",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-21T14:00:00+00:00"
+    },
+    {
+      "id": "a2166845-025d-4720-b5fc-f6581baec5d5",
+      "created_at": "2026-12-21T08:03:35.593485+00:00",
+      "run_id": "20261221_0447_6ea9e8",
+      "topic": "The 4,500-Year-Old Precision Hard-Stone Vases of Saqqara",
+      "language": "ja",
+      "format_type": "deep_dive",
+      "title": "4500年前の超精密加工：サッカラの硬石壺はなぜ現代技術を凌駕しているのか？",
+      "duration_seconds": 2223.72,
+      "youtube_video_id": "7MJWDXOPhJQ",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-21T09:00:00+00:00",
+      "facebook_video_id": "1835674507641260",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-21T09:00:00+00:00"
+    },
+    {
+      "id": "31327178-f3fe-44d9-b364-bd73ad0f59bc",
+      "created_at": "2026-12-21T08:07:32.107577+00:00",
+      "run_id": "20261221_0447_6ea9e8",
+      "topic": "The 4,500-Year-Old Precision Hard-Stone Vases of Saqqara",
+      "language": "ko",
+      "format_type": "deep_dive",
+      "title": "4,500년 전 사카라의 정밀 석기, 현대 다이아몬드 절삭기로도 불가능한 이유",
+      "duration_seconds": 2046.38,
+      "youtube_video_id": "CC938Rnlvzw",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-21T09:30:00+00:00",
+      "facebook_video_id": "3574627932739876",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-21T09:30:00+00:00"
+    },
+    {
+      "id": "eef0e3a6-e4a0-40fe-a400-3d142c17e7b8",
+      "created_at": "2026-12-21T08:11:37.013897+00:00",
+      "run_id": "20261221_0447_6ea9e8",
+      "topic": "The 4,500-Year-Old Precision Hard-Stone Vases of Saqqara",
+      "language": "de",
+      "format_type": "deep_dive",
+      "title": "Saqqara: Die unmögliche Präzision der 4.500 Jahre alten Steinviren",
+      "duration_seconds": 2194.37,
+      "youtube_video_id": "65ZUwACU0sk",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-21T16:00:00+00:00",
+      "facebook_video_id": "3158953217778777",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-21T16:00:00+00:00"
+    },
+    {
+      "id": "cee68d3f-a6a8-4d4a-8f7a-304d1d576a16",
+      "created_at": "2026-12-21T08:15:06.645281+00:00",
+      "run_id": "20261221_0447_6ea9e8",
+      "topic": "The 4,500-Year-Old Precision Hard-Stone Vases of Saqqara",
+      "language": "fr",
+      "format_type": "deep_dive",
+      "title": "Et si la pierre dure de Saqqara datait d'une époque oubliée ?",
+      "duration_seconds": 1823.95,
+      "youtube_video_id": "EDtEoNdyBuU",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-21T16:30:00+00:00",
+      "facebook_video_id": "1203122165385276",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-21T16:30:00+00:00"
+    },
+    {
+      "id": "f08e3e77-f1e5-4522-855f-215618cf97c8",
+      "created_at": "2026-12-21T08:18:41.767463+00:00",
+      "run_id": "20261221_0447_6ea9e8",
+      "topic": "The 4,500-Year-Old Precision Hard-Stone Vases of Saqqara",
+      "language": "es",
+      "format_type": "deep_dive",
+      "title": "¿Vibración sónica o mecanizado láser? El misterio de Saqqara",
+      "duration_seconds": 2046.77,
+      "youtube_video_id": "4Vs9fd4syw0",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-21T20:30:00+00:00",
+      "facebook_video_id": "1185035027248309",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-21T20:30:00+00:00"
+    },
+    {
+      "id": "a2bced2b-d7ad-4df1-8e26-600cc57052c2",
+      "created_at": "2026-12-21T08:22:00.697528+00:00",
+      "run_id": "20261221_0447_6ea9e8",
+      "topic": "The 4,500-Year-Old Precision Hard-Stone Vases of Saqqara",
+      "language": "pt",
+      "format_type": "deep_dive",
+      "title": "Saqqara: Como criaram vasos perfeitos há 4.500 anos?",
+      "duration_seconds": 2091.84,
+      "youtube_video_id": "5ximO5Lz1G0",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-21T21:00:00+00:00",
+      "facebook_video_id": "2195632187990166",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-21T21:00:00+00:00"
+    },
+    {
+      "id": "ef3b7a39-953c-4feb-bc0a-9b533780ae34",
+      "created_at": "2026-12-21T08:25:27.352002+00:00",
+      "run_id": "20261221_0447_6ea9e8",
+      "topic": "The 4,500-Year-Old Precision Hard-Stone Vases of Saqqara",
+      "language": "en",
+      "format_type": "deep_dive",
+      "title": "Saqqara’s Impossible Vases: How Did Stone Age Tools Cut Granite?",
+      "duration_seconds": 2281.42,
+      "youtube_video_id": "9GX6Hu5Rbgo",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-21T23:00:00+00:00",
+      "facebook_video_id": "1078119621985789",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-21T23:00:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -5673,7 +5792,38 @@
     "pixabay:4862503",
     "pixabay:4649046",
     "pixabay:7075728",
-    "pixabay:2909937"
+    "pixabay:2909937",
+    "pixabay:3802424",
+    "pixabay:6813991",
+    "pixabay:6792979",
+    "pixabay:695723",
+    "pixabay:1392749",
+    "pixabay:7026887",
+    "pixabay:7173793",
+    "pixabay:4245261",
+    "pixabay:7805312",
+    "pixabay:4395122",
+    "pixabay:5644247",
+    "pixabay:275984",
+    "pixabay:9919834",
+    "pixabay:6994245",
+    "pixabay:2563976",
+    "pixabay:5383056",
+    "pixabay:1717224",
+    "pixabay:10219943",
+    "pixabay:1702787",
+    "pixabay:66700",
+    "pixabay:2371776",
+    "pixabay:293578",
+    "pixabay:5083513",
+    "pixabay:52934",
+    "pixabay:7897974",
+    "pixabay:7439317",
+    "pixabay:1325012",
+    "pixabay:8970717",
+    "pixabay:6754295",
+    "pixabay:1374450",
+    "pixabay:5959944"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -6788,6 +6938,14 @@
       "message": "Started 20261220_1748_08bec1: The 1,700-Year-Old Mysterious Gold-Ruby Color-Changing Lycurgus Cage Cup (short_1/short/all)",
       "metadata": {},
       "created_at": "2026-12-20T17:49:21.748016+00:00"
+    },
+    {
+      "run_id": "20261221_0447_6ea9e8",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261221_0447_6ea9e8: The 4,500-Year-Old Precision Hard-Stone Vases of Saqqara (long/deep_dive/all)",
+      "metadata": {},
+      "created_at": "2026-12-21T04:51:15.903149+00:00"
     }
   ],
   "commented_videos": {
@@ -6797,6 +6955,6 @@
     "facebook:1720908212945415": "2026-12-20T18:04:16.758175+00:00",
     "facebook:1176036591900388": "2026-12-21T04:00:41.921017+00:00",
     "facebook:1219315597450716": "2026-12-21T04:32:49.905933+00:00",
-    "facebook:2293937234526453": "2026-12-21T08:02:46.830248+00:00"
+    "facebook:2293937234526453": "2026-12-21T08:25:30.969591+00:00"
   }
 }
