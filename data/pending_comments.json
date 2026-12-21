@@ -115,5 +115,68 @@
     "publish_at_utc": "2026-12-21T23:00:00+00:00",
     "comment_text": "Given the extreme hardness of diorite and the razor-thin walls of these vessels, do you believe these were hand-carved over generations, or is there evidence of a lost mechanical process we have yet to rediscover?",
     "retry_count": 0
+  },
+  {
+    "id": "1f3a924b20cd",
+    "platform": "facebook",
+    "lang": "ja",
+    "video_id": "1209349358088788",
+    "publish_at_utc": "2026-12-21T12:00:00+00:00",
+    "comment_text": "もし現代の最新旋盤を使っても再現が困難な精度だとしたら、当時の職人はどのような「未知の道具」を使い、数万個もの石壺を完成させたのでしょうか？皆さんの推論をぜひ聞かせてください。",
+    "retry_count": 0
+  },
+  {
+    "id": "c03398fa0892",
+    "platform": "facebook",
+    "lang": "ko",
+    "video_id": "1223453150358152",
+    "publish_at_utc": "2026-12-21T12:30:00+00:00",
+    "comment_text": "이토록 정교한 석기들이 청동기 도구만으로 제작되었다는 주장이 사실일까요? 여러분은 이 석기들이 어떤 용도로 쓰였을 것이라 생각하시나요?",
+    "retry_count": 0
+  },
+  {
+    "id": "9f61e16abfc8",
+    "platform": "facebook",
+    "lang": "de",
+    "video_id": "4514281808835081",
+    "publish_at_utc": "2026-12-21T20:00:00+00:00",
+    "comment_text": "Glaubst du, dass moderne Maschinen diesen Granit heute überhaupt exakter bearbeiten könnten?",
+    "retry_count": 0
+  },
+  {
+    "id": "c4f023254a0a",
+    "platform": "facebook",
+    "lang": "fr",
+    "video_id": "1145212861748450",
+    "publish_at_utc": "2026-12-21T20:30:00+00:00",
+    "comment_text": "Selon vous, quel outil antique aurait pu vider l'intérieur de ces vases avec une telle précision millimétrée sans briser la pierre ?",
+    "retry_count": 0
+  },
+  {
+    "id": "6c51062010b9",
+    "platform": "facebook",
+    "lang": "es",
+    "video_id": "1902464164291132",
+    "publish_at_utc": "2026-12-22T00:30:00+00:00",
+    "comment_text": "¿Qué herramienta crees que fue capaz de perforar granito y diorita con precisión nanométrica hace 4,500 años? Los leo en los comentarios.",
+    "retry_count": 0
+  },
+  {
+    "id": "8a57ef1e3f52",
+    "platform": "facebook",
+    "lang": "pt",
+    "video_id": "2233228590562177",
+    "publish_at_utc": "2026-12-22T00:30:00+00:00",
+    "comment_text": "Se ferramentas de cobre não cortam diorito, qual tecnologia você acredita que foi usada para alcançar essa simetria microscópica?",
+    "retry_count": 0
+  },
+  {
+    "id": "95efe37a5607",
+    "platform": "facebook",
+    "lang": "en",
+    "video_id": "1124845483918210",
+    "publish_at_utc": "2026-12-22T02:00:00+00:00",
+    "comment_text": "If these vases were made with primitive copper tools, why is the internal wall thickness perfectly consistent across every single piece? What are your theories?",
+    "retry_count": 0
   }
 ]

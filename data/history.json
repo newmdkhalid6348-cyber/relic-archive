@@ -3725,50 +3725,225 @@
       "youtube_video_id": "9GX6Hu5Rbgo",
       "facebook_video_id": "1078119621985789",
       "recorded_at": "2026-12-21T08:25:27.348238+00:00"
+    },
+    {
+      "language": "ja",
+      "slot_type": "short_3",
+      "format_type": "short",
+      "topic": "The 4,500-Year-Old Precision Hard-Stone Vases of Saqqara",
+      "normalized_title": "ダイヤモンドでさえ削れない サッカラの石壺に刻まれた異常な加工痕 第3話 全5回",
+      "title": "ダイヤモンドでさえ削れない？サッカラの石壺に刻まれた異常な加工痕 第3話/全5回",
+      "description": "🎬 本編の完全調査動画はこちら: https://www.youtube.com/watch?v=7MJWDXOPhJQ\n\n4,500年前、青銅器しか存在しなかったはずの時代に、なぜダイヤモンド級の硬度を持つ閃緑岩を、現代のCNC加工機ですら困難な精度で削り出せたのか？サッカラの地下で発見された数万個もの謎の石壺。その滑らかな内壁には、現代工学の常識を覆す「機械加工」の痕跡が残されていた。\n\nもしこれが手作業の結果だとしたら、人類の歴史認識を根本から書き換える必要がある。この遺跡が隠す真実の断片を、全5回のシリーズで徹底検証する。本編では、現代の精密工学者の見解を交え、この「ありえない遺物」の製造プロセスに迫る。\n\n#サッカラ #古代の謎 #オーパーツ #禁断の考古学 #未解明ミステリー",
+      "description_signature": "e06d20a581764154",
+      "hashtags": [
+        "#サッカラ",
+        "#古代の謎",
+        "#オーパーツ",
+        "#禁断の考古学",
+        "#未解明ミステリー"
+      ],
+      "script_hash": "4f3b498dc8b8cb81223a0af6632f69edfb313b20acdebca32174492cda4283ee",
+      "series_id": "ja_20261220_0822",
+      "episode_num": 3,
+      "publish_date_bdt": "2026-12-21",
+      "publish_at_utc": "2026-12-21T12:00:00+00:00",
+      "youtube_video_id": "qXCR64WAIdM",
+      "facebook_video_id": "1209349358088788",
+      "recorded_at": "2026-12-21T09:43:10.919152+00:00"
+    },
+    {
+      "language": "ko",
+      "slot_type": "short_3",
+      "format_type": "short",
+      "topic": "The 4,500-Year-Old Precision Hard-Stone Vases of Saqqara",
+      "normalized_title": "현대 기술로도 불가능한 4 500년 전 사카라 석기 미스터리 3부 5부",
+      "title": "현대 기술로도 불가능한 4,500년 전 사카라 석기 미스터리 (3부/5부)",
+      "description": "🎬 전체 심층 다큐멘터리 보기: https://www.youtube.com/watch?v=CC938Rnlvzw\n\n4,500년 전 고대 이집트 사카라 지하에서 발견된 수만 개의 석기 유물들. 현대의 다이아몬드 절삭기조차 흉내 낼 수 없는 완벽한 대칭과 두께의 비밀을 파헤칩니다. 단순한 장식품일까요, 아니면 우리가 모르는 고도의 기계 문명이 남긴 흔적일까요? \n\n인류 역사의 상식을 뒤흔드는 미스터리, 그 진실을 지금 바로 영상에서 확인하세요.\n\n#사카라유물 #고대문명 #미스터리 #오파츠 #사카라석기",
+      "description_signature": "a9c9115e78283d75",
+      "hashtags": [
+        "#사카라유물",
+        "#고대문명",
+        "#미스터리",
+        "#오파츠",
+        "#사카라석기"
+      ],
+      "script_hash": "72039ffbea048c54e272fb1935ae67effe7fd7738a65f7db1a6099efd4261fa9",
+      "series_id": "ko_20261220_0846",
+      "episode_num": 3,
+      "publish_date_bdt": "2026-12-21",
+      "publish_at_utc": "2026-12-21T12:30:00+00:00",
+      "youtube_video_id": "dSUTWFPBmDA",
+      "facebook_video_id": "1223453150358152",
+      "recorded_at": "2026-12-21T09:44:09.298291+00:00"
+    },
+    {
+      "language": "de",
+      "slot_type": "short_3",
+      "format_type": "short",
+      "topic": "The 4,500-Year-Old Precision Hard-Stone Vases of Saqqara",
+      "normalized_title": "vierzigtausend unmögliche vasen wie ging das teil 2 5",
+      "title": "Vierzigtausend unmögliche Vasen: Wie ging das? Teil 2/5",
+      "description": "🎬 Sieh dir hier die vollständige Analyse an: https://www.youtube.com/watch?v=65ZUwACU0sk\n\nWie haben Handwerker vor viereinhalb Jahrtausenden härtesten Granit mit laserartiger Präzision ausgehöhlt? Selbst moderne CNC-Fräsen stoßen hier an absolute Grenzen. Tauche ein in das Geheimnis von Sakkara und entdecke die verborgene Wahrheit.\n\n#Sakkara #VerboteneArchäologie #AlteMysterien #Präzision #RelicArchive",
+      "description_signature": "db5bf611a2dc44db",
+      "hashtags": [
+        "#Sakkara",
+        "#VerboteneArchäologie",
+        "#AlteMysterien",
+        "#Präzision",
+        "#RelicArchive"
+      ],
+      "script_hash": "c2f37fd61850df6f69a0dd7bc6f54ad61123d2f36fdabf472b481d3e1f9e9655",
+      "series_id": "de_20261220_1749",
+      "episode_num": 2,
+      "publish_date_bdt": "2026-12-22",
+      "publish_at_utc": "2026-12-21T20:00:00+00:00",
+      "youtube_video_id": "xRvLO05q0cg",
+      "facebook_video_id": "4514281808835081",
+      "recorded_at": "2026-12-21T09:45:25.308467+00:00"
+    },
+    {
+      "language": "fr",
+      "slot_type": "short_3",
+      "format_type": "short",
+      "topic": "The 4,500-Year-Old Precision Hard-Stone Vases of Saqqara",
+      "normalized_title": "saqqara l usinage impossible partie 4 5",
+      "title": "Saqqara : L'usinage impossible ? Partie 4/5",
+      "description": "🎬 Regardez l'enquête complète ici : https://www.youtube.com/watch?v=EDtEoNdyBuU\n\nDécouvrez le mystère des vases de Saqqara, des artefacts en roche ultra-dure dont la précision défie nos technologies modernes. S'agit-il d'un simple artisanat ou d'un héritage technologique oublié ?\n\nPlongez dans cette énigme archéologique qui remet en question toute l'histoire officielle de l'ingénierie antique.\n\n#Saqqara #ArchéologieInterdite #AncienneTechnologie #MystèresÉgypte #RelicArchive",
+      "description_signature": "ee5a0b3a930516c4",
+      "hashtags": [
+        "#Saqqara",
+        "#ArchéologieInterdite",
+        "#AncienneTechnologie",
+        "#MystèresÉgypte",
+        "#RelicArchive"
+      ],
+      "script_hash": "48d07e96ab65a811acd64d169f4c89a1bd1993a6cff99daa5f834448a0cc0668",
+      "series_id": "fr_20261220_0742",
+      "episode_num": 4,
+      "publish_date_bdt": "2026-12-22",
+      "publish_at_utc": "2026-12-21T20:30:00+00:00",
+      "youtube_video_id": "j2gDsKE57YI",
+      "facebook_video_id": "1145212861748450",
+      "recorded_at": "2026-12-21T09:46:32.759315+00:00"
+    },
+    {
+      "language": "es",
+      "slot_type": "short_3",
+      "format_type": "short",
+      "topic": "The 4,500-Year-Old Precision Hard-Stone Vases of Saqqara",
+      "normalized_title": "velas de saqqara tecnología alienígena imposible parte 3 5",
+      "title": "Velas de Saqqara: ¿Tecnología alienígena imposible? Parte 3/5",
+      "description": "🎬 Mira la investigación completa aquí: https://www.youtube.com/watch?v=4Vs9fd4syw0\n\nExploramos los vasos de piedra de Saqqara: una anomalía arqueológica que desafía la lógica de la edad de bronce. ¿Cómo lograron tal simetría perfecta sin herramientas de torno moderno? \n\nDescubre el análisis técnico definitivo de estas piezas maestras que no deberían existir según la historia oficial. ¿Tecnología perdida o ingeniería avanzada?\n\n#Saqqara #ArqueologiaProhibida #MisteriosAntiguos #IngenieriaPerdida #RelicArchive",
+      "description_signature": "c730b2a95d35a6ed",
+      "hashtags": [
+        "#Saqqara",
+        "#ArqueologiaProhibida",
+        "#MisteriosAntiguos",
+        "#IngenieriaPerdida",
+        "#RelicArchive"
+      ],
+      "script_hash": "1c3c28cb50de2740e610c500d4da4de2deab7816991efb24173ba6acd2642110",
+      "series_id": "es_20261220_0755",
+      "episode_num": 3,
+      "publish_date_bdt": "2026-12-22",
+      "publish_at_utc": "2026-12-22T00:30:00+00:00",
+      "youtube_video_id": "QffKQI9W52Q",
+      "facebook_video_id": "1902464164291132",
+      "recorded_at": "2026-12-21T09:47:41.004803+00:00"
+    },
+    {
+      "language": "pt",
+      "slot_type": "short_3",
+      "format_type": "short",
+      "topic": "The 4,500-Year-Old Precision Hard-Stone Vases of Saqqara",
+      "normalized_title": "vasos de saqqara erro na história parte 2 5",
+      "title": "Vasos de Saqqara: Erro na História? Parte 2/5",
+      "description": "🎬 Assista à investigação completa aqui: https://www.youtube.com/watch?v=5ximO5Lz1G0\n\nComo explicar objetos de pedra ultra-dura com acabamento de milímetros feito há milênios? A arqueologia convencional diz que usaram areia e cobre, mas a precisão matemática sugere algo muito mais avançado.\n\nNeste episódio, mergulhamos nos dados técnicos que desafiam os livros de história e revelam uma possível tecnologia perdida.\n\n#ArqueologiaProibida #EgitoAntigo #Mistérios #TecnologiaPerdida #Saqqara",
+      "description_signature": "86267fc17cd6340d",
+      "hashtags": [
+        "#ArqueologiaProibida",
+        "#EgitoAntigo",
+        "#Mistérios",
+        "#TecnologiaPerdida",
+        "#Saqqara"
+      ],
+      "script_hash": "6833bea3a51a2b5afb85b5cb08d405465973a9d2fd90c0cc820c64c9b53c3fb6",
+      "series_id": "pt_20261220_1752",
+      "episode_num": 2,
+      "publish_date_bdt": "2026-12-22",
+      "publish_at_utc": "2026-12-22T00:30:00+00:00",
+      "youtube_video_id": "7C_HrvefiHM",
+      "facebook_video_id": "2233228590562177",
+      "recorded_at": "2026-12-21T09:48:44.170939+00:00"
+    },
+    {
+      "language": "en",
+      "slot_type": "short_3",
+      "format_type": "short",
+      "topic": "The 4,500-Year-Old Precision Hard-Stone Vases of Saqqara",
+      "normalized_title": "saqqara s impossible precision lost engineering part 2 5",
+      "title": "Saqqara’s Impossible Precision: Lost Engineering? Part 2/5",
+      "description": "🎬 Watch the full investigation here: https://www.youtube.com/watch?v=9GX6Hu5Rbgo\n\nDeep beneath the sands of Saqqara lie thousands of stone vases crafted with a level of precision that defies our understanding of the Bronze Age. These aren't just artifacts; they are mathematical impossibilities that shouldn't exist. How did ancient builders hollow out solid granite with such perfect symmetry? We're diving into the engineering mystery that mainstream archaeology can't fully explain. Watch the full investigation to see the evidence that challenges the history books.\n\n#SaqqaraMystery #AncientTech ",
+      "description_signature": "30c1436c7e1d2105",
+      "hashtags": [
+        "#SaqqaraMystery",
+        "#AncientTech",
+        "#ForbiddenArchaeology",
+        "#StoneVases",
+        "#RelicArchive"
+      ],
+      "script_hash": "e0f81782f5736cc4cb7bce11d740262eb85d9fd247472bf7ae561371e70a1ce9",
+      "series_id": "en_20261220_1749",
+      "episode_num": 2,
+      "publish_date_bdt": "2026-12-22",
+      "publish_at_utc": "2026-12-22T02:00:00+00:00",
+      "youtube_video_id": "BDoQPTKTon8",
+      "facebook_video_id": "1124845483918210",
+      "recorded_at": "2026-12-21T09:49:42.307940+00:00"
     }
   ],
   "series_state": {
     "fr": {
       "series_id": "fr_20261220_0742",
-      "episode": 3,
+      "episode": 4,
       "theme": "The 9,000-Year-Old Submerged Monolith of the Sicilian Channel",
-      "updated_at": "2026-12-20T18:01:02.659422+00:00"
+      "updated_at": "2026-12-21T09:46:32.759327+00:00"
     },
     "es": {
       "series_id": "es_20261220_0755",
-      "episode": 2,
+      "episode": 3,
       "theme": "The 1,800-Year-Old Cryptic Zinc-Rich Artifacts of Switzerland's Basel-Gasfabrik",
-      "updated_at": "2026-12-20T18:02:07.636953+00:00"
+      "updated_at": "2026-12-21T09:47:41.004814+00:00"
     },
     "pt": {
       "series_id": "pt_20261220_1752",
-      "episode": 1,
+      "episode": 2,
       "theme": "The 1,700-Year-Old Mysterious Gold-Ruby Color-Changing Lycurgus Cage Cup",
-      "updated_at": "2026-12-20T18:03:13.403791+00:00"
+      "updated_at": "2026-12-21T09:48:44.170952+00:00"
     },
     "en": {
       "series_id": "en_20261220_1749",
-      "episode": 1,
+      "episode": 2,
       "theme": "The 1,700-Year-Old Mysterious Gold-Ruby Color-Changing Lycurgus Cage Cup",
-      "updated_at": "2026-12-20T18:04:13.113760+00:00"
+      "updated_at": "2026-12-21T09:49:42.307951+00:00"
     },
     "ja": {
       "series_id": "ja_20261220_0822",
-      "episode": 2,
+      "episode": 3,
       "theme": "The 1,800-Year-Old Complex Pneumatic Water Organ of Aquincum",
-      "updated_at": "2026-12-20T17:58:18.050546+00:00"
+      "updated_at": "2026-12-21T09:43:10.919163+00:00"
     },
     "ko": {
       "series_id": "ko_20261220_0846",
-      "episode": 2,
+      "episode": 3,
       "theme": "The 2,300-Year-Old Complex Acoustic Architecture of the Hypogeum of Hal Saflieni",
-      "updated_at": "2026-12-20T17:59:15.998457+00:00"
+      "updated_at": "2026-12-21T09:44:09.298302+00:00"
     },
     "de": {
       "series_id": "de_20261220_1749",
-      "episode": 1,
+      "episode": 2,
       "theme": "The 1,700-Year-Old Mysterious Gold-Ruby Color-Changing Lycurgus Cage Cup",
-      "updated_at": "2026-12-20T18:00:11.254934+00:00"
+      "updated_at": "2026-12-21T09:45:25.308478+00:00"
     }
   }
 }
