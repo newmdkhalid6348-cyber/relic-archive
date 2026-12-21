@@ -1013,6 +1013,24 @@ def test_localized_hashtags_block_english_leakage_and_fb_excludes_shorts(tmp_pat
     assert fb_cap.splitlines()[0].count("#") == 4
 
 
+def test_youtube_metadata_angle_brackets_and_500char_tag_cap() -> None:
+    from engine.publisher import _cap_youtube_tags, _sanitize_youtube_text
+
+    assert "<" not in _sanitize_youtube_text("Mystery <Hidden> Relic > Now")
+    assert ">" not in _sanitize_youtube_text("Mystery <Hidden> Relic > Now")
+
+    yt_title = sanitize_youtube_title("Secret <Vault> of Ancient Peru > 12000", "medium")
+    assert "<" not in yt_title and ">" not in yt_title
+    assert len(yt_title) <= 100
+
+    huge_tags = [f"very long archaeology keyword number {i} <bad>" for i in range(30)]
+    capped = _cap_youtube_tags(huge_tags, max_total_chars=480, max_count=20)
+    assert len(capped) <= 20
+    assert all("<" not in t and ">" not in t for t in capped)
+    total_cost = sum(len(t) + (2 if " " in t else 0) for t in capped) + max(0, len(capped) - 1)
+    assert total_cost <= 480
+
+
 
 
 

@@ -40,6 +40,33 @@ def _strip_caption_artifacts(text: str) -> str:
     return _URL_RE.sub("", clean).strip()
 
 
+def _sanitize_youtube_text(text: str) -> str:
+    """Strip angle brackets (< and >) forbidden by YouTube Data API v3."""
+    return (text or "").replace("<", "").replace(">", "").strip()
+
+
+def _cap_youtube_tags(tags: list[str], max_total_chars: int = 480, max_count: int = 20) -> list[str]:
+    """Strip illegal < > chars and keep YouTube tag list safely under the 500-char API limit."""
+    cleaned: list[str] = []
+    seen: set[str] = set()
+    used_chars = 0
+    for raw in tags or []:
+        t = _sanitize_youtube_text(str(raw).replace(",", " "))
+        t = re.sub(r"\s{2,}", " ", t).strip()
+        if not t or t.lower() in seen:
+            continue
+        # Account for YouTube's internal comma/quote length counting
+        cost = len(t) + (2 if " " in t else 0) + (1 if cleaned else 0)
+        if used_chars + cost > max_total_chars:
+            continue
+        cleaned.append(t)
+        seen.add(t.lower())
+        used_chars += cost
+        if len(cleaned) >= max_count:
+            break
+    return cleaned
+
+
 def sanitize_youtube_title(
     title: str,
     format_type: str,
@@ -51,7 +78,7 @@ def sanitize_youtube_title(
     - Long/Medium: clean curiosity title <= max_chars (70 chars)
     - Shorts: <hook title> #Shorts + up to 4 localized #hashtags smartly fit <= 100 chars without chopping words
     """
-    clean = _URL_RE.sub("", title or "").strip()
+    clean = _sanitize_youtube_text(_URL_RE.sub("", title or ""))
     clean = re.sub(r"\s{2,}", " ", clean).strip(" -|:")
     if not clean:
         clean = "Ancient Mystery"
@@ -212,17 +239,18 @@ class Publisher:
 
         self._apply_api_jitter()
         youtube = self._build_youtube_service(refresh_token)
-        clean_desc = strip_video_chapters(description)
+        clean_desc = _sanitize_youtube_text(strip_video_chapters(description))
         title_hashtags = hashtags if hashtags is not None else re.findall(r"#[^\s#]+", clean_desc)
-        yt_title = sanitize_youtube_title(
-            title, format_type, max_chars=70, hashtags=title_hashtags
+        yt_title = _sanitize_youtube_text(
+            sanitize_youtube_title(title, format_type, max_chars=70, hashtags=title_hashtags)
         )
+        safe_tags = _cap_youtube_tags(tags, max_total_chars=480, max_count=20)
 
         body = {
             "snippet": {
-                "title": yt_title,
-                "description": clean_desc,
-                "tags": tags[:20],
+                "title": yt_title[:100],
+                "description": clean_desc[:5000],
+                "tags": safe_tags,
                 "categoryId": "27",
                 "defaultLanguage": channel["youtube_language"],
                 "defaultAudioLanguage": channel["youtube_language"],

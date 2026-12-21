@@ -281,6 +281,7 @@ def run_pipeline(
         max_workers = 1 if len(channels) == 1 else (2 if format_type == "deep_dive" else 3)
 
         rendered: List[Dict[str, Any]] = []
+        failed_langs: List[str] = []
         with ThreadPoolExecutor(max_workers=max_workers) as pool:
             futures = {
                 pool.submit(
@@ -302,7 +303,19 @@ def run_pipeline(
                 for idx, ch in enumerate(channels)
             }
             for fut in as_completed(futures):
-                rendered.append(fut.result())
+                lang_code = futures[fut]
+                try:
+                    rendered.append(fut.result())
+                except Exception as lang_exc:
+                    failed_langs.append(f"{lang_code.upper()}: {str(lang_exc)[:120]}")
+                    db.log_activity(
+                        "pipeline_error",
+                        f"Language {lang_code} failed in {run_id}: {str(lang_exc)[:240]}",
+                        run_id=run_id,
+                    )
+
+        if not rendered and failed_langs:
+            raise RuntimeError(f"All languages failed in {run_id}: {'; '.join(failed_langs)}")
 
         rendered.sort(key=lambda item: item["publish_at"])
 
@@ -445,6 +458,8 @@ def run_pipeline(
                 f"  🔵 FB: {fb_link}{funnel_note}\n"
             )
 
+        if failed_langs:
+            summary_lines.append("⚠️ <b>Skipped (Error):</b>\n" + "\n".join(f"  - {e}" for e in failed_langs))
         send_telegram_summary("\n".join(summary_lines))
         return {
             "status": "ok",
