@@ -2,7 +2,9 @@
 
 from __future__ import annotations
 
+import html
 import os
+import re
 import shutil
 import threading
 import uuid
@@ -41,19 +43,46 @@ def send_telegram_summary(message: str) -> None:
     chat_id = os.getenv("TELEGRAM_CHAT_ID", "").strip()
     if not token or not chat_id:
         return
-    try:
-        requests.post(
-            f"https://api.telegram.org/bot{token}/sendMessage",
-            json={
-                "chat_id": chat_id,
-                "text": message[:4000],
-                "parse_mode": "HTML",
-                "disable_web_page_preview": True,
-            },
-            timeout=20,
-        )
-    except Exception:
-        pass
+    api_url = f"https://api.telegram.org/bot{token}/sendMessage"
+    chunks: List[str] = []
+    text = message or ""
+    if len(text) <= 4000:
+        chunks = [text]
+    else:
+        buf = ""
+        for line in text.splitlines(keepends=True):
+            if len(buf) + len(line) > 3950 and buf:
+                chunks.append(buf.rstrip())
+                buf = ""
+            buf += line[:3950]
+        if buf:
+            chunks.append(buf.rstrip())
+
+    for chunk in chunks:
+        try:
+            resp = requests.post(
+                api_url,
+                json={
+                    "chat_id": chat_id,
+                    "text": chunk,
+                    "parse_mode": "HTML",
+                    "disable_web_page_preview": True,
+                },
+                timeout=20,
+            )
+            if not getattr(resp, "ok", True):
+                plain = re.sub(r"<[^>]+>", "", chunk)
+                requests.post(
+                    api_url,
+                    json={
+                        "chat_id": chat_id,
+                        "text": plain[:4000],
+                        "disable_web_page_preview": True,
+                    },
+                    timeout=20,
+                )
+        except Exception:
+            pass
 
 
 def _process_single_language(
@@ -338,9 +367,9 @@ def run_pipeline(
             f"🎯 First Launch: {first_pub_bst.strftime('%I:%M %p')} BST ({first_pub_utc.strftime('%H:%M')} UTC)",
             f"✨ {len(rendered)} Channel(s) / {len(rendered) * 2} Platforms Locked!",
             "",
-            f"📌 Title: {display_title}",
+            f"📌 Title: {html.escape(display_title)}",
             f"⏱ Duration: {dur_str}",
-            f"🏷 Topic: {master_topic}",
+            f"🏷 Topic: {html.escape(master_topic)}",
             "",
         ]
 
@@ -350,23 +379,38 @@ def run_pipeline(
             if dry_run:
                 pub_res = {"youtube": {"status": "dry_run"}, "facebook": {"status": "dry_run"}}
             else:
-                pub_res = publisher.publish_for_channel(
-                    channel=ch,
-                    video_path=item["video_path"],
-                    thumbnail_path=item["thumbnail_path"],
-                    title=sd["title"],
-                    description=item["yt_description"],
-                    tags=sd["tags"],
-                    publish_at_utc=item["publish_at"],
-                    format_type=format_type,
-                    platform_override=platform,
-                    fb_description=item["fb_description"],
-                    hashtags=sd.get("hashtags"),
-                )
-                item["video_path"].unlink(missing_ok=True)
+                vp = item["video_path"]
+                if not vp.exists() or vp.stat().st_size <= 1024:
+                    pub_res = {
+                        "youtube": {"status": "error", "error": "Invalid or empty MP4 output"},
+                        "facebook": {"status": "error", "error": "Invalid or empty MP4 output"},
+                    }
+                    failed_langs.append(f"{ch['language'].upper()}: Invalid/empty MP4")
+                elif format_type == "short" and float(item.get("duration_seconds") or 0) >= 60.0:
+                    dur_val = float(item.get("duration_seconds") or 0)
+                    pub_res = {
+                        "youtube": {"status": "error", "error": f"Short duration {dur_val:.1f}s >= 60s"},
+                        "facebook": {"status": "error", "error": f"Short duration {dur_val:.1f}s >= 60s"},
+                    }
+                    failed_langs.append(f"{ch['language'].upper()}: Short {dur_val:.1f}s >= 60s")
+                else:
+                    pub_res = publisher.publish_for_channel(
+                        channel=ch,
+                        video_path=vp,
+                        thumbnail_path=item["thumbnail_path"],
+                        title=sd["title"],
+                        description=item["yt_description"],
+                        tags=sd["tags"],
+                        publish_at_utc=item["publish_at"],
+                        format_type=format_type,
+                        platform_override=platform,
+                        fb_description=item["fb_description"],
+                        hashtags=sd.get("hashtags"),
+                    )
+                vp.unlink(missing_ok=True)
                 if item["thumbnail_path"]:
                     item["thumbnail_path"].unlink(missing_ok=True)
-                shutil.rmtree(item["video_path"].parent, ignore_errors=True)
+                shutil.rmtree(vp.parent, ignore_errors=True)
 
             yt_info = pub_res.get("youtube", {})
             fb_info = pub_res.get("facebook", {})
@@ -459,7 +503,10 @@ def run_pipeline(
             )
 
         if failed_langs:
-            summary_lines.append("⚠️ <b>Skipped (Error):</b>\n" + "\n".join(f"  - {e}" for e in failed_langs))
+            summary_lines.append(
+                "⚠️ <b>Skipped (Error):</b>\n"
+                + "\n".join(f"  - {html.escape(e)}" for e in failed_langs)
+            )
         send_telegram_summary("\n".join(summary_lines))
         return {
             "status": "ok",

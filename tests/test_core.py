@@ -1031,6 +1031,40 @@ def test_youtube_metadata_angle_brackets_and_500char_tag_cap() -> None:
     assert total_cost <= 480
 
 
+def test_telegram_summary_chunks_and_plaintext_fallback(monkeypatch) -> None:
+    from engine.pipeline import send_telegram_summary
+
+    monkeypatch.setenv("TELEGRAM_BOT_TOKEN", "dummy")
+    monkeypatch.setenv("TELEGRAM_CHAT_ID", "123")
+    calls = []
+
+    class DummyResp:
+        def __init__(self, ok: bool):
+            self.ok = ok
+
+    def fake_post(url, json=None, timeout=20):
+        calls.append(json)
+        # Fail first HTML call to force plain-text fallback
+        if len(calls) == 1:
+            return DummyResp(False)
+        return DummyResp(True)
+
+    monkeypatch.setattr("engine.pipeline.requests.post", fake_post)
+    send_telegram_summary("<b>Title</b> & <bad>\n" + ("x" * 50))
+    assert len(calls) == 2
+    assert calls[0].get("parse_mode") == "HTML"
+    assert "parse_mode" not in calls[1]
+    assert "<b>" not in calls[1]["text"]
+
+    # Chunking for >4000 char messages
+    calls.clear()
+    long_msg = "\n".join([f"Line {i}: " + ("a" * 80) for i in range(60)])
+    assert len(long_msg) > 4000
+    send_telegram_summary(long_msg)
+    assert len(calls) >= 2
+    assert all(len(c["text"]) <= 4000 for c in calls)
+
+
 
 
 
