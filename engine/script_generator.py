@@ -61,6 +61,47 @@ HOOK_ANGLES: List[str] = [
     "Angle D (Hidden Little-Known Fact): Reveal an obscure forensic or archival detail almost nobody knows.",
 ]
 
+NATIVE_SPOKEN_HOOK_GUIDES: Dict[str, str] = {
+    "en": "Use natural, tense spoken American/British documentary cadence (short punchy opening line, zero textbook stiffness).",
+    "es": "Usa español hablado natural y atrapante (ritmo ágil y misterioso, NUNCA traducción literal del inglés ni saludos).",
+    "de": "Nutze gesprochenes, packendes Doku-Deutsch (kurzer Paukenschlag-Einstieg, keine steife Übersetzung oder Begrüßung).",
+    "fr": "Utilise un français parlé naturel et percutant (accroche immédiate et mystérieuse, jamais de traduction littérale ni bonjour).",
+    "pt": "Use português falado natural e envolvente (abertura direta e intrigante, sem tradução literal do inglês nem saudações).",
+    "ja": "英語の直訳ではなく、日本の視聴者が思わず手を止める自然な語り口調のフックで即座に本題へ入ること。",
+    "ko": "영어 직역체가 아닌, 한국 시청자가 스크롤을 멈추고 몰입하는 자연스러운 구어체 미스터리 훅으로 바로 시작하세요.",
+}
+
+COMPLEMENTARY_THUMB_FALLBACKS: Dict[str, List[str]] = {
+    "en": ["12,000 YEARS OLD?", "IMPOSSIBLE DESIGN", "BURIED SECRET", "FORBIDDEN RELIC"],
+    "es": ["¿12.000 AÑOS?", "DISEÑO IMPOSIBLE", "SECRETO OCULTO", "RELIQUIA PROHIBIDA"],
+    "de": ["UNMÖGLICHER FUND?", "12.000 JAHRE ALT", "GEHEIMES RELIKT", "VERBOTENE SPUR"],
+    "fr": ["12 000 ANS ?", "ÉNIGME INTERDITE", "SECRET ENFOUI", "RELIQUE IMPOSSIBLE"],
+    "pt": ["12.000 ANOS?", "ENIGMA PROIBIDO", "SEGREDO ENTERRADO", "RELÍQUIA IMPOSSÍVEL"],
+    "ja": ["1万2千年前の謎", "説明不能の遺物", "封印された真実", "禁断のオーパーツ"],
+    "ko": ["1만2천 년의 비밀", "불가능한 유물", "봉인된 진실", "금지된 고대 기술"],
+}
+
+_GENERIC_INTRO_RE = re.compile(
+    r"^(?:"
+    r"(?:welcome\s+back|hello\s+everyone|hey\s+guys|hi\s+everyone)[,!.\s-]*"
+    r"|(?:today\s+we(?:'ll|\s+will|\s+are\s+going\s+to)?\s+(?:talk|explore|look|discover|dive)\s*(?:about|into|at)?\s*[,:;\-\s]*)"
+    r"|(?:in\s+this\s+video(?:\s*,?\s*we(?:'ll|\s+will)?\s*(?:talk|explore|look|see)?\s*(?:about|at|into)?)?\s*[,:;\-\s]*)"
+    r"|(?:let(?:'s|\s+us)\s+dive\s+(?:right\s+)?in(?:to)?[,.:!\-\s]*)"
+    r"|(?:in\s+today(?:'s)?\s+episode[,.:!\-\s]*)"
+    r"|(?:bienvenidos(?:\s+de\s+nuevo)?|hola\s+a\s+todos)[,!.\s-]*"
+    r"|(?:hoy\s+vamos\s+a\s+(?:hablar|ver|explorar)\s*(?:sobre|de)?\s*[,:;\-\s]*|en\s+este\s+v[ií]deo[,:;\-\s]*)"
+    r"|(?:willkommen(?:\s+zurück)?|hallo\s+zusammen)[,!.\s-]*"
+    r"|(?:heute\s+sprechen\s+wir(?:\s+über)?\s*[,:;\-\s]*|in\s+diesem\s+video[,:;\-\s]*)"
+    r"|(?:bienvenue|bonjour\s+[àa]\s+tous)[,!.\s-]*"
+    r"|(?:aujourd'hui\s+nous\s+allons\s*(?:parler|voir|découvrir)?\s*(?:de)?\s*[,:;\-\s]*|dans\s+cette\s+vidéo[,:;\-\s]*)"
+    r"|(?:bem-vindos(?:\s+de\s+volta)?|ol[áa]\s+a\s+todos)[,!.\s-]*"
+    r"|(?:hoje\s+vamos\s+(?:falar|explorar)\s*(?:sobre|de)?\s*[,:;\-\s]*|neste\s+v[íi]deo[,:;\-\s]*)"
+    r"|(?:皆さんこんにちは|こんにちは|今回は、?|今日の動画では、?)\s*"
+    r"|(?:여러분\s*안녕하세요|안녕하세요|오늘은|이번\s*영상에서는)\s*"
+    r")+",
+    re.IGNORECASE,
+)
+
 LOCALIZED_VIRAL_HASHTAGS: Dict[str, List[str]] = {
     "en": ["#AncientMysteries", "#ForbiddenHistory", "#LostCivilizations", "#Archaeology", "#HiddenHistory"],
     "es": ["#MisteriosAntiguos", "#HistoriaOculta", "#CivilizacionesPerdidas", "#Arqueología", "#EnigmasAntiguos"],
@@ -393,15 +434,16 @@ Return JSON only:
             long_title = linked_long_video.get("title", master_topic)
             funnel_rules = f"""SHORT #3 LONG-VIDEO FUNNEL RULES:
 - This Short is an UNSOLVED CLIFFHANGER TEASER tied directly to today's full investigation: "{long_title}" (Topic: "{master_topic}").
-- Reveal the most shocking anomaly in the first 3 seconds, build unbearable suspense across 10-12 fast scenes (2.5-3.5s each), and end with a 2-second cliffhanger directing viewers to the full video linked right below / in the description.
+- FIRST 1.5-3 SECONDS PATTERN INTERRUPT: Reveal the most shocking contradiction or impossible fact IMMEDIATELY (STRICTLY ZERO greetings like "Welcome back", "Today we will talk about", or "In this video").
+- Build unbearable suspense across 10-12 fast scenes (2.5-3.5s each), and end with a crisp 2-second cliffhanger directing viewers to the full investigation linked below.
 - NEVER say generic "like and subscribe"."""
         else:
             next_ep = (episode_num % 5) + 1
             funnel_rules = f"""5-PART MINI-SERIES & CONVERSION RULES:
 - Episode label: "{series_badge}" (include this exact episode tag cleanly in the title).
-- COLD-OPEN HOOK (FIRST 3 SECONDS): Open IMMEDIATELY with the most shocking mystery, fact, or contradiction (ZERO greetings, ZERO welcome, ZERO slow intro).
-- VISUAL PACING: Write 10-12 concise scenes so visuals cut every 2.5-3.5 seconds.
-- ENDING CLIFFHANGER CTA (LAST 2 SECONDS): End on an unsolved twist teasing Part {next_ep}/5 so viewers follow/subscribe to catch the next episode.
+- FIRST 1.5-3 SECONDS PATTERN INTERRUPT: Open IMMEDIATELY with a high-tension Curiosity Gap, astonishing number, or provocative question. STRICTLY BAN generic intros ("Welcome back", "Today we will talk about", "In this video", "Let's dive in", or local equivalents).
+- VISUAL PACING: Write 10-12 concise scenes so visuals cut every 2.5-3.5 seconds. Scene 1's visual_prompt MUST depict ONE single dominant, uncluttered ancient relic or monument with dramatic lighting (clean Shorts cover).
+- SMOOTH LOOP / ENGAGING CLOSING: End the final scene with either a seamless loop-back line connecting right back into Scene 1's opening OR a sharp thought-provoking twist teasing Part {next_ep}/5 that sparks viewer comments.
 - STRICTLY BAN generic phrases like "like and subscribe", "smash the like button", or "follow for more"."""
 
         length_guidance = (
@@ -414,6 +456,7 @@ Return JSON only:
             )
         )
 
+        native_hook_guide = NATIVE_SPOKEN_HOOK_GUIDES.get(lang, NATIVE_SPOKEN_HOOK_GUIDES["en"])
         recent_titles = self.history.get_recent_titles(lang, limit=6)
         hook_angle = HOOK_ANGLES[len(recent_titles) % len(HOOK_ANGLES)]
         recent_block = (
@@ -429,20 +472,21 @@ Return JSON only:
 Niche: {NICHE_DESCRIPTION}.
 Master Topic: "{master_topic}"
 Format: short ({length_guidance}).
-REQUIRED HOOK ANGLE: {hook_angle}{recent_block}
+REQUIRED HOOK ANGLE: {hook_angle}
+NATIVE SPOKEN HOOK STYLE: {native_hook_guide}{recent_block}
 {funnel_rules}
 {extra_avoid}
 
 LANGUAGE & HASHTAG RULES:
-1. Write ALL narration, title, description, hashtags, tags, and thumbnail_text natively in {lang_name} ({lang}) — idiomatic, gripping storytelling.
+1. Write ALL narration, title, description, hashtags, tags, and thumbnail_text natively in {lang_name} ({lang}) — idiomatic, spoken storytelling (NEVER stiff literal translation from English).
 2. STRICT DURATION CAP: Keep each scene narration crisp (1 short punchy sentence) so total spoken audio stays strictly 30-40 seconds (NEVER exceed 42 seconds!).
 3. TITLE RULE: Clean curiosity-gap title under 70 characters (including '{series_badge}'); NEVER put any URL or link in the title.
-4. FAST OPENING & SEAMLESS LOOP ENDING: Cut quickly in the first 15 seconds (1.8s-2.5s per scene). Close the final scene with a thought-provoking question or seamless loop-back phrase that connects right back to scene 1 (NO spammy bait).
+4. FAST OPENING & SEAMLESS LOOP ENDING: Scene 1 MUST hit in 1.5-3.0 seconds with zero preamble (1.8s-2.5s per early scene). Close the final scene with a smooth loop-back connector to Scene 1 OR a sharp mystery question that triggers re-watches & comments (NO spammy bait).
 5. REGIONAL LOCAL-LANGUAGE SEO (CRITICAL): Generate 5 FRESH, topic-specific hashtags AND 15-20 SEO keywords in "tags" tailored strictly to "{master_topic}" in {lang_name} ({lang}) for viewers in {target_country}. For non-English channels, aside from optional #RelicArchive, ALL hashtags and tags MUST be strictly in {lang_name} native script/language — NEVER English SEO terms!
-6. Keep "visual_prompt" in English, matching the exact relic/site of "{master_topic}".
+6. Keep "visual_prompt" in English, matching the exact relic/site of "{master_topic}". Scene 1 MUST feature ONE clean, dominant focal artifact/structure with dramatic rim light (no cluttered small objects).
 7. Include an optional short "fact_badge" (2-3 words max in {lang_name}, e.g. "12,000 YEARS", "100 TONS") on scenes with striking numbers/dates/places.
 8. {STYLE_RULES}
-9. "thumbnail_text" MUST be 2-4 punchy high-contrast words in {lang_name}.
+9. "thumbnail_text" (on-screen cover hook): MUST be 2-4 punchy complementary words in {lang_name} that NEVER copy the title verbatim — add a fresh shock/number/question angle!
 
 Return valid JSON only:
 {{
@@ -516,6 +560,7 @@ Return valid JSON only:
         num_chapters = 2 if spec.name == "medium" else 4
         target_min_label = "10-minute" if spec.name == "medium" else "35-minute"
 
+        native_hook_guide = NATIVE_SPOKEN_HOOK_GUIDES.get(lang, NATIVE_SPOKEN_HOOK_GUIDES["en"])
         recent_titles = self.history.get_recent_titles(lang, limit=6)
         hook_angle = HOOK_ANGLES[len(recent_titles) % len(HOOK_ANGLES)]
         recent_block = (
@@ -528,20 +573,22 @@ Return valid JSON only:
         outline_prompt = f"""You are the Executive Producer of "{brand_name}" ({lang_name}).
 Master Topic: "{master_topic}"
 Niche: {NICHE_DESCRIPTION}.
-REQUIRED HOOK ANGLE: {hook_angle}{recent_block}
+REQUIRED HOOK ANGLE: {hook_angle}
+NATIVE SPOKEN HOOK STYLE: {native_hook_guide}{recent_block}
 
 Create a {num_chapters}-chapter documentary outline for a {target_min_label} archaeological mystery film.
 For a 30-40 minute film, plant escalating narrative twists and curiosity re-hooks every ~4-5 minutes.
 CRITICAL RULES:
 - Title MUST be a high-CTR curiosity-gap title in {lang_name} strictly under 70 characters, with NO URLs or links.
-- "thumbnail_text" MUST be 2 to 4 punchy, curiosity-gap words in {lang_name}.
+- "thumbnail_text" MUST be 2 to 4 bold, high-contrast words in {lang_name} that COMPLEMENT the title (NEVER copy or repeat the title verbatim; highlight a shocking scale, age, contradiction, or secret question!).
+- "thumbnail_prompt" MUST describe ONE dominant single focal relic/monument with dramatic rim lighting and clean dark negative space (NO cluttered multiple small objects, NO humans/faces).
 - NEVER include video chapters or timestamps (like 00:00) in the description so documentary suspense stays intact.
 - Generate 5 fresh topic-specific hashtags AND 15-20 SEO search keywords ("tags") strictly in {lang_name} ({lang}) native script/language for local viewers in {channel['target_country']} (for non-English channels, aside from optional #RelicArchive, NEVER output English hashtags or English tags).
 Return JSON only:
 {{
   "title": "High-CTR curiosity-gap documentary title in {lang_name} (max 70 chars, zero URLs)",
-  "thumbnail_text": "2-4 punchy curiosity-gap words in {lang_name}",
-  "thumbnail_prompt": "Bright high-contrast stylized dark cinematic digital illustration for 16:9 thumbnail showing {master_topic}, strictly no humans, no people, no faces, no portraits",
+  "thumbnail_text": "2-4 punchy complementary words in {lang_name} (DO NOT repeat title)",
+  "thumbnail_prompt": "One dramatic single focal ancient artifact or monolith of {master_topic}, bold rim lighting, clean dark negative space for text, high contrast, strictly no humans, no people, no faces, no portraits",
   "description": "Detailed 2-paragraph documentary description in {lang_name} with 5 topic-specific hashtags (NO timestamps or video chapters)",
   "hashtags": ["#Tag1", "#Tag2", "#Tag3", "#Tag4", "#Tag5"],
   "tags": ["15 to 20 localized native search keywords in {lang_name}"],
@@ -567,8 +614,10 @@ Return JSON only:
             mid_ch_idx = 1 if num_chapters >= 2 else 0
             if ch_idx == 0:
                 hook_note = (
-                    "COLD-OPEN HOOK (FIRST 15 SECONDS): ZERO welcome, ZERO greetings, ZERO slow background intro. "
-                    "Open immediately with the most mysterious fact, haunting paradox, or shocking archaeological anomaly."
+                    "FIRST 1.5-3 SECONDS PATTERN INTERRUPT: ZERO welcome, ZERO greetings ('Welcome back', "
+                    "'Today we will talk about', 'In this video', or local equivalents), ZERO slow background intro. "
+                    f"{native_hook_guide} Open immediately on Frame 1 with the most mysterious fact, paradox, "
+                    "or shocking archaeological contradiction."
                 )
             elif is_extra:
                 prev_tail = all_scenes[-1]["narration"][-140:] if all_scenes else master_topic
@@ -702,6 +751,55 @@ Return JSON only:
             kept_lines.append(line)
         return re.sub(r"\n{3,}", "\n\n", "\n".join(kept_lines)).strip()
 
+    @staticmethod
+    def _strip_generic_intro(narration: str) -> str:
+        """Remove generic greeting/intro boilerplate from opening narration if an LLM emits one."""
+        txt = (narration or "").strip()
+        if not txt:
+            return txt
+        stripped = _GENERIC_INTRO_RE.sub("", txt).strip()
+        # Preserve original only if stripping would empty out short valid text
+        if len(stripped) >= 12 or (any(ord(c) > 127 for c in stripped) and len(stripped) >= 5):
+            return stripped[0].upper() + stripped[1:] if stripped and stripped[0].islower() else stripped
+        return txt
+
+    @staticmethod
+    def _ensure_complementary_thumbnail_text(
+        raw_thumb: str,
+        clean_title: str,
+        language: str,
+        scenes: List[Dict[str, str]],
+    ) -> str:
+        """Enforce crisp 2-4 word complementary thumbnail hook that never copies the title verbatim."""
+        candidate = re.sub(r"\s{2,}", " ", (raw_thumb or "").strip())
+        words = candidate.split()
+        if len(words) > 4:
+            candidate = " ".join(words[:4])
+
+        # Check overlap against clean_title (without series badge)
+        title_core = re.sub(r"\([^)]*\)", "", clean_title or "").strip().lower()
+        cand_lower = candidate.lower()
+        title_words = {w for w in re.findall(r"\w+", title_core) if len(w) > 2}
+        cand_words = {w for w in re.findall(r"\w+", cand_lower) if len(w) > 2}
+        is_copy = bool(
+            candidate
+            and title_core
+            and (
+                cand_lower == title_core
+                or (len(cand_words) >= 2 and len(cand_words & title_words) / max(1, len(cand_words)) >= 0.75)
+            )
+        )
+        if not candidate or is_copy:
+            # Prefer a punchy fact_badge from early scenes if available
+            for sc in scenes[:4]:
+                fb = str(sc.get("fact_badge", "")).strip()
+                if fb and fb.lower() not in title_core and len(fb.split()) <= 4:
+                    return fb[:36]
+            choices = COMPLEMENTARY_THUMB_FALLBACKS.get(language, COMPLEMENTARY_THUMB_FALLBACKS["en"])
+            idx = sum(ord(ch) for ch in (clean_title or "relic")) % len(choices)
+            return choices[idx]
+        return candidate[:36]
+
     def _normalize_script_payload(
         self,
         data: Dict[str, Any],
@@ -718,6 +816,8 @@ Return JSON only:
             for s in data.get("scenes", [])
             if str(s.get("narration", "")).strip()
         ]
+        if scenes:
+            scenes[0]["narration"] = self._strip_generic_intro(scenes[0]["narration"])
         raw_title = self._sanitize_clean_title(
             str(data.get("title", "Ancient Mystery")).strip(),
             series_badge=series_badge,
@@ -749,10 +849,13 @@ Return JSON only:
         if missing_in_desc:
             desc = f"{desc}\n\n{' '.join(missing_in_desc)}".strip()
 
-        thumb_words = str(data.get("thumbnail_text", "LOST RELIC")).strip().split()
-        thumb_text = " ".join(thumb_words[:4]) if len(thumb_words) > 4 else " ".join(thumb_words)
-
         lang = channel["language"]
+        thumb_text = self._ensure_complementary_thumbnail_text(
+            str(data.get("thumbnail_text", "")),
+            raw_title,
+            lang,
+            scenes,
+        )
         raw_tags = [str(t).strip() for t in (data.get("tags") or []) if str(t).strip()]
         # For ja/ko, drop any stray purely-English SEO tags (except brand names) so native discovery stays 100% local
         if lang in {"ja", "ko"}:

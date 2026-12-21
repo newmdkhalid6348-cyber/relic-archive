@@ -6,6 +6,7 @@ import os
 import shutil
 import threading
 import uuid
+import zlib
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -193,6 +194,7 @@ def _process_single_language(
             brand_name=channel["brand_name"],
             language=lang,
             out_path=thumb_path,
+            variation_seed=zlib.crc32(f"{lang}:{script_data['title']}".encode("utf-8")) + batch_index,
         )
 
     # 6. Compose final MP4 (frame 0.0s bright, opening series badge on Shorts)

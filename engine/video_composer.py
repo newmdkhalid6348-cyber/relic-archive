@@ -175,22 +175,26 @@ def compose_video(
             f"box=1:boxcolor=0xD4AF37@0.94:boxborderw=14:x=48:y=215:enable='between(t,0,3.5)'"
         )
 
-    # First-1.5s bold scroll-stopping on-screen hook (0.0s to 1.8s) strictly inside 80% safe-zone
+    # First-2.0s bold scroll-stopping Shorts Cover / Pattern Interrupt hook inside 78% safe-zone
     if hook_text and hook_text.strip():
         hook_wrapped, hook_fs = fit_text_to_safe_box(
             hook_text.strip().upper() if language not in {"ja", "ko"} else hook_text.strip(),
             language,
-            base_font_size=64 if is_portrait else 70,
+            base_font_size=68 if is_portrait else 72,
             max_box_px=int(spec.width * 0.78),
             max_lines=2,
         )
         hook_lines = [ln.replace("'", "").replace(":", "").strip() for ln in hook_wrapped.split("\\N") if ln.strip()]
         base_y = 320 if is_portrait else 96
+        hook_palette = ("0xFFD466", "0xFF8C42", "0x63F2E8", "0xD4AF37")
+        top_color = hook_palette[language_index % len(hook_palette)]
         for h_idx, h_line in enumerate(hook_lines[:2]):
             line_y = base_y + h_idx * int(hook_fs * 1.28)
+            line_color = top_color if h_idx == 0 else "0xFFFFFF"
             vf_parts.append(
-                f"drawtext=text='{h_line}'{font_arg}:fontcolor=0xF5F2EB:fontsize={hook_fs}:"
-                f"box=1:boxcolor=0x0B0C10@0.78:boxborderw=16:x=(w-text_w)/2:y={line_y}:enable='between(t,0,1.8)'"
+                f"drawtext=text='{h_line}'{font_arg}:fontcolor={line_color}:fontsize={hook_fs}:"
+                f"bordercolor=0x000000:borderw=4:shadowcolor=0x000000@0.95:shadowx=3:shadowy=4:"
+                f"box=1:boxcolor=0x0B0C10@0.84:boxborderw=18:x=(w-text_w)/2:y={line_y}:enable='between(t,0,2.0)'"
             )
 
     # Dynamic scene-by-scene data/fact callout badges (e.g. '12,000 YEARS', '100 TONS') after 2.0s

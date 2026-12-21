@@ -902,6 +902,77 @@ def test_strip_line1_caption_bug_and_db_comment_lock(tmp_path: Path) -> None:
     assert db.is_video_commented("youtube", "yt_lock_1")
 
 
+def test_hook_intro_stripping_and_thumbnail_anti_repetition(tmp_path: Path) -> None:
+    from PIL import Image
+    from engine.thumbnail_generator import THUMBNAIL_PRESETS, generate_thumbnail
+
+    # 1. Generic intros stripped cleanly; Pattern Interrupt preserved
+    s1 = ScriptGenerator._strip_generic_intro(
+        "Welcome back! Today we will talk about a 12,000-year-old vault carved into solid granite."
+    )
+    assert not s1.lower().startswith(("welcome", "today we"))
+    assert "12,000-year-old vault" in s1
+
+    s_es = ScriptGenerator._strip_generic_intro(
+        "Bienvenidos, hoy vamos a hablar sobre este reloj de bronce de 2.000 años."
+    )
+    assert not s_es.lower().startswith("bienvenidos")
+    assert "2.000" in s_es
+
+    # Direct curiosity hook untouched
+    s_direct = ScriptGenerator._strip_generic_intro("Why did builders seal 20 granite vaults underground?")
+    assert s_direct == "Why did builders seal 20 granite vaults underground?"
+
+    # 2. Complementary thumbnail_text never copies title verbatim and stays <= 4 words
+    comp = ScriptGenerator._ensure_complementary_thumbnail_text(
+        "The Buried Vaults of Peru",
+        "The Buried Vaults of Peru",
+        "en",
+        [{"fact_badge": "12,000 YEARS", "narration": "Test", "visual_prompt": "vault"}],
+    )
+    assert comp == "12,000 YEARS"
+    assert len(comp.split()) <= 4
+
+    comp_trim = ScriptGenerator._ensure_complementary_thumbnail_text(
+        "Impossible Ancient Stone Secret Hidden Forever",
+        "Completely Different Video Title",
+        "en",
+        [],
+    )
+    assert len(comp_trim.split()) <= 4
+
+    # 3. Thumbnail presets rotate cleanly across designs and render 1920x1080 JPEGs
+    assert len(THUMBNAIL_PRESETS) >= 4
+    bg_calls = []
+
+    class DummyFetcher:
+        def fetch_scene_image(self, prompt, out_path, width, height, language="en"):
+            bg_calls.append(prompt)
+            Image.new("RGB", (width, height), (35, 30, 26)).save(out_path)
+            return out_path
+
+    fetcher = DummyFetcher()
+    bytes_list = []
+    for idx in range(4):
+        out_jpg = tmp_path / f"thumb_{idx}.jpg"
+        generate_thumbnail(
+            fetcher=fetcher,  # type: ignore[arg-type]
+            visual_prompt="Glowing bronze astrolabe inside dark limestone vault",
+            thumbnail_text="IMPOSSIBLE GEAR",
+            brand_name="Relic Archive",
+            language="en",
+            out_path=out_jpg,
+            variation_seed=idx,
+        )
+        assert out_jpg.exists()
+        with Image.open(out_jpg) as im:
+            assert im.size == (1920, 1080)
+        bytes_list.append(out_jpg.read_bytes())
+
+    assert len(set(bytes_list)) == 4
+    assert len(set(bg_calls)) == 4
+
+
 
 
 
