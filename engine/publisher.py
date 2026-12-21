@@ -379,6 +379,7 @@ class Publisher:
         description: str,
         publish_at_utc: datetime,
         format_type: str,
+        thumbnail_path: Optional[Path] = None,
     ) -> Dict[str, Any]:
         page_id = os.getenv(channel["fb_page_id_env"], "").strip()
         page_token = os.getenv(channel["fb_token_env"], "").strip()
@@ -391,7 +392,7 @@ class Publisher:
             reel_caption = sanitize_facebook_reel_caption(
                 title, description, language=channel.get("language", "en")
             )
-            clean_title = _URL_RE.sub("", title or "").strip()[:70]
+            clean_title = re.sub(r"#shorts\b", "", _URL_RE.sub("", title or ""), flags=re.IGNORECASE).strip()[:70]
             try:
                 result = self._publish_fb_reel(
                     page_id, page_token, video_path, reel_caption, sched_ts
@@ -407,10 +408,16 @@ class Publisher:
                 )
         else:
             # 16:9 horizontal videos strictly use standard horizontal /videos endpoint
-            clean_fb_title = _CAPTION_LABEL_RE.sub("", title or "").strip()
-            clean_fb_desc = _CAPTION_LABEL_RE.sub("", description or "").strip()
+            clean_fb_title = _strip_caption_artifacts(title or "")
+            clean_fb_desc = _strip_caption_artifacts(description or "")
             result = self._publish_fb_resumable_video(
-                page_id, page_token, video_path, clean_fb_title, clean_fb_desc, sched_ts
+                page_id,
+                page_token,
+                video_path,
+                clean_fb_title,
+                clean_fb_desc,
+                sched_ts,
+                thumbnail_path=thumbnail_path,
             )
         self._api_calls_done += 1
         return result
@@ -491,6 +498,7 @@ class Publisher:
         title: str,
         description: str,
         sched_ts: int,
+        thumbnail_path: Optional[Path] = None,
     ) -> Dict[str, Any]:
         file_size = video_path.stat().st_size
         start_resp = requests.post(
@@ -546,6 +554,19 @@ class Publisher:
             timeout=60,
         )
         fin_resp.raise_for_status()
+        if thumbnail_path and thumbnail_path.exists():
+            try:
+                with thumbnail_path.open("rb") as thumb_f:
+                    t_resp = requests.post(
+                        f"{GRAPH_URL}/{video_id}/thumbnails",
+                        data={"is_preferred": "true", "access_token": token},
+                        files={"source": (thumbnail_path.name, thumb_f, "image/jpeg")},
+                        timeout=30,
+                    )
+                if not t_resp.ok:
+                    logger.warning("FB thumbnail upload skipped for %s (%s): %s", video_id, t_resp.status_code, t_resp.text[:200])
+            except Exception as thumb_exc:
+                logger.warning("FB thumbnail upload skipped for %s: %s", video_id, thumb_exc)
         return {
             "status": "scheduled",
             "video_id": video_id,
@@ -602,6 +623,7 @@ class Publisher:
                     fb_description or description,
                     publish_at_utc,
                     format_type,
+                    thumbnail_path=thumbnail_path,
                 )
             except Exception as exc:
                 logger.warning("Facebook upload error for %s: %s", channel["language"], exc)
