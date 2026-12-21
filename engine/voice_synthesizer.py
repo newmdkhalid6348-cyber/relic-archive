@@ -247,8 +247,8 @@ def synthesize_voice_and_subtitles(
     full_text = " ".join(s["narration"].strip() for s in scenes if s.get("narration"))
     chunks = _split_text_sentence_safe(full_text, max_chars=2400)
 
-    rate_pct = 6 if format_type == "short" else 0
-    max_up = 35 if format_type == "short" else 22
+    rate_pct = 0
+    max_up = 32 if format_type == "short" else 22
     best_audio = work_dir / "voice_raw.mp3"
     all_boundaries: List[Tuple[float, float, str]] = []
     total_duration = 0.0

@@ -9,10 +9,9 @@
     },
     "stagger_minutes": 5,
     "render_batches_bdt": {
-      "short_1": "23:00",
-      "short_2": "05:40",
-      "long": "10:00",
-      "short_3": "14:30"
+      "short_1": "01:00",
+      "short_2": "06:00",
+      "long": "10:00"
     }
   },
   "channels": [
@@ -35,14 +34,12 @@
       "prime_schedule_local": {
         "short_1": "09:00",
         "short_2": "14:00",
-        "long": "18:00",
-        "short_3": "21:00"
+        "long": "19:30"
       },
       "prime_schedule_bdt": {
         "short_1": "20:00",
         "short_2": "01:00",
-        "long": "05:00",
-        "short_3": "08:00"
+        "long": "06:30"
       },
       "youtube_keywords": [
         "lost civilizations",
@@ -71,16 +68,14 @@
       "series_badge_template": "Parte {ep}/5",
       "long_cta_prefix": "Mira la investigación completa aquí:",
       "prime_schedule_local": {
-        "short_1": "06:30",
-        "short_2": "11:30",
-        "long": "14:30",
-        "short_3": "18:30"
+        "short_1": "08:30",
+        "short_2": "13:30",
+        "long": "19:00"
       },
       "prime_schedule_bdt": {
-        "short_1": "18:30",
-        "short_2": "23:30",
-        "long": "02:30",
-        "short_3": "06:30"
+        "short_1": "20:30",
+        "short_2": "01:30",
+        "long": "07:00"
       },
       "youtube_keywords": [
         "civilizaciones perdidas",
@@ -110,15 +105,13 @@
       "long_cta_prefix": "Sieh dir hier die vollständige Analyse an:",
       "prime_schedule_local": {
         "short_1": "09:00",
-        "short_2": "13:00",
-        "long": "17:00",
-        "short_3": "21:00"
+        "short_2": "14:00",
+        "long": "19:30"
       },
       "prime_schedule_bdt": {
         "short_1": "14:00",
-        "short_2": "18:00",
-        "long": "22:00",
-        "short_3": "02:00"
+        "short_2": "19:00",
+        "long": "00:30"
       },
       "youtube_keywords": [
         "verlorene Zivilisationen",
@@ -148,15 +141,13 @@
       "long_cta_prefix": "Regardez l'enquête complète ici :",
       "prime_schedule_local": {
         "short_1": "09:30",
-        "short_2": "13:30",
-        "long": "17:30",
-        "short_3": "21:30"
+        "short_2": "14:30",
+        "long": "20:00"
       },
       "prime_schedule_bdt": {
         "short_1": "14:30",
-        "short_2": "18:30",
-        "long": "22:30",
-        "short_3": "02:30"
+        "short_2": "19:30",
+        "long": "01:00"
       },
       "youtube_keywords": [
         "civilisations perdues",
@@ -185,16 +176,14 @@
       "series_badge_template": "Parte {ep}/5",
       "long_cta_prefix": "Assista à investigação completa aqui:",
       "prime_schedule_local": {
-        "short_1": "10:00",
-        "short_2": "15:00",
-        "long": "18:00",
-        "short_3": "21:30"
+        "short_1": "09:30",
+        "short_2": "14:30",
+        "long": "20:00"
       },
       "prime_schedule_bdt": {
-        "short_1": "19:00",
-        "short_2": "00:00",
-        "long": "03:00",
-        "short_3": "06:30"
+        "short_1": "18:30",
+        "short_2": "23:30",
+        "long": "05:00"
       },
       "youtube_keywords": [
         "civilizações perdidas",
@@ -223,16 +212,14 @@
       "series_badge_template": "第{ep}話/全5回",
       "long_cta_prefix": "本編の完全調査動画はこちら:",
       "prime_schedule_local": {
-        "short_1": "08:00",
-        "short_2": "12:30",
-        "long": "18:00",
-        "short_3": "21:00"
+        "short_1": "08:30",
+        "short_2": "13:30",
+        "long": "19:30"
       },
       "prime_schedule_bdt": {
-        "short_1": "05:00",
-        "short_2": "09:30",
-        "long": "15:00",
-        "short_3": "18:00"
+        "short_1": "05:30",
+        "short_2": "10:30",
+        "long": "16:30"
       },
       "youtube_keywords": [
         "失われた文明",
@@ -261,16 +248,14 @@
       "series_badge_template": "{ep}부/5부",
       "long_cta_prefix": "전체 심층 다큐멘터리 보기:",
       "prime_schedule_local": {
-        "short_1": "08:30",
-        "short_2": "13:00",
-        "long": "18:30",
-        "short_3": "21:30"
+        "short_1": "09:00",
+        "short_2": "14:00",
+        "long": "20:00"
       },
       "prime_schedule_bdt": {
-        "short_1": "05:30",
-        "short_2": "10:00",
-        "long": "15:30",
-        "short_3": "18:30"
+        "short_1": "06:00",
+        "short_2": "11:00",
+        "long": "17:00"
       },
       "youtube_keywords": [
         "잃어버린 문명",

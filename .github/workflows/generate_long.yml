@@ -1,10 +1,6 @@
 name: Relic Archive — Alternating Long Videos Factory
 
 on:
-  schedule:
-    # Batch 3: Daily Long Video (8-12m or 30-40m alternating) across all 7 languages
-    # 10:00 AM BST = 04:00 UTC -> 1 Telegram summary per batch
-    - cron: '0 4 * * *'
   workflow_dispatch:
     inputs:
       mode:

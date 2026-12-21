@@ -1,11 +1,6 @@
 name: Relic Archive — Shorts & Reels Factory
 
 on:
-  schedule:
-    # 3 Daily Render Batches (all 7 languages per batch -> 1 Telegram summary per batch)
-    - cron: '0 17 * * *'  # Batch 1: Short #1 (11:00 PM BST render)
-    - cron: '40 23 * * *' # Batch 2: Short #2 (05:40 AM BST render)
-    - cron: '30 8 * * *'  # Batch 4: Short #3 (02:30 PM BST render)
   workflow_dispatch:
     inputs:
       slot:
@@ -64,18 +59,8 @@ jobs:
         run: |
           python3 - << 'EOF'
           import os
-          cron = "${{ github.event.schedule }}"
-          CRON_SLOT = {
-            "0 17 * * *": "short_1",
-            "40 23 * * *": "short_2",
-            "30 8 * * *": "short_3",
-          }
-          if cron in CRON_SLOT:
-            slot = CRON_SLOT[cron]
-            lang = "all"
-          else:
-            slot = "${{ github.event.inputs.slot }}" or "short_1"
-            lang = "${{ github.event.inputs.language }}" or "all"
+          slot = "${{ github.event.inputs.slot }}" or "short_1"
+          lang = "${{ github.event.inputs.language }}" or "all"
           with open(os.environ["GITHUB_OUTPUT"], "a") as f:
             f.write(f"slot={slot}\n")
             f.write(f"language={lang}\n")

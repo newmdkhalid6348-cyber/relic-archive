@@ -7,6 +7,7 @@ import os
 import random
 import re
 import time
+import unicodedata
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any, Dict, Optional
@@ -126,55 +127,83 @@ def strip_video_chapters(description: str) -> str:
     return re.sub(r"\n{3,}", "\n\n", "\n".join(lines)).strip()
 
 
+def _dedupe_hashtags(tags: list[str], limit: int = 5) -> list[str]:
+    """Deduplicate hashtags accent-insensitively and strip platform-spam tags."""
+    _skip = {"shorts", "short", "youtubeshorts", "reels", "fbreels", "fyp", "viral", "foryou", "foryoupage"}
+    out: list[str] = []
+    seen: set[str] = set()
+    for raw in tags:
+        token = re.sub(r"[^\w]", "", str(raw or "").strip().lstrip("#"), flags=re.UNICODE)
+        if not token:
+            continue
+        norm_key = "".join(
+            ch for ch in unicodedata.normalize("NFKD", token.lower()) if not unicodedata.combining(ch)
+        )
+        if not norm_key or norm_key in _skip or norm_key in seen:
+            continue
+        seen.add(norm_key)
+        out.append(f"#{token}")
+        if len(out) >= limit:
+            break
+    return out
+
+
+def format_facebook_caption(
+    title: str,
+    description: str,
+    hashtags: Optional[list[str]] = None,
+    language: str = "en",
+) -> str:
+    """
+    Strictly 3-part Facebook caption (separated by 1 blank line each, ZERO URLs):
+      1. Title: 1 short catchy line (NO #hashtags)
+      2. Description: 1 short paragraph (max 2-3 lines, NO #hashtags)
+      3. Hashtag block: 4-5 unique accent-deduped hashtags at the very bottom
+    """
+    clean_title = _strip_caption_artifacts(title or "")
+    clean_title = re.sub(r"#[^\s#]+", "", clean_title)
+    clean_title = re.sub(r"\s{2,}", " ", clean_title).strip(" -|:")
+    clean_title = clean_title[:120] or "Ancient Unsolved Mystery"
+
+    clean_desc = _strip_caption_artifacts(description or "")
+    raw_tags: list[str] = list(hashtags or [])
+    raw_tags.extend(re.findall(r"#[^\s#]+", clean_desc))
+    tag_list = _dedupe_hashtags(raw_tags, limit=5)
+
+    body_lines: list[str] = []
+    for raw_line in clean_desc.splitlines():
+        line = re.sub(r"#[^\s#]+", "", raw_line)
+        line = re.sub(r"\s{2,}", " ", line).strip(" -|:")
+        if not line or line.startswith("🎬") or len(line) < 8:
+            continue
+        if line.lower() == clean_title.lower():
+            continue
+        body_lines.append(line)
+
+    # Keep a single compact paragraph (2-3 sentences max, ~280 chars)
+    joined_body = " ".join(body_lines)
+    if joined_body:
+        sentences = [s.strip() for s in re.split(r"(?<=[.!?。！？])\s+", joined_body) if s.strip()]
+        short_para = " ".join(sentences[:3]).strip()
+        if len(short_para) > 300:
+            short_para = short_para[:300].rsplit(" ", 1)[0].strip(" ,;:-") or short_para[:300]
+    else:
+        short_para = clean_title
+
+    parts = [clean_title, short_para]
+    if tag_list:
+        parts.append(" ".join(tag_list))
+    return "\n\n".join(parts).strip()
+
+
 def sanitize_facebook_reel_caption(
     title: str,
     description: str,
     language: str = "en",
+    hashtags: Optional[list[str]] = None,
 ) -> str:
-    """
-    Build a strictly 2-line intriguing Facebook Reels caption with ZERO URLs/links,
-    putting 4-5 localized viral #hashtags right at the start on Line 1 alongside the title.
-    """
-    clean_title = _strip_caption_artifacts(title or "")
-    clean_title = re.sub(r"#\S+", "", clean_title).strip()
-    clean_title = re.sub(r"\s{2,}", " ", clean_title).strip(" -|:")
-
-    clean_desc = _strip_caption_artifacts(description or "")
-    extracted_tags: list[str] = []
-    seen_tags: set[str] = set()
-    _fb_skip_tags = {"#shorts", "#short", "#youtubeshorts", "#fyp", "#viral", "#foryou"}
-    for tag in re.findall(r"#[^\s#]+", clean_desc):
-        if tag.lower() in _fb_skip_tags:
-            continue
-        if tag.lower() not in seen_tags:
-            extracted_tags.append(tag)
-            seen_tags.add(tag.lower())
-
-    candidate_lines: list[str] = []
-    for raw_line in clean_desc.splitlines():
-        line = re.sub(r"#\S+", "", raw_line).strip()
-        line = re.sub(r"\s{2,}", " ", line).strip(" -|:")
-        if not line or line.startswith("🎬"):
-            continue
-        if len(line) < 12:
-            continue
-        candidate_lines.append(line)
-
-    line1 = clean_title or (candidate_lines[0] if candidate_lines else "Ancient Unsolved Mystery")
-    if extracted_tags:
-        tag_block = " ".join(extracted_tags[:5])
-        line1 = f"{line1[:100]} {tag_block}".strip()
-
-    line2 = ""
-    for cand in candidate_lines:
-        if cand.lower() != clean_title.lower():
-            first_sent = re.split(r"(?<=[.!?。！？])\s+", cand, maxsplit=1)[0].strip()
-            line2 = (first_sent or cand)[:200].strip()
-            break
-    if not line2:
-        line2 = clean_title[:160] or "Hidden ancient mystery revealed."
-
-    return f"{line1}\n{line2}".strip()
+    """Backward-compatible wrapper returning the strict 3-part Facebook caption (ZERO URLs)."""
+    return format_facebook_caption(title, description, hashtags=hashtags, language=language)
 
 
 class Publisher:
@@ -380,6 +409,7 @@ class Publisher:
         publish_at_utc: datetime,
         format_type: str,
         thumbnail_path: Optional[Path] = None,
+        hashtags: Optional[list[str]] = None,
     ) -> Dict[str, Any]:
         page_id = os.getenv(channel["fb_page_id_env"], "").strip()
         page_token = os.getenv(channel["fb_token_env"], "").strip()
@@ -388,14 +418,18 @@ class Publisher:
 
         self._apply_api_jitter()
         sched_ts = self._ensure_fb_schedule_ts(publish_at_utc)
+        clean_fb_title = re.sub(r"#[^\s#]+", "", _strip_caption_artifacts(title or "")).strip()
+        clean_fb_title = re.sub(r"\s{2,}", " ", clean_fb_title).strip(" -|:")[:120]
+        fb_caption = format_facebook_caption(
+            title,
+            description,
+            hashtags=hashtags,
+            language=channel.get("language", "en"),
+        )
         if format_type == "short":
-            reel_caption = sanitize_facebook_reel_caption(
-                title, description, language=channel.get("language", "en")
-            )
-            clean_title = re.sub(r"#shorts\b", "", _URL_RE.sub("", title or ""), flags=re.IGNORECASE).strip()[:70]
             try:
                 result = self._publish_fb_reel(
-                    page_id, page_token, video_path, reel_caption, sched_ts
+                    page_id, page_token, video_path, fb_caption, sched_ts
                 )
             except Exception as reel_exc:
                 logger.warning(
@@ -404,18 +438,16 @@ class Publisher:
                     reel_exc,
                 )
                 result = self._publish_fb_resumable_video(
-                    page_id, page_token, video_path, clean_title, reel_caption, sched_ts
+                    page_id, page_token, video_path, clean_fb_title[:70], fb_caption, sched_ts
                 )
         else:
             # 16:9 horizontal videos strictly use standard horizontal /videos endpoint
-            clean_fb_title = _strip_caption_artifacts(title or "")
-            clean_fb_desc = _strip_caption_artifacts(description or "")
             result = self._publish_fb_resumable_video(
                 page_id,
                 page_token,
                 video_path,
                 clean_fb_title,
-                clean_fb_desc,
+                fb_caption,
                 sched_ts,
                 thumbnail_path=thumbnail_path,
             )
@@ -624,6 +656,7 @@ class Publisher:
                     publish_at_utc,
                     format_type,
                     thumbnail_path=thumbnail_path,
+                    hashtags=hashtags,
                 )
             except Exception as exc:
                 logger.warning("Facebook upload error for %s: %s", channel["language"], exc)

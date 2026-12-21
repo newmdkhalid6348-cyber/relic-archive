@@ -38,6 +38,57 @@ from engine.video_composer import compose_video
 from engine.voice_synthesizer import synthesize_voice_and_subtitles
 
 
+def _format_bdt_day_time(publish_at_utc: datetime, now_utc: datetime) -> str:
+    """Format UTC publish timestamp strictly in Asia/Dhaka time using 'আজ'/'কাল'."""
+    now_bdt = now_utc.astimezone(BDT_TZ)
+    pub_bdt = publish_at_utc.astimezone(BDT_TZ)
+    day_diff = (pub_bdt.date() - now_bdt.date()).days
+    if day_diff == 0:
+        day_lbl = "আজ"
+    elif day_diff == 1:
+        day_lbl = "কাল"
+    else:
+        day_lbl = pub_bdt.strftime("%d %b")
+    hour_12 = pub_bdt.hour % 12 or 12
+    ampm = "AM" if pub_bdt.hour < 12 else "PM"
+    return f"{day_lbl} {hour_12}:{pub_bdt.minute:02d} {ampm}"
+
+
+def _format_telegram_batch_report(
+    slot_name: str,
+    format_type: str,
+    duration_seconds: float,
+    master_topic: str,
+    channel_rows: List[str],
+    ok_count: int,
+    total_count: int,
+    failed_langs: Optional[List[str]] = None,
+) -> str:
+    """Build compact HTML Telegram summary with ONLY Asia/Dhaka time and clickable YT • FB links."""
+    slot_labels = {
+        "short_1": "Short #1",
+        "short_2": "Short #2",
+        "short_3": "Short #3",
+        "long": "Long (8-12m)" if format_type == "medium" else "Long (30-40m)",
+    }
+    batch_lbl = slot_labels.get(slot_name, slot_name)
+    dur_str = (
+        f"{int(duration_seconds // 60)}m {int(duration_seconds % 60)}s"
+        if duration_seconds >= 60
+        else f"{duration_seconds:.0f}s"
+    )
+    lines = [
+        f"<b>Relic Archive</b> • {batch_lbl} • {dur_str} • {ok_count}/{total_count} OK",
+        f"Topic: {html.escape(master_topic)}",
+        "",
+    ]
+    lines.extend(channel_rows)
+    if failed_langs:
+        lines.append("")
+        lines.append("⚠️ " + ", ".join(html.escape(e) for e in failed_langs))
+    return "\n".join(lines).strip()
+
+
 def send_telegram_summary(message: str) -> None:
     token = os.getenv("TELEGRAM_BOT_TOKEN", "").strip()
     chat_id = os.getenv("TELEGRAM_CHAT_ID", "").strip()
@@ -348,30 +399,13 @@ def run_pipeline(
 
         rendered.sort(key=lambda item: item["publish_at"])
 
-        first_pub_utc = rendered[0]["publish_at"] if rendered else now_utc
-        first_pub_bst = first_pub_utc + timedelta(hours=6)
         en_item = next(
             (r for r in rendered if r["channel"]["language"] == "en"),
             rendered[0] if rendered else None,
         )
-        display_title = en_item["script_data"]["title"] if en_item else master_topic
-        display_dur = en_item["duration_seconds"] if en_item else 0
-        dur_str = (
-            f"{int(display_dur // 60)}m {int(display_dur % 60)}s"
-            if display_dur >= 60
-            else f"{display_dur:.1f}s"
-        )
-
-        summary_lines = [
-            f"⏰ <b>BATCH ({slot_name.upper()} / {format_type.upper()}) SCHEDULED!</b>",
-            f"🎯 First Launch: {first_pub_bst.strftime('%I:%M %p')} BST ({first_pub_utc.strftime('%H:%M')} UTC)",
-            f"✨ {len(rendered)} Channel(s) / {len(rendered) * 2} Platforms Locked!",
-            "",
-            f"📌 Title: {html.escape(display_title)}",
-            f"⏱ Duration: {dur_str}",
-            f"🏷 Topic: {html.escape(master_topic)}",
-            "",
-        ]
+        display_dur = float(en_item["duration_seconds"] if en_item else 0)
+        channel_rows: List[str] = []
+        ok_count = 0
 
         for item in rendered:
             ch = item["channel"]
@@ -414,6 +448,11 @@ def run_pipeline(
 
             yt_info = pub_res.get("youtube", {})
             fb_info = pub_res.get("facebook", {})
+            if (
+                yt_info.get("status") in {"scheduled", "dry_run"}
+                or fb_info.get("status") in {"scheduled", "dry_run"}
+            ):
+                ok_count += 1
 
             if not dry_run:
                 comment_topic = (
@@ -484,30 +523,26 @@ def run_pipeline(
                 }
             )
 
-            pub_bst = item["publish_at"].astimezone(BDT_TZ).strftime("%I:%M %p BST")
-            tz_name = ch.get("iana_timezone")
-            if tz_name:
-                pub_local = item["publish_at"].astimezone(ZoneInfo(str(tz_name))).strftime("%I:%M %p %Z")
-                time_label = f"{pub_local} | {pub_bst}"
-            else:
-                time_label = pub_bst
-            yt_link = yt_info.get("url") or yt_info.get("status", "n/a")
-            fb_link = fb_info.get("url") or fb_info.get("status", "n/a")
-            funnel_note = ""
-            if slot_name == "short_3" and item["linked_long"] and item["linked_long"].get("youtube_video_id"):
-                funnel_note = f"\n  🔗 Funnel Long: https://www.youtube.com/watch?v={item['linked_long']['youtube_video_id']}"
-            summary_lines.append(
-                f"🌐 <b>[{ch['language'].upper()}]</b> ({time_label}):\n"
-                f"  🔴 YT: {yt_link}\n"
-                f"  🔵 FB: {fb_link}{funnel_note}\n"
+            bdt_label = _format_bdt_day_time(item["publish_at"], now_utc)
+            yt_url = yt_info.get("url") or ""
+            fb_url = fb_info.get("url") or ""
+            yt_cell = f'<a href="{html.escape(yt_url, quote=True)}">YT</a>' if yt_url.startswith("http") else f"YT ({yt_info.get('status', 'n/a')})"
+            fb_cell = f'<a href="{html.escape(fb_url, quote=True)}">FB</a>' if fb_url.startswith("http") else f"FB ({fb_info.get('status', 'n/a')})"
+            channel_rows.append(
+                f"🌐 {ch['language'].upper()} — {bdt_label} | {yt_cell} • {fb_cell}"
             )
 
-        if failed_langs:
-            summary_lines.append(
-                "⚠️ <b>Skipped (Error):</b>\n"
-                + "\n".join(f"  - {html.escape(e)}" for e in failed_langs)
-            )
-        send_telegram_summary("\n".join(summary_lines))
+        summary_text = _format_telegram_batch_report(
+            slot_name=slot_name,
+            format_type=format_type,
+            duration_seconds=display_dur,
+            master_topic=master_topic,
+            channel_rows=channel_rows,
+            ok_count=ok_count,
+            total_count=len(channels),
+            failed_langs=failed_langs,
+        )
+        send_telegram_summary(summary_text)
         return {
             "status": "ok",
             "run_id": run_id,

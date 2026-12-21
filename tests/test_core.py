@@ -62,16 +62,19 @@ def test_seven_channels_configured() -> None:
     langs = {c["language"] for c in all_ch}
     assert langs == {"en", "es", "de", "fr", "pt", "ja", "ko"}
     for ch in all_ch:
-        assert set(ch["prime_schedule_local"].keys()) == {"short_1", "short_2", "long", "short_3"}
+        assert set(ch["prime_schedule_local"].keys()) == {"short_1", "short_2", "long"}
+        for hhmm in ch["prime_schedule_local"].values():
+            hh, mm = (int(x) for x in hhmm.split(":"))
+            assert 8 <= hh < 22, f"{ch['language']} slot {hhmm} outside 08:00-22:00"
         assert ch.get("iana_timezone")
 
 
 def test_country_prime_time_six_hour_early_conversion() -> None:
     channels = {c["language"]: c for c in get_channels("all")}
-    # Japanese short_1: Render 17:00 UTC (23:00 BDT) -> Publish 08:00 Asia/Tokyo = 23:00 UTC
-    now_ja = datetime(2026, 12, 20, 17, 0, tzinfo=timezone.utc)
+    # Japanese short_1: Render 19:00 UTC (01:00 AM BDT) -> Publish 08:30 Asia/Tokyo = 23:30 UTC (4.5h buffer)
+    now_ja = datetime(2026, 12, 20, 19, 0, tzinfo=timezone.utc)
     pub_ja = compute_prime_publish_time_utc(channels["ja"], "short_1", now_utc=now_ja)
-    assert pub_ja == datetime(2026, 12, 20, 23, 0, tzinfo=timezone.utc)
+    assert pub_ja == datetime(2026, 12, 20, 23, 30, tzinfo=timezone.utc)
 
     # US/EN short_1: winter EST (UTC-5) 09:00 = 14:00 UTC vs summer EDT (UTC-4) 09:00 = 13:00 UTC (auto-DST!)
     pub_en_winter = compute_prime_publish_time_utc(
@@ -84,16 +87,20 @@ def test_country_prime_time_six_hour_early_conversion() -> None:
     )
     assert pub_en_summer == datetime(2026, 7, 15, 13, 0, tzinfo=timezone.utc)
 
-    # German long: winter CET (UTC+1) 17:00 = 16:00 UTC
-    now_de = datetime(2026, 12, 20, 6, 30, tzinfo=timezone.utc)
+    # German long: winter CET (UTC+1) 19:30 = 18:30 UTC
+    now_de = datetime(2026, 12, 20, 4, 0, tzinfo=timezone.utc)
     pub_de = compute_prime_publish_time_utc(channels["de"], "long", now_utc=now_de)
-    assert pub_de == datetime(2026, 12, 20, 16, 0, tzinfo=timezone.utc)
+    assert pub_de == datetime(2026, 12, 20, 18, 30, tzinfo=timezone.utc)
 
-    # Near-term slot within <=35m (Batch 4 at 11:30 UTC vs JP short_3 12:00 UTC) rolls safely to next day
-    pub_jp_s3 = compute_prime_publish_time_utc(
-        channels["ja"], "short_3", now_utc=datetime(2026, 12, 20, 11, 30, tzinfo=timezone.utc)
+    # Near-term slot within <=35m rolls safely to next day
+    pub_jp_s2 = compute_prime_publish_time_utc(
+        channels["ja"], "short_2", now_utc=datetime(2026, 12, 20, 4, 10, tzinfo=timezone.utc)
     )
-    assert pub_jp_s3 == datetime(2026, 12, 21, 12, 0, tzinfo=timezone.utc)
+    assert pub_jp_s2 == datetime(2026, 12, 21, 4, 30, tzinfo=timezone.utc)
+
+    # Short duration locked to 40-58s
+    assert FORMAT_SPECS["short"].min_duration == 40
+    assert FORMAT_SPECS["short"].max_duration == 58
 
 
 def test_alternating_long_video_rotation_by_bdt_day() -> None:
@@ -435,11 +442,15 @@ def test_clean_titles_no_chapters_and_clean_fb_reel_captions() -> None:
 
     fb_cap = sanitize_facebook_reel_caption(
         "Secret Vault (Part 3/5)",
-        "🎬 Watch here: https://www.facebook.com/123/videos/999\n\nThis sealed vault defied every tool known to archaeologists.\nSecond sentence here.",
+        "🎬 Watch here: https://www.facebook.com/123/videos/999\n\nThis sealed vault defied every tool known to archaeologists.\nSecond sentence here.\n#AncientVault #Peru #Archaeology #LostHistory",
     )
     assert "http" not in fb_cap.lower()
     assert "facebook.com" not in fb_cap.lower()
-    assert len([ln for ln in fb_cap.splitlines() if ln.strip()]) == 2
+    parts = [p.strip() for p in fb_cap.split("\n\n") if p.strip()]
+    assert len(parts) == 3
+    assert "#" not in parts[0]
+    assert "#" not in parts[1]
+    assert parts[2].count("#") == 4
 
 
 def test_master_playlist_creation_and_cache_reuse(tmp_path: Path, monkeypatch) -> None:
@@ -716,13 +727,21 @@ def test_sixty_fps_shorts_and_motion_hud_assets(tmp_path: Path) -> None:
 def test_facebook_reels_keeps_five_hashtags_and_zero_urls(tmp_path: Path) -> None:
     fb_cap = sanitize_facebook_reel_caption(
         "Ancient Paracas Circuits (Part 1/5)",
-        "🎬 Watch here: https://www.youtube.com/watch?v=abc\n\nHidden deep in Peru lies a paradox.\n#Paracas #AncientTech #ForbiddenHistory #Peru #Reels",
+        "🎬 Watch here: https://www.youtube.com/watch?v=abc\n\nHidden deep in Peru lies a paradox.\n#Paracas #AncientTech #Arqueología #Arqueologia #Peru #ForbiddenHistory",
         language="en",
     )
     assert "http" not in fb_cap.lower()
-    assert len([ln for ln in fb_cap.splitlines() if ln.strip()]) == 2
-    for tag in ("#Paracas", "#AncientTech", "#ForbiddenHistory", "#Peru", "#Reels"):
-        assert tag in fb_cap
+    blocks = [b.strip() for b in fb_cap.split("\n\n") if b.strip()]
+    assert len(blocks) == 3
+    # Title NEVER contains hashtags
+    assert "#" not in blocks[0]
+    assert "Ancient Paracas Circuits (Part 1/5)" == blocks[0]
+    # Body paragraph NEVER contains hashtags
+    assert "#" not in blocks[1]
+    # Bottom hashtag block has 4-5 unique accent-deduped hashtags
+    for tag in ("#Paracas", "#AncientTech", "#Peru", "#ForbiddenHistory"):
+        assert tag in blocks[2]
+    assert blocks[2].lower().count("arqueolog") == 1
 
     # Script normalization always fills up to 5 viral localized hashtags
     db = DatabaseClient(local_path=tmp_path / "local_db.json", use_supabase=False)
@@ -751,8 +770,9 @@ def test_facebook_reels_keeps_five_hashtags_and_zero_urls(tmp_path: Path) -> Non
     assert "#Paracas" in yt_short_tags
     assert yt_short_tags.count("#") >= 4
 
-    # Facebook Reels places hashtags right at the top on Line 1 with the title
-    assert "#" in fb_cap.splitlines()[0]
+    # Facebook Reels keeps title clean (ZERO hashtags on Line 1, tags only in bottom block)
+    assert "#" not in fb_cap.splitlines()[0]
+    assert "#" in fb_cap.splitlines()[-1]
 
     # Non-English (ja) filters stray generic English tags and keeps native tags up to 20
     ch_ja = [c for c in get_channels("all") if c["language"] == "ja"][0]
@@ -1002,7 +1022,7 @@ def test_localized_hashtags_block_english_leakage_and_fb_excludes_shorts(tmp_pat
         if lang_code in {"ja", "ko"}:
             assert all(any(ord(c) > 127 for c in h) for h in norm["hashtags"])
 
-    # Facebook Reels caption must exclude #Shorts while keeping 3-5 niche hashtags
+    # Facebook Reels caption must exclude #Shorts, keep title clean, and place 4 niche hashtags at bottom
     fb_cap = sanitize_facebook_reel_caption(
         "Geheime Kammer entdeckt",
         "Kurze Beschreibung.\n#Shorts #AntikeRätsel #Archäologie #Megalithen #GeheimeGeschichte",
@@ -1010,7 +1030,8 @@ def test_localized_hashtags_block_english_leakage_and_fb_excludes_shorts(tmp_pat
     )
     assert "#shorts" not in fb_cap.lower()
     assert "#AntikeRätsel" in fb_cap
-    assert fb_cap.splitlines()[0].count("#") == 4
+    assert "#" not in fb_cap.splitlines()[0]
+    assert fb_cap.splitlines()[-1].count("#") == 4
 
 
 def test_youtube_metadata_angle_brackets_and_500char_tag_cap() -> None:
@@ -1063,6 +1084,32 @@ def test_telegram_summary_chunks_and_plaintext_fallback(monkeypatch) -> None:
     send_telegram_summary(long_msg)
     assert len(calls) >= 2
     assert all(len(c["text"]) <= 4000 for c in calls)
+
+
+def test_clean_telegram_bdt_summary_format() -> None:
+    from engine.pipeline import _format_bdt_day_time, _format_telegram_batch_report
+
+    now_utc = datetime(2026, 12, 21, 19, 0, tzinfo=timezone.utc)  # 2026-12-22 01:00 AM BDT
+    pub_same = datetime(2026, 12, 22, 9, 0, tzinfo=timezone.utc)  # 2026-12-22 03:00 PM BDT (আজ)
+    pub_next = datetime(2026, 12, 22, 20, 0, tzinfo=timezone.utc) # 2026-12-23 02:00 AM BDT (কাল)
+    assert _format_bdt_day_time(pub_same, now_utc) == "আজ 3:00 PM"
+    assert _format_bdt_day_time(pub_next, now_utc) == "কাল 2:00 AM"
+
+    msg = _format_telegram_batch_report(
+        slot_name="short_1",
+        format_type="short",
+        duration_seconds=48.0,
+        master_topic="Buried Vault of Tiwanaku",
+        channel_rows=['🌐 JA — আজ 3:00 PM | <a href="https://youtube.com/shorts/abc">YT</a> • <a href="https://facebook.com/reel/123">FB</a>'],
+        ok_count=7,
+        total_count=7,
+    )
+    assert "<b>Relic Archive</b>" in msg
+    assert "7/7 OK" in msg
+    assert "JST" not in msg and "KST" not in msg and "CET" not in msg and "EST" not in msg
+    assert "Funnel Long" not in msg
+    assert '<a href="https://youtube.com/shorts/abc">YT</a>' in msg
+    assert '<a href="https://facebook.com/reel/123">FB</a>' in msg
 
 
 
