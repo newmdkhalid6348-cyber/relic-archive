@@ -97,5 +97,68 @@
     "publish_at_utc": "2026-12-22T02:00:00+00:00",
     "comment_text": "If these vases were made with primitive copper tools, why is the internal wall thickness perfectly consistent across every single piece? What are your theories?",
     "retry_count": 0
+  },
+  {
+    "id": "1ea05a2dabc5",
+    "platform": "facebook",
+    "lang": "ja",
+    "video_id": "934809052992917",
+    "publish_at_utc": "2026-12-21T23:30:00+00:00",
+    "comment_text": "鉄器時代にこれほどの磁気を帯びた鉄を鍛造するのは極めて困難です。もしこれが人工的な磁化だとしたら、当時の人々は何を目的としていたのでしょうか？皆さんの考察を教えてください。",
+    "retry_count": 0
+  },
+  {
+    "id": "5562215945df",
+    "platform": "facebook",
+    "lang": "ko",
+    "video_id": "2282455902677705",
+    "publish_at_utc": "2026-12-22T00:00:00+00:00",
+    "comment_text": "2,800년 전의 철제 마구가 어떻게 강력한 자성을 갖게 되었을까요? 당시의 제련 기술로 자연적인 자기화를 설명할 수 있을지, 여러분의 의견을 들려주세요.",
+    "retry_count": 0
+  },
+  {
+    "id": "deed1769d4ad",
+    "platform": "facebook",
+    "lang": "de",
+    "video_id": "1198601532823626",
+    "publish_at_utc": "2026-12-22T08:00:00+00:00",
+    "comment_text": "Könnte die magnetische Signatur des Eisen-Gebisses auf ein spezielles Erz-Vorkommen oder eine bewusste, heute unbekannte Härtungsmethode hindeuten? Was meint ihr?",
+    "retry_count": 0
+  },
+  {
+    "id": "765ddb4cdff2",
+    "platform": "facebook",
+    "lang": "fr",
+    "video_id": "1676405730149305",
+    "publish_at_utc": "2026-12-22T08:30:00+00:00",
+    "comment_text": "Comment un simple alliage de l'âge du fer pouvait-il posséder une telle rémanence magnétique sans intervention extérieure ?",
+    "retry_count": 0
+  },
+  {
+    "id": "0c2d37f9a394",
+    "platform": "facebook",
+    "lang": "pt",
+    "video_id": "1802639944178406",
+    "publish_at_utc": "2026-12-22T12:30:00+00:00",
+    "comment_text": "Como uma liga de ferro de 2.800 anos poderia reter propriedades magnéticas avançadas sem eletricidade?",
+    "retry_count": 0
+  },
+  {
+    "id": "bcb3b263aeaa",
+    "platform": "facebook",
+    "lang": "en",
+    "video_id": "2077967716058361",
+    "publish_at_utc": "2026-12-22T14:00:00+00:00",
+    "comment_text": "Do you think the magnetic properties were intentional or a freak accident of the prehistoric smelting process?",
+    "retry_count": 0
+  },
+  {
+    "id": "d2b96e8eefd3",
+    "platform": "facebook",
+    "lang": "es",
+    "video_id": "30096067383312075",
+    "publish_at_utc": "2026-12-22T14:30:00+00:00",
+    "comment_text": "¿Podría la exposición prolongada a campos electromagnéticos naturales explicar el magnetismo de esta pieza o fue un proceso de forja intencional? ¿Qué opinas?",
+    "retry_count": 0
   }
 ]

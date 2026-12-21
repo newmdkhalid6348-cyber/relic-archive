@@ -3900,50 +3900,225 @@
       "youtube_video_id": "BDoQPTKTon8",
       "facebook_video_id": "1124845483918210",
       "recorded_at": "2026-12-21T09:49:42.307940+00:00"
+    },
+    {
+      "language": "ja",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 2,800-Year-Old Anomalous 'Magnetic' Iron Horse-Bit of Hallstatt",
+      "normalized_title": "2800年前のハルシュタットに磁石 現代工学を超える謎の馬具 第4話 全5回",
+      "title": "2800年前のハルシュタットに磁石？現代工学を超える謎の馬具 第4話/全5回",
+      "description": "紀元前800年の遺跡から発見された、不自然な磁気を帯びた鉄製の馬具。なぜ鉄器時代の遺物が現代の電磁誘導を思わせる特性を持つのか？失われた古代技術の断片を紐解く。\n\n当時の冶金技術では説明のつかない「異常な磁性」。これは偶然の産物か、あるいは意図的な高度加工の証明なのか。シリーズ第4話では、この磁気の謎に深く切り込みます。\n\n#ハルシュタット #オーパーツ #古代技術 #考古学ミステリー #巨石文明",
+      "description_signature": "ccf5c979769d01dd",
+      "hashtags": [
+        "#ハルシュタット",
+        "#オーパーツ",
+        "#古代技術",
+        "#考古学ミステリー",
+        "#巨石文明"
+      ],
+      "script_hash": "edef830b4886c78145fc86c7e6aa58ed137a3fe36d941192d823d553b525a645",
+      "series_id": "ja_20261220_0822",
+      "episode_num": 4,
+      "publish_date_bdt": "2026-12-22",
+      "publish_at_utc": "2026-12-21T23:30:00+00:00",
+      "youtube_video_id": "jEuJhIpn4Jc",
+      "facebook_video_id": "934809052992917",
+      "recorded_at": "2026-12-21T19:14:40.490275+00:00"
+    },
+    {
+      "language": "ko",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 2,800-Year-Old Anomalous 'Magnetic' Iron Horse-Bit of Hallstatt",
+      "normalized_title": "2 800년 전 할슈타트 철제 마구 왜 자성을 띠는가 4부 5부",
+      "title": "2,800년 전 할슈타트 철제 마구, 왜 자성을 띠는가? 4부/5부",
+      "description": "2,800년 전 할슈타트 유적에서 발견된 철제 마구. 자연 상태에서는 설명할 수 없는 강력한 자성이 발견되었습니다. 현대 야금학조차 고개를 젓는 이 기이한 현상, 과연 고대인들은 현대의 전기 공학을 알고 있었던 것일까요?\n\n이 철제 마구에 숨겨진 자기장의 비밀을 추적합니다. 현대 기술로도 재현하기 어려운 고대의 정밀한 금속 가공 기술, 그 뒤에 숨겨진 실체를 5부작 시리즈의 네 번째 이야기에서 확인해 보세요.\n\n#할슈타트 #고대유물 #미스터리 #오파츠 #유물발굴",
+      "description_signature": "63eb4f432248a14a",
+      "hashtags": [
+        "#할슈타트",
+        "#고대유물",
+        "#미스터리",
+        "#오파츠",
+        "#유물발굴"
+      ],
+      "script_hash": "9a184de447b8c9148a2c80574be39f8aed2cb1fca8bee7c39c9cda7e5794b774",
+      "series_id": "ko_20261220_0846",
+      "episode_num": 4,
+      "publish_date_bdt": "2026-12-22",
+      "publish_at_utc": "2026-12-22T00:00:00+00:00",
+      "youtube_video_id": "6QeK7n3Bf8A",
+      "facebook_video_id": "2282455902677705",
+      "recorded_at": "2026-12-21T19:15:36.877124+00:00"
+    },
+    {
+      "language": "de",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 2,800-Year-Old Anomalous 'Magnetic' Iron Horse-Bit of Hallstatt",
+      "normalized_title": "das magnetische rätsel von hallstatt teil 3 5",
+      "title": "Das magnetische Rätsel von Hallstatt: Teil 3/5",
+      "description": "Ein 2.800 Jahre altes Pferdegebiss aus Hallstatt stellt die moderne Metallurgie vor ein unlösbares Rätsel. Warum weist dieses Artefakt magnetische Eigenschaften auf, die dort eigentlich nicht sein dürften? Wir untersuchen die physikalischen Anomalien und fragen uns, welche vergessene Technologie hier verborgen liegt.\n\nIn dieser Mini-Serie sezieren wir die Grenzen unseres Wissens über die frühe Eisenzeit. Ist es ein Zufall der Natur oder das Ergebnis einer längst verlorenen Schmiedekunst, die unser Verständnis der Geschichte ins Wanken bringt?\n\n#Hallstatt #Archäologie #RelicArchive #VerloreneTe",
+      "description_signature": "28fd1cc110e8b60b",
+      "hashtags": [
+        "#Hallstatt",
+        "#Archäologie",
+        "#RelicArchive",
+        "#VerloreneTechnik",
+        "#RätselhafteArtefakte"
+      ],
+      "script_hash": "e2e5a86e458853028a2e6cad443b22700dfbc1be7051f9f08c50566ef1de735a",
+      "series_id": "de_20261220_1749",
+      "episode_num": 3,
+      "publish_date_bdt": "2026-12-22",
+      "publish_at_utc": "2026-12-22T08:00:00+00:00",
+      "youtube_video_id": "LR5cW7cxUwI",
+      "facebook_video_id": "1198601532823626",
+      "recorded_at": "2026-12-21T19:16:37.104868+00:00"
+    },
+    {
+      "language": "fr",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 2,800-Year-Old Anomalous 'Magnetic' Iron Horse-Bit of Hallstatt",
+      "normalized_title": "mors de hallstatt du magnétisme préhistorique partie 5 5",
+      "title": "Mors de Hallstatt : Du magnétisme préhistorique ? Partie 5/5",
+      "description": "Et si un simple artéfact de l'âge du fer affichait une anomalie magnétique d'un autre monde ? Explorons ensemble ce mystère métallurgique hors norme.\n\nRetrouvez nos analyses exclusives sur les plus grandes énigmes de l'archéologie interdite.\n\n#ArchéologieInterdite #Hallstatt #AnomalieMagnétique #CivilisationOubliée #RelicArchive",
+      "description_signature": "372abf19786f356d",
+      "hashtags": [
+        "#ArchéologieInterdite",
+        "#Hallstatt",
+        "#AnomalieMagnétique",
+        "#CivilisationOubliée",
+        "#RelicArchive"
+      ],
+      "script_hash": "da420553678754fed2d008a4fddced711a6481dcb5551f4946819b81abb61e25",
+      "series_id": "fr_20261220_0742",
+      "episode_num": 5,
+      "publish_date_bdt": "2026-12-22",
+      "publish_at_utc": "2026-12-22T08:30:00+00:00",
+      "youtube_video_id": "zmUB4zIIK_E",
+      "facebook_video_id": "1676405730149305",
+      "recorded_at": "2026-12-21T19:17:33.809442+00:00"
+    },
+    {
+      "language": "pt",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 2,800-Year-Old Anomalous 'Magnetic' Iron Horse-Bit of Hallstatt",
+      "normalized_title": "imã de ferro há 2 800 anos parte 3 5",
+      "title": "Imã de ferro há 2.800 anos? Parte 3/5",
+      "description": "E se a metalurgia antiga estivesse muito à frente do nosso tempo? Descubra o estranho caso do freio de cavalo de ferro que desafia a ciência moderna.\n\nExplore conosco os maiores mistérios da arqueologia proibida e artefatos anômalos esquecidos pela história tradicional.\n\n#Hallstatt #ArqueologiaProibida #MistériosAntigos #RelicArchive #MetalurgiaAntiga",
+      "description_signature": "8bdf997246bc943f",
+      "hashtags": [
+        "#Hallstatt",
+        "#ArqueologiaProibida",
+        "#MistériosAntigos",
+        "#RelicArchive",
+        "#MetalurgiaAntiga"
+      ],
+      "script_hash": "fd934e29bc80ed938cd28d0f1b70fc74ad4d0aff2f879f82da7b1d66df2dca42",
+      "series_id": "pt_20261220_1752",
+      "episode_num": 3,
+      "publish_date_bdt": "2026-12-22",
+      "publish_at_utc": "2026-12-22T12:30:00+00:00",
+      "youtube_video_id": "GUkwz6FPeF8",
+      "facebook_video_id": "1802639944178406",
+      "recorded_at": "2026-12-21T19:18:27.404349+00:00"
+    },
+    {
+      "language": "en",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 2,800-Year-Old Anomalous 'Magnetic' Iron Horse-Bit of Hallstatt",
+      "normalized_title": "the magnetic iron of hallstatt part 3 5",
+      "title": "The Magnetic Iron of Hallstatt Part 3/5",
+      "description": "Deep within the prehistoric salt mines of Austria, archaeologists discovered a 2,800-year-old iron horse-bit that shouldn't exist. Its molecular structure doesn't match the crude smelting techniques of the Iron Age, but instead mirrors high-grade modern alloys. \n\nWas this purely for riding, or were the Hallstatt Celts utilizing magnetic properties we are only just beginning to understand? Explore the mystery of the resonant frequency found within this ancient metal.\n\n#AncientMysteries #ForbiddenArchaeology #HallstattCulture #MagneticAnomaly #RelicArchive",
+      "description_signature": "0deb0c4b02d55045",
+      "hashtags": [
+        "#AncientMysteries",
+        "#ForbiddenArchaeology",
+        "#HallstattCulture",
+        "#MagneticAnomaly",
+        "#RelicArchive"
+      ],
+      "script_hash": "f0efb1797a6f3f948bed805b81e0748009c5ad1405f7b322782dbf6884fac494",
+      "series_id": "en_20261220_1749",
+      "episode_num": 3,
+      "publish_date_bdt": "2026-12-22",
+      "publish_at_utc": "2026-12-22T14:00:00+00:00",
+      "youtube_video_id": "EJMkKeP55K0",
+      "facebook_video_id": "2077967716058361",
+      "recorded_at": "2026-12-21T19:19:28.029955+00:00"
+    },
+    {
+      "language": "es",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 2,800-Year-Old Anomalous 'Magnetic' Iron Horse-Bit of Hallstatt",
+      "normalized_title": "magnetismo imposible en el hierro de hallstatt parte 4 5",
+      "title": "¿Magnetismo imposible en el hierro de Hallstatt? Parte 4/5",
+      "description": "Exploramos el extraño bocado de hierro de Hallstatt, una reliquia de 2.800 años que desafía la metalurgia antigua. ¿Cómo pudo un objeto de la Edad de Hierro poseer propiedades magnéticas anómalas? Analizamos las evidencias técnicas que sugieren conocimientos metalúrgicos avanzados fuera de toda lógica histórica convencional.\n\n¿Estamos ante una tecnología olvidada o un fenómeno natural malinterpretado? Comenta tu teoría sobre este artefacto que reescribe la historia de la civilización europea antigua.\n\n#Hallstatt #ArqueologiaProhibida #MisteriosAntiguos #ReliquiasExtrañas #MetalurgiaAntigua",
+      "description_signature": "68a45869a764eb40",
+      "hashtags": [
+        "#Hallstatt",
+        "#ArqueologiaProhibida",
+        "#MisteriosAntiguos",
+        "#ReliquiasExtrañas",
+        "#MetalurgiaAntigua"
+      ],
+      "script_hash": "e6fbafb3afa71cd16451f08b5f9fd18370d7747f7692b60af007c456388cb2f7",
+      "series_id": "es_20261220_0755",
+      "episode_num": 4,
+      "publish_date_bdt": "2026-12-22",
+      "publish_at_utc": "2026-12-22T14:30:00+00:00",
+      "youtube_video_id": "i5FMnw36pbM",
+      "facebook_video_id": "30096067383312075",
+      "recorded_at": "2026-12-21T19:20:15.850516+00:00"
     }
   ],
   "series_state": {
     "fr": {
       "series_id": "fr_20261220_0742",
-      "episode": 4,
+      "episode": 5,
       "theme": "The 9,000-Year-Old Submerged Monolith of the Sicilian Channel",
-      "updated_at": "2026-12-21T09:46:32.759327+00:00"
+      "updated_at": "2026-12-21T19:17:33.809453+00:00"
     },
     "es": {
       "series_id": "es_20261220_0755",
-      "episode": 3,
+      "episode": 4,
       "theme": "The 1,800-Year-Old Cryptic Zinc-Rich Artifacts of Switzerland's Basel-Gasfabrik",
-      "updated_at": "2026-12-21T09:47:41.004814+00:00"
+      "updated_at": "2026-12-21T19:20:15.850527+00:00"
     },
     "pt": {
       "series_id": "pt_20261220_1752",
-      "episode": 2,
+      "episode": 3,
       "theme": "The 1,700-Year-Old Mysterious Gold-Ruby Color-Changing Lycurgus Cage Cup",
-      "updated_at": "2026-12-21T09:48:44.170952+00:00"
+      "updated_at": "2026-12-21T19:18:27.404361+00:00"
     },
     "en": {
       "series_id": "en_20261220_1749",
-      "episode": 2,
+      "episode": 3,
       "theme": "The 1,700-Year-Old Mysterious Gold-Ruby Color-Changing Lycurgus Cage Cup",
-      "updated_at": "2026-12-21T09:49:42.307951+00:00"
+      "updated_at": "2026-12-21T19:19:28.029966+00:00"
     },
     "ja": {
       "series_id": "ja_20261220_0822",
-      "episode": 3,
+      "episode": 4,
       "theme": "The 1,800-Year-Old Complex Pneumatic Water Organ of Aquincum",
-      "updated_at": "2026-12-21T09:43:10.919163+00:00"
+      "updated_at": "2026-12-21T19:14:40.490287+00:00"
     },
     "ko": {
       "series_id": "ko_20261220_0846",
-      "episode": 3,
+      "episode": 4,
       "theme": "The 2,300-Year-Old Complex Acoustic Architecture of the Hypogeum of Hal Saflieni",
-      "updated_at": "2026-12-21T09:44:09.298302+00:00"
+      "updated_at": "2026-12-21T19:15:36.877136+00:00"
     },
     "de": {
       "series_id": "de_20261220_1749",
-      "episode": 2,
+      "episode": 3,
       "theme": "The 1,700-Year-Old Mysterious Gold-Ruby Color-Changing Lycurgus Cage Cup",
-      "updated_at": "2026-12-21T09:45:25.308478+00:00"
+      "updated_at": "2026-12-21T19:16:37.104878+00:00"
     }
   }
 }

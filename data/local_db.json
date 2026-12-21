@@ -992,6 +992,13 @@
       "format_type": "short",
       "region": "auto",
       "created_at": "2026-12-21T09:30:47.465106+00:00"
+    },
+    {
+      "topic": "The 2,800-Year-Old Anomalous 'Magnetic' Iron Horse-Bit of Hallstatt",
+      "normalized_topic": "the 2 800 year old anomalous magnetic iron horse bit of hallstatt",
+      "format_type": "short",
+      "region": "auto",
+      "created_at": "2026-12-21T19:05:13.507217+00:00"
     }
   ],
   "videos": [
@@ -3714,6 +3721,118 @@
       "facebook_video_id": "1124845483918210",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-22T02:00:00+00:00"
+    },
+    {
+      "id": "ea7eb9e8-f14a-4b2e-804f-013687795d17",
+      "created_at": "2026-12-21T19:14:40.493569+00:00",
+      "run_id": "20261221_1902_2032ab",
+      "topic": "The 2,800-Year-Old Anomalous 'Magnetic' Iron Horse-Bit of Hallstatt",
+      "language": "ja",
+      "format_type": "short",
+      "title": "2800年前のハルシュタットに磁石？現代工学を超える謎の馬具 第4話/全5回",
+      "duration_seconds": 50.71,
+      "youtube_video_id": "jEuJhIpn4Jc",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-21T23:30:00+00:00",
+      "facebook_video_id": "934809052992917",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-21T23:30:00+00:00"
+    },
+    {
+      "id": "2f57ffa4-4e8c-4a8e-aaf4-7e69b5869566",
+      "created_at": "2026-12-21T19:15:36.880382+00:00",
+      "run_id": "20261221_1902_2032ab",
+      "topic": "The 2,800-Year-Old Anomalous 'Magnetic' Iron Horse-Bit of Hallstatt",
+      "language": "ko",
+      "format_type": "short",
+      "title": "2,800년 전 할슈타트 철제 마구, 왜 자성을 띠는가? 4부/5부",
+      "duration_seconds": 47.83,
+      "youtube_video_id": "6QeK7n3Bf8A",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-22T00:00:00+00:00",
+      "facebook_video_id": "2282455902677705",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-22T00:00:00+00:00"
+    },
+    {
+      "id": "7a545a3e-1fb9-4d6f-bc28-a93f1e2b56ef",
+      "created_at": "2026-12-21T19:16:37.108080+00:00",
+      "run_id": "20261221_1902_2032ab",
+      "topic": "The 2,800-Year-Old Anomalous 'Magnetic' Iron Horse-Bit of Hallstatt",
+      "language": "de",
+      "format_type": "short",
+      "title": "Das magnetische Rätsel von Hallstatt: Teil 3/5",
+      "duration_seconds": 47.86,
+      "youtube_video_id": "LR5cW7cxUwI",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-22T08:00:00+00:00",
+      "facebook_video_id": "1198601532823626",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-22T08:00:00+00:00"
+    },
+    {
+      "id": "72687b9f-9826-46b6-8ccb-152934a69d42",
+      "created_at": "2026-12-21T19:17:33.812694+00:00",
+      "run_id": "20261221_1902_2032ab",
+      "topic": "The 2,800-Year-Old Anomalous 'Magnetic' Iron Horse-Bit of Hallstatt",
+      "language": "fr",
+      "format_type": "short",
+      "title": "Mors de Hallstatt : Du magnétisme préhistorique ? Partie 5/5",
+      "duration_seconds": 41.98,
+      "youtube_video_id": "zmUB4zIIK_E",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-22T08:30:00+00:00",
+      "facebook_video_id": "1676405730149305",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-22T08:30:00+00:00"
+    },
+    {
+      "id": "f581ee39-5251-43bb-b3f9-0dced28a9b6f",
+      "created_at": "2026-12-21T19:18:27.407581+00:00",
+      "run_id": "20261221_1902_2032ab",
+      "topic": "The 2,800-Year-Old Anomalous 'Magnetic' Iron Horse-Bit of Hallstatt",
+      "language": "pt",
+      "format_type": "short",
+      "title": "Imã de ferro há 2.800 anos? Parte 3/5",
+      "duration_seconds": 47.52,
+      "youtube_video_id": "GUkwz6FPeF8",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-22T12:30:00+00:00",
+      "facebook_video_id": "1802639944178406",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-22T12:30:00+00:00"
+    },
+    {
+      "id": "0757428e-9c3b-45ea-990d-e0f0062d5359",
+      "created_at": "2026-12-21T19:19:28.033223+00:00",
+      "run_id": "20261221_1902_2032ab",
+      "topic": "The 2,800-Year-Old Anomalous 'Magnetic' Iron Horse-Bit of Hallstatt",
+      "language": "en",
+      "format_type": "short",
+      "title": "The Magnetic Iron of Hallstatt Part 3/5",
+      "duration_seconds": 50.35,
+      "youtube_video_id": "EJMkKeP55K0",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-22T14:00:00+00:00",
+      "facebook_video_id": "2077967716058361",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-22T14:00:00+00:00"
+    },
+    {
+      "id": "d95243df-b89b-4f06-884e-0520d7c31cad",
+      "created_at": "2026-12-21T19:20:15.853776+00:00",
+      "run_id": "20261221_1902_2032ab",
+      "topic": "The 2,800-Year-Old Anomalous 'Magnetic' Iron Horse-Bit of Hallstatt",
+      "language": "es",
+      "format_type": "short",
+      "title": "¿Magnetismo imposible en el hierro de Hallstatt? Parte 4/5",
+      "duration_seconds": 43.58,
+      "youtube_video_id": "i5FMnw36pbM",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-22T14:30:00+00:00",
+      "facebook_video_id": "30096067383312075",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-22T14:30:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -7143,6 +7262,14 @@
       "message": "Started 20261221_0929_0cf5a2: The 5,000-Year-Old Geometric Precision of Scotland's Carved Stone Balls (short_3/short/all)",
       "metadata": {},
       "created_at": "2026-12-21T09:30:47.468849+00:00"
+    },
+    {
+      "run_id": "20261221_1902_2032ab",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261221_1902_2032ab: The 2,800-Year-Old Anomalous 'Magnetic' Iron Horse-Bit of Hallstatt (short_1/short/all)",
+      "metadata": {},
+      "created_at": "2026-12-21T19:05:13.511118+00:00"
     }
   ],
   "commented_videos": {
