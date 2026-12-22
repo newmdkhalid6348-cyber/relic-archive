@@ -4075,50 +4075,225 @@
       "youtube_video_id": "i5FMnw36pbM",
       "facebook_video_id": "30096067383312075",
       "recorded_at": "2026-12-21T19:20:15.850516+00:00"
+    },
+    {
+      "language": "ja",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The 2,200-Year-Old Complex Zinc Distillation Process of Ancient India's Zawar Mines",
+      "normalized_title": "2200年前の亜鉛精錬 現代化学を先取りしたザワール鉱山の謎 第5話 全5回",
+      "title": "2200年前の亜鉛精錬？現代化学を先取りしたザワール鉱山の謎 第5話/全5回",
+      "description": "2200年前のインド、ザワール鉱山で何が行われていたのか。現代の精錬技術に匹敵する複雑な蒸留プロセスが、なぜ古代に存在したのでしょうか。失われた文明の知恵に迫ります。\n\n遺物の細部に宿る驚異の技術。常識を覆す歴史の断片を紐解き、現代科学では解明できない古代人の知能の深淵を探求するシリーズ最終回です。\n\n#ザワール鉱山 #古代インド #オーパーツ #考古学の謎 #失われた技術",
+      "description_signature": "5b252be59c48ac57",
+      "hashtags": [
+        "#ザワール鉱山",
+        "#古代インド",
+        "#オーパーツ",
+        "#考古学の謎",
+        "#失われた技術"
+      ],
+      "script_hash": "92eab0c09ab7ea8b1eb61711285dbd46ae9995f7a23c50593da81cdaeb1612a9",
+      "series_id": "ja_20261220_0822",
+      "episode_num": 5,
+      "publish_date_bdt": "2026-12-22",
+      "publish_at_utc": "2026-12-22T04:30:00+00:00",
+      "youtube_video_id": "1SDrNyCxa4g",
+      "facebook_video_id": "1020801067291215",
+      "recorded_at": "2026-12-22T00:15:14.503935+00:00"
+    },
+    {
+      "language": "ko",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The 2,200-Year-Old Complex Zinc Distillation Process of Ancient India's Zawar Mines",
+      "normalized_title": "2 200년 전 자와르 광산 현대 과학도 놀란 아연 제련의 비밀 5부 5부",
+      "title": "2,200년 전 자와르 광산, 현대 과학도 놀란 아연 제련의 비밀 5부/5부",
+      "description": "2,200년 전 인도 자와르 광산에서 발견된 복잡한 아연 증류 공정은 현대 야금학의 상식을 뒤흔듭니다. 당시 기술로는 불가능해 보이는 이 정밀한 공정은 과연 어떤 고대 지식에서 비롯된 것일까요? 잃어버린 문명의 흔적을 추적합니다.\n\n현대 과학으로도 설명하기 어려운 고대 인도 자와르의 금속 공학 미스터리. 그 정교함의 끝은 어디까지일까요? 영상에서 확인해보세요.\n\n#자와르광산 #고대인도 #미스터리유물 #고대문명 #금속공학",
+      "description_signature": "a2403bfd58fe2807",
+      "hashtags": [
+        "#자와르광산",
+        "#고대인도",
+        "#미스터리유물",
+        "#고대문명",
+        "#금속공학"
+      ],
+      "script_hash": "8a16ca26ce1197629b1d49464e83dfcd00ec34b0a903baa4692556a0158091d9",
+      "series_id": "ko_20261220_0846",
+      "episode_num": 5,
+      "publish_date_bdt": "2026-12-22",
+      "publish_at_utc": "2026-12-22T05:00:00+00:00",
+      "youtube_video_id": "8frEqMjl_l0",
+      "facebook_video_id": "2389687941789798",
+      "recorded_at": "2026-12-22T00:16:00.987824+00:00"
+    },
+    {
+      "language": "de",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The 2,200-Year-Old Complex Zinc Distillation Process of Ancient India's Zawar Mines",
+      "normalized_title": "das zink wunder von zawar antike hightech teil 4 5",
+      "title": "Das Zink-Wunder von Zawar: Antike Hightech? Teil 4/5",
+      "description": "Indien beherrschte die komplexe Zink-Destillation, als der Rest der Welt noch in der technologischen Steinzeit feststeckte. Wie konnten die Minen von Zawar ein Verfahren entwickeln, das Europa erst Jahrtausende später begriff? \n\nEin technologisches Rätsel aus den Tiefen von Rajasthan, das unsere gesamte Zeitlinie der industriellen Entwicklung infrage stellt.\n\n#ZawarMinen #AntikeTechnik #Archäologie #IndienRätsel #VerlorenesWissen",
+      "description_signature": "be01ec4ce8248816",
+      "hashtags": [
+        "#ZawarMinen",
+        "#AntikeTechnik",
+        "#Archäologie",
+        "#IndienRätsel",
+        "#VerlorenesWissen"
+      ],
+      "script_hash": "b20e4daa334445e956b3ae6ce90945e1b4bb8302f037a7c993fba37c7ca16d8c",
+      "series_id": "de_20261220_1749",
+      "episode_num": 4,
+      "publish_date_bdt": "2026-12-22",
+      "publish_at_utc": "2026-12-22T13:00:00+00:00",
+      "youtube_video_id": "8o3r1rPgfno",
+      "facebook_video_id": "1476910660648661",
+      "recorded_at": "2026-12-22T00:16:46.556003+00:00"
+    },
+    {
+      "language": "fr",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The 2,200-Year-Old Complex Zinc Distillation Process of Ancient India's Zawar Mines",
+      "normalized_title": "l impossible secret des mines de zawar partie 1 5",
+      "title": "L'impossible secret des mines de Zawar Partie 1/5",
+      "description": "Découvrez comment les mines de Zawar en Inde ont défié les lois de la métallurgie 2 000 ans avant la révolution industrielle. Une avance technologique qui remet en question toute notre chronologie scientifique.\n\nPourquoi ce savoir millénaire a-t-il été effacé de nos livres d'histoire ? Plongez dans l'énigme de la distillation du zinc antique.\n\n#ArchéologieInterdite #ZawarMines #MystèresAnciens #IndeAntique #Métallurgie",
+      "description_signature": "935bb4f36c4776e5",
+      "hashtags": [
+        "#ArchéologieInterdite",
+        "#ZawarMines",
+        "#MystèresAnciens",
+        "#IndeAntique",
+        "#Métallurgie"
+      ],
+      "script_hash": "7ae5b651366bdc5cc86c108c48f1be1051d6ba6c4ef07b8de53348121398e152",
+      "series_id": "fr_20261222_0010",
+      "episode_num": 1,
+      "publish_date_bdt": "2026-12-22",
+      "publish_at_utc": "2026-12-22T13:30:00+00:00",
+      "youtube_video_id": "GYseY9isH9w",
+      "facebook_video_id": "1745527516930845",
+      "recorded_at": "2026-12-22T00:17:57.184993+00:00"
+    },
+    {
+      "language": "pt",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The 2,200-Year-Old Complex Zinc Distillation Process of Ancient India's Zawar Mines",
+      "normalized_title": "fundição milagrosa há 2 200 anos parte 4 5",
+      "title": "Fundição milagrosa há 2.200 anos? Parte 4/5",
+      "description": "Como a Índia antiga dominou a destilação complexa de zinco milênios antes da Europa? Descubra a engenharia secreta das minas de Zawar nesta série arqueológica imperdível.\n\n#Zawar #ArqueologiaProibida #MetalurgiaAntiga #MisteriosDaHistoria #RelicArchive",
+      "description_signature": "6c5a19e4526780ac",
+      "hashtags": [
+        "#Zawar",
+        "#ArqueologiaProibida",
+        "#MetalurgiaAntiga",
+        "#MisteriosDaHistoria",
+        "#RelicArchive"
+      ],
+      "script_hash": "784b0dfac606e388390cb1b74959f732357e484ceab81b4d901ad1d1377c3a65",
+      "series_id": "pt_20261220_1752",
+      "episode_num": 4,
+      "publish_date_bdt": "2026-12-22",
+      "publish_at_utc": "2026-12-22T17:30:00+00:00",
+      "youtube_video_id": "nvAq3RnVgRU",
+      "facebook_video_id": "1018563444205345",
+      "recorded_at": "2026-12-22T00:19:03.061168+00:00"
+    },
+    {
+      "language": "en",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The 2,200-Year-Old Complex Zinc Distillation Process of Ancient India's Zawar Mines",
+      "normalized_title": "zawar s zinc 2 200 year old industrial anomaly part 4 5",
+      "title": "Zawar’s Zinc: 2,200-Year-Old Industrial Anomaly Part 4/5",
+      "description": "How did ancient Indian metallurgists master downward-distillation 2,000 years before modern Western science? We examine the Zawar mines, where complex zinc extraction defied the physics of the era. This chemical process is so advanced that modern engineers struggle to replicate the efficiency of these ancient subterranean furnaces.\n\nCould this suggest a lost global knowledge transfer, or did early Indian ingenuity outpace the timeline of human technological development by millennia? Explore the mystery of these forgotten industrial hubs and the chemical secrets locked within the rock.\n\n#ZawarM",
+      "description_signature": "3aa66da26c6b4210",
+      "hashtags": [
+        "#ZawarMines",
+        "#AncientTechnology",
+        "#ForbiddenArchaeology",
+        "#AncientIndia",
+        "#RelicArchive"
+      ],
+      "script_hash": "f10599cdd1ec663997d36db280776c1d92198c28fdb321a9baa5af3951b7f4ef",
+      "series_id": "en_20261220_1749",
+      "episode_num": 4,
+      "publish_date_bdt": "2026-12-23",
+      "publish_at_utc": "2026-12-22T19:00:00+00:00",
+      "youtube_video_id": "oXqTROOza74",
+      "facebook_video_id": "1547562850560504",
+      "recorded_at": "2026-12-22T00:19:52.849966+00:00"
+    },
+    {
+      "language": "es",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The 2,200-Year-Old Complex Zinc Distillation Process of Ancient India's Zawar Mines",
+      "normalized_title": "industria imposible hace 22 siglos zawar parte 5 5",
+      "title": "¿Industria imposible hace 22 siglos? Zawar Parte 5/5",
+      "description": "¿Cómo logró la India antigua dominar la destilación de zinc milenios antes que Occidente? Descubre el secreto metalúrgico oculto en las minas de Zawar que desafía la cronología de la ciencia moderna. Un proceso químico tan avanzado que asombra a los ingenieros actuales.\n\n#Zawar #MinasZawar #ZincAntiguo #ArqueologiaProhibida #RelicArchive",
+      "description_signature": "21991ef05ebfa7c8",
+      "hashtags": [
+        "#Zawar",
+        "#MinasZawar",
+        "#ZincAntiguo",
+        "#ArqueologiaProhibida",
+        "#RelicArchive"
+      ],
+      "script_hash": "4bf4823c21b9c5456f593e04b683c74e533eac0390192dc6edbfaa8005ca8c29",
+      "series_id": "es_20261220_0755",
+      "episode_num": 5,
+      "publish_date_bdt": "2026-12-23",
+      "publish_at_utc": "2026-12-22T19:30:00+00:00",
+      "youtube_video_id": "D8hVI_jxbyA",
+      "facebook_video_id": "1750875749993842",
+      "recorded_at": "2026-12-22T00:20:59.987732+00:00"
     }
   ],
   "series_state": {
     "fr": {
-      "series_id": "fr_20261220_0742",
-      "episode": 5,
-      "theme": "The 9,000-Year-Old Submerged Monolith of the Sicilian Channel",
-      "updated_at": "2026-12-21T19:17:33.809453+00:00"
+      "series_id": "fr_20261222_0010",
+      "episode": 1,
+      "theme": "The 2,200-Year-Old Complex Zinc Distillation Process of Ancient India's Zawar Mines",
+      "updated_at": "2026-12-22T00:17:57.185003+00:00"
     },
     "es": {
       "series_id": "es_20261220_0755",
-      "episode": 4,
+      "episode": 5,
       "theme": "The 1,800-Year-Old Cryptic Zinc-Rich Artifacts of Switzerland's Basel-Gasfabrik",
-      "updated_at": "2026-12-21T19:20:15.850527+00:00"
+      "updated_at": "2026-12-22T00:20:59.987741+00:00"
     },
     "pt": {
       "series_id": "pt_20261220_1752",
-      "episode": 3,
+      "episode": 4,
       "theme": "The 1,700-Year-Old Mysterious Gold-Ruby Color-Changing Lycurgus Cage Cup",
-      "updated_at": "2026-12-21T19:18:27.404361+00:00"
+      "updated_at": "2026-12-22T00:19:03.061179+00:00"
     },
     "en": {
       "series_id": "en_20261220_1749",
-      "episode": 3,
+      "episode": 4,
       "theme": "The 1,700-Year-Old Mysterious Gold-Ruby Color-Changing Lycurgus Cage Cup",
-      "updated_at": "2026-12-21T19:19:28.029966+00:00"
+      "updated_at": "2026-12-22T00:19:52.849977+00:00"
     },
     "ja": {
       "series_id": "ja_20261220_0822",
-      "episode": 4,
+      "episode": 5,
       "theme": "The 1,800-Year-Old Complex Pneumatic Water Organ of Aquincum",
-      "updated_at": "2026-12-21T19:14:40.490287+00:00"
+      "updated_at": "2026-12-22T00:15:14.503942+00:00"
     },
     "ko": {
       "series_id": "ko_20261220_0846",
-      "episode": 4,
+      "episode": 5,
       "theme": "The 2,300-Year-Old Complex Acoustic Architecture of the Hypogeum of Hal Saflieni",
-      "updated_at": "2026-12-21T19:15:36.877136+00:00"
+      "updated_at": "2026-12-22T00:16:00.987832+00:00"
     },
     "de": {
       "series_id": "de_20261220_1749",
-      "episode": 3,
+      "episode": 4,
       "theme": "The 1,700-Year-Old Mysterious Gold-Ruby Color-Changing Lycurgus Cage Cup",
-      "updated_at": "2026-12-21T19:16:37.104878+00:00"
+      "updated_at": "2026-12-22T00:16:46.556013+00:00"
     }
   }
 }

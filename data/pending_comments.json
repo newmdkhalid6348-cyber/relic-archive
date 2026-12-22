@@ -70,5 +70,68 @@
     "publish_at_utc": "2026-12-22T14:30:00+00:00",
     "comment_text": "¿Podría la exposición prolongada a campos electromagnéticos naturales explicar el magnetismo de esta pieza o fue un proceso de forja intencional? ¿Qué opinas?",
     "retry_count": 0
+  },
+  {
+    "id": "1ccf98e3f0cd",
+    "platform": "facebook",
+    "lang": "ja",
+    "video_id": "1020801067291215",
+    "publish_at_utc": "2026-12-22T04:30:00+00:00",
+    "comment_text": "現代の精錬装置と驚くほど構造が一致している点に注目しました。当時の職人たちがどのようにして亜鉛の融点という物理的限界を理解していたのか、皆さんはどう考えますか？",
+    "retry_count": 0
+  },
+  {
+    "id": "36ffc6318471",
+    "platform": "facebook",
+    "lang": "ko",
+    "video_id": "2389687941789798",
+    "publish_at_utc": "2026-12-22T05:00:00+00:00",
+    "comment_text": "당시의 열역학적 지식 없이 이토록 정교한 하향식 증류 장치를 설계하는 것이 과연 가능했을까요? 여러분은 이 기술이 고대인들의 독자적 발명이라 생각하시나요?",
+    "retry_count": 0
+  },
+  {
+    "id": "be698c06fa1d",
+    "platform": "facebook",
+    "lang": "de",
+    "video_id": "1476910660648661",
+    "publish_at_utc": "2026-12-22T13:00:00+00:00",
+    "comment_text": "Glaubt ihr, dass die industrielle Revolution eigentlich schon vor 2.000 Jahren in Indien hätte stattfinden können?",
+    "retry_count": 0
+  },
+  {
+    "id": "6c963906eaa4",
+    "platform": "facebook",
+    "lang": "fr",
+    "video_id": "1745527516930845",
+    "publish_at_utc": "2026-12-22T13:30:00+00:00",
+    "comment_text": "D'après vous, comment une civilisation du IIe siècle av. J.-C. a-t-elle pu concevoir un système de distillation inversée aussi complexe ?",
+    "retry_count": 0
+  },
+  {
+    "id": "6002710585d5",
+    "platform": "facebook",
+    "lang": "pt",
+    "video_id": "1018563444205345",
+    "publish_at_utc": "2026-12-22T17:30:00+00:00",
+    "comment_text": "Como engenheiros antigos conseguiram controlar temperaturas extremas de destilação sem tecnologia moderna?",
+    "retry_count": 0
+  },
+  {
+    "id": "072cb4d25602",
+    "platform": "facebook",
+    "lang": "en",
+    "video_id": "1547562850560504",
+    "publish_at_utc": "2026-12-22T19:00:00+00:00",
+    "comment_text": "If the Zawar process required precise temperature control 2,200 years ago, what specific tools do you think they used to measure heat before the invention of the thermometer?",
+    "retry_count": 0
+  },
+  {
+    "id": "ee59011de0d9",
+    "platform": "facebook",
+    "lang": "es",
+    "video_id": "1750875749993842",
+    "publish_at_utc": "2026-12-22T19:30:00+00:00",
+    "comment_text": "¿Cómo lograron los antiguos metalúrgicos controlar temperaturas extremas sin termómetros digitales?",
+    "retry_count": 0
   }
 ]

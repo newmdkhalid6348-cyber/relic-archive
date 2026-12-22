@@ -999,6 +999,13 @@
       "format_type": "short",
       "region": "auto",
       "created_at": "2026-12-21T19:05:13.507217+00:00"
+    },
+    {
+      "topic": "The 2,200-Year-Old Complex Zinc Distillation Process of Ancient India's Zawar Mines",
+      "normalized_topic": "the 2 200 year old complex zinc distillation process of ancient india s zawar mines",
+      "format_type": "short",
+      "region": "auto",
+      "created_at": "2026-12-22T00:03:04.625771+00:00"
     }
   ],
   "videos": [
@@ -3833,6 +3840,118 @@
       "facebook_video_id": "30096067383312075",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-22T14:30:00+00:00"
+    },
+    {
+      "id": "5ee7dd3e-7787-4cea-80b4-61b919714a46",
+      "created_at": "2026-12-22T00:15:14.506742+00:00",
+      "run_id": "20261222_0002_729c1a",
+      "topic": "The 2,200-Year-Old Complex Zinc Distillation Process of Ancient India's Zawar Mines",
+      "language": "ja",
+      "format_type": "short",
+      "title": "2200年前の亜鉛精錬？現代化学を先取りしたザワール鉱山の謎 第5話/全5回",
+      "duration_seconds": 42.46,
+      "youtube_video_id": "1SDrNyCxa4g",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-22T04:30:00+00:00",
+      "facebook_video_id": "1020801067291215",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-22T04:30:00+00:00"
+    },
+    {
+      "id": "fba20b3e-7a54-4bff-bc19-d175dd8c529f",
+      "created_at": "2026-12-22T00:16:00.991586+00:00",
+      "run_id": "20261222_0002_729c1a",
+      "topic": "The 2,200-Year-Old Complex Zinc Distillation Process of Ancient India's Zawar Mines",
+      "language": "ko",
+      "format_type": "short",
+      "title": "2,200년 전 자와르 광산, 현대 과학도 놀란 아연 제련의 비밀 5부/5부",
+      "duration_seconds": 47.86,
+      "youtube_video_id": "8frEqMjl_l0",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-22T05:00:00+00:00",
+      "facebook_video_id": "2389687941789798",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-22T05:00:00+00:00"
+    },
+    {
+      "id": "76776e73-4bad-4209-ae66-f8b43c40b3de",
+      "created_at": "2026-12-22T00:16:46.559013+00:00",
+      "run_id": "20261222_0002_729c1a",
+      "topic": "The 2,200-Year-Old Complex Zinc Distillation Process of Ancient India's Zawar Mines",
+      "language": "de",
+      "format_type": "short",
+      "title": "Das Zink-Wunder von Zawar: Antike Hightech? Teil 4/5",
+      "duration_seconds": 54.0,
+      "youtube_video_id": "8o3r1rPgfno",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-22T13:00:00+00:00",
+      "facebook_video_id": "1476910660648661",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-22T13:00:00+00:00"
+    },
+    {
+      "id": "2991de4c-ee36-4967-a6dc-98359dc7e9d5",
+      "created_at": "2026-12-22T00:17:57.187754+00:00",
+      "run_id": "20261222_0002_729c1a",
+      "topic": "The 2,200-Year-Old Complex Zinc Distillation Process of Ancient India's Zawar Mines",
+      "language": "fr",
+      "format_type": "short",
+      "title": "L'impossible secret des mines de Zawar Partie 1/5",
+      "duration_seconds": 48.1,
+      "youtube_video_id": "GYseY9isH9w",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-22T13:30:00+00:00",
+      "facebook_video_id": "1745527516930845",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-22T13:30:00+00:00"
+    },
+    {
+      "id": "cdd71a40-1a87-4bda-be8f-d7b76d3a4021",
+      "created_at": "2026-12-22T00:19:03.064046+00:00",
+      "run_id": "20261222_0002_729c1a",
+      "topic": "The 2,200-Year-Old Complex Zinc Distillation Process of Ancient India's Zawar Mines",
+      "language": "pt",
+      "format_type": "short",
+      "title": "Fundição milagrosa há 2.200 anos? Parte 4/5",
+      "duration_seconds": 40.92,
+      "youtube_video_id": "nvAq3RnVgRU",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-22T17:30:00+00:00",
+      "facebook_video_id": "1018563444205345",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-22T17:30:00+00:00"
+    },
+    {
+      "id": "99354032-e3c2-4349-b421-6e43ae4aa017",
+      "created_at": "2026-12-22T00:19:52.852720+00:00",
+      "run_id": "20261222_0002_729c1a",
+      "topic": "The 2,200-Year-Old Complex Zinc Distillation Process of Ancient India's Zawar Mines",
+      "language": "en",
+      "format_type": "short",
+      "title": "Zawar’s Zinc: 2,200-Year-Old Industrial Anomaly Part 4/5",
+      "duration_seconds": 48.02,
+      "youtube_video_id": "oXqTROOza74",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-22T19:00:00+00:00",
+      "facebook_video_id": "1547562850560504",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-22T19:00:00+00:00"
+    },
+    {
+      "id": "793400cb-2022-478e-9291-16faf0d33af5",
+      "created_at": "2026-12-22T00:20:59.991039+00:00",
+      "run_id": "20261222_0002_729c1a",
+      "topic": "The 2,200-Year-Old Complex Zinc Distillation Process of Ancient India's Zawar Mines",
+      "language": "es",
+      "format_type": "short",
+      "title": "¿Industria imposible hace 22 siglos? Zawar Parte 5/5",
+      "duration_seconds": 43.99,
+      "youtube_video_id": "D8hVI_jxbyA",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-22T19:30:00+00:00",
+      "facebook_video_id": "1750875749993842",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-22T19:30:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -6131,7 +6250,20 @@
     "pixabay:8079542",
     "pixabay:71885",
     "pixabay:7637235",
-    "pixabay:3112394"
+    "pixabay:3112394",
+    "pixabay:1869661",
+    "pixabay:7731518",
+    "pixabay:4807321",
+    "pixabay:4888593",
+    "pixabay:7041558",
+    "pixabay:3307481",
+    "pixabay:4336342",
+    "pixabay:4813247",
+    "pixabay:8653526",
+    "pixabay:5209957",
+    "pixabay:263234",
+    "pixabay:10600723",
+    "pixabay:5741264"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -7270,6 +7402,14 @@
       "message": "Started 20261221_1902_2032ab: The 2,800-Year-Old Anomalous 'Magnetic' Iron Horse-Bit of Hallstatt (short_1/short/all)",
       "metadata": {},
       "created_at": "2026-12-21T19:05:13.511118+00:00"
+    },
+    {
+      "run_id": "20261222_0002_729c1a",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261222_0002_729c1a: The 2,200-Year-Old Complex Zinc Distillation Process of Ancient India's Zawar Mines (short_2/short/all)",
+      "metadata": {},
+      "created_at": "2026-12-22T00:03:04.629188+00:00"
     }
   ],
   "commented_videos": {
@@ -7303,6 +7443,6 @@
     "youtube:9GX6Hu5Rbgo": "2026-12-21T23:02:45.202809+00:00",
     "facebook:1078119621985789": "2026-12-21T23:02:48.580836+00:00",
     "facebook:934809052992917": "2026-12-21T23:33:10.640287+00:00",
-    "facebook:2282455902677705": "2026-12-22T00:02:47.032506+00:00"
+    "facebook:2282455902677705": "2026-12-22T00:02:21.759482+00:00"
   }
 }
