@@ -420,13 +420,6 @@ def run_pipeline(
                         "facebook": {"status": "error", "error": "Invalid or empty MP4 output"},
                     }
                     failed_langs.append(f"{ch['language'].upper()}: Invalid/empty MP4")
-                elif format_type == "short" and float(item.get("duration_seconds") or 0) >= 60.0:
-                    dur_val = float(item.get("duration_seconds") or 0)
-                    pub_res = {
-                        "youtube": {"status": "error", "error": f"Short duration {dur_val:.1f}s >= 60s"},
-                        "facebook": {"status": "error", "error": f"Short duration {dur_val:.1f}s >= 60s"},
-                    }
-                    failed_langs.append(f"{ch['language'].upper()}: Short {dur_val:.1f}s >= 60s")
                 else:
                     pub_res = publisher.publish_for_channel(
                         channel=ch,

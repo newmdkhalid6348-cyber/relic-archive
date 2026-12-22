@@ -487,12 +487,12 @@ Return JSON only:
 - STRICTLY BAN generic phrases like "like and subscribe", "smash the like button", or "follow for more"."""
 
         length_guidance = (
-            f"195 to 235 Japanese characters TOTAL across {spec.min_scenes}-{spec.max_scenes} scenes (strictly 42-55 seconds spoken)"
+            f"195 to 235 Japanese characters TOTAL across {spec.min_scenes}-{spec.max_scenes} scenes (strictly 45-70 seconds spoken)"
             if lang == "ja"
             else (
-                f"75 to 95 Korean words (190 to 235 Hangul chars) TOTAL across {spec.min_scenes}-{spec.max_scenes} scenes (strictly 42-55 seconds spoken)"
+                f"75 to 95 Korean words (190 to 235 Hangul chars) TOTAL across {spec.min_scenes}-{spec.max_scenes} scenes (strictly 45-70 seconds spoken)"
                 if lang == "ko"
-                else f"100 to 125 spoken words TOTAL across {spec.min_scenes}-{spec.max_scenes} scenes (strictly 42-55 seconds spoken)"
+                else f"100 to 125 spoken words TOTAL across {spec.min_scenes}-{spec.max_scenes} scenes (strictly 45-70 seconds spoken)"
             )
         )
 
@@ -519,7 +519,7 @@ NATIVE SPOKEN HOOK STYLE: {native_hook_guide}{recent_block}
 
 LANGUAGE & HASHTAG RULES:
 1. Write ALL narration, title, description, hashtags, tags, and thumbnail_text natively in {lang_name} ({lang}) — idiomatic, spoken storytelling (NEVER stiff literal translation from English).
-2. STRICT DURATION CAP: Keep each scene narration crisp (1 short punchy sentence) so total spoken audio stays strictly 42-56 seconds (NEVER under 40s or over 58s!).
+2. STRICT DURATION CAP: Keep each scene narration crisp (1 short punchy sentence) so total spoken audio stays naturally 45-70 seconds (NEVER under 40s or over 80s!).
 3. TITLE RULE: Clean curiosity-gap title under 70 characters (including '{series_badge}'); NEVER put any URL or link in the title.
 4. FAST OPENING & SEAMLESS LOOP ENDING: Scene 1 MUST hit in 1.5-3.0 seconds with zero preamble (1.8s-2.5s per early scene). Close the final scene with a smooth loop-back connector to Scene 1 OR a sharp mystery question that triggers re-watches & comments (NO spammy bait).
 5. REGIONAL LOCAL-LANGUAGE SEO (CRITICAL): Generate 5 FRESH, topic-specific hashtags AND 15-20 SEO keywords in "tags" tailored strictly to "{master_topic}" in {lang_name} ({lang}) for viewers in {target_country}. For non-English channels, aside from optional #RelicArchive, ALL hashtags and tags MUST be strictly in {lang_name} native script/language — NEVER English SEO terms!

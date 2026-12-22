@@ -98,9 +98,9 @@ def test_country_prime_time_six_hour_early_conversion() -> None:
     )
     assert pub_jp_s2 == datetime(2026, 12, 21, 4, 30, tzinfo=timezone.utc)
 
-    # Short duration locked to 40-58s
+    # Short duration locked to 40-80s (natural pace, no clipping or >=60s drop)
     assert FORMAT_SPECS["short"].min_duration == 40
-    assert FORMAT_SPECS["short"].max_duration == 58
+    assert FORMAT_SPECS["short"].max_duration == 80
 
 
 def test_alternating_long_video_rotation_by_bdt_day() -> None:
@@ -1110,6 +1110,21 @@ def test_clean_telegram_bdt_summary_format() -> None:
     assert "Funnel Long" not in msg
     assert '<a href="https://youtube.com/shorts/abc">YT</a>' in msg
     assert '<a href="https://facebook.com/reel/123">FB</a>' in msg
+
+
+def test_short_tts_speed_cap_and_atempo_chain() -> None:
+    from engine.voice_synthesizer import _build_atempo_chain, _rate_pct_to_str
+
+    # Default TTS speedup capped safely at +10%
+    assert _rate_pct_to_str(32) == "+10%"
+    assert _rate_pct_to_str(8) == "+8%"
+    assert _rate_pct_to_str(-12) == "-12%"
+
+    # Gentle atempo chain for >80s -> 75s
+    assert _build_atempo_chain(86.0 / 75.0) == f"atempo={86.0 / 75.0:.4f}"
+    # Chained safely when >2.0
+    chain = _build_atempo_chain(2.4)
+    assert chain.startswith("atempo=2.0,atempo=")
 
 
 

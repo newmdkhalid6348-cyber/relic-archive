@@ -153,9 +153,58 @@ def _concat_mp3_files(mp3_files: List[Path], out_mp3: Path) -> None:
     )
 
 
-def _rate_pct_to_str(pct: int, max_up: int = 32) -> str:
+def _rate_pct_to_str(pct: int, max_up: int = 10) -> str:
     pct = max(-18, min(max_up, pct))
     return f"+{pct}%" if pct >= 0 else f"{pct}%"
+
+
+def _build_atempo_chain(tempo: float) -> str:
+    """Build valid FFmpeg atempo filter chain (each stage 0.5..2.0)."""
+    stages: List[str] = []
+    remaining = max(0.5, float(tempo))
+    while remaining > 2.0:
+        stages.append("atempo=2.0")
+        remaining /= 2.0
+    while remaining < 0.5:
+        stages.append("atempo=0.5")
+        remaining /= 0.5
+    stages.append(f"atempo={remaining:.4f}")
+    return ",".join(stages)
+
+
+def _apply_gentle_atempo(
+    audio_path: Path,
+    total_duration: float,
+    boundaries: List[Tuple[float, float, str]],
+    target_sec: float = 75.0,
+) -> Tuple[List[Tuple[float, float, str]], float]:
+    """Only used when a Short exceeds 80s: gently speed up audio to fit <= 75s without clipping."""
+    tempo = total_duration / max(1.0, target_sec)
+    if tempo <= 1.005:
+        return boundaries, total_duration
+    tmp_out = audio_path.with_suffix(".atempo.mp3")
+    subprocess.run(
+        [
+            "ffmpeg",
+            "-y",
+            "-i",
+            str(audio_path),
+            "-filter:a",
+            _build_atempo_chain(tempo),
+            "-c:a",
+            "libmp3lame",
+            "-b:a",
+            "192k",
+            str(tmp_out),
+        ],
+        capture_output=True,
+        check=True,
+        timeout=180,
+    )
+    tmp_out.replace(audio_path)
+    new_dur = _probe_duration(audio_path) or (total_duration / tempo)
+    scaled_bounds = [(off / tempo, dur / tempo, w) for off, dur, w in boundaries]
+    return scaled_bounds, new_dur
 
 
 def _load_pil_font(language: str, size: int):
@@ -239,8 +288,8 @@ def synthesize_voice_and_subtitles(
     work_dir: Path,
 ) -> Tuple[Path, Path, List[TimedScene], float]:
     """
-    Synthesize full narration with sentence-safe chunking, calibrate speed (-18% to +22%)
-    to stay within format target bounds, and build safe-zone .ass subtitles.
+    Synthesize full narration with sentence-safe chunking, calibrate speed (-18% to +10%
+    for Shorts) to stay within natural target bounds, and build safe-zone .ass subtitles.
     """
     work_dir.mkdir(parents=True, exist_ok=True)
     spec = FORMAT_SPECS[format_type]
@@ -248,7 +297,7 @@ def synthesize_voice_and_subtitles(
     chunks = _split_text_sentence_safe(full_text, max_chars=2400)
 
     rate_pct = 0
-    max_up = 32 if format_type == "short" else 22
+    max_up = 10 if format_type == "short" else 15
     best_audio = work_dir / "voice_raw.mp3"
     all_boundaries: List[Tuple[float, float, str]] = []
     total_duration = 0.0
@@ -282,6 +331,12 @@ def synthesize_voice_and_subtitles(
             if new_rate == rate_pct:
                 break
             rate_pct = new_rate
+
+    # Only if a Short still exceeds 80s after natural TTS, gently apply atempo to fit within 75s
+    if format_type == "short" and total_duration > spec.max_duration:
+        all_boundaries, total_duration = _apply_gentle_atempo(
+            best_audio, total_duration, all_boundaries, target_sec=75.0
+        )
 
     timed_scenes: List[TimedScene] = []
     total_chars = max(1, sum(len(s["narration"]) for s in scenes))
