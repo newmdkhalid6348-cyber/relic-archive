@@ -45,15 +45,6 @@
     "retry_count": 0
   },
   {
-    "id": "36ffc6318471",
-    "platform": "facebook",
-    "lang": "ko",
-    "video_id": "2389687941789798",
-    "publish_at_utc": "2026-12-22T05:00:00+00:00",
-    "comment_text": "당시의 열역학적 지식 없이 이토록 정교한 하향식 증류 장치를 설계하는 것이 과연 가능했을까요? 여러분은 이 기술이 고대인들의 독자적 발명이라 생각하시나요?",
-    "retry_count": 0
-  },
-  {
     "id": "be698c06fa1d",
     "platform": "facebook",
     "lang": "de",
