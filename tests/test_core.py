@@ -1115,10 +1115,11 @@ def test_clean_telegram_bdt_summary_format() -> None:
 def test_short_tts_speed_cap_and_atempo_chain() -> None:
     from engine.voice_synthesizer import _build_atempo_chain, _rate_pct_to_str
 
-    # Default TTS speedup capped safely at +10%
+    # Default TTS speedup/slowdown capped safely at -10%..+10%
     assert _rate_pct_to_str(32) == "+10%"
     assert _rate_pct_to_str(8) == "+8%"
-    assert _rate_pct_to_str(-12) == "-12%"
+    assert _rate_pct_to_str(-12) == "-10%"
+    assert _rate_pct_to_str(-8) == "-8%"
 
     # Gentle atempo chain for >80s -> 75s
     assert _build_atempo_chain(86.0 / 75.0) == f"atempo={86.0 / 75.0:.4f}"
