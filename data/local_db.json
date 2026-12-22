@@ -1013,6 +1013,13 @@
       "format_type": "medium",
       "region": "auto",
       "created_at": "2026-12-22T04:03:27.581165+00:00"
+    },
+    {
+      "topic": "The 2,400-Year-Old Micro-Woven Pazyryk Carpet",
+      "normalized_topic": "the 2 400 year old micro woven pazyryk carpet",
+      "format_type": "short",
+      "region": "auto",
+      "created_at": "2026-12-22T19:02:59.232165+00:00"
     }
   ],
   "videos": [
@@ -4071,6 +4078,118 @@
       "facebook_video_id": "4643291272608622",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-23T01:00:00+00:00"
+    },
+    {
+      "id": "37415865-c169-483b-a14b-659d3e3e84ab",
+      "created_at": "2026-12-22T19:14:19.663277+00:00",
+      "run_id": "20261222_1902_399fa3",
+      "topic": "The 2,400-Year-Old Micro-Woven Pazyryk Carpet",
+      "language": "ja",
+      "format_type": "short",
+      "title": "2400年の超微細織り：パジリク絨毯はなぜ現代機織りを超えるのか？ 第1話/全5回",
+      "duration_seconds": 48.5,
+      "youtube_video_id": "tkD0sEQfj40",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-22T23:30:00+00:00",
+      "facebook_video_id": "1193896183105388",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-22T23:30:00+00:00"
+    },
+    {
+      "id": "83aaf9ba-884c-4858-b845-6063c15a54c0",
+      "created_at": "2026-12-22T19:15:20.114939+00:00",
+      "run_id": "20261222_1902_399fa3",
+      "topic": "The 2,400-Year-Old Micro-Woven Pazyryk Carpet",
+      "language": "ko",
+      "format_type": "short",
+      "title": "2,400년 전 유물이 현대 기계보다 정교한 이유 1부/5부",
+      "duration_seconds": 48.53,
+      "youtube_video_id": "8sXNb-Uct_c",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-23T00:00:00+00:00",
+      "facebook_video_id": "1676704794252753",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-23T00:00:00+00:00"
+    },
+    {
+      "id": "1c69c860-63a2-4849-891c-bdf7d6c0825b",
+      "created_at": "2026-12-22T19:16:24.186693+00:00",
+      "run_id": "20261222_1902_399fa3",
+      "topic": "The 2,400-Year-Old Micro-Woven Pazyryk Carpet",
+      "language": "de",
+      "format_type": "short",
+      "title": "Der 2.400 Jahre alte Mikro-Teppich: Unmögliche Webkunst? Teil 5/5",
+      "duration_seconds": 31.9,
+      "youtube_video_id": "2aigvBoQTRk",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-23T08:00:00+00:00",
+      "facebook_video_id": "1910322583438485",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-23T08:00:00+00:00"
+    },
+    {
+      "id": "8b0056c9-1039-4505-a5d4-57c0aba06c2f",
+      "created_at": "2026-12-22T19:17:20.832039+00:00",
+      "run_id": "20261222_1902_399fa3",
+      "topic": "The 2,400-Year-Old Micro-Woven Pazyryk Carpet",
+      "language": "fr",
+      "format_type": "short",
+      "title": "Tapis Pazyryk : Un code nanométrique ? Partie 2/5",
+      "duration_seconds": 45.17,
+      "youtube_video_id": "w1kodggJjBU",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-23T08:30:00+00:00",
+      "facebook_video_id": "947264858473747",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-23T08:30:00+00:00"
+    },
+    {
+      "id": "307153a5-0a88-459a-aaef-5b958e55f726",
+      "created_at": "2026-12-22T19:18:22.114600+00:00",
+      "run_id": "20261222_1902_399fa3",
+      "topic": "The 2,400-Year-Old Micro-Woven Pazyryk Carpet",
+      "language": "pt",
+      "format_type": "short",
+      "title": "Tapete Pazyryk: Mil nós invisíveis há 2.400 anos? Parte 5/5",
+      "duration_seconds": 42.41,
+      "youtube_video_id": "voMb6YRyeRI",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-23T12:30:00+00:00",
+      "facebook_video_id": "2205988193641965",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-23T12:30:00+00:00"
+    },
+    {
+      "id": "b2586bba-7462-4cd0-a405-45e66db12336",
+      "created_at": "2026-12-22T19:19:26.359690+00:00",
+      "run_id": "20261222_1902_399fa3",
+      "topic": "The 2,400-Year-Old Micro-Woven Pazyryk Carpet",
+      "language": "en",
+      "format_type": "short",
+      "title": "The Pazyryk Carpet's 2,400-Year Micro-Weave Part 5/5",
+      "duration_seconds": 47.83,
+      "youtube_video_id": "C-cFd5DLBbc",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-23T14:00:00+00:00",
+      "facebook_video_id": "2211641656393730",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-23T14:00:00+00:00"
+    },
+    {
+      "id": "def02214-46fa-40ce-bfa1-e55700a79559",
+      "created_at": "2026-12-22T19:20:25.794595+00:00",
+      "run_id": "20261222_1902_399fa3",
+      "topic": "The 2,400-Year-Old Micro-Woven Pazyryk Carpet",
+      "language": "es",
+      "format_type": "short",
+      "title": "¿Alfombra o microchip de hace 24 siglos? Parte 1/5",
+      "duration_seconds": 40.99,
+      "youtube_video_id": "OfET4plqpu8",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-23T14:30:00+00:00",
+      "facebook_video_id": "1926711795175273",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-23T14:30:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -7572,6 +7691,14 @@
       "message": "Started 20261222_0402_b1e54d: The 5,000-Year-Old Cryptic 'Handbag' Symbols of the Jiroft Civilization (long/medium/all)",
       "metadata": {},
       "created_at": "2026-12-22T04:03:27.585079+00:00"
+    },
+    {
+      "run_id": "20261222_1902_399fa3",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261222_1902_399fa3: The 2,400-Year-Old Micro-Woven Pazyryk Carpet (short_1/short/all)",
+      "metadata": {},
+      "created_at": "2026-12-22T19:02:59.237625+00:00"
     }
   ],
   "commented_videos": {
@@ -7625,8 +7752,8 @@
     "facebook:1018563444205345": "2026-12-22T17:33:06.465862+00:00",
     "youtube:7riHc25OrFU": "2026-12-22T18:32:45.465323+00:00",
     "facebook:2647431372388197": "2026-12-22T18:32:47.902646+00:00",
-    "facebook:1547562850560504": "2026-12-22T19:02:43.297855+00:00",
-    "youtube:pnNcCuD5zkc": "2026-12-22T19:02:43.846098+00:00",
-    "facebook:1020741163953755": "2026-12-22T19:02:45.003091+00:00"
+    "facebook:1547562850560504": "2026-12-22T19:02:15.875649+00:00",
+    "youtube:pnNcCuD5zkc": "2026-12-22T19:02:17.206195+00:00",
+    "facebook:1020741163953755": "2026-12-22T19:02:20.704142+00:00"
   }
 }

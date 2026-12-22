@@ -4425,50 +4425,225 @@
       "youtube_video_id": "GNmZuwE1nf8",
       "facebook_video_id": "4643291272608622",
       "recorded_at": "2026-12-22T05:13:41.812537+00:00"
+    },
+    {
+      "language": "ja",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 2,400-Year-Old Micro-Woven Pazyryk Carpet",
+      "normalized_title": "2400年の超微細織り パジリク絨毯はなぜ現代機織りを超えるのか 第1話 全5回",
+      "title": "2400年の超微細織り：パジリク絨毯はなぜ現代機織りを超えるのか？ 第1話/全5回",
+      "description": "紀元前4世紀、氷河の中から発掘された「パジリク絨毯」。1平方センチメートルあたりに数百を数える異常なまでの微細な結び目は、現代の高度な機械織りさえ凌駕する精密さを誇ります。太古の職人はいかにしてこの神業を成し遂げたのでしょうか。\n\n失われた古代技術の謎に迫る全5回シリーズの第1話。チャンネル登録と通知をオンにして、歴史の裏に隠された真実をお見逃しなく。\n\n#パジリク絨毯 #オーパーツ #古代の謎 #失われた技術 #レリックアーカイブ",
+      "description_signature": "7968058131ec566b",
+      "hashtags": [
+        "#パジリク絨毯",
+        "#オーパーツ",
+        "#古代の謎",
+        "#失われた技術",
+        "#レリックアーカイブ"
+      ],
+      "script_hash": "5d3b2acacee56f942c3cbde36d5ef88c59601002cf320299ed8b61613b00c468",
+      "series_id": "ja_20261222_1907",
+      "episode_num": 1,
+      "publish_date_bdt": "2026-12-23",
+      "publish_at_utc": "2026-12-22T23:30:00+00:00",
+      "youtube_video_id": "tkD0sEQfj40",
+      "facebook_video_id": "1193896183105388",
+      "recorded_at": "2026-12-22T19:14:19.658878+00:00"
+    },
+    {
+      "language": "ko",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 2,400-Year-Old Micro-Woven Pazyryk Carpet",
+      "normalized_title": "2 400년 전 유물이 현대 기계보다 정교한 이유 1부 5부",
+      "title": "2,400년 전 유물이 현대 기계보다 정교한 이유 1부/5부",
+      "description": "시베리아의 영구 동토층에서 발견된 파지리크 카펫은 현대의 공학적 상식을 뒤흔듭니다. 2,400년 전의 기술이라고는 믿기 힘든 초정밀 매듭과 영롱한 색채의 비밀을 파헤쳐 봅니다.\n\n#파지리크카펫 #고대유물 #미스터리 #고대기술 #오파츠",
+      "description_signature": "397cb0e87943bf9a",
+      "hashtags": [
+        "#파지리크카펫",
+        "#고대유물",
+        "#미스터리",
+        "#고대기술",
+        "#오파츠"
+      ],
+      "script_hash": "9af83d40d9149425977896affb045f9c9957ef474f80ed7462b13e6c52a52013",
+      "series_id": "ko_20261222_1910",
+      "episode_num": 1,
+      "publish_date_bdt": "2026-12-23",
+      "publish_at_utc": "2026-12-23T00:00:00+00:00",
+      "youtube_video_id": "8sXNb-Uct_c",
+      "facebook_video_id": "1676704794252753",
+      "recorded_at": "2026-12-22T19:15:20.110328+00:00"
+    },
+    {
+      "language": "de",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 2,400-Year-Old Micro-Woven Pazyryk Carpet",
+      "normalized_title": "der 2 400 jahre alte mikro teppich unmögliche webkunst teil 5 5",
+      "title": "Der 2.400 Jahre alte Mikro-Teppich: Unmögliche Webkunst? Teil 5/5",
+      "description": "Erlebe das Rätsel des Pazyryk-Teppichs aus dem Altai-Gebirge. Wie konnte eine antike Kultur vor Jahrtausenden solch eine unfassbare Präzision erreichen? Entdecke die verblüffenden Geheimnisse in Teil 5 unserer Reihe.\n\n#PazyrykTeppich #VerloreneKulturen #AntikeTechnologie #ArchäologieRätsel #RelicArchive",
+      "description_signature": "4754da5272456bbc",
+      "hashtags": [
+        "#PazyrykTeppich",
+        "#VerloreneKulturen",
+        "#AntikeTechnologie",
+        "#ArchäologieRätsel",
+        "#RelicArchive"
+      ],
+      "script_hash": "bee425f3c9bef17a018d7eb09e3c357e4f41b18f3c58bab550c978672a79f168",
+      "series_id": "de_20261220_1749",
+      "episode_num": 5,
+      "publish_date_bdt": "2026-12-23",
+      "publish_at_utc": "2026-12-23T08:00:00+00:00",
+      "youtube_video_id": "2aigvBoQTRk",
+      "facebook_video_id": "1910322583438485",
+      "recorded_at": "2026-12-22T19:16:24.182259+00:00"
+    },
+    {
+      "language": "fr",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 2,400-Year-Old Micro-Woven Pazyryk Carpet",
+      "normalized_title": "tapis pazyryk un code nanométrique partie 2 5",
+      "title": "Tapis Pazyryk : Un code nanométrique ? Partie 2/5",
+      "description": "Comment un tapis vieux de 2 400 ans peut-il contenir des détails invisibles à l'œil nu ? Nous plongeons au cœur de l'anomalie de Pazyryk pour examiner la précision de ses nœuds, une prouesse technique qui défie toute logique archéologique classique. \n\nCette découverte remet en question nos certitudes sur l'outillage des civilisations anciennes. Était-ce une simple maîtrise artisanale ou une technologie perdue bien plus sophistiquée que nous le pensions ?\n\n#Pazyryk #ArcheologieInterdite #MysteresAnciens #RelicArchive #CivilisationsPerdues",
+      "description_signature": "3a0306a872bc10ff",
+      "hashtags": [
+        "#Pazyryk",
+        "#ArcheologieInterdite",
+        "#MysteresAnciens",
+        "#RelicArchive",
+        "#CivilisationsPerdues"
+      ],
+      "script_hash": "622637c641ab0a154de4750203ffeb2dca0e502801e45bb31bc69c61ffaad4a8",
+      "series_id": "fr_20261222_0010",
+      "episode_num": 2,
+      "publish_date_bdt": "2026-12-23",
+      "publish_at_utc": "2026-12-23T08:30:00+00:00",
+      "youtube_video_id": "w1kodggJjBU",
+      "facebook_video_id": "947264858473747",
+      "recorded_at": "2026-12-22T19:17:20.827630+00:00"
+    },
+    {
+      "language": "pt",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 2,400-Year-Old Micro-Woven Pazyryk Carpet",
+      "normalized_title": "tapete pazyryk mil nós invisíveis há 2 400 anos parte 5 5",
+      "title": "Tapete Pazyryk: Mil nós invisíveis há 2.400 anos? Parte 5/5",
+      "description": "Como um tapete congelado há 2.400 anos possui uma micro-tecelagem que desafia a tecnologia moderna? Descubra o mistério final desta relíquia ancestral surpreendente.\n\n#TapetePazyryk #ArqueologiaProibida #ReliquiasAntigas #MisteriosDaHistoria #AntigosAstronautas",
+      "description_signature": "0d4bf60450f539e6",
+      "hashtags": [
+        "#TapetePazyryk",
+        "#ArqueologiaProibida",
+        "#ReliquiasAntigas",
+        "#MisteriosDaHistoria",
+        "#AntigosAstronautas"
+      ],
+      "script_hash": "6b29e57351afe3bc72ff23c925d2dc95d6054d7f74e3031620598d32b9623e6a",
+      "series_id": "pt_20261220_1752",
+      "episode_num": 5,
+      "publish_date_bdt": "2026-12-23",
+      "publish_at_utc": "2026-12-23T12:30:00+00:00",
+      "youtube_video_id": "voMb6YRyeRI",
+      "facebook_video_id": "2205988193641965",
+      "recorded_at": "2026-12-22T19:18:22.110231+00:00"
+    },
+    {
+      "language": "en",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 2,400-Year-Old Micro-Woven Pazyryk Carpet",
+      "normalized_title": "the pazyryk carpet s 2 400 year micro weave part 5 5",
+      "title": "The Pazyryk Carpet's 2,400-Year Micro-Weave Part 5/5",
+      "description": "What if an Iron Age nomadic tribe possessed computer-grade micro-weaving technology? Dive into the final chapter of our investigation into the 2,400-year-old Pazyryk carpet, a frozen masterpiece defying ancient capabilities. \n\nDiscover how thousands of microscopic knots per decimeter challenge conventional history and point to lost manufacturing mastery.\n\n#PazyrykCarpet #ForbiddenArchaeology #AncientTech #LostCivilizations #RelicArchive",
+      "description_signature": "5c3dfa5c25bc9a60",
+      "hashtags": [
+        "#PazyrykCarpet",
+        "#ForbiddenArchaeology",
+        "#AncientTech",
+        "#LostCivilizations",
+        "#RelicArchive"
+      ],
+      "script_hash": "bb920e2c75e4c88796845741b1ed02b796d1841f4c0931c68a108f1282fd4ac7",
+      "series_id": "en_20261220_1749",
+      "episode_num": 5,
+      "publish_date_bdt": "2026-12-23",
+      "publish_at_utc": "2026-12-23T14:00:00+00:00",
+      "youtube_video_id": "C-cFd5DLBbc",
+      "facebook_video_id": "2211641656393730",
+      "recorded_at": "2026-12-22T19:19:26.355333+00:00"
+    },
+    {
+      "language": "es",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 2,400-Year-Old Micro-Woven Pazyryk Carpet",
+      "normalized_title": "alfombra o microchip de hace 24 siglos parte 1 5",
+      "title": "¿Alfombra o microchip de hace 24 siglos? Parte 1/5",
+      "description": "Exploramos el misterio oculto en el tejido imposible de la alfombra Pazyryk, un artefacto de hace 2400 años que desafía toda lógica tecnológica ancestral. ¿Cómo lograron una precisión microscópica sin maquinaria moderna?\n\nDescubre los secretos mejor guardados de la arqueología prohibida y civilizaciones perdidas en esta serie exclusiva.\n\n#Pazyryk #ArqueologiaProhibida #MisteriosAntiguos #RelicArchive #HistoriaOculta",
+      "description_signature": "036c4f385f3f2aaf",
+      "hashtags": [
+        "#Pazyryk",
+        "#ArqueologiaProhibida",
+        "#MisteriosAntiguos",
+        "#RelicArchive",
+        "#HistoriaOculta"
+      ],
+      "script_hash": "e246a4b76f058eda46b5aa1b912fe0930a3077b630721ada14d6e2ab9f185a4e",
+      "series_id": "es_20261222_1902",
+      "episode_num": 1,
+      "publish_date_bdt": "2026-12-23",
+      "publish_at_utc": "2026-12-23T14:30:00+00:00",
+      "youtube_video_id": "OfET4plqpu8",
+      "facebook_video_id": "1926711795175273",
+      "recorded_at": "2026-12-22T19:20:25.790017+00:00"
     }
   ],
   "series_state": {
     "fr": {
       "series_id": "fr_20261222_0010",
-      "episode": 1,
+      "episode": 2,
       "theme": "The 2,200-Year-Old Complex Zinc Distillation Process of Ancient India's Zawar Mines",
-      "updated_at": "2026-12-22T00:17:57.185003+00:00"
+      "updated_at": "2026-12-22T19:17:20.827638+00:00"
     },
     "es": {
-      "series_id": "es_20261220_0755",
-      "episode": 5,
-      "theme": "The 1,800-Year-Old Cryptic Zinc-Rich Artifacts of Switzerland's Basel-Gasfabrik",
-      "updated_at": "2026-12-22T00:20:59.987741+00:00"
+      "series_id": "es_20261222_1902",
+      "episode": 1,
+      "theme": "The 2,400-Year-Old Micro-Woven Pazyryk Carpet",
+      "updated_at": "2026-12-22T19:20:25.790027+00:00"
     },
     "pt": {
       "series_id": "pt_20261220_1752",
-      "episode": 4,
+      "episode": 5,
       "theme": "The 1,700-Year-Old Mysterious Gold-Ruby Color-Changing Lycurgus Cage Cup",
-      "updated_at": "2026-12-22T00:19:03.061179+00:00"
+      "updated_at": "2026-12-22T19:18:22.110239+00:00"
     },
     "en": {
       "series_id": "en_20261220_1749",
-      "episode": 4,
+      "episode": 5,
       "theme": "The 1,700-Year-Old Mysterious Gold-Ruby Color-Changing Lycurgus Cage Cup",
-      "updated_at": "2026-12-22T00:19:52.849977+00:00"
+      "updated_at": "2026-12-22T19:19:26.355341+00:00"
     },
     "ja": {
-      "series_id": "ja_20261220_0822",
-      "episode": 5,
-      "theme": "The 1,800-Year-Old Complex Pneumatic Water Organ of Aquincum",
-      "updated_at": "2026-12-22T00:15:14.503942+00:00"
+      "series_id": "ja_20261222_1907",
+      "episode": 1,
+      "theme": "The 2,400-Year-Old Micro-Woven Pazyryk Carpet",
+      "updated_at": "2026-12-22T19:14:19.658886+00:00"
     },
     "ko": {
-      "series_id": "ko_20261220_0846",
-      "episode": 5,
-      "theme": "The 2,300-Year-Old Complex Acoustic Architecture of the Hypogeum of Hal Saflieni",
-      "updated_at": "2026-12-22T00:16:00.987832+00:00"
+      "series_id": "ko_20261222_1910",
+      "episode": 1,
+      "theme": "The 2,400-Year-Old Micro-Woven Pazyryk Carpet",
+      "updated_at": "2026-12-22T19:15:20.110337+00:00"
     },
     "de": {
       "series_id": "de_20261220_1749",
-      "episode": 4,
+      "episode": 5,
       "theme": "The 1,700-Year-Old Mysterious Gold-Ruby Color-Changing Lycurgus Cage Cup",
-      "updated_at": "2026-12-22T00:16:46.556013+00:00"
+      "updated_at": "2026-12-22T19:16:24.182268+00:00"
     }
   }
 }

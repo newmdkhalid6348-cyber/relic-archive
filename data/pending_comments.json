@@ -61,5 +61,68 @@
     "publish_at_utc": "2026-12-23T01:00:00+00:00",
     "comment_text": "Si estos bolsos fueran dispositivos tecnológicos, ¿qué tipo de fuente de energía crees que habrían utilizado para alimentar herramientas hace 5,000 años?",
     "retry_count": 0
+  },
+  {
+    "id": "121c6e89214a",
+    "platform": "facebook",
+    "lang": "ja",
+    "video_id": "1193896183105388",
+    "publish_at_utc": "2026-12-22T23:30:00+00:00",
+    "comment_text": "2400年前のパジリク絨毯に隠された超微細な結び目。当時の原始的な道具だけで、どうやってこれほどの高密度な幾何学模様が織り上げられたと思いますか？あなたの仮説をコメントで教えてください。",
+    "retry_count": 0
+  },
+  {
+    "id": "1c0af3827433",
+    "platform": "facebook",
+    "lang": "ko",
+    "video_id": "1676704794252753",
+    "publish_at_utc": "2026-12-23T00:00:00+00:00",
+    "comment_text": "36만 개의 매듭이 보여주는 이 완벽한 대칭은 과연 우연일까요, 아니면 우리가 잊어버린 고대의 정밀한 수학적 설계일까요?",
+    "retry_count": 0
+  },
+  {
+    "id": "b5902e599f35",
+    "platform": "facebook",
+    "lang": "de",
+    "video_id": "1910322583438485",
+    "publish_at_utc": "2026-12-23T08:00:00+00:00",
+    "comment_text": "Welche antike Webtechnik könnte diesen unglaublichen Detailgrad vor 2.400 Jahren wirklich ermöglicht haben?",
+    "retry_count": 0
+  },
+  {
+    "id": "74b89f68c949",
+    "platform": "facebook",
+    "lang": "fr",
+    "video_id": "947264858473747",
+    "publish_at_utc": "2026-12-23T08:30:00+00:00",
+    "comment_text": "Si les artisans de l'an 400 av. J.-C. n'avaient pas de microscopes, comment ont-ils pu aligner ces micro-nœuds avec une telle précision géométrique ?",
+    "retry_count": 0
+  },
+  {
+    "id": "db8ba149e719",
+    "platform": "facebook",
+    "lang": "pt",
+    "video_id": "2205988193641965",
+    "publish_at_utc": "2026-12-23T12:30:00+00:00",
+    "comment_text": "Como conseguiram alinhar mais de um milhão de nós sem lentes de aumento na Sibéria antiga?",
+    "retry_count": 0
+  },
+  {
+    "id": "2fa38908476c",
+    "platform": "facebook",
+    "lang": "en",
+    "video_id": "2211641656393730",
+    "publish_at_utc": "2026-12-23T14:00:00+00:00",
+    "comment_text": "How could nomadic weavers achieve over 360,000 knots per square meter without modern magnifying tools?",
+    "retry_count": 0
+  },
+  {
+    "id": "632a0265a047",
+    "platform": "facebook",
+    "lang": "es",
+    "video_id": "1926711795175273",
+    "publish_at_utc": "2026-12-23T14:30:00+00:00",
+    "comment_text": "¿Crees que este nivel de detalle microscópico fue hecho a mano o existía tecnología perdida?",
+    "retry_count": 0
   }
 ]
