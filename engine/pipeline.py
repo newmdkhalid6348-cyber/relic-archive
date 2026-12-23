@@ -21,6 +21,7 @@ from engine.audio_mixer import mix_voice_with_ambient
 from engine.comments_queue import clean_localized_topic, enqueue_pending_comment
 from engine.config import (
     BDT_TZ,
+    ENABLE_YOUTUBE_AUTO_COMMENT,
     FORMAT_SPECS,
     OUTPUT_DIR,
     TEMP_DIR,
@@ -441,6 +442,14 @@ def run_pipeline(
 
             yt_info = pub_res.get("youtube", {})
             fb_info = pub_res.get("facebook", {})
+            if yt_info.get("status") in {"error", "quota_exceeded"}:
+                yt_err = str(yt_info.get("error") or yt_info.get("status"))[:100]
+                failed_langs.append(f"{ch['language'].upper()} YT: {yt_err}")
+                db.log_activity("upload_error", f"YT {ch['language']} failed: {yt_err}", run_id=run_id)
+            if fb_info.get("status") == "error":
+                fb_err = str(fb_info.get("error") or "error")[:100]
+                failed_langs.append(f"{ch['language'].upper()} FB: {fb_err}")
+                db.log_activity("upload_error", f"FB {ch['language']} failed: {fb_err}", run_id=run_id)
             if (
                 yt_info.get("status") in {"scheduled", "dry_run"}
                 or fb_info.get("status") in {"scheduled", "dry_run"}
@@ -454,7 +463,11 @@ def run_pipeline(
                     else (clean_localized_topic(sd["title"]) or item["topic"])
                 )
                 try:
-                    if yt_info.get("status") == "scheduled" and yt_info.get("video_id"):
+                    if (
+                        ENABLE_YOUTUBE_AUTO_COMMENT
+                        and yt_info.get("status") == "scheduled"
+                        and yt_info.get("video_id")
+                    ):
                         enqueue_pending_comment(
                             platform="youtube",
                             language=ch["language"],

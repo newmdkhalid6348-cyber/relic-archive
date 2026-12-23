@@ -19,10 +19,14 @@ load_dotenv(BASE_DIR / ".env")
 
 CONFIG_PATH = BASE_DIR / "config" / "channels.json"
 LOCAL_DB_PATH = BASE_DIR / "data" / "local_db.json"
+RECENT_THUMBNAILS_PATH = BASE_DIR / "data" / "recent_thumbnails.json"
 TEMP_DIR = BASE_DIR / "temp"
 OUTPUT_DIR = BASE_DIR / "output"
 SFX_DIR = BASE_DIR / "sfx"
 FONTS_DIR = BASE_DIR / "fonts"
+
+# Safely disable YouTube auto-commenting while keeping Facebook comments untouched
+ENABLE_YOUTUBE_AUTO_COMMENT = False
 
 # Brand visual theme: Dark Obsidian & Antique Gold
 THEME_OBSIDIAN_HEX = "#0B0C10"

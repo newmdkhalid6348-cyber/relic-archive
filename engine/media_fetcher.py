@@ -66,6 +66,29 @@ STRICT_NO_HUMAN_SUFFIX = (
     "purely inanimate environment, architecture, artifacts, or cosmic scenery"
 )
 
+THIRD_PARTY_WATERMARK_TERMS = {
+    "national geographic",
+    "natgeo",
+    "nat geo",
+    "yellow border",
+    "yellow frame",
+    "shutterstock",
+    "gettyimages",
+    "getty images",
+    "getty",
+    "istock",
+    "istockphoto",
+    "alamy",
+    "adobe stock",
+    "adobestock",
+    "depositphotos",
+    "dreamstime",
+    "123rf",
+    "vecteezy",
+    "stock photo",
+    "watermark",
+}
+
 FORBIDDEN_TERMS_RE = re.compile(
     r"\b("
     + "|".join(
@@ -82,6 +105,11 @@ FORBIDDEN_TERMS_RE = re.compile(
                 "statue",
                 "bust",
                 "photorealistic",
+                "shutterstock",
+                "getty",
+                "istock",
+                "alamy",
+                "natgeo",
             }
         )
     )
@@ -97,7 +125,8 @@ def sanitize_flux_prompt(raw_prompt: str) -> str:
     return (
         f"{cleaned}. Stylized dark cinematic digital illustration, ancient artwork, "
         "dramatic shadows, Dark Obsidian shadows, Antique Gold rim lighting, "
-        f"{STRICT_NO_HUMAN_SUFFIX}, no text, no watermarks, ultra detailed museum atmosphere."
+        f"{STRICT_NO_HUMAN_SUFFIX}, no text, no watermarks, no third-party logos, "
+        "no National Geographic yellow border, no magazine frame, ultra detailed museum atmosphere."
     )
 
 
@@ -117,6 +146,8 @@ def is_clean_inanimate_hit(hit: Dict[str, Any]) -> bool:
         str(hit.get("webformatURL", "")),
     ]
     combined = " ".join(parts).lower()
+    if any(term in combined for term in THIRD_PARTY_WATERMARK_TERMS):
+        return False
     tokens = set(re.findall(r"[a-z]+", combined))
     return not bool(tokens & HUMAN_BLOCKLIST)
 

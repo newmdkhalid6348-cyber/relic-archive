@@ -18,7 +18,12 @@ from google.auth.transport.requests import Request
 from google.oauth2.credentials import Credentials
 from googleapiclient.discovery import build
 
-from engine.config import BASE_DIR, LOCAL_DB_PATH, get_channels
+from engine.config import (
+    BASE_DIR,
+    ENABLE_YOUTUBE_AUTO_COMMENT,
+    LOCAL_DB_PATH,
+    get_channels,
+)
 from engine.db import DatabaseClient
 from engine.playlists import get_cached_playlist_url
 
@@ -445,6 +450,8 @@ def enqueue_pending_comment(
     """
     plat = (platform or "").lower().strip()
     if not video_id or not str(video_id).strip() or not publish_at_utc:
+        return False
+    if plat == "youtube" and not ENABLE_YOUTUBE_AUTO_COMMENT:
         return False
     if plat == "youtube" and format_type == "short":
         return False
@@ -906,6 +913,10 @@ def process_pending_comments(
 
             try:
                 if plat == "youtube":
+                    if not ENABLE_YOUTUBE_AUTO_COMMENT:
+                        logger.info("YouTube auto-comment disabled (ENABLE_YOUTUBE_AUTO_COMMENT=False); skipping %s.", vid)
+                        stats["skipped"] = stats.get("skipped", 0) + 1
+                        continue
                     _post_youtube_comment(channel, vid, comment_text)
                 elif plat == "facebook":
                     _post_facebook_comment(channel, vid, comment_text)

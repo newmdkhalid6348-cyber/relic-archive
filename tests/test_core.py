@@ -496,6 +496,7 @@ def test_master_playlist_creation_and_cache_reuse(tmp_path: Path, monkeypatch) -
 
 
 def test_smart_first_comment_queue_lifecycle_and_alerts(tmp_path: Path, monkeypatch) -> None:
+    monkeypatch.setattr("engine.comments_queue.ENABLE_YOUTUBE_AUTO_COMMENT", True)
     queue_path = tmp_path / "pending_comments.json"
     monkeypatch.setenv("TELEGRAM_BOT_TOKEN", "bot-secret")
     monkeypatch.setenv("TELEGRAM_CHAT_ID", "99999")
@@ -632,7 +633,8 @@ def test_prepost_duplicate_checks_localized_topic_and_playlist_env(tmp_path: Pat
     assert get_cached_playlist_url("de", cache_path=tmp_path / "missing.json") == "https://www.youtube.com/playlist?list=PL_DE_ENV"
 
 
-def test_private_or_scheduled_video_stays_pending_never_dropped(tmp_path: Path) -> None:
+def test_private_or_scheduled_video_stays_pending_never_dropped(tmp_path: Path, monkeypatch) -> None:
+    monkeypatch.setattr("engine.comments_queue.ENABLE_YOUTUBE_AUTO_COMMENT", True)
     queue_path = tmp_path / "pending_comments.json"
     pub_time = datetime(2026, 12, 17, 1, 0, tzinfo=timezone.utc)
     assert enqueue_pending_comment(
@@ -792,7 +794,8 @@ def test_facebook_reels_keeps_five_hashtags_and_zero_urls(tmp_path: Path) -> Non
     assert "古代の超技術" in norm_ja["tags"]
 
 
-def test_unique_non_repeating_first_comments_across_consecutive_videos(tmp_path: Path) -> None:
+def test_unique_non_repeating_first_comments_across_consecutive_videos(tmp_path: Path, monkeypatch) -> None:
+    monkeypatch.setattr("engine.comments_queue.ENABLE_YOUTUBE_AUTO_COMMENT", True)
     queue_path = tmp_path / "pending_comments.json"
     pub_time = datetime(2026, 12, 20, 12, 0, tzinfo=timezone.utc)
 
@@ -834,7 +837,8 @@ def test_unique_non_repeating_first_comments_across_consecutive_videos(tmp_path:
     assert "https://www.youtube.com/playlist?list=PL_ES_1" in yt_item["comment_text"]
 
 
-def test_48h_catchup_scan_and_72h_auto_cleanup(tmp_path: Path) -> None:
+def test_48h_catchup_scan_and_72h_auto_cleanup(tmp_path: Path, monkeypatch) -> None:
+    monkeypatch.setattr("engine.comments_queue.ENABLE_YOUTUBE_AUTO_COMMENT", True)
     queue_path = tmp_path / "pending_comments.json"
     hist_path = tmp_path / "history.json"
     now = datetime(2026, 12, 20, 12, 0, tzinfo=timezone.utc)
@@ -961,14 +965,16 @@ def test_hook_intro_stripping_and_thumbnail_anti_repetition(tmp_path: Path) -> N
     )
     assert len(comp_trim.split()) <= 4
 
-    # 3. Thumbnail presets rotate cleanly across designs and render 1920x1080 JPEGs
+    # 3. Thumbnail presets rotate cleanly across designs, track history, and render 1920x1080 JPEGs
     assert len(THUMBNAIL_PRESETS) >= 4
     bg_calls = []
+    hist_file = tmp_path / "recent_thumbnails.json"
 
     class DummyFetcher:
         def fetch_scene_image(self, prompt, out_path, width, height, language="en"):
             bg_calls.append(prompt)
-            Image.new("RGB", (width, height), (35, 30, 26)).save(out_path)
+            n = len(bg_calls)
+            Image.new("RGB", (width, height), (20 + n * 15, 25 + n * 10, 30 + n * 12)).save(out_path)
             return out_path
 
     fetcher = DummyFetcher()
@@ -978,11 +984,12 @@ def test_hook_intro_stripping_and_thumbnail_anti_repetition(tmp_path: Path) -> N
         generate_thumbnail(
             fetcher=fetcher,  # type: ignore[arg-type]
             visual_prompt="Glowing bronze astrolabe inside dark limestone vault",
-            thumbnail_text="IMPOSSIBLE GEAR",
+            thumbnail_text="IT SHOULDN'T EXIST",
             brand_name="Relic Archive",
             language="en",
             out_path=out_jpg,
             variation_seed=idx,
+            history_path=hist_file,
         )
         assert out_jpg.exists()
         with Image.open(out_jpg) as im:
@@ -991,6 +998,11 @@ def test_hook_intro_stripping_and_thumbnail_anti_repetition(tmp_path: Path) -> N
 
     assert len(set(bytes_list)) == 4
     assert len(set(bg_calls)) == 4
+    assert hist_file.exists()
+    recorded = json.loads(hist_file.read_text(encoding="utf-8"))
+    assert len(recorded) == 4
+    # Exact same hook text MUST NOT repeat across consecutive thumbnails
+    assert len({r["hook_text"] for r in recorded}) == 4
 
 
 def test_localized_hashtags_block_english_leakage_and_fb_excludes_shorts(tmp_path: Path) -> None:
@@ -1126,6 +1138,55 @@ def test_short_tts_speed_cap_and_atempo_chain() -> None:
     # Chained safely when >2.0
     chain = _build_atempo_chain(2.4)
     assert chain.startswith("atempo=2.0,atempo=")
+
+
+def test_youtube_auto_comment_disabled_and_watermark_filter(tmp_path: Path) -> None:
+    from engine.config import ENABLE_YOUTUBE_AUTO_COMMENT
+
+    assert ENABLE_YOUTUBE_AUTO_COMMENT is False
+    queue_path = tmp_path / "pending_comments.json"
+    pub_time = datetime(2026, 12, 23, 12, 0, tzinfo=timezone.utc)
+
+    # YouTube Long comment is blocked when flag is False
+    assert not enqueue_pending_comment(
+        platform="youtube",
+        language="en",
+        video_id="yt_blocked_1",
+        publish_at_utc=pub_time.isoformat(),
+        topic="Derinkuyu",
+        format_type="medium",
+        queue_path=queue_path,
+    )
+    # Facebook Reel & Long comments continue working normally
+    assert enqueue_pending_comment(
+        platform="facebook",
+        language="en",
+        video_id="fb_ok_1",
+        publish_at_utc=pub_time.isoformat(),
+        topic="Derinkuyu",
+        format_type="short",
+        queue_path=queue_path,
+    )
+    with patch("engine.comments_queue._post_youtube_comment") as mock_yt, patch(
+        "engine.comments_queue._post_facebook_comment"
+    ) as mock_fb:
+        stats = process_pending_comments(
+            queue_path=queue_path,
+            now_utc=pub_time + timedelta(minutes=10),
+        )
+    assert not mock_yt.called
+    assert mock_fb.called
+    assert stats["posted"] == 1
+
+    # Third-party watermarks / National Geographic borders are rejected
+    assert not is_clean_inanimate_hit(
+        {"tags": "ancient temple national geographic yellow border", "imageWidth": 1920, "imageHeight": 1080}
+    )
+    assert not is_clean_inanimate_hit(
+        {"tags": "ancient ruins shutterstock watermark", "imageWidth": 1920, "imageHeight": 1080}
+    )
+    sanitized = sanitize_flux_prompt("Ancient temple natgeo frame watermark")
+    assert "no National Geographic yellow border" in sanitized
 
 
 
