@@ -1027,6 +1027,13 @@
       "format_type": "short",
       "region": "auto",
       "created_at": "2026-12-23T00:02:48.070643+00:00"
+    },
+    {
+      "topic": "The 2,500-Year-Old Subterranean Labyrinth of Hawara",
+      "normalized_topic": "the 2 500 year old subterranean labyrinth of hawara",
+      "format_type": "deep_dive",
+      "region": "auto",
+      "created_at": "2026-12-23T04:03:58.341204+00:00"
     }
   ],
   "videos": [
@@ -4309,6 +4316,118 @@
       "facebook_video_id": "1195626026692861",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-23T19:30:00+00:00"
+    },
+    {
+      "id": "8676cf23-cfd8-4804-8d9a-39341e3837d9",
+      "created_at": "2026-12-23T06:41:57.739987+00:00",
+      "run_id": "20261223_0402_acfb33",
+      "topic": "The 2,500-Year-Old Subterranean Labyrinth of Hawara",
+      "language": "ja",
+      "format_type": "deep_dive",
+      "title": "もし現代の超高層ビルが逆さに地中へ埋まっていたら？ハワラ地下 labyrinthsの謎",
+      "duration_seconds": 2253.96,
+      "youtube_video_id": "QhEKGe5Sfc4",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-23T10:30:00+00:00",
+      "facebook_video_id": "2659577527823884",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-23T10:30:00+00:00"
+    },
+    {
+      "id": "c1d6e99b-8b78-484a-b9b8-18d33c2115cd",
+      "created_at": "2026-12-23T06:44:46.544514+00:00",
+      "run_id": "20261223_0402_acfb33",
+      "topic": "The 2,500-Year-Old Subterranean Labyrinth of Hawara",
+      "language": "ko",
+      "format_type": "deep_dive",
+      "title": "현대 건축가들이 경악한 하와라 미궁의 설계도, 2,500년 전 그들은 무엇을 숨기려 했을까?",
+      "duration_seconds": 2208.79,
+      "youtube_video_id": "FkF4QiI95VM",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-23T11:00:00+00:00",
+      "facebook_video_id": "1177905464641928",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-23T11:00:00+00:00"
+    },
+    {
+      "id": "021ad9ba-d9a3-410c-9577-77d21758d4a2",
+      "created_at": "2026-12-23T06:47:47.486128+00:00",
+      "run_id": "20261223_0402_acfb33",
+      "topic": "The 2,500-Year-Old Subterranean Labyrinth of Hawara",
+      "language": "de",
+      "format_type": "deep_dive",
+      "title": "Das Hawara-Labyrinth: Hatten die Ägypter ein unterirdisches Internet?",
+      "duration_seconds": 2085.98,
+      "youtube_video_id": "xTdxvlcb4Vk",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-23T18:30:00+00:00",
+      "facebook_video_id": "1890204032292366",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-23T18:30:00+00:00"
+    },
+    {
+      "id": "bc94894d-6082-46cc-95a5-fc634d97520c",
+      "created_at": "2026-12-23T06:50:34.381403+00:00",
+      "run_id": "20261223_0402_acfb33",
+      "topic": "The 2,500-Year-Old Subterranean Labyrinth of Hawara",
+      "language": "fr",
+      "format_type": "deep_dive",
+      "title": "Hawara : 3 000 pièces creusées à l'aveugle ou super-ordinateur",
+      "duration_seconds": 1971.22,
+      "youtube_video_id": "ehWvSKGZPts",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-23T19:00:00+00:00",
+      "facebook_video_id": "1181163480948067",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-23T19:00:00+00:00"
+    },
+    {
+      "id": "0e0b50ba-337e-475c-a80c-be29d0f40b69",
+      "created_at": "2026-12-23T06:53:35.364453+00:00",
+      "run_id": "20261223_0402_acfb33",
+      "topic": "The 2,500-Year-Old Subterranean Labyrinth of Hawara",
+      "language": "pt",
+      "format_type": "deep_dive",
+      "title": "O Labirinto Perdido de Hawara: Uma Cidade Subterrânea Esquecida?",
+      "duration_seconds": 2081.16,
+      "youtube_video_id": "TzJfPezuRbE",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-23T23:00:00+00:00",
+      "facebook_video_id": "1661476558522112",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-23T23:00:00+00:00"
+    },
+    {
+      "id": "42b9f5fb-80df-47f8-9bf1-2722b42d0a7f",
+      "created_at": "2026-12-23T06:56:38.477898+00:00",
+      "run_id": "20261223_0402_acfb33",
+      "topic": "The 2,500-Year-Old Subterranean Labyrinth of Hawara",
+      "language": "en",
+      "format_type": "deep_dive",
+      "title": "Egypt’s Forbidden Labyrinth: The 3,000-Room Subterranean Machine",
+      "duration_seconds": 1891.34,
+      "youtube_video_id": "-ZmHTAV-Yxs",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-24T00:30:00+00:00",
+      "facebook_video_id": "1529494639138828",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-24T00:30:00+00:00"
+    },
+    {
+      "id": "132b9c45-eb1f-4cf7-9801-4ae7295e6723",
+      "created_at": "2026-12-23T06:59:40.598642+00:00",
+      "run_id": "20261223_0402_acfb33",
+      "topic": "The 2,500-Year-Old Subterranean Labyrinth of Hawara",
+      "language": "es",
+      "format_type": "deep_dive",
+      "title": "¿Un supercomputador en el laberinto de Hawara? El error de Heródoto",
+      "duration_seconds": 2045.9,
+      "youtube_video_id": "8-SKMQDeJkA",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-24T01:00:00+00:00",
+      "facebook_video_id": "1888881202560589",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-24T01:00:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -6655,7 +6774,25 @@
     "pixabay:9324601",
     "pixabay:10355283",
     "pixabay:2378156",
-    "pixabay:2548784"
+    "pixabay:2548784",
+    "pixabay:2705237",
+    "pixabay:9151034",
+    "pixabay:10622318",
+    "pixabay:3031607",
+    "pixabay:7552587",
+    "pixabay:10436218",
+    "pixabay:8108318",
+    "pixabay:1867436",
+    "pixabay:1018808",
+    "pixabay:6939399",
+    "pixabay:4843936",
+    "pixabay:7176104",
+    "pixabay:346127",
+    "pixabay:2325127",
+    "pixabay:56060",
+    "pixabay:2132899",
+    "pixabay:4979077",
+    "pixabay:1061540"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -7826,6 +7963,14 @@
       "message": "Started 20261223_0002_af9eaa: The 2,000-Year-Old Complex Hydraulic Pipes of the Hanging Gardens of Babylon (short_2/short/all)",
       "metadata": {},
       "created_at": "2026-12-23T00:02:48.074997+00:00"
+    },
+    {
+      "run_id": "20261223_0402_acfb33",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261223_0402_acfb33: The 2,500-Year-Old Subterranean Labyrinth of Hawara (long/deep_dive/all)",
+      "metadata": {},
+      "created_at": "2026-12-23T04:03:58.344805+00:00"
     }
   ],
   "commented_videos": {
@@ -7891,7 +8036,7 @@
     "facebook:2149411522370160": "2026-12-23T00:33:11.421935+00:00",
     "youtube:GNmZuwE1nf8": "2026-12-23T01:02:43.515006+00:00",
     "facebook:4643291272608622": "2026-12-23T01:02:47.093536+00:00",
-    "facebook:935086082960140": "2026-12-23T04:33:02.975367+00:00",
-    "facebook:2068456540492577": "2026-12-23T05:02:47.807760+00:00"
+    "facebook:935086082960140": "2026-12-23T06:59:44.512096+00:00",
+    "facebook:2068456540492577": "2026-12-23T06:59:44.913263+00:00"
   }
 }
