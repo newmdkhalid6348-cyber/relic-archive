@@ -79,5 +79,68 @@
     "publish_at_utc": "2026-12-23T14:30:00+00:00",
     "comment_text": "¿Crees que este nivel de detalle microscópico fue hecho a mano o existía tecnología perdida?",
     "retry_count": 0
+  },
+  {
+    "id": "9238bd2bc05c",
+    "platform": "facebook",
+    "lang": "ja",
+    "video_id": "935086082960140",
+    "publish_at_utc": "2026-12-23T04:30:00+00:00",
+    "comment_text": "空中庭園の揚水機構は、アルキメデス以前にメソポタミアで独自に発明されていたと思いますか？皆さんの考察をぜひコメントで教えてください！",
+    "retry_count": 0
+  },
+  {
+    "id": "a90d13f6aff8",
+    "platform": "facebook",
+    "lang": "ko",
+    "video_id": "2068456540492577",
+    "publish_at_utc": "2026-12-23T05:00:00+00:00",
+    "comment_text": "현대 기계 장치도 없는 고대 메소포타미아에서 어떻게 수십 미터 높이까지 물을 끌어올릴 수 있었을까요? 여러분이 생각하는 고대 배관의 동력은 무엇인가요?",
+    "retry_count": 0
+  },
+  {
+    "id": "620923020ea8",
+    "platform": "facebook",
+    "lang": "de",
+    "video_id": "1697822385072545",
+    "publish_at_utc": "2026-12-23T13:00:00+00:00",
+    "comment_text": "Wenn diese Leitungen tatsächlich 2.000 Jahre alt sind, welche Energiequelle könnte das Wasser damals ohne moderne Pumpen bewegt haben?",
+    "retry_count": 0
+  },
+  {
+    "id": "759fe199b508",
+    "platform": "facebook",
+    "lang": "fr",
+    "video_id": "1757820752433619",
+    "publish_at_utc": "2026-12-23T13:30:00+00:00",
+    "comment_text": "Comment une cité antique a-t-elle pu concevoir une pression hydraulique aussi stable sans électricité ? Vos théories ?",
+    "retry_count": 0
+  },
+  {
+    "id": "90162228482d",
+    "platform": "facebook",
+    "lang": "pt",
+    "video_id": "1207022145013360",
+    "publish_at_utc": "2026-12-23T17:30:00+00:00",
+    "comment_text": "Você acha que esse sistema hidráulico foi criado na Babilônia ou na cidade de Nínive? Comente sua teoria!",
+    "retry_count": 0
+  },
+  {
+    "id": "82f65222e7b8",
+    "platform": "facebook",
+    "lang": "en",
+    "video_id": "1505583775013352",
+    "publish_at_utc": "2026-12-23T19:00:00+00:00",
+    "comment_text": "Did ancient metalworkers possess an unknown method to cast high-pressure bronze screws long before Archimedes?",
+    "retry_count": 0
+  },
+  {
+    "id": "5b9aa5bda449",
+    "platform": "facebook",
+    "lang": "es",
+    "video_id": "1195626026692861",
+    "publish_at_utc": "2026-12-23T19:30:00+00:00",
+    "comment_text": "Si dominaban la presión hidráulica hace 2.000 años, ¿qué otros sistemas 'modernos' estamos ignorando en las ruinas de Mesopotamia?",
+    "retry_count": 0
   }
 ]

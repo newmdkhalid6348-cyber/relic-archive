@@ -1020,6 +1020,13 @@
       "format_type": "short",
       "region": "auto",
       "created_at": "2026-12-22T19:02:59.232165+00:00"
+    },
+    {
+      "topic": "The 2,000-Year-Old Complex Hydraulic Pipes of the Hanging Gardens of Babylon",
+      "normalized_topic": "the 2 000 year old complex hydraulic pipes of the hanging gardens of babylon",
+      "format_type": "short",
+      "region": "auto",
+      "created_at": "2026-12-23T00:02:48.070643+00:00"
     }
   ],
   "videos": [
@@ -4190,6 +4197,118 @@
       "facebook_video_id": "1926711795175273",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-23T14:30:00+00:00"
+    },
+    {
+      "id": "dd337452-c900-460d-ae38-68befcfa9df4",
+      "created_at": "2026-12-23T00:18:36.418505+00:00",
+      "run_id": "20261223_0002_af9eaa",
+      "topic": "The 2,000-Year-Old Complex Hydraulic Pipes of the Hanging Gardens of Babylon",
+      "language": "ja",
+      "format_type": "short",
+      "title": "2000年前の超技術：バビロン空中庭園の揚水パイプとあり得ない水流 第2話/全5回",
+      "duration_seconds": 46.15,
+      "youtube_video_id": "wtKaFmHcdOo",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-23T04:30:00+00:00",
+      "facebook_video_id": "935086082960140",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-23T04:30:00+00:00"
+    },
+    {
+      "id": "7d5d26bd-77f7-4ef5-ad98-cd92f41f4d65",
+      "created_at": "2026-12-23T00:19:29.079596+00:00",
+      "run_id": "20261223_0002_af9eaa",
+      "topic": "The 2,000-Year-Old Complex Hydraulic Pipes of the Hanging Gardens of Babylon",
+      "language": "ko",
+      "format_type": "short",
+      "title": "현대 양수기보다 완벽했던 바빌론 공중정원의 수압 배관 2부/5부",
+      "duration_seconds": 58.58,
+      "youtube_video_id": "2QVliZCIzsQ",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-23T05:00:00+00:00",
+      "facebook_video_id": "2068456540492577",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-23T05:00:00+00:00"
+    },
+    {
+      "id": "44285e2c-1b78-4421-94d8-4776d68893fe",
+      "created_at": "2026-12-23T00:20:28.582028+00:00",
+      "run_id": "20261223_0002_af9eaa",
+      "topic": "The 2,000-Year-Old Complex Hydraulic Pipes of the Hanging Gardens of Babylon",
+      "language": "de",
+      "format_type": "short",
+      "title": "Babylons geheime Wasserleitungen: Antike Hightech? Teil 1/5",
+      "duration_seconds": 42.24,
+      "youtube_video_id": "LFA4agfVRG8",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-23T13:00:00+00:00",
+      "facebook_video_id": "1697822385072545",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-23T13:00:00+00:00"
+    },
+    {
+      "id": "58b78c00-88bd-49a2-8512-983d3d7ddd73",
+      "created_at": "2026-12-23T00:21:08.978060+00:00",
+      "run_id": "20261223_0002_af9eaa",
+      "topic": "The 2,000-Year-Old Complex Hydraulic Pipes of the Hanging Gardens of Babylon",
+      "language": "fr",
+      "format_type": "short",
+      "title": "Jardins de Babylone : Le réseau hydraulique impossible ? Partie 3/5",
+      "duration_seconds": 47.76,
+      "youtube_video_id": "8EDK8_5fytk",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-23T13:30:00+00:00",
+      "facebook_video_id": "1757820752433619",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-23T13:30:00+00:00"
+    },
+    {
+      "id": "ab0bbfd1-cf15-4d7a-99e8-33ef4ea65667",
+      "created_at": "2026-12-23T00:22:08.082338+00:00",
+      "run_id": "20261223_0002_af9eaa",
+      "topic": "The 2,000-Year-Old Complex Hydraulic Pipes of the Hanging Gardens of Babylon",
+      "language": "pt",
+      "format_type": "short",
+      "title": "Tubos da Babilônia: Engenharia Impossível? Parte 1/5",
+      "duration_seconds": 57.55,
+      "youtube_video_id": "17m2vLr6ZCQ",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-23T17:30:00+00:00",
+      "facebook_video_id": "1207022145013360",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-23T17:30:00+00:00"
+    },
+    {
+      "id": "20e25644-8097-4d80-b598-4d5f1678a23f",
+      "created_at": "2026-12-23T00:22:58.178964+00:00",
+      "run_id": "20261223_0002_af9eaa",
+      "topic": "The 2,000-Year-Old Complex Hydraulic Pipes of the Hanging Gardens of Babylon",
+      "language": "en",
+      "format_type": "short",
+      "title": "Babylon's Impossible 2,000-Year Pipes Part 1/5",
+      "duration_seconds": 59.62,
+      "youtube_video_id": "2ML2QeWUlXA",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-23T19:00:00+00:00",
+      "facebook_video_id": "1505583775013352",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-23T19:00:00+00:00"
+    },
+    {
+      "id": "5d10ff5e-cc59-4ad1-bf37-197af762e39a",
+      "created_at": "2026-12-23T00:23:53.204772+00:00",
+      "run_id": "20261223_0002_af9eaa",
+      "topic": "The 2,000-Year-Old Complex Hydraulic Pipes of the Hanging Gardens of Babylon",
+      "language": "es",
+      "format_type": "short",
+      "title": "¿Plomería moderna en Babilonia? Parte 2/5",
+      "duration_seconds": 53.62,
+      "youtube_video_id": "T5ZE7BO8d0w",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-23T19:30:00+00:00",
+      "facebook_video_id": "1195626026692861",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-23T19:30:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -7699,6 +7818,14 @@
       "message": "Started 20261222_1902_399fa3: The 2,400-Year-Old Micro-Woven Pazyryk Carpet (short_1/short/all)",
       "metadata": {},
       "created_at": "2026-12-22T19:02:59.237625+00:00"
+    },
+    {
+      "run_id": "20261223_0002_af9eaa",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261223_0002_af9eaa: The 2,000-Year-Old Complex Hydraulic Pipes of the Hanging Gardens of Babylon (short_2/short/all)",
+      "metadata": {},
+      "created_at": "2026-12-23T00:02:48.074997+00:00"
     }
   ],
   "commented_videos": {
@@ -7759,6 +7886,6 @@
     "youtube:j5RRXjRwI9I": "2026-12-22T23:02:47.619289+00:00",
     "facebook:1524330416560544": "2026-12-22T23:02:49.793416+00:00",
     "facebook:1193896183105388": "2026-12-22T23:32:48.295561+00:00",
-    "facebook:1676704794252753": "2026-12-23T00:02:40.188024+00:00"
+    "facebook:1676704794252753": "2026-12-23T00:02:31.008923+00:00"
   }
 }

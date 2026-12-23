@@ -4600,50 +4600,225 @@
       "youtube_video_id": "OfET4plqpu8",
       "facebook_video_id": "1926711795175273",
       "recorded_at": "2026-12-22T19:20:25.790017+00:00"
+    },
+    {
+      "language": "ja",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The 2,000-Year-Old Complex Hydraulic Pipes of the Hanging Gardens of Babylon",
+      "normalized_title": "2000年前の超技術 バビロン空中庭園の揚水パイプとあり得ない水流 第2話 全5回",
+      "title": "2000年前の超技術：バビロン空中庭園の揚水パイプとあり得ない水流 第2話/全5回",
+      "description": "バビロンの空中庭園を維持したとされる2000年前の複雑な揚水パイプシステム。高さ25メートルの建造物へ大量の水を汲み上げた技術は、アルキメデスの発想すら遡る古代のオーパーツなのか？\n\n現代工学すら驚嘆させる古代バビロニアの水圧制御と密閉青銅パイプの謎に迫ります。第3話の地下遺構解明もお楽しみに！\n\n#バビロン #空中庭園 #古代ミステリー #オーパーツ #歴史の謎",
+      "description_signature": "868869ec3d805900",
+      "hashtags": [
+        "#バビロン",
+        "#空中庭園",
+        "#古代ミステリー",
+        "#オーパーツ",
+        "#歴史の謎"
+      ],
+      "script_hash": "6bd6934418c433b68759f61b8a1b615f4549920b7563f47db2f377d96cef11f5",
+      "series_id": "ja_20261222_1907",
+      "episode_num": 2,
+      "publish_date_bdt": "2026-12-23",
+      "publish_at_utc": "2026-12-23T04:30:00+00:00",
+      "youtube_video_id": "wtKaFmHcdOo",
+      "facebook_video_id": "935086082960140",
+      "recorded_at": "2026-12-23T00:18:36.414351+00:00"
+    },
+    {
+      "language": "ko",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The 2,000-Year-Old Complex Hydraulic Pipes of the Hanging Gardens of Babylon",
+      "normalized_title": "현대 양수기보다 완벽했던 바빌론 공중정원의 수압 배관 2부 5부",
+      "title": "현대 양수기보다 완벽했던 바빌론 공중정원의 수압 배관 2부/5부",
+      "description": "현대 빌딩의 급수 시스템과 다를 바 없는 2,000년 전 바빌론 공중정원의 고도 배관 기술. 고대인들은 과연 어떤 동력으로 이 거대한 수압을 통제했을까요? 렐릭 아카이브에서 잃어버린 고대 공학의 진실을 추적합니다.\n\n#바빌론공중정원 #고대유물 #오버테크놀로지 #고대건축 #렐릭아카이브",
+      "description_signature": "daebf92dc497dba9",
+      "hashtags": [
+        "#바빌론공중정원",
+        "#고대유물",
+        "#오버테크놀로지",
+        "#고대건축",
+        "#렐릭아카이브"
+      ],
+      "script_hash": "ba6c030c580f699ee4e2a7ed84e93ad4cdd444503c9436c79c3f76e094290639",
+      "series_id": "ko_20261222_1910",
+      "episode_num": 2,
+      "publish_date_bdt": "2026-12-23",
+      "publish_at_utc": "2026-12-23T05:00:00+00:00",
+      "youtube_video_id": "2QVliZCIzsQ",
+      "facebook_video_id": "2068456540492577",
+      "recorded_at": "2026-12-23T00:19:29.075572+00:00"
+    },
+    {
+      "language": "de",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The 2,000-Year-Old Complex Hydraulic Pipes of the Hanging Gardens of Babylon",
+      "normalized_title": "babylons geheime wasserleitungen antike hightech teil 1 5",
+      "title": "Babylons geheime Wasserleitungen: Antike Hightech? Teil 1/5",
+      "description": "Die Hängenden Gärten von Babylon gelten als Weltwunder, doch wie gelangte das Wasser in luftige Höhen? Archäologen stoßen auf komplexe, 2.000 Jahre alte Hydrauliksysteme, die physikalisch unmöglich erscheinen.\n\nWar dies das Werk eines verlorenen Ingenieurgenies oder existierte eine heute vergessene Technologie? Wir untersuchen die verborgenen Rohrleitungen und ihre rätselhafte Präzision. Teil 1 beleuchtet den Startpunkt dieser archäologischen Anomalie.\n\n#Babylon #VerloreneTechnologie #ArchäologieRätsel #AntikeWeltwunder #RelicArchive",
+      "description_signature": "603a9d5ec73508dd",
+      "hashtags": [
+        "#Babylon",
+        "#VerloreneTechnologie",
+        "#ArchäologieRätsel",
+        "#AntikeWeltwunder",
+        "#RelicArchive"
+      ],
+      "script_hash": "e13348236d8f19959c3f1316bfb4f4d0d213a35e37d339e2ba6c1a6affb0822b",
+      "series_id": "de_20261223_0002",
+      "episode_num": 1,
+      "publish_date_bdt": "2026-12-23",
+      "publish_at_utc": "2026-12-23T13:00:00+00:00",
+      "youtube_video_id": "LFA4agfVRG8",
+      "facebook_video_id": "1697822385072545",
+      "recorded_at": "2026-12-23T00:20:28.577630+00:00"
+    },
+    {
+      "language": "fr",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The 2,000-Year-Old Complex Hydraulic Pipes of the Hanging Gardens of Babylon",
+      "normalized_title": "jardins de babylone le réseau hydraulique impossible partie 3 5",
+      "title": "Jardins de Babylone : Le réseau hydraulique impossible ? Partie 3/5",
+      "description": "Et si le système d'irrigation des légendaires jardins suspendus surpassait nos technologies modernes ? Plongeons dans le secret oublié de ces conduits hydrauliques bicentenaires qui défient l'histoire.\n\nExplorez avec nous les mystères de l'archéologie interdite et des civilisations perdues à travers cette série exclusive.\n\n#Babylone #ArcheologieInterdite #MerveillesDuMonde #HydrauliqueAntique #RelicArchive",
+      "description_signature": "1c9b6d02871f8f91",
+      "hashtags": [
+        "#Babylone",
+        "#ArcheologieInterdite",
+        "#MerveillesDuMonde",
+        "#HydrauliqueAntique",
+        "#RelicArchive"
+      ],
+      "script_hash": "afff6d6269d1a660481de843c21f1072e88a1825314d6d9fe763ef636bde7d92",
+      "series_id": "fr_20261222_0010",
+      "episode_num": 3,
+      "publish_date_bdt": "2026-12-23",
+      "publish_at_utc": "2026-12-23T13:30:00+00:00",
+      "youtube_video_id": "8EDK8_5fytk",
+      "facebook_video_id": "1757820752433619",
+      "recorded_at": "2026-12-23T00:21:08.974113+00:00"
+    },
+    {
+      "language": "pt",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The 2,000-Year-Old Complex Hydraulic Pipes of the Hanging Gardens of Babylon",
+      "normalized_title": "tubos da babilônia engenharia impossível parte 1 5",
+      "title": "Tubos da Babilônia: Engenharia Impossível? Parte 1/5",
+      "description": "E se os Jardins Suspensos da Babilônia escondessem um segredo tecnológico capaz de reescrever a história da hidráulica? Entenda como tubulações complexas desafiaram as leis da física antiga.\n\nInvestigue os mistérios da arqueologia proibida nesta minissérie de 5 partes sobre as megaestruturas hidráulicas do passado.\n\n#Babilônia #ArqueologiaProibida #JardinsSuspensos #HistóriaAntiga #TecnologiaPerdida",
+      "description_signature": "ec5f6635148cb659",
+      "hashtags": [
+        "#Babilônia",
+        "#ArqueologiaProibida",
+        "#JardinsSuspensos",
+        "#HistóriaAntiga",
+        "#TecnologiaPerdida"
+      ],
+      "script_hash": "c7731e909e9aae11a3637d9db14f50b07b346be32b6b88ff32d41617471f393a",
+      "series_id": "pt_20261223_0013",
+      "episode_num": 1,
+      "publish_date_bdt": "2026-12-23",
+      "publish_at_utc": "2026-12-23T17:30:00+00:00",
+      "youtube_video_id": "17m2vLr6ZCQ",
+      "facebook_video_id": "1207022145013360",
+      "recorded_at": "2026-12-23T00:22:08.078394+00:00"
+    },
+    {
+      "language": "en",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The 2,000-Year-Old Complex Hydraulic Pipes of the Hanging Gardens of Babylon",
+      "normalized_title": "babylon s impossible 2 000 year pipes part 1 5",
+      "title": "Babylon's Impossible 2,000-Year Pipes Part 1/5",
+      "description": "What if modern skyscraper plumbing was actually invented over two thousand years ago? Deep beneath ancient Mesopotamia lies a lost hydraulic network engineered to defy gravity itself.\n\nExplore how thousands of gallons of water were pumped up towering stone structures long before the Industrial Revolution, raising questions about forgotten ancient blueprints.\n\n#AncientEngineering #HangingGardens #Babylon #LostTechnology #AncientMysteries",
+      "description_signature": "ce5b02a70232b49b",
+      "hashtags": [
+        "#AncientEngineering",
+        "#HangingGardens",
+        "#Babylon",
+        "#LostTechnology",
+        "#AncientMysteries"
+      ],
+      "script_hash": "247eca8bc8f100f9e2fc8c80fa45bc41fa68cb7774fc109ad7abe4b1a11ecc62",
+      "series_id": "en_20261223_0002",
+      "episode_num": 1,
+      "publish_date_bdt": "2026-12-24",
+      "publish_at_utc": "2026-12-23T19:00:00+00:00",
+      "youtube_video_id": "2ML2QeWUlXA",
+      "facebook_video_id": "1505583775013352",
+      "recorded_at": "2026-12-23T00:22:58.174442+00:00"
+    },
+    {
+      "language": "es",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The 2,000-Year-Old Complex Hydraulic Pipes of the Hanging Gardens of Babylon",
+      "normalized_title": "plomería moderna en babilonia parte 2 5",
+      "title": "¿Plomería moderna en Babilonia? Parte 2/5",
+      "description": "El sistema hidráulico de los Jardines Colgantes de Babilonia desafía toda lógica histórica. ¿Cómo lograron elevar toneladas de agua sin electricidad ni motores modernos? Descubre el secreto de las tuberías que humillaron a la ingeniería romana mil años antes de su existencia.\n\n#Babilonia #IngenieriaAntigua #Misterios #Arqueologia #RelicArchive",
+      "description_signature": "47a2a33653646a20",
+      "hashtags": [
+        "#Babilonia",
+        "#IngenieriaAntigua",
+        "#Misterios",
+        "#Arqueologia",
+        "#RelicArchive"
+      ],
+      "script_hash": "7bc8cbe456e510d9547f42906c365f326be6b2b67336b2334ed72bcfaf95505c",
+      "series_id": "es_20261222_1902",
+      "episode_num": 2,
+      "publish_date_bdt": "2026-12-24",
+      "publish_at_utc": "2026-12-23T19:30:00+00:00",
+      "youtube_video_id": "T5ZE7BO8d0w",
+      "facebook_video_id": "1195626026692861",
+      "recorded_at": "2026-12-23T00:23:53.200672+00:00"
     }
   ],
   "series_state": {
     "fr": {
       "series_id": "fr_20261222_0010",
-      "episode": 2,
+      "episode": 3,
       "theme": "The 2,200-Year-Old Complex Zinc Distillation Process of Ancient India's Zawar Mines",
-      "updated_at": "2026-12-22T19:17:20.827638+00:00"
+      "updated_at": "2026-12-23T00:21:08.974125+00:00"
     },
     "es": {
       "series_id": "es_20261222_1902",
-      "episode": 1,
+      "episode": 2,
       "theme": "The 2,400-Year-Old Micro-Woven Pazyryk Carpet",
-      "updated_at": "2026-12-22T19:20:25.790027+00:00"
+      "updated_at": "2026-12-23T00:23:53.200684+00:00"
     },
     "pt": {
-      "series_id": "pt_20261220_1752",
-      "episode": 5,
-      "theme": "The 1,700-Year-Old Mysterious Gold-Ruby Color-Changing Lycurgus Cage Cup",
-      "updated_at": "2026-12-22T19:18:22.110239+00:00"
+      "series_id": "pt_20261223_0013",
+      "episode": 1,
+      "theme": "The 2,000-Year-Old Complex Hydraulic Pipes of the Hanging Gardens of Babylon",
+      "updated_at": "2026-12-23T00:22:08.078407+00:00"
     },
     "en": {
-      "series_id": "en_20261220_1749",
-      "episode": 5,
-      "theme": "The 1,700-Year-Old Mysterious Gold-Ruby Color-Changing Lycurgus Cage Cup",
-      "updated_at": "2026-12-22T19:19:26.355341+00:00"
+      "series_id": "en_20261223_0002",
+      "episode": 1,
+      "theme": "The 2,000-Year-Old Complex Hydraulic Pipes of the Hanging Gardens of Babylon",
+      "updated_at": "2026-12-23T00:22:58.174455+00:00"
     },
     "ja": {
       "series_id": "ja_20261222_1907",
-      "episode": 1,
+      "episode": 2,
       "theme": "The 2,400-Year-Old Micro-Woven Pazyryk Carpet",
-      "updated_at": "2026-12-22T19:14:19.658886+00:00"
+      "updated_at": "2026-12-23T00:18:36.414365+00:00"
     },
     "ko": {
       "series_id": "ko_20261222_1910",
-      "episode": 1,
+      "episode": 2,
       "theme": "The 2,400-Year-Old Micro-Woven Pazyryk Carpet",
-      "updated_at": "2026-12-22T19:15:20.110337+00:00"
+      "updated_at": "2026-12-23T00:19:29.075592+00:00"
     },
     "de": {
-      "series_id": "de_20261220_1749",
-      "episode": 5,
-      "theme": "The 1,700-Year-Old Mysterious Gold-Ruby Color-Changing Lycurgus Cage Cup",
-      "updated_at": "2026-12-22T19:16:24.182268+00:00"
+      "series_id": "de_20261223_0002",
+      "episode": 1,
+      "theme": "The 2,000-Year-Old Complex Hydraulic Pipes of the Hanging Gardens of Babylon",
+      "updated_at": "2026-12-23T00:20:28.577643+00:00"
     }
   }
 }
