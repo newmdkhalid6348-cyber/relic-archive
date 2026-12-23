@@ -1,38 +1,11 @@
 [
   {
-    "id": "82f65222e7b8",
-    "platform": "facebook",
-    "lang": "en",
-    "video_id": "1505583775013352",
-    "publish_at_utc": "2026-12-23T19:00:00+00:00",
-    "comment_text": "Did ancient metalworkers possess an unknown method to cast high-pressure bronze screws long before Archimedes?",
-    "retry_count": 0
-  },
-  {
     "id": "5b9aa5bda449",
     "platform": "facebook",
     "lang": "es",
     "video_id": "1195626026692861",
     "publish_at_utc": "2026-12-23T19:30:00+00:00",
     "comment_text": "Si dominaban la presión hidráulica hace 2.000 años, ¿qué otros sistemas 'modernos' estamos ignorando en las ruinas de Mesopotamia?",
-    "retry_count": 0
-  },
-  {
-    "id": "0a2db3651251",
-    "platform": "youtube",
-    "lang": "fr",
-    "video_id": "ehWvSKGZPts",
-    "publish_at_utc": "2026-12-23T19:00:00Z",
-    "comment_text": "Pensez-vous que ce réseau de 3 000 salles servait à stocker des archives perdues ou à alimenter un mécanisme hydraulique secret ?\nExplorez l'archive intégrale des documentaires ici :\nhttps://www.youtube.com/playlist?list=PLbYRkgsbeXzE",
-    "retry_count": 0
-  },
-  {
-    "id": "ef485a435dee",
-    "platform": "facebook",
-    "lang": "fr",
-    "video_id": "1181163480948067",
-    "publish_at_utc": "2026-12-23T19:00:00+00:00",
-    "comment_text": "Pensez-vous que ce réseau de 3 000 salles servait à stocker des archives perdues ou à alimenter un mécanisme hydraulique secret ?",
     "retry_count": 0
   },
   {
