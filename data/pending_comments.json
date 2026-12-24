@@ -1,1 +1,65 @@
-[]
+[
+  {
+    "id": "73b76df1e01f",
+    "platform": "facebook",
+    "lang": "ja",
+    "video_id": "2714694248993081",
+    "publish_at_utc": "2026-12-24T10:30:00+00:00",
+    "comment_text": "3000年前に隕石鉄を加工・融合させる技術があったとすれば、当時の社会には私たちが想像する以上の『科学者集団』が存在していたのでしょうか？あなたの考察を聞かせてください。",
+    "retry_count": 0
+  },
+  {
+    "id": "e6868dbbcb21",
+    "platform": "facebook",
+    "lang": "ko",
+    "video_id": "1123127417352715",
+    "publish_at_utc": "2026-12-24T11:00:00+00:00",
+    "comment_text": "약 3,000년 전 청동기인들이 황금과 나란히 놓일 만큼 귀하게 여겼던 비예나의 운석 철 유물, 여러분은 고대인들이 이 금속이 하늘에서 왔다는 사실을 알고 제작했다고 생각하시나요?",
+    "retry_count": 0
+  },
+  {
+    "id": "3fe49ab50ef4",
+    "platform": "facebook",
+    "lang": "de",
+    "video_id": "1647067246584204",
+    "publish_at_utc": "2026-12-24T18:30:00+00:00",
+    "comment_text": "Wie konnten Menschen vor 3.000 Jahren Eisen aus Meteoriten so präzise verarbeiten, obwohl die dafür nötigen Schmelzöfen offiziell erst Jahrtausende später erfunden wurden?",
+    "retry_count": 0
+  },
+  {
+    "id": "8afd4278fe70",
+    "platform": "facebook",
+    "lang": "fr",
+    "video_id": "1139462522464813",
+    "publish_at_utc": "2026-12-24T19:00:00+00:00",
+    "comment_text": "Pensez-vous que le fer météoritique de Villena était forgé comme un objet magique venu des étoiles, ou maîtrisait-on déjà une métallurgie oubliée ?",
+    "retry_count": 0
+  },
+  {
+    "id": "4b9dbe076584",
+    "platform": "facebook",
+    "lang": "pt",
+    "video_id": "1645482753930988",
+    "publish_at_utc": "2026-12-24T23:00:00+00:00",
+    "comment_text": "Se o ferro meteorítico exigia um calor extremo para ser moldado, como artesãos de 3.000 anos atrás conseguiram trabalhar esse metal cósmico sem a tecnologia moderna?",
+    "retry_count": 0
+  },
+  {
+    "id": "bfd6c186e117",
+    "platform": "facebook",
+    "lang": "en",
+    "video_id": "1654448453153592",
+    "publish_at_utc": "2026-12-25T00:30:00+00:00",
+    "comment_text": "If Bronze Age smiths lacked atmospheric flight, how did they source and shape pristine meteoritic iron with such flawless precision?",
+    "retry_count": 0
+  },
+  {
+    "id": "e24c81349b8e",
+    "platform": "facebook",
+    "lang": "es",
+    "video_id": "1238466225420682",
+    "publish_at_utc": "2026-12-25T01:00:00+00:00",
+    "comment_text": "¿Crees que el conocimiento para trabajar hierro meteorítico fue un legado de una civilización anterior o un descubrimiento puramente accidental?",
+    "retry_count": 0
+  }
+]

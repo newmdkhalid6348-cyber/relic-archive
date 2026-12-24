@@ -1,0 +1,44 @@
+[
+  {
+    "ts_utc": "2026-12-24T04:07:14.044376+00:00",
+    "language": "de",
+    "theme": "obsidian_gold_center",
+    "bg_hash": "17ba550a91547c9d",
+    "hook_text": "METEORITEN-GOLD AUS DER BRONZEZEIT"
+  },
+  {
+    "ts_utc": "2026-12-24T04:07:48.467570+00:00",
+    "language": "es",
+    "theme": "cobalt_myth_center",
+    "bg_hash": "76e5c3b5e9ebd115",
+    "hook_text": "HIERRO DEL ESPACIO"
+  },
+  {
+    "ts_utc": "2026-12-24T04:09:38.590210+00:00",
+    "language": "en",
+    "theme": "crimson_amber_center",
+    "bg_hash": "8468b7ecc371e40e",
+    "hook_text": "FROM THE STARS"
+  },
+  {
+    "ts_utc": "2026-12-24T04:26:34.737954+00:00",
+    "language": "fr",
+    "theme": "crimson_amber_center",
+    "bg_hash": "3e79070294a2ca55",
+    "hook_text": "FER SPATIAL INTERDIT"
+  },
+  {
+    "ts_utc": "2026-12-24T04:33:42.639634+00:00",
+    "language": "ja",
+    "theme": "obsidian_gold_center",
+    "bg_hash": "227e94300e9f22bb",
+    "hook_text": "禁断の隕石鉄"
+  },
+  {
+    "ts_utc": "2026-12-24T04:48:10.895164+00:00",
+    "language": "ko",
+    "theme": "cobalt_myth_center",
+    "bg_hash": "fa32eb60ad3c3112",
+    "hook_text": "청동기 속 우주철"
+  }
+]
