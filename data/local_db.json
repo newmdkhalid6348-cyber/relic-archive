@@ -1041,6 +1041,13 @@
       "format_type": "medium",
       "region": "auto",
       "created_at": "2026-12-24T04:02:58.736457+00:00"
+    },
+    {
+      "topic": "The 2,200-Year-Old High-Pressure Reverse-Siphon Aqueduct of Pergamon",
+      "normalized_topic": "the 2 200 year old high pressure reverse siphon aqueduct of pergamon",
+      "format_type": "short",
+      "region": "auto",
+      "created_at": "2026-12-24T19:02:39.306456+00:00"
     }
   ],
   "videos": [
@@ -4547,6 +4554,118 @@
       "facebook_video_id": "1238466225420682",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-25T01:00:00+00:00"
+    },
+    {
+      "id": "c700f36e-1cad-4f7b-addf-fa0fa3816dc2",
+      "created_at": "2026-12-24T19:13:07.005518+00:00",
+      "run_id": "20261224_1902_be2114",
+      "topic": "The 2,200-Year-Old High-Pressure Reverse-Siphon Aqueduct of Pergamon",
+      "language": "ja",
+      "format_type": "short",
+      "title": "もし現代の水道管が2200年前に存在したら？ペルガモンの超高圧サイフォン 第3話/全5回",
+      "duration_seconds": 53.28,
+      "youtube_video_id": "xY_hQv__k7M",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-24T23:30:00+00:00",
+      "facebook_video_id": "1028886403099598",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-24T23:30:00+00:00"
+    },
+    {
+      "id": "aa1efd7a-f3af-452a-b96f-351916a6cffc",
+      "created_at": "2026-12-24T19:14:01.700200+00:00",
+      "run_id": "20261224_1902_be2114",
+      "topic": "The 2,200-Year-Old High-Pressure Reverse-Siphon Aqueduct of Pergamon",
+      "language": "ko",
+      "format_type": "short",
+      "title": "현대 고층빌딩 가압펌프도 울고 갈 2,200년전 페르가몬의 수압 기술 3부/5부",
+      "duration_seconds": 77.95,
+      "youtube_video_id": "F1Qc5bsokgA",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-25T00:00:00+00:00",
+      "facebook_video_id": "1487058093533956",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-25T00:00:00+00:00"
+    },
+    {
+      "id": "c3cbf308-6eb1-427b-8cc4-081e77e0dbfd",
+      "created_at": "2026-12-24T19:14:57.733535+00:00",
+      "run_id": "20261224_1902_be2114",
+      "topic": "The 2,200-Year-Old High-Pressure Reverse-Siphon Aqueduct of Pergamon",
+      "language": "de",
+      "format_type": "short",
+      "title": "Pergamons antiker Hochdruck-Düker: Technik-Wunder? Teil 2/5",
+      "duration_seconds": 42.0,
+      "youtube_video_id": "OB3LnZ1r2nY",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-25T08:00:00+00:00",
+      "facebook_video_id": "1699626718423586",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-25T08:00:00+00:00"
+    },
+    {
+      "id": "e4048ebe-31f7-4630-b0e5-1f236b12fae4",
+      "created_at": "2026-12-24T19:15:49.655588+00:00",
+      "run_id": "20261224_1902_be2114",
+      "topic": "The 2,200-Year-Old High-Pressure Reverse-Siphon Aqueduct of Pergamon",
+      "language": "fr",
+      "format_type": "short",
+      "title": "Le siphon secret de Pergame | Partie 4/5",
+      "duration_seconds": 47.14,
+      "youtube_video_id": "R69hpOVBQt0",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-25T08:30:00+00:00",
+      "facebook_video_id": "1088242934290330",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-25T08:30:00+00:00"
+    },
+    {
+      "id": "d24f39a8-2b7c-44c2-9fd5-b0c896e3695a",
+      "created_at": "2026-12-24T19:16:50.724010+00:00",
+      "run_id": "20261224_1902_be2114",
+      "topic": "The 2,200-Year-Old High-Pressure Reverse-Siphon Aqueduct of Pergamon",
+      "language": "pt",
+      "format_type": "short",
+      "title": "Pressão Impossível em Pérgamo? Parte 2/5",
+      "duration_seconds": 37.13,
+      "youtube_video_id": "8i8TyZpMelc",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-25T12:30:00+00:00",
+      "facebook_video_id": "1085453351263174",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-25T12:30:00+00:00"
+    },
+    {
+      "id": "1b7147b1-d83a-4c65-b344-5775344ae8ec",
+      "created_at": "2026-12-24T19:17:45.810833+00:00",
+      "run_id": "20261224_1902_be2114",
+      "topic": "The 2,200-Year-Old High-Pressure Reverse-Siphon Aqueduct of Pergamon",
+      "language": "en",
+      "format_type": "short",
+      "title": "Ancient Tech Outsmarted Rome: Pergamon Siphon Part 2/5",
+      "duration_seconds": 56.86,
+      "youtube_video_id": "rhkPDmNaVVE",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-25T14:00:00+00:00",
+      "facebook_video_id": "1536708781982024",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-25T14:00:00+00:00"
+    },
+    {
+      "id": "83b4e508-6db9-4fe8-9f3b-c742e45828ec",
+      "created_at": "2026-12-24T19:18:52.954556+00:00",
+      "run_id": "20261224_1902_be2114",
+      "topic": "The 2,200-Year-Old High-Pressure Reverse-Siphon Aqueduct of Pergamon",
+      "language": "es",
+      "format_type": "short",
+      "title": "¿Presión letal en Pérgamo sin bombas? Parte 3/5",
+      "duration_seconds": 51.65,
+      "youtube_video_id": "HqmwOicVObQ",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-25T14:30:00+00:00",
+      "facebook_video_id": "2658995394601078",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-25T14:30:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -6930,7 +7049,8 @@
     "pixabay:626549",
     "pixabay:5739138",
     "pixabay:2011373",
-    "pixabay:365226"
+    "pixabay:365226",
+    "pixabay:1678927"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -8117,6 +8237,14 @@
       "message": "Started 20261224_0402_19788c: The 3,000-Year-Old Meteoritic Iron and Gold Treasure of Villena (long/medium/all)",
       "metadata": {},
       "created_at": "2026-12-24T04:02:58.740212+00:00"
+    },
+    {
+      "run_id": "20261224_1902_be2114",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261224_1902_be2114: The 2,200-Year-Old High-Pressure Reverse-Siphon Aqueduct of Pergamon (short_1/short/all)",
+      "metadata": {},
+      "created_at": "2026-12-24T19:02:39.310249+00:00"
     }
   ],
   "commented_videos": {
@@ -8204,6 +8332,6 @@
     "facebook:2714694248993081": "2026-12-24T10:32:49.912579+00:00",
     "facebook:1123127417352715": "2026-12-24T11:03:03.573625+00:00",
     "facebook:1647067246584204": "2026-12-24T18:32:50.629359+00:00",
-    "facebook:1139462522464813": "2026-12-24T19:02:45.506550+00:00"
+    "facebook:1139462522464813": "2026-12-24T19:02:19.298980+00:00"
   }
 }

@@ -5125,50 +5125,225 @@
       "youtube_video_id": "NjNZXvfLrOU",
       "facebook_video_id": "1238466225420682",
       "recorded_at": "2026-12-24T05:08:26.428616+00:00"
+    },
+    {
+      "language": "ja",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 2,200-Year-Old High-Pressure Reverse-Siphon Aqueduct of Pergamon",
+      "normalized_title": "もし現代の水道管が2200年前に存在したら ペルガモンの超高圧サイフォン 第3話 全5回",
+      "title": "もし現代の水道管が2200年前に存在したら？ペルガモンの超高圧サイフォン 第3話/全5回",
+      "description": "もし現代の土木技術を超える高圧水路が2200年前に存在していたとしたら？古代ペルガモン王国が隠し持っていた、水圧の限界を突破する逆サイフォン機構の謎に迫ります。\n\n失われた超古代技術の真相を紐解く短編ドキュメンタリー。チャンネル登録とコメント欄でのご意見をお待ちしています。\n\n#レリックアーカイブ #オーパーツ #古代技術 #ペルガモン #失われた文明",
+      "description_signature": "8e7b6a79f927f9cf",
+      "hashtags": [
+        "#レリックアーカイブ",
+        "#オーパーツ",
+        "#古代技術",
+        "#ペルガモン",
+        "#失われた文明"
+      ],
+      "script_hash": "59586fc4d9fee1f474d8435963b6849cba0d278332bbbc64a6be1b636cc553a8",
+      "series_id": "ja_20261222_1907",
+      "episode_num": 3,
+      "publish_date_bdt": "2026-12-25",
+      "publish_at_utc": "2026-12-24T23:30:00+00:00",
+      "youtube_video_id": "xY_hQv__k7M",
+      "facebook_video_id": "1028886403099598",
+      "recorded_at": "2026-12-24T19:13:07.002194+00:00"
+    },
+    {
+      "language": "ko",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 2,200-Year-Old High-Pressure Reverse-Siphon Aqueduct of Pergamon",
+      "normalized_title": "현대 고층빌딩 가압펌프도 울고 갈 2 200년전 페르가몬의 수압 기술 3부 5부",
+      "title": "현대 고층빌딩 가압펌프도 울고 갈 2,200년전 페르가몬의 수압 기술 3부/5부",
+      "description": "현대 공학도 풀기 힘든 수압 역사이펀의 진실을 파헤칩니다. 2,200년 전 페르가몬 고대인들이 중력을 거슬러 물을 끌어올릴 수 있었던 비밀은 과연 무엇일까요?\n\n#고대수도교 #페르가몬 #오버테크놀로지 #잃어버린문명 #유물아카이브",
+      "description_signature": "e029a127f72aaf20",
+      "hashtags": [
+        "#고대수도교",
+        "#페르가몬",
+        "#오버테크놀로지",
+        "#잃어버린문명",
+        "#유물아카이브"
+      ],
+      "script_hash": "510a58d07d5870e86b62eb7bdb797e89a41fdce4a6a04c00731aa89ee3848c19",
+      "series_id": "ko_20261222_1910",
+      "episode_num": 3,
+      "publish_date_bdt": "2026-12-25",
+      "publish_at_utc": "2026-12-25T00:00:00+00:00",
+      "youtube_video_id": "F1Qc5bsokgA",
+      "facebook_video_id": "1487058093533956",
+      "recorded_at": "2026-12-24T19:14:01.695272+00:00"
+    },
+    {
+      "language": "de",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 2,200-Year-Old High-Pressure Reverse-Siphon Aqueduct of Pergamon",
+      "normalized_title": "pergamons antiker hochdruck düker technik wunder teil 2 5",
+      "title": "Pergamons antiker Hochdruck-Düker: Technik-Wunder? Teil 2/5",
+      "description": "Was moderne Ingenieure vor ein unlösbares Rätsel stellt, bauten die antiken Baumeister von Pergamon vor über zwei Jahrtausenden mit purem Stein und Blei. Wie überwand dieses Hochdruck-Wassersystem gigantische Schluchten ohne moderne Pumpen? Tauche ein in die verbotene Archäologie antiker Megaprojekte.\n\n#Pergamon #VerboteneArchäologie #AntikeTechnik #RelicArchive #Megalithen",
+      "description_signature": "6b684e3989f4712d",
+      "hashtags": [
+        "#Pergamon",
+        "#VerboteneArchäologie",
+        "#AntikeTechnik",
+        "#RelicArchive",
+        "#Megalithen"
+      ],
+      "script_hash": "9247cb2ef295b29f2ba1352604bc78be58fe931253ca1a9322567ee4bbdb5e5b",
+      "series_id": "de_20261223_0002",
+      "episode_num": 2,
+      "publish_date_bdt": "2026-12-25",
+      "publish_at_utc": "2026-12-25T08:00:00+00:00",
+      "youtube_video_id": "OB3LnZ1r2nY",
+      "facebook_video_id": "1699626718423586",
+      "recorded_at": "2026-12-24T19:14:57.730032+00:00"
+    },
+    {
+      "language": "fr",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 2,200-Year-Old High-Pressure Reverse-Siphon Aqueduct of Pergamon",
+      "normalized_title": "le siphon secret de pergame partie 4 5",
+      "title": "Le siphon secret de Pergame | Partie 4/5",
+      "description": "Comment la cité antique de Pergame a-t-elle réussi à acheminer de l'eau sous une pression de 20 bars sans les technologies modernes ? Ce siphon inversé de 37 kilomètres défie toutes les règles de l'archéologie classique.\n\nDécouvrez la technologie hydraulique oubliée des Grecs qui a devancé l'ingénierie moderne de plus de deux millénaires.\n\n#Pergame #Archeologie #HistoireAntique #MysteresDuPasse #RelicArchive",
+      "description_signature": "9b1e999680245580",
+      "hashtags": [
+        "#Pergame",
+        "#Archeologie",
+        "#HistoireAntique",
+        "#MysteresDuPasse",
+        "#RelicArchive"
+      ],
+      "script_hash": "07db3b25980c2c4b87a028e9fcb62fa9f97ea3d8355922457f8365049fb36a0b",
+      "series_id": "fr_20261222_0010",
+      "episode_num": 4,
+      "publish_date_bdt": "2026-12-25",
+      "publish_at_utc": "2026-12-25T08:30:00+00:00",
+      "youtube_video_id": "R69hpOVBQt0",
+      "facebook_video_id": "1088242934290330",
+      "recorded_at": "2026-12-24T19:15:49.652080+00:00"
+    },
+    {
+      "language": "pt",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 2,200-Year-Old High-Pressure Reverse-Siphon Aqueduct of Pergamon",
+      "normalized_title": "pressão impossível em pérgamo parte 2 5",
+      "title": "Pressão Impossível em Pérgamo? Parte 2/5",
+      "description": "Como uma civilização antiga conseguiu bombear água por vales profundos sem nenhuma bomba moderna? Descubra o mistério esquecido da engenharia hidráulica de Pérgamo que desafia a física atual. Deixe sua opinião nos comentários!\n\n#AquedutoPergamo #ArqueologiaProibida #EngenhariaAntiga #MisteriosDaHistoria #RelicArchive",
+      "description_signature": "50ecaae8a436a0be",
+      "hashtags": [
+        "#AquedutoPergamo",
+        "#ArqueologiaProibida",
+        "#EngenhariaAntiga",
+        "#MisteriosDaHistoria",
+        "#RelicArchive"
+      ],
+      "script_hash": "50419a50fff564f79bdac91831838a87831e75a05b3decf95c4f84f7c619bc58",
+      "series_id": "pt_20261223_0013",
+      "episode_num": 2,
+      "publish_date_bdt": "2026-12-25",
+      "publish_at_utc": "2026-12-25T12:30:00+00:00",
+      "youtube_video_id": "8i8TyZpMelc",
+      "facebook_video_id": "1085453351263174",
+      "recorded_at": "2026-12-24T19:16:50.720357+00:00"
+    },
+    {
+      "language": "en",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 2,200-Year-Old High-Pressure Reverse-Siphon Aqueduct of Pergamon",
+      "normalized_title": "ancient tech outsmarted rome pergamon siphon part 2 5",
+      "title": "Ancient Tech Outsmarted Rome: Pergamon Siphon Part 2/5",
+      "description": "Long before Roman aqueducts stretched across Europe, the Hellenistic engineers of Pergamon achieved a feat of fluid dynamics that defies historical logic. To span a deep valley, they forged a massive high-pressure reverse-siphon system capable of handling 20 atmospheres of water pressure—double that of modern residential plumbing.\n\nHow did ancient metallurgists cast and seal thousands of heavy pipe sections to withstand thousands of pounds of bursting force without modern machinery? Explore the lost hydraulic secrets of the ancient world in Part 2 of our mini-series.\n\n#Pergamon #AncientEnginee",
+      "description_signature": "22c5df12d7853e8a",
+      "hashtags": [
+        "#Pergamon",
+        "#AncientEngineering",
+        "#ForbiddenHistory",
+        "#LostTechnology",
+        "#AncientMysteries"
+      ],
+      "script_hash": "8b6f0c2b6fe93c057de42ee54c5bf61b8ff7c35cd4a44f7b6445a60cb151fe41",
+      "series_id": "en_20261223_0002",
+      "episode_num": 2,
+      "publish_date_bdt": "2026-12-25",
+      "publish_at_utc": "2026-12-25T14:00:00+00:00",
+      "youtube_video_id": "rhkPDmNaVVE",
+      "facebook_video_id": "1536708781982024",
+      "recorded_at": "2026-12-24T19:17:45.807188+00:00"
+    },
+    {
+      "language": "es",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 2,200-Year-Old High-Pressure Reverse-Siphon Aqueduct of Pergamon",
+      "normalized_title": "presión letal en pérgamo sin bombas parte 3 5",
+      "title": "¿Presión letal en Pérgamo sin bombas? Parte 3/5",
+      "description": "Exploramos el increíble acueducto de sifón invertido de Pérgamo y su ingeniería de alta presión hace 2.200 años. ¿Cómo lograron bombear agua cuesta arriba desafiando toda lógica clásica?\n\n#Pérgamo #ArqueologíaProhibida #IngenieríaAntigua #RelicArchive #MisteriosDeLaHistoria",
+      "description_signature": "6f7341c6c8dae6b8",
+      "hashtags": [
+        "#Pérgamo",
+        "#ArqueologíaProhibida",
+        "#IngenieríaAntigua",
+        "#RelicArchive",
+        "#MisteriosDeLaHistoria"
+      ],
+      "script_hash": "3271c0ff8c0e0123d3a8fbf2ec666d3671acb21996a079e6443f9069ed9e9fdf",
+      "series_id": "es_20261222_1902",
+      "episode_num": 3,
+      "publish_date_bdt": "2026-12-25",
+      "publish_at_utc": "2026-12-25T14:30:00+00:00",
+      "youtube_video_id": "HqmwOicVObQ",
+      "facebook_video_id": "2658995394601078",
+      "recorded_at": "2026-12-24T19:18:52.950994+00:00"
     }
   ],
   "series_state": {
     "fr": {
       "series_id": "fr_20261222_0010",
-      "episode": 3,
+      "episode": 4,
       "theme": "The 2,200-Year-Old Complex Zinc Distillation Process of Ancient India's Zawar Mines",
-      "updated_at": "2026-12-23T00:21:08.974125+00:00"
+      "updated_at": "2026-12-24T19:15:49.652089+00:00"
     },
     "es": {
       "series_id": "es_20261222_1902",
-      "episode": 2,
+      "episode": 3,
       "theme": "The 2,400-Year-Old Micro-Woven Pazyryk Carpet",
-      "updated_at": "2026-12-23T00:23:53.200684+00:00"
+      "updated_at": "2026-12-24T19:18:52.951002+00:00"
     },
     "pt": {
       "series_id": "pt_20261223_0013",
-      "episode": 1,
+      "episode": 2,
       "theme": "The 2,000-Year-Old Complex Hydraulic Pipes of the Hanging Gardens of Babylon",
-      "updated_at": "2026-12-23T00:22:08.078407+00:00"
+      "updated_at": "2026-12-24T19:16:50.720365+00:00"
     },
     "en": {
       "series_id": "en_20261223_0002",
-      "episode": 1,
+      "episode": 2,
       "theme": "The 2,000-Year-Old Complex Hydraulic Pipes of the Hanging Gardens of Babylon",
-      "updated_at": "2026-12-23T00:22:58.174455+00:00"
+      "updated_at": "2026-12-24T19:17:45.807196+00:00"
     },
     "ja": {
       "series_id": "ja_20261222_1907",
-      "episode": 2,
+      "episode": 3,
       "theme": "The 2,400-Year-Old Micro-Woven Pazyryk Carpet",
-      "updated_at": "2026-12-23T00:18:36.414365+00:00"
+      "updated_at": "2026-12-24T19:13:07.002200+00:00"
     },
     "ko": {
       "series_id": "ko_20261222_1910",
-      "episode": 2,
+      "episode": 3,
       "theme": "The 2,400-Year-Old Micro-Woven Pazyryk Carpet",
-      "updated_at": "2026-12-23T00:19:29.075592+00:00"
+      "updated_at": "2026-12-24T19:14:01.695283+00:00"
     },
     "de": {
       "series_id": "de_20261223_0002",
-      "episode": 1,
+      "episode": 2,
       "theme": "The 2,000-Year-Old Complex Hydraulic Pipes of the Hanging Gardens of Babylon",
-      "updated_at": "2026-12-23T00:20:28.577643+00:00"
+      "updated_at": "2026-12-24T19:14:57.730040+00:00"
     }
   }
 }
