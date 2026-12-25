@@ -1062,6 +1062,13 @@
       "format_type": "medium",
       "region": "auto",
       "created_at": "2026-12-25T04:02:55.247269+00:00"
+    },
+    {
+      "topic": "The 1,800-Year-Old Mysterious Gold-Inlaid Bronze Hands of the Saalburg Roman Fort",
+      "normalized_topic": "the 1 800 year old mysterious gold inlaid bronze hands of the saalburg roman fort",
+      "format_type": "short",
+      "region": "auto",
+      "created_at": "2026-12-25T19:02:52.139770+00:00"
     }
   ],
   "videos": [
@@ -4904,6 +4911,118 @@
       "facebook_video_id": "2265318521081805",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-26T01:00:00+00:00"
+    },
+    {
+      "id": "f0736d79-f9c2-4eff-9b05-9fc17f078d67",
+      "created_at": "2026-12-25T19:15:42.582250+00:00",
+      "run_id": "20261225_1902_b52a12",
+      "topic": "The 1,800-Year-Old Mysterious Gold-Inlaid Bronze Hands of the Saalburg Roman Fort",
+      "language": "ja",
+      "format_type": "short",
+      "title": "もし古代ローマに義手が？ザールブルクの黄金象嵌ブロンズ手 第5話/全5回",
+      "duration_seconds": 44.06,
+      "youtube_video_id": "dyg7Wx2GsJM",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-25T23:30:00+00:00",
+      "facebook_video_id": "1211525364550188",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-25T23:30:00+00:00"
+    },
+    {
+      "id": "f4831a33-b6e0-4949-a7bb-64d517076c5c",
+      "created_at": "2026-12-25T19:17:02.690956+00:00",
+      "run_id": "20261225_1902_b52a12",
+      "topic": "The 1,800-Year-Old Mysterious Gold-Inlaid Bronze Hands of the Saalburg Roman Fort",
+      "language": "ko",
+      "format_type": "short",
+      "title": "로마 군단이 숨긴 1,800년 전 황금 청동손, 그 정체는? 5부/5부",
+      "duration_seconds": 53.42,
+      "youtube_video_id": "YxaHk4llGhc",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-26T00:00:00+00:00",
+      "facebook_video_id": "1200687392519127",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-26T00:00:00+00:00"
+    },
+    {
+      "id": "7ef75e2e-133e-4676-8f9f-be8489f95323",
+      "created_at": "2026-12-25T19:17:59.345199+00:00",
+      "run_id": "20261225_1902_b52a12",
+      "topic": "The 1,800-Year-Old Mysterious Gold-Inlaid Bronze Hands of the Saalburg Roman Fort",
+      "language": "de",
+      "format_type": "short",
+      "title": "Saalburg-Bronzehände: Antike Platine aus Gold? Teil 4/5",
+      "duration_seconds": 56.86,
+      "youtube_video_id": "ZewRGJfbW48",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-26T08:00:00+00:00",
+      "facebook_video_id": "2125721091718415",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-26T08:00:00+00:00"
+    },
+    {
+      "id": "9cbb2774-91cf-474e-8af5-0df8294a8c17",
+      "created_at": "2026-12-25T19:19:03.218658+00:00",
+      "run_id": "20261225_1902_b52a12",
+      "topic": "The 1,800-Year-Old Mysterious Gold-Inlaid Bronze Hands of the Saalburg Roman Fort",
+      "language": "fr",
+      "format_type": "short",
+      "title": "Mains d'or romaines : Une prothèse ou un rituel ? Partie 1/5",
+      "duration_seconds": 45.91,
+      "youtube_video_id": "ok_Xo9f_83w",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-26T08:30:00+00:00",
+      "facebook_video_id": "29639841062343656",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-26T08:30:00+00:00"
+    },
+    {
+      "id": "58222061-6850-426b-a1cc-2132a390a2e3",
+      "created_at": "2026-12-25T19:19:55.208117+00:00",
+      "run_id": "20261225_1902_b52a12",
+      "topic": "The 1,800-Year-Old Mysterious Gold-Inlaid Bronze Hands of the Saalburg Roman Fort",
+      "language": "pt",
+      "format_type": "short",
+      "title": "Mãos de Bronze Romanas Ocultam Tecnologia? Parte 4/5",
+      "duration_seconds": 55.61,
+      "youtube_video_id": "VFi604tWwRk",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-26T12:30:00+00:00",
+      "facebook_video_id": "1200858989119711",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-26T12:30:00+00:00"
+    },
+    {
+      "id": "29f4fc1b-778c-463b-810c-0c796180de21",
+      "created_at": "2026-12-25T19:20:58.197244+00:00",
+      "run_id": "20261225_1902_b52a12",
+      "topic": "The 1,800-Year-Old Mysterious Gold-Inlaid Bronze Hands of the Saalburg Roman Fort",
+      "language": "en",
+      "format_type": "short",
+      "title": "Rome’s Impossible Gold Hands Part 4/5",
+      "duration_seconds": 53.16,
+      "youtube_video_id": "vRFId_7WJLU",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-26T14:00:00+00:00",
+      "facebook_video_id": "1504111675197041",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-26T14:00:00+00:00"
+    },
+    {
+      "id": "70a2f148-d4c2-4f92-a706-89f46ecd313c",
+      "created_at": "2026-12-25T19:22:10.288659+00:00",
+      "run_id": "20261225_1902_b52a12",
+      "topic": "The 1,800-Year-Old Mysterious Gold-Inlaid Bronze Hands of the Saalburg Roman Fort",
+      "language": "es",
+      "format_type": "short",
+      "title": "¿Circuitos en Roma? El enigma de Saalburg Parte 5/5",
+      "duration_seconds": 56.45,
+      "youtube_video_id": "r07X6yI18pQ",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-26T14:30:00+00:00",
+      "facebook_video_id": "1514008954261718",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-26T14:30:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -8530,6 +8649,14 @@
       "message": "Started 20261225_0402_7970a6: The 2,500-Year-Old Micro-Granulated Gold Jewelry of Etruscan Masters (long/medium/all)",
       "metadata": {},
       "created_at": "2026-12-25T04:02:55.253125+00:00"
+    },
+    {
+      "run_id": "20261225_1902_b52a12",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261225_1902_b52a12: The 1,800-Year-Old Mysterious Gold-Inlaid Bronze Hands of the Saalburg Roman Fort (short_1/short/all)",
+      "metadata": {},
+      "created_at": "2026-12-25T19:02:52.144802+00:00"
     }
   ],
   "commented_videos": {
@@ -8636,7 +8763,7 @@
     "facebook:2658995394601078": "2026-12-25T14:32:45.400065+00:00",
     "facebook:2211611523054480": "2026-12-25T17:32:42.162272+00:00",
     "facebook:1159626286851412": "2026-12-25T18:32:48.731456+00:00",
-    "facebook:1745275616959302": "2026-12-25T19:02:43.440066+00:00",
-    "facebook:1494949712750435": "2026-12-25T19:02:43.875434+00:00"
+    "facebook:1745275616959302": "2026-12-25T19:02:27.023153+00:00",
+    "facebook:1494949712750435": "2026-12-25T19:02:30.155444+00:00"
   }
 }

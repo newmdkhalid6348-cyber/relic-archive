@@ -5650,50 +5650,225 @@
       "youtube_video_id": "8D_4IGiXPxw",
       "facebook_video_id": "2265318521081805",
       "recorded_at": "2026-12-25T05:39:09.531412+00:00"
+    },
+    {
+      "language": "ja",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 1,800-Year-Old Mysterious Gold-Inlaid Bronze Hands of the Saalburg Roman Fort",
+      "normalized_title": "もし古代ローマに義手が ザールブルクの黄金象嵌ブロンズ手 第5話 全5回",
+      "title": "もし古代ローマに義手が？ザールブルクの黄金象嵌ブロンズ手 第5話/全5回",
+      "description": "ザールブルクローマ要塞から出土した1800年前の黄金象嵌が施された謎のブロンズ手。古代ローマの医療技術や儀式を覆す、この精巧な金属製アーティファクトの正体に迫ります。\n\n#レリックアーカイブ #ザールブルク要塞 #古代ローマの謎 #オーパーツ #失われた技術",
+      "description_signature": "8bd7e5e76b874fd3",
+      "hashtags": [
+        "#レリックアーカイブ",
+        "#ザールブルク要塞",
+        "#古代ローマの謎",
+        "#オーパーツ",
+        "#失われた技術"
+      ],
+      "script_hash": "c47264b23e4f8c94027443ade93546fec37a42240940e16d783dd39a2d638419",
+      "series_id": "ja_20261222_1907",
+      "episode_num": 5,
+      "publish_date_bdt": "2026-12-26",
+      "publish_at_utc": "2026-12-25T23:30:00+00:00",
+      "youtube_video_id": "dyg7Wx2GsJM",
+      "facebook_video_id": "1211525364550188",
+      "recorded_at": "2026-12-25T19:15:42.577520+00:00"
+    },
+    {
+      "language": "ko",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 1,800-Year-Old Mysterious Gold-Inlaid Bronze Hands of the Saalburg Roman Fort",
+      "normalized_title": "로마 군단이 숨긴 1 800년 전 황금 청동손 그 정체는 5부 5부",
+      "title": "로마 군단이 숨긴 1,800년 전 황금 청동손, 그 정체는? 5부/5부",
+      "description": "1,800년 전 잘블루크 로마 요새에서 출토된 황금 상감 청동손의 놀라운 비밀을 파헤칩니다. 고대 로마인들은 과연 이 정교한 유물로 무엇을 하려던 것일까요? 지금 바로 유물 아카이브에서 확인하세요.\n\n#잘블루크 #로마유물 #고대미스터리 #오버파츠 #오파츠",
+      "description_signature": "0d9f0d6663f13ab9",
+      "hashtags": [
+        "#잘블루크",
+        "#로마유물",
+        "#고대미스터리",
+        "#오버파츠",
+        "#오파츠"
+      ],
+      "script_hash": "cde1d38dffb62a0193629ddcf58e1724bd205898d251c1289dd2f8f907eb1fc3",
+      "series_id": "ko_20261222_1910",
+      "episode_num": 5,
+      "publish_date_bdt": "2026-12-26",
+      "publish_at_utc": "2026-12-26T00:00:00+00:00",
+      "youtube_video_id": "YxaHk4llGhc",
+      "facebook_video_id": "1200687392519127",
+      "recorded_at": "2026-12-25T19:17:02.686363+00:00"
+    },
+    {
+      "language": "de",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 1,800-Year-Old Mysterious Gold-Inlaid Bronze Hands of the Saalburg Roman Fort",
+      "normalized_title": "saalburg bronzehände antike platine aus gold teil 4 5",
+      "title": "Saalburg-Bronzehände: Antike Platine aus Gold? Teil 4/5",
+      "description": "Im Römerkastell Saalburg entdeckte man rätselhafte Bronzehände mit hauchdünnen Goldtauschierungen. Handelt es sich um ein mystisches Kultobjekt oder das Relikt einer vergessenen antiken Ingenieurskunst?\n\nDie präzise Verarbeitung wirft bis heute Fragen auf. Erfahre im vierten Teil unserer Serie die verblüffenden Details hinter diesem Limes-Fundstück.\n\n#Saalburg #Römer #Archäologie #Rätsel #RelicArchive",
+      "description_signature": "b6410053c6b14da1",
+      "hashtags": [
+        "#Saalburg",
+        "#Römer",
+        "#Archäologie",
+        "#Rätsel",
+        "#RelicArchive"
+      ],
+      "script_hash": "e2a45c4a880ca3c952f91bdfcee6816273d532e12dceee18d754b80fc73b5dc9",
+      "series_id": "de_20261223_0002",
+      "episode_num": 4,
+      "publish_date_bdt": "2026-12-26",
+      "publish_at_utc": "2026-12-26T08:00:00+00:00",
+      "youtube_video_id": "ZewRGJfbW48",
+      "facebook_video_id": "2125721091718415",
+      "recorded_at": "2026-12-25T19:17:59.340497+00:00"
+    },
+    {
+      "language": "fr",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 1,800-Year-Old Mysterious Gold-Inlaid Bronze Hands of the Saalburg Roman Fort",
+      "normalized_title": "mains d or romaines une prothèse ou un rituel partie 1 5",
+      "title": "Mains d'or romaines : Une prothèse ou un rituel ? Partie 1/5",
+      "description": "Et si les ingénieurs romains maîtrisaient déjà des prothèses bioniques il y a 1 800 ans ? Découvrons le mystère fascinant des mains en bronze incrustées d'or du fort de Saalburg.\n\nPlongez au cœur des artefacts oubliés et des technologies interdites de l'Antiquité.\n\n#ArcheologieInterdite #MystereAntique #RomeAntique #OOPArt #RelicArchive",
+      "description_signature": "35fc10ef789853c4",
+      "hashtags": [
+        "#ArcheologieInterdite",
+        "#MystereAntique",
+        "#RomeAntique",
+        "#OOPArt",
+        "#RelicArchive"
+      ],
+      "script_hash": "f1546013e871bdaea752d4cd26b1f13be4e552bdedf5bb8556f8439a8c6bb23d",
+      "series_id": "fr_20261225_1908",
+      "episode_num": 1,
+      "publish_date_bdt": "2026-12-26",
+      "publish_at_utc": "2026-12-26T08:30:00+00:00",
+      "youtube_video_id": "ok_Xo9f_83w",
+      "facebook_video_id": "29639841062343656",
+      "recorded_at": "2026-12-25T19:19:03.213567+00:00"
+    },
+    {
+      "language": "pt",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 1,800-Year-Old Mysterious Gold-Inlaid Bronze Hands of the Saalburg Roman Fort",
+      "normalized_title": "mãos de bronze romanas ocultam tecnologia parte 4 5",
+      "title": "Mãos de Bronze Romanas Ocultam Tecnologia? Parte 4/5",
+      "description": "E se os romanos possuíssem ferramentas de precisão milimétrica comparáveis à alta tecnologia moderna? Descubra o mistério por trás das enigmáticas mãos de bronze incrustadas de ouro encontradas no forte de Saalburg, uma peça que desafia tudo o que sabemos sobre a metalurgia antiga.\n\nContinue explorando os segredos mais profundos da arqueologia proibida na nossa série exclusiva de artefatos misteriosos.\n\n#MaosDeSaalburg #ArqueologiaProibida #MisteriosAntigos #RelicArchive #AntiguidadeOculta",
+      "description_signature": "5006ea1a9d5f89ae",
+      "hashtags": [
+        "#MaosDeSaalburg",
+        "#ArqueologiaProibida",
+        "#MisteriosAntigos",
+        "#RelicArchive",
+        "#AntiguidadeOculta"
+      ],
+      "script_hash": "5cd9b9b50359c5bae583c2fa7c894274e15663b4f044ff55e37863c0ee592392",
+      "series_id": "pt_20261223_0013",
+      "episode_num": 4,
+      "publish_date_bdt": "2026-12-26",
+      "publish_at_utc": "2026-12-26T12:30:00+00:00",
+      "youtube_video_id": "VFi604tWwRk",
+      "facebook_video_id": "1200858989119711",
+      "recorded_at": "2026-12-25T19:19:55.203350+00:00"
+    },
+    {
+      "language": "en",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 1,800-Year-Old Mysterious Gold-Inlaid Bronze Hands of the Saalburg Roman Fort",
+      "normalized_title": "rome s impossible gold hands part 4 5",
+      "title": "Rome’s Impossible Gold Hands Part 4/5",
+      "description": "Unearthed at the Saalburg Roman Fort in Germany, these 1,800-year-old bronze hands feature intricate gold inlays crafted with astonishing precision. Modern analysis reveals micro-grooves and mechanical socket joints that mirror modern automated engineering, far defying typical Roman metalworking techniques.\n\nWere these hands mere ceremonial relics, or the surviving limbs of a lost Roman mechanical automaton? Explore the unexplained craftsmanship that continues to baffle historians.\n\n#SaalburgHands #AncientTechnology #ForbiddenArchaeology #RomanArtifacts #AncientMysteries",
+      "description_signature": "b4eecb5ae7e6ff6b",
+      "hashtags": [
+        "#SaalburgHands",
+        "#AncientTechnology",
+        "#ForbiddenArchaeology",
+        "#RomanArtifacts",
+        "#AncientMysteries"
+      ],
+      "script_hash": "6bae0dde55424ab2ad6e8bbd80b49ed16fda7f1f2b0f31f5789402861d447294",
+      "series_id": "en_20261223_0002",
+      "episode_num": 4,
+      "publish_date_bdt": "2026-12-26",
+      "publish_at_utc": "2026-12-26T14:00:00+00:00",
+      "youtube_video_id": "vRFId_7WJLU",
+      "facebook_video_id": "1504111675197041",
+      "recorded_at": "2026-12-25T19:20:58.192591+00:00"
+    },
+    {
+      "language": "es",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 1,800-Year-Old Mysterious Gold-Inlaid Bronze Hands of the Saalburg Roman Fort",
+      "normalized_title": "circuitos en roma el enigma de saalburg parte 5 5",
+      "title": "¿Circuitos en Roma? El enigma de Saalburg Parte 5/5",
+      "description": "En el corazón del antiguo fuerte romano de Saalburg se hallaron unas fascinantes manos de bronce talladas con intrincadas incrustaciones de oro puro. Con más de 1.800 años de antigüedad, estas reliquias desafían las explicaciones arqueológicas convencionales debido a su asombrosa precisión artesanal y sus misteriosos patrones metálicos.\n\n¿Se trataba de simples artefactos rituales para cultos esotéricos o representan una metalurgia avanzada cuyo propósito aún intentamos descifrar? Explora los secretos olvidados de las fronteras del Imperio Romano.\n\n#MisteriosDeLaHistoria #ArqueologiaProhibida #",
+      "description_signature": "c842b69042f0fced",
+      "hashtags": [
+        "#MisteriosDeLaHistoria",
+        "#ArqueologiaProhibida",
+        "#ImperioRomano",
+        "#EnigmasAntiguos",
+        "#ReliquiasPerdidas"
+      ],
+      "script_hash": "438a9b3493b02a7cb9ada59e4d21651d9dfa20bf21ee8872dce52b1299d5e0f3",
+      "series_id": "es_20261222_1902",
+      "episode_num": 5,
+      "publish_date_bdt": "2026-12-26",
+      "publish_at_utc": "2026-12-26T14:30:00+00:00",
+      "youtube_video_id": "r07X6yI18pQ",
+      "facebook_video_id": "1514008954261718",
+      "recorded_at": "2026-12-25T19:22:10.283828+00:00"
     }
   ],
   "series_state": {
     "fr": {
-      "series_id": "fr_20261222_0010",
-      "episode": 5,
-      "theme": "The 2,200-Year-Old Complex Zinc Distillation Process of Ancient India's Zawar Mines",
-      "updated_at": "2026-12-25T00:20:36.307313+00:00"
+      "series_id": "fr_20261225_1908",
+      "episode": 1,
+      "theme": "The 1,800-Year-Old Mysterious Gold-Inlaid Bronze Hands of the Saalburg Roman Fort",
+      "updated_at": "2026-12-25T19:19:03.213575+00:00"
     },
     "es": {
       "series_id": "es_20261222_1902",
-      "episode": 4,
+      "episode": 5,
       "theme": "The 2,400-Year-Old Micro-Woven Pazyryk Carpet",
-      "updated_at": "2026-12-25T00:23:51.958195+00:00"
+      "updated_at": "2026-12-25T19:22:10.283835+00:00"
     },
     "pt": {
       "series_id": "pt_20261223_0013",
-      "episode": 3,
+      "episode": 4,
       "theme": "The 2,000-Year-Old Complex Hydraulic Pipes of the Hanging Gardens of Babylon",
-      "updated_at": "2026-12-25T00:21:37.878849+00:00"
+      "updated_at": "2026-12-25T19:19:55.203358+00:00"
     },
     "en": {
       "series_id": "en_20261223_0002",
-      "episode": 3,
+      "episode": 4,
       "theme": "The 2,000-Year-Old Complex Hydraulic Pipes of the Hanging Gardens of Babylon",
-      "updated_at": "2026-12-25T00:22:52.071600+00:00"
+      "updated_at": "2026-12-25T19:20:58.192597+00:00"
     },
     "ja": {
       "series_id": "ja_20261222_1907",
-      "episode": 4,
+      "episode": 5,
       "theme": "The 2,400-Year-Old Micro-Woven Pazyryk Carpet",
-      "updated_at": "2026-12-25T00:17:40.168716+00:00"
+      "updated_at": "2026-12-25T19:15:42.577528+00:00"
     },
     "ko": {
       "series_id": "ko_20261222_1910",
-      "episode": 4,
+      "episode": 5,
       "theme": "The 2,400-Year-Old Micro-Woven Pazyryk Carpet",
-      "updated_at": "2026-12-25T00:18:40.614564+00:00"
+      "updated_at": "2026-12-25T19:17:02.686370+00:00"
     },
     "de": {
       "series_id": "de_20261223_0002",
-      "episode": 3,
+      "episode": 4,
       "theme": "The 2,000-Year-Old Complex Hydraulic Pipes of the Hanging Gardens of Babylon",
-      "updated_at": "2026-12-25T00:19:36.416953+00:00"
+      "updated_at": "2026-12-25T19:17:59.340504+00:00"
     }
   }
 }

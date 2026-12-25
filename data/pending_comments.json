@@ -34,5 +34,68 @@
     "publish_at_utc": "2026-12-26T01:00:00+00:00",
     "comment_text": "¿Crees que los etruscos poseían una técnica perdida de soldadura química, o estamos ante una prueba de tecnología avanzada que la historia oficial prefiere ignorar?",
     "retry_count": 0
+  },
+  {
+    "id": "525125ea543b",
+    "platform": "facebook",
+    "lang": "ja",
+    "video_id": "1211525364550188",
+    "publish_at_utc": "2026-12-25T23:30:00+00:00",
+    "comment_text": "ザールブルクのブロンズ手は医療用具、それとも軍事・宗教的儀式の道具のどちらだと思いますか？皆さんの推測をコメントで教えてください。",
+    "retry_count": 0
+  },
+  {
+    "id": "641c0afe0d52",
+    "platform": "facebook",
+    "lang": "ko",
+    "video_id": "1200687392519127",
+    "publish_at_utc": "2026-12-26T00:00:00+00:00",
+    "comment_text": "로마 군단이 군사 기지에 이런 정교한 청동 손을 은닉한 진짜 이유는 무엇이었을까요? 여러분의 의견을 남겨주세요.",
+    "retry_count": 0
+  },
+  {
+    "id": "8308bdbfec80",
+    "platform": "facebook",
+    "lang": "de",
+    "video_id": "2125721091718415",
+    "publish_at_utc": "2026-12-26T08:00:00+00:00",
+    "comment_text": "Glaubst du, die Goldverzierung diente einem rein religiösen Zweck oder steckte praktische Funktion dahinter?",
+    "retry_count": 0
+  },
+  {
+    "id": "b12f12ac489c",
+    "platform": "facebook",
+    "lang": "fr",
+    "video_id": "29639841062343656",
+    "publish_at_utc": "2026-12-26T08:30:00+00:00",
+    "comment_text": "Pensez-vous qu'il s'agissait d'une prothèse médicale avancée ou d'un objet rituel militaire oublié ?",
+    "retry_count": 0
+  },
+  {
+    "id": "1dd65cdb0b23",
+    "platform": "facebook",
+    "lang": "pt",
+    "video_id": "1200858989119711",
+    "publish_at_utc": "2026-12-26T12:30:00+00:00",
+    "comment_text": "Como os romanos conseguiram encaixar fios de ouro com tanta precisão milimétrica há quase 2 mil anos?",
+    "retry_count": 0
+  },
+  {
+    "id": "3b87814e0029",
+    "platform": "facebook",
+    "lang": "en",
+    "video_id": "1504111675197041",
+    "publish_at_utc": "2026-12-26T14:00:00+00:00",
+    "comment_text": "Do you think these hollow bronze hands were ritual symbols, or part of a lost Roman mechanical automaton?",
+    "retry_count": 0
+  },
+  {
+    "id": "fec9772dbd50",
+    "platform": "facebook",
+    "lang": "es",
+    "video_id": "1514008954261718",
+    "publish_at_utc": "2026-12-26T14:30:00+00:00",
+    "comment_text": "¿Crees que estas manos de bronce con incrustaciones de oro tenían una función meramente ritual o representaban una tecnología olvidada?",
+    "retry_count": 0
   }
 ]
