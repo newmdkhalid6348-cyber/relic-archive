@@ -1,29 +1,11 @@
 [
   {
-    "id": "1a8489351aab",
-    "platform": "facebook",
-    "lang": "en",
-    "video_id": "1745275616959302",
-    "publish_at_utc": "2026-12-25T19:00:00+00:00",
-    "comment_text": "How do you think Han Dynasty artisans carved brittle lodestone without destroying its natural magnetic force?",
-    "retry_count": 0
-  },
-  {
     "id": "91a2958648eb",
     "platform": "facebook",
     "lang": "es",
     "video_id": "2432805110866268",
     "publish_at_utc": "2026-12-25T19:30:00+00:00",
     "comment_text": "¿Crees que la cuchara Sinan era solo para orientarse o un instrumento ceremonial para canalizar fuerzas magnéticas? ¡Comenta tu teoría!",
-    "retry_count": 0
-  },
-  {
-    "id": "056cc4ab6fc6",
-    "platform": "facebook",
-    "lang": "fr",
-    "video_id": "1494949712750435",
-    "publish_at_utc": "2026-12-25T19:00:00+00:00",
-    "comment_text": "Si la soudure microscopique de ces granules était réalisée sans chaleur de fusion, quelle autre méthode de fixation auraient-ils pu employer selon vous ?",
     "retry_count": 0
   },
   {
