@@ -1048,6 +1048,13 @@
       "format_type": "short",
       "region": "auto",
       "created_at": "2026-12-24T19:02:39.306456+00:00"
+    },
+    {
+      "topic": "The 2,000-Year-Old Mysterious Magnetic Lodestone Spoons of Han Dynasty China",
+      "normalized_topic": "the 2 000 year old mysterious magnetic lodestone spoons of han dynasty china",
+      "format_type": "short",
+      "region": "auto",
+      "created_at": "2026-12-25T00:03:03.098842+00:00"
     }
   ],
   "videos": [
@@ -4666,6 +4673,118 @@
       "facebook_video_id": "2658995394601078",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-25T14:30:00+00:00"
+    },
+    {
+      "id": "696de22f-fe47-47d0-91ef-63a8e38a060c",
+      "created_at": "2026-12-25T00:17:40.173780+00:00",
+      "run_id": "20261225_0002_448bc7",
+      "topic": "The 2,000-Year-Old Mysterious Magnetic Lodestone Spoons of Han Dynasty China",
+      "language": "ja",
+      "format_type": "short",
+      "title": "現代のGPSを超える？2000年前の磁石匙「司南」の正体 第4話/全5回",
+      "duration_seconds": 53.64,
+      "youtube_video_id": "UxuUmtPmVcU",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-25T04:30:00+00:00",
+      "facebook_video_id": "1756772156166480",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-25T04:30:00+00:00"
+    },
+    {
+      "id": "d4e89339-b557-415f-94eb-a70eb8170cea",
+      "created_at": "2026-12-25T00:18:40.619590+00:00",
+      "run_id": "20261225_0002_448bc7",
+      "topic": "The 2,000-Year-Old Mysterious Magnetic Lodestone Spoons of Han Dynasty China",
+      "language": "ko",
+      "format_type": "short",
+      "title": "2,000년 전 고대 중국의 정밀 자력 센서, 현대 공학도 놀란 '사남'의 미스터리 4부/5부",
+      "duration_seconds": 62.83,
+      "youtube_video_id": "7U1PmFhTHa4",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-25T05:00:00+00:00",
+      "facebook_video_id": "1685668483255468",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-25T05:00:00+00:00"
+    },
+    {
+      "id": "76c96286-b96a-49eb-9fff-3fa5a84e85bb",
+      "created_at": "2026-12-25T00:19:36.422045+00:00",
+      "run_id": "20261225_0002_448bc7",
+      "topic": "The 2,000-Year-Old Mysterious Magnetic Lodestone Spoons of Han Dynasty China",
+      "language": "de",
+      "format_type": "short",
+      "title": "Han-Dynastie: Kompass-Löffel aus Magnetit? Teil 3/5",
+      "duration_seconds": 48.53,
+      "youtube_video_id": "fxEbLKnN3p4",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-25T13:00:00+00:00",
+      "facebook_video_id": "1014099158016586",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-25T13:00:00+00:00"
+    },
+    {
+      "id": "f09d601b-e7cb-4279-9fa1-26004f5cbd20",
+      "created_at": "2026-12-25T00:20:36.312704+00:00",
+      "run_id": "20261225_0002_448bc7",
+      "topic": "The 2,000-Year-Old Mysterious Magnetic Lodestone Spoons of Han Dynasty China",
+      "language": "fr",
+      "format_type": "short",
+      "title": "Boussoles Han : La magie noire chinoise ? Partie 5/5",
+      "duration_seconds": 46.2,
+      "youtube_video_id": "EUXtSbhHnKw",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-25T13:30:00+00:00",
+      "facebook_video_id": "1160299896841251",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-25T13:30:00+00:00"
+    },
+    {
+      "id": "e1237c78-5c50-423e-8f7c-9b446d5f6c19",
+      "created_at": "2026-12-25T00:21:37.884233+00:00",
+      "run_id": "20261225_0002_448bc7",
+      "topic": "The 2,000-Year-Old Mysterious Magnetic Lodestone Spoons of Han Dynasty China",
+      "language": "pt",
+      "format_type": "short",
+      "title": "O GPS de Pedra da Dinastia Han? Parte 3/5",
+      "duration_seconds": 50.69,
+      "youtube_video_id": "JofnCP5d3WY",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-25T17:30:00+00:00",
+      "facebook_video_id": "2211611523054480",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-25T17:30:00+00:00"
+    },
+    {
+      "id": "671def05-17d1-4214-a2e2-9524c6ba8835",
+      "created_at": "2026-12-25T00:22:52.076887+00:00",
+      "run_id": "20261225_0002_448bc7",
+      "topic": "The 2,000-Year-Old Mysterious Magnetic Lodestone Spoons of Han Dynasty China",
+      "language": "en",
+      "format_type": "short",
+      "title": "Ancient China’s 2,000-Year Magnetic Mystery Part 3/5",
+      "duration_seconds": 59.3,
+      "youtube_video_id": "-bhvK7ZpQTg",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-25T19:00:00+00:00",
+      "facebook_video_id": "1745275616959302",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-25T19:00:00+00:00"
+    },
+    {
+      "id": "af3de746-da5b-465e-be65-a02c64e05661",
+      "created_at": "2026-12-25T00:23:51.963253+00:00",
+      "run_id": "20261225_0002_448bc7",
+      "topic": "The 2,000-Year-Old Mysterious Magnetic Lodestone Spoons of Han Dynasty China",
+      "language": "es",
+      "format_type": "short",
+      "title": "¿GPS magnético en la China antigua? Parte 4/5",
+      "duration_seconds": 50.06,
+      "youtube_video_id": "6BQ5T2wbzT4",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-25T19:30:00+00:00",
+      "facebook_video_id": "2432805110866268",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-25T19:30:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -7050,7 +7169,8 @@
     "pixabay:5739138",
     "pixabay:2011373",
     "pixabay:365226",
-    "pixabay:1678927"
+    "pixabay:1678927",
+    "pixabay:5318837"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -8245,6 +8365,14 @@
       "message": "Started 20261224_1902_be2114: The 2,200-Year-Old High-Pressure Reverse-Siphon Aqueduct of Pergamon (short_1/short/all)",
       "metadata": {},
       "created_at": "2026-12-24T19:02:39.310249+00:00"
+    },
+    {
+      "run_id": "20261225_0002_448bc7",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261225_0002_448bc7: The 2,000-Year-Old Mysterious Magnetic Lodestone Spoons of Han Dynasty China (short_2/short/all)",
+      "metadata": {},
+      "created_at": "2026-12-25T00:03:03.104253+00:00"
     }
   ],
   "commented_videos": {
@@ -8335,6 +8463,6 @@
     "facebook:1139462522464813": "2026-12-24T19:02:19.298980+00:00",
     "facebook:1645482753930988": "2026-12-24T23:02:44.734523+00:00",
     "facebook:1028886403099598": "2026-12-24T23:32:50.760275+00:00",
-    "facebook:1487058093533956": "2026-12-25T00:02:44.701319+00:00"
+    "facebook:1487058093533956": "2026-12-25T00:02:34.217664+00:00"
   }
 }

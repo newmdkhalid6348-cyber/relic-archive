@@ -5300,50 +5300,225 @@
       "youtube_video_id": "HqmwOicVObQ",
       "facebook_video_id": "2658995394601078",
       "recorded_at": "2026-12-24T19:18:52.950994+00:00"
+    },
+    {
+      "language": "ja",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The 2,000-Year-Old Mysterious Magnetic Lodestone Spoons of Han Dynasty China",
+      "normalized_title": "現代のgpsを超える 2000年前の磁石匙 司南 の正体 第4話 全5回",
+      "title": "現代のGPSを超える？2000年前の磁石匙「司南」の正体 第4話/全5回",
+      "description": "漢代の中国で発見された「司南（しなん）」。天然磁石で作られたこの匙は、常に正確な南を指し示しました。現代のコンパスと同じ原理が、なぜ2000年前に完璧な形で完成していたのでしょうか？\n\n#オーパーツ #古代中国 #司南 #ミステリー #失われた技術",
+      "description_signature": "d0c773edf1082d4a",
+      "hashtags": [
+        "#オーパーツ",
+        "#古代中国",
+        "#司南",
+        "#ミステリー",
+        "#失われた技術"
+      ],
+      "script_hash": "38b7b6248c88b69104c286d976d99112dc7e654a4f55026a424129a31b8ce0b3",
+      "series_id": "ja_20261222_1907",
+      "episode_num": 4,
+      "publish_date_bdt": "2026-12-25",
+      "publish_at_utc": "2026-12-25T04:30:00+00:00",
+      "youtube_video_id": "UxuUmtPmVcU",
+      "facebook_video_id": "1756772156166480",
+      "recorded_at": "2026-12-25T00:17:40.168704+00:00"
+    },
+    {
+      "language": "ko",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The 2,000-Year-Old Mysterious Magnetic Lodestone Spoons of Han Dynasty China",
+      "normalized_title": "2 000년 전 고대 중국의 정밀 자력 센서 현대 공학도 놀란 사남 의 미스터리 4부 5부",
+      "title": "2,000년 전 고대 중국의 정밀 자력 센서, 현대 공학도 놀란 '사남'의 미스터리 4부/5부",
+      "description": "만약 2,000년 전 한나라 시대에 현대의 자력 감지기보다 뛰어난 천연 자철석 국자 '사남'이 완성되었다면 어떨까요? 청동 판 위에서 지자기장에 반응하여 방위를 정밀하게 가리키는 이 유물은 고대 가공 기술의 한계를 뛰어넘습니다.\n\n천연 자석을 파손하지 않고 극성을 정렬해 깎아낸 미스터리한 기술의 실체와 잊혀진 고대 지식의 진실을 파헤쳐 봅니다.\n\n#사남 #고대미스터리 #한나라유물 #고대공학 #고대문명",
+      "description_signature": "266f05be5b383cc3",
+      "hashtags": [
+        "#사남",
+        "#고대미스터리",
+        "#한나라유물",
+        "#고대공학",
+        "#고대문명"
+      ],
+      "script_hash": "e4a1719a070fb6132fb24c3f393c37807579d9bfa976a2c3ea99a38a0bfb84b0",
+      "series_id": "ko_20261222_1910",
+      "episode_num": 4,
+      "publish_date_bdt": "2026-12-25",
+      "publish_at_utc": "2026-12-25T05:00:00+00:00",
+      "youtube_video_id": "7U1PmFhTHa4",
+      "facebook_video_id": "1685668483255468",
+      "recorded_at": "2026-12-25T00:18:40.614551+00:00"
+    },
+    {
+      "language": "de",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The 2,000-Year-Old Mysterious Magnetic Lodestone Spoons of Han Dynasty China",
+      "normalized_title": "han dynastie kompass löffel aus magnetit teil 3 5",
+      "title": "Han-Dynastie: Kompass-Löffel aus Magnetit? Teil 3/5",
+      "description": "Was wäre, wenn die Han-Dynastie bereits modernste Magnet-Technologie nutzte, während Europa im Dunkeln tappte? Diese rätselhaften Löffel aus natürlichem Lodestone zeigen astronomisches Wissen, das die antike Physik sprengt. \n\nErlebe faszinierende Einblicke in verbotene Archäologie und vergessene Artefakte, die offizielle Geschichtsbücher komplett umschreiben.\n\n#VerboteneArchäologie #HanDynastie #AntikeGeheimnisse #RelicArchive #RätselhafteArtefakte",
+      "description_signature": "c84f691e0409dbb7",
+      "hashtags": [
+        "#VerboteneArchäologie",
+        "#HanDynastie",
+        "#AntikeGeheimnisse",
+        "#RelicArchive",
+        "#RätselhafteArtefakte"
+      ],
+      "script_hash": "f7e360317a1aac97deb8f822f193a98267613d7da5893335a46048b282f08953",
+      "series_id": "de_20261223_0002",
+      "episode_num": 3,
+      "publish_date_bdt": "2026-12-25",
+      "publish_at_utc": "2026-12-25T13:00:00+00:00",
+      "youtube_video_id": "fxEbLKnN3p4",
+      "facebook_video_id": "1014099158016586",
+      "recorded_at": "2026-12-25T00:19:36.416941+00:00"
+    },
+    {
+      "language": "fr",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The 2,000-Year-Old Mysterious Magnetic Lodestone Spoons of Han Dynasty China",
+      "normalized_title": "boussoles han la magie noire chinoise partie 5 5",
+      "title": "Boussoles Han : La magie noire chinoise ? Partie 5/5",
+      "description": "Et si les anciens Chinois maîtrisaient déjà l'art invisible des forces magnétiques bien avant l'Europe ? Explorons le mystère fascinant de ces cuillères en magnétite de la dynastie Han qui continuent de défier la science moderne.\n\n#RelicArchive #ArcheologieInterdite #ChineAntique #MystereHistorique #BoussoleAncienne",
+      "description_signature": "3e68ec1e944cda40",
+      "hashtags": [
+        "#RelicArchive",
+        "#ArcheologieInterdite",
+        "#ChineAntique",
+        "#MystereHistorique",
+        "#BoussoleAncienne"
+      ],
+      "script_hash": "ffd6984303a114157b4a38d4720f2787fb2298246d1bb82136094040be512148",
+      "series_id": "fr_20261222_0010",
+      "episode_num": 5,
+      "publish_date_bdt": "2026-12-25",
+      "publish_at_utc": "2026-12-25T13:30:00+00:00",
+      "youtube_video_id": "EUXtSbhHnKw",
+      "facebook_video_id": "1160299896841251",
+      "recorded_at": "2026-12-25T00:20:36.307298+00:00"
+    },
+    {
+      "language": "pt",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The 2,000-Year-Old Mysterious Magnetic Lodestone Spoons of Han Dynasty China",
+      "normalized_title": "o gps de pedra da dinastia han parte 3 5",
+      "title": "O GPS de Pedra da Dinastia Han? Parte 3/5",
+      "description": "Descubra o mistério do Si Nan, uma colher magnética de dois mil anos que desafia nossa compreensão sobre a engenharia antiga. Como a Dinastia Han conseguiu tamanha precisão antes da bússola moderna?\n\nExploramos os artefatos que a história oficial não consegue explicar totalmente. Se inscreva para não perder a Parte 4.\n\n#ArqueologiaProibida #ChinaAntiga #MisteriosHistoricos #TecnologiaAncestral #RelicArchive",
+      "description_signature": "1267b863e2438e37",
+      "hashtags": [
+        "#ArqueologiaProibida",
+        "#ChinaAntiga",
+        "#MisteriosHistoricos",
+        "#TecnologiaAncestral",
+        "#RelicArchive"
+      ],
+      "script_hash": "7096e9d8c794957c882db539d94de9f60e0849738edc8d4191b956e9685c615e",
+      "series_id": "pt_20261223_0013",
+      "episode_num": 3,
+      "publish_date_bdt": "2026-12-25",
+      "publish_at_utc": "2026-12-25T17:30:00+00:00",
+      "youtube_video_id": "JofnCP5d3WY",
+      "facebook_video_id": "2211611523054480",
+      "recorded_at": "2026-12-25T00:21:37.878833+00:00"
+    },
+    {
+      "language": "en",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The 2,000-Year-Old Mysterious Magnetic Lodestone Spoons of Han Dynasty China",
+      "normalized_title": "ancient china s 2 000 year magnetic mystery part 3 5",
+      "title": "Ancient China’s 2,000-Year Magnetic Mystery Part 3/5",
+      "description": "Two thousand years before digital navigation, Han Dynasty artisans crafted the Sinan spoon—a directional compass carved entirely out of naturally magnetic lodestone. Balancing delicate spoon shapes on polished bronze plates without losing the stone's magnetic charge remains a mind-bending puzzle for modern materials engineers.\n\nWas this remarkable device created purely for land navigation, or did ancient scholars possess an astonishingly advanced understanding of Earth's unseen electromagnetic energy fields?\n\n#AncientTechnology #HanDynasty #ForbiddenArchaeology #AncientMysteries #RelicArchive",
+      "description_signature": "764e195e91871e78",
+      "hashtags": [
+        "#AncientTechnology",
+        "#HanDynasty",
+        "#ForbiddenArchaeology",
+        "#AncientMysteries",
+        "#RelicArchive"
+      ],
+      "script_hash": "d37af755c0004f12737e28ffe29c75772b4d5698c56ed34568cb8f7f37232c2e",
+      "series_id": "en_20261223_0002",
+      "episode_num": 3,
+      "publish_date_bdt": "2026-12-26",
+      "publish_at_utc": "2026-12-25T19:00:00+00:00",
+      "youtube_video_id": "-bhvK7ZpQTg",
+      "facebook_video_id": "1745275616959302",
+      "recorded_at": "2026-12-25T00:22:52.071588+00:00"
+    },
+    {
+      "language": "es",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The 2,000-Year-Old Mysterious Magnetic Lodestone Spoons of Han Dynasty China",
+      "normalized_title": "gps magnético en la china antigua parte 4 5",
+      "title": "¿GPS magnético en la China antigua? Parte 4/5",
+      "description": "Un recorrido fascinante por la cuchara de magnetita de la Dinastía Han, el misterioso artefacto ancestral que desafía los orígenes de la navegación y la física antigua. Descubre cómo esta reliquia china equilibraba fuerzas magnéticas y cosmología milenios antes de nuestra era.\n\n#CucharaDeMagnetita #ImperioHan #ArqueologiaProhibida #BrujulaAncestral #TecnologiaAntigua",
+      "description_signature": "8e486608e83591b8",
+      "hashtags": [
+        "#CucharaDeMagnetita",
+        "#ImperioHan",
+        "#ArqueologiaProhibida",
+        "#BrujulaAncestral",
+        "#TecnologiaAntigua"
+      ],
+      "script_hash": "269029c786f0b15c59a776587d1f493c02f7287015094b8c84a3529490187555",
+      "series_id": "es_20261222_1902",
+      "episode_num": 4,
+      "publish_date_bdt": "2026-12-26",
+      "publish_at_utc": "2026-12-25T19:30:00+00:00",
+      "youtube_video_id": "6BQ5T2wbzT4",
+      "facebook_video_id": "2432805110866268",
+      "recorded_at": "2026-12-25T00:23:51.958183+00:00"
     }
   ],
   "series_state": {
     "fr": {
       "series_id": "fr_20261222_0010",
-      "episode": 4,
+      "episode": 5,
       "theme": "The 2,200-Year-Old Complex Zinc Distillation Process of Ancient India's Zawar Mines",
-      "updated_at": "2026-12-24T19:15:49.652089+00:00"
+      "updated_at": "2026-12-25T00:20:36.307313+00:00"
     },
     "es": {
       "series_id": "es_20261222_1902",
-      "episode": 3,
+      "episode": 4,
       "theme": "The 2,400-Year-Old Micro-Woven Pazyryk Carpet",
-      "updated_at": "2026-12-24T19:18:52.951002+00:00"
+      "updated_at": "2026-12-25T00:23:51.958195+00:00"
     },
     "pt": {
       "series_id": "pt_20261223_0013",
-      "episode": 2,
+      "episode": 3,
       "theme": "The 2,000-Year-Old Complex Hydraulic Pipes of the Hanging Gardens of Babylon",
-      "updated_at": "2026-12-24T19:16:50.720365+00:00"
+      "updated_at": "2026-12-25T00:21:37.878849+00:00"
     },
     "en": {
       "series_id": "en_20261223_0002",
-      "episode": 2,
+      "episode": 3,
       "theme": "The 2,000-Year-Old Complex Hydraulic Pipes of the Hanging Gardens of Babylon",
-      "updated_at": "2026-12-24T19:17:45.807196+00:00"
+      "updated_at": "2026-12-25T00:22:52.071600+00:00"
     },
     "ja": {
       "series_id": "ja_20261222_1907",
-      "episode": 3,
+      "episode": 4,
       "theme": "The 2,400-Year-Old Micro-Woven Pazyryk Carpet",
-      "updated_at": "2026-12-24T19:13:07.002200+00:00"
+      "updated_at": "2026-12-25T00:17:40.168716+00:00"
     },
     "ko": {
       "series_id": "ko_20261222_1910",
-      "episode": 3,
+      "episode": 4,
       "theme": "The 2,400-Year-Old Micro-Woven Pazyryk Carpet",
-      "updated_at": "2026-12-24T19:14:01.695283+00:00"
+      "updated_at": "2026-12-25T00:18:40.614564+00:00"
     },
     "de": {
       "series_id": "de_20261223_0002",
-      "episode": 2,
+      "episode": 3,
       "theme": "The 2,000-Year-Old Complex Hydraulic Pipes of the Hanging Gardens of Babylon",
-      "updated_at": "2026-12-24T19:14:57.730040+00:00"
+      "updated_at": "2026-12-25T00:19:36.416953+00:00"
     }
   }
 }

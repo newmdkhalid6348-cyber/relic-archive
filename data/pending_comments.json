@@ -61,5 +61,68 @@
     "publish_at_utc": "2026-12-25T14:30:00+00:00",
     "comment_text": "¿Crees que los ingenieros de Pérgamo descubrieron secretos hidráulicos que la Edad Media olvidó por completo?",
     "retry_count": 0
+  },
+  {
+    "id": "969c5871398b",
+    "platform": "facebook",
+    "lang": "ja",
+    "video_id": "1756772156166480",
+    "publish_at_utc": "2026-12-25T04:30:00+00:00",
+    "comment_text": "もしこの技術が当時、世界中に広まっていたら、大航海時代は1000年以上早く訪れていたと思いますか？",
+    "retry_count": 0
+  },
+  {
+    "id": "cbd944ed82bc",
+    "platform": "facebook",
+    "lang": "ko",
+    "video_id": "1685668483255468",
+    "publish_at_utc": "2026-12-25T05:00:00+00:00",
+    "comment_text": "천연 자철석은 작은 충격이나 마찰에도 자력을 쉽게 잃는데, 2,000년 전 한나라인들은 어떻게 자극 손상 없이 이 국자를 정밀하게 깎아냈을까요?",
+    "retry_count": 0
+  },
+  {
+    "id": "40ddde951cda",
+    "platform": "facebook",
+    "lang": "de",
+    "video_id": "1014099158016586",
+    "publish_at_utc": "2026-12-25T13:00:00+00:00",
+    "comment_text": "Glaubst du, diese Magnetlöffel dienten echtem Feng Shui oder verbotener Navigation?",
+    "retry_count": 0
+  },
+  {
+    "id": "4fbcc9e1e9e7",
+    "platform": "facebook",
+    "lang": "fr",
+    "video_id": "1160299896841251",
+    "publish_at_utc": "2026-12-25T13:30:00+00:00",
+    "comment_text": "Comment ces artisans de la dynastie Han ont-ils pu isoler un tel champ magnétique sans aucun outil moderne ?",
+    "retry_count": 0
+  },
+  {
+    "id": "3bb3590b0f17",
+    "platform": "facebook",
+    "lang": "pt",
+    "video_id": "2211611523054480",
+    "publish_at_utc": "2026-12-25T17:30:00+00:00",
+    "comment_text": "Como eles conseguiram polir a magnetita com tanta precisão sem ferramentas modernas? Seria apenas para navegação ou algo mais profundo?",
+    "retry_count": 0
+  },
+  {
+    "id": "1a8489351aab",
+    "platform": "facebook",
+    "lang": "en",
+    "video_id": "1745275616959302",
+    "publish_at_utc": "2026-12-25T19:00:00+00:00",
+    "comment_text": "How do you think Han Dynasty artisans carved brittle lodestone without destroying its natural magnetic force?",
+    "retry_count": 0
+  },
+  {
+    "id": "91a2958648eb",
+    "platform": "facebook",
+    "lang": "es",
+    "video_id": "2432805110866268",
+    "publish_at_utc": "2026-12-25T19:30:00+00:00",
+    "comment_text": "¿Crees que la cuchara Sinan era solo para orientarse o un instrumento ceremonial para canalizar fuerzas magnéticas? ¡Comenta tu teoría!",
+    "retry_count": 0
   }
 ]
