@@ -40,5 +40,47 @@
     "theme": "cobalt_myth_center",
     "bg_hash": "fa32eb60ad3c3112",
     "hook_text": "청동기 속 우주철"
+  },
+  {
+    "ts_utc": "2026-12-25T04:25:34.472848+00:00",
+    "language": "es",
+    "theme": "obsidian_gold_center",
+    "bg_hash": "19beb4642833a45c",
+    "hook_text": "SOLDADURA PROHIBIDA"
+  },
+  {
+    "ts_utc": "2026-12-25T04:28:31.191350+00:00",
+    "language": "de",
+    "theme": "crimson_amber_center",
+    "bg_hash": "c1fbf02318c7ee7f",
+    "hook_text": "UNSICHTBARE KUNST"
+  },
+  {
+    "ts_utc": "2026-12-25T04:48:03.800215+00:00",
+    "language": "fr",
+    "theme": "cobalt_myth_center",
+    "bg_hash": "6ee15d2989236f5a",
+    "hook_text": "SOUDURE IMPOSSIBLE"
+  },
+  {
+    "ts_utc": "2026-12-25T04:52:13.348495+00:00",
+    "language": "pt",
+    "theme": "cobalt_myth_center",
+    "bg_hash": "8c8d633099285ed3",
+    "hook_text": "TECNOLOGIA SEM LENTES"
+  },
+  {
+    "ts_utc": "2026-12-25T05:03:33.475547+00:00",
+    "language": "ja",
+    "theme": "cobalt_myth_center",
+    "bg_hash": "10665d55976c809e",
+    "hook_text": "0.1ミリの衝撃"
+  },
+  {
+    "ts_utc": "2026-12-25T05:13:56.426890+00:00",
+    "language": "ko",
+    "theme": "emerald_bronze_center",
+    "bg_hash": "832c9424c2a74c26",
+    "hook_text": "눈에 보이지 않는 공학"
   }
 ]

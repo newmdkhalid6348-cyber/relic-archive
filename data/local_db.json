@@ -1055,6 +1055,13 @@
       "format_type": "short",
       "region": "auto",
       "created_at": "2026-12-25T00:03:03.098842+00:00"
+    },
+    {
+      "topic": "The 2,500-Year-Old Micro-Granulated Gold Jewelry of Etruscan Masters",
+      "normalized_topic": "the 2 500 year old micro granulated gold jewelry of etruscan masters",
+      "format_type": "medium",
+      "region": "auto",
+      "created_at": "2026-12-25T04:02:55.247269+00:00"
     }
   ],
   "videos": [
@@ -4785,6 +4792,118 @@
       "facebook_video_id": "2432805110866268",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-25T19:30:00+00:00"
+    },
+    {
+      "id": "63cab066-da00-4ac3-a336-dbb2081342bd",
+      "created_at": "2026-12-25T05:30:39.791074+00:00",
+      "run_id": "20261225_0402_7970a6",
+      "topic": "The 2,500-Year-Old Micro-Granulated Gold Jewelry of Etruscan Masters",
+      "language": "ja",
+      "format_type": "medium",
+      "title": "2500年前の「ナノ技術」：なぜ現代の顕微鏡下でも再現できない？エトルリア黄金細工の消失した秘術",
+      "duration_seconds": 671.83,
+      "youtube_video_id": "ZszTgmtVXA0",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-25T10:30:00+00:00",
+      "facebook_video_id": "1910660690126964",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-25T10:30:00+00:00"
+    },
+    {
+      "id": "1a328dee-3b04-4e28-b0fb-1b5ed8a87e5f",
+      "created_at": "2026-12-25T05:32:12.399721+00:00",
+      "run_id": "20261225_0402_7970a6",
+      "topic": "The 2,500-Year-Old Micro-Granulated Gold Jewelry of Etruscan Masters",
+      "language": "ko",
+      "format_type": "medium",
+      "title": "머리카락 10분의 1 두께의 금속 알갱이, 2,500년 전 에트루리아인들은 어떻게 붙였나",
+      "duration_seconds": 696.29,
+      "youtube_video_id": "wHt9pZmwxB4",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-25T11:00:00+00:00",
+      "facebook_video_id": "1173262601953001",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-25T11:00:00+00:00"
+    },
+    {
+      "id": "dea2784a-a0a6-46b2-ad2b-7fc49e018ad3",
+      "created_at": "2026-12-25T05:33:52.347046+00:00",
+      "run_id": "20261225_0402_7970a6",
+      "topic": "The 2,500-Year-Old Micro-Granulated Gold Jewelry of Etruscan Masters",
+      "language": "de",
+      "format_type": "medium",
+      "title": "Etruskisches Mikro-Gold: Selbst Laser scheitern an diesem Rätsel",
+      "duration_seconds": 961.9,
+      "youtube_video_id": "GVIsDAek4ew",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-25T18:30:00+00:00",
+      "facebook_video_id": "1159626286851412",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-25T18:30:00+00:00"
+    },
+    {
+      "id": "f42575f8-ccfc-4d02-8529-ee8a79792cc7",
+      "created_at": "2026-12-25T05:35:11.947686+00:00",
+      "run_id": "20261225_0402_7970a6",
+      "topic": "The 2,500-Year-Old Micro-Granulated Gold Jewelry of Etruscan Masters",
+      "language": "fr",
+      "format_type": "medium",
+      "title": "Bijoux étrusques : La nanotechnologie antique oubliée ?",
+      "duration_seconds": 521.28,
+      "youtube_video_id": "DaEmEyB9p7g",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-25T19:00:00+00:00",
+      "facebook_video_id": "1494949712750435",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-25T19:00:00+00:00"
+    },
+    {
+      "id": "3c0e61b0-e532-4c03-b9c9-9a8ddfce800d",
+      "created_at": "2026-12-25T05:36:44.691739+00:00",
+      "run_id": "20261225_0402_7970a6",
+      "topic": "The 2,500-Year-Old Micro-Granulated Gold Jewelry of Etruscan Masters",
+      "language": "pt",
+      "format_type": "medium",
+      "title": "Joias Etruscas: Como soldaram ouro invisível há 2.500 anos?",
+      "duration_seconds": 740.74,
+      "youtube_video_id": "kxfi-7KyTxA",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-25T23:00:00+00:00",
+      "facebook_video_id": "1180392318079786",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-25T23:00:00+00:00"
+    },
+    {
+      "id": "99fd81eb-0478-4b48-84b0-1359042a3c76",
+      "created_at": "2026-12-25T05:37:54.763040+00:00",
+      "run_id": "20261225_0402_7970a6",
+      "topic": "The 2,500-Year-Old Micro-Granulated Gold Jewelry of Etruscan Masters",
+      "language": "en",
+      "format_type": "medium",
+      "title": "Etruscan Gold Defies Modern Lasers: The 2,500-Year Micro-Secret",
+      "duration_seconds": 578.98,
+      "youtube_video_id": "vbbnJ3C8kc0",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-26T00:30:00+00:00",
+      "facebook_video_id": "920481327794816",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-26T00:30:00+00:00"
+    },
+    {
+      "id": "dc13be07-cf5b-4411-a23f-f160d0f1afa1",
+      "created_at": "2026-12-25T05:39:09.537028+00:00",
+      "run_id": "20261225_0402_7970a6",
+      "topic": "The 2,500-Year-Old Micro-Granulated Gold Jewelry of Etruscan Masters",
+      "language": "es",
+      "format_type": "medium",
+      "title": "¿Nanotecnología etrusca? El oro imposible de hace 25 siglos",
+      "duration_seconds": 530.81,
+      "youtube_video_id": "8D_4IGiXPxw",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-26T01:00:00+00:00",
+      "facebook_video_id": "2265318521081805",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-26T01:00:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -7170,7 +7289,37 @@
     "pixabay:2011373",
     "pixabay:365226",
     "pixabay:1678927",
-    "pixabay:5318837"
+    "pixabay:5318837",
+    "pixabay:2273216",
+    "pixabay:7943963",
+    "pixabay:5188459",
+    "pixabay:9274758",
+    "pixabay:2444657",
+    "pixabay:5858656",
+    "pixabay:2898056",
+    "pixabay:6845499",
+    "pixabay:2499011",
+    "pixabay:1139033",
+    "pixabay:320868",
+    "pixabay:8058943",
+    "pixabay:10190842",
+    "pixabay:1728163",
+    "pixabay:3127102",
+    "pixabay:7784705",
+    "pixabay:7734180",
+    "pixabay:10158241",
+    "pixabay:1633073",
+    "pixabay:7960228",
+    "pixabay:7592227",
+    "pixabay:2071036",
+    "pixabay:10214319",
+    "pixabay:1985097",
+    "pixabay:2847724",
+    "pixabay:1836366",
+    "pixabay:6951012",
+    "pixabay:1329776",
+    "pixabay:693152",
+    "pixabay:736887"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -8373,6 +8522,14 @@
       "message": "Started 20261225_0002_448bc7: The 2,000-Year-Old Mysterious Magnetic Lodestone Spoons of Han Dynasty China (short_2/short/all)",
       "metadata": {},
       "created_at": "2026-12-25T00:03:03.104253+00:00"
+    },
+    {
+      "run_id": "20261225_0402_7970a6",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261225_0402_7970a6: The 2,500-Year-Old Micro-Granulated Gold Jewelry of Etruscan Masters (long/medium/all)",
+      "metadata": {},
+      "created_at": "2026-12-25T04:02:55.253125+00:00"
     }
   ],
   "commented_videos": {
@@ -8466,7 +8623,7 @@
     "facebook:1487058093533956": "2026-12-25T00:02:34.217664+00:00",
     "facebook:1654448453153592": "2026-12-25T00:32:41.903131+00:00",
     "facebook:1238466225420682": "2026-12-25T01:02:48.631389+00:00",
-    "facebook:1756772156166480": "2026-12-25T04:32:46.183783+00:00",
-    "facebook:1685668483255468": "2026-12-25T05:02:41.883004+00:00"
+    "facebook:1756772156166480": "2026-12-25T05:39:15.186109+00:00",
+    "facebook:1685668483255468": "2026-12-25T05:39:15.590846+00:00"
   }
 }

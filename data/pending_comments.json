@@ -88,5 +88,68 @@
     "publish_at_utc": "2026-12-25T19:30:00+00:00",
     "comment_text": "¿Crees que la cuchara Sinan era solo para orientarse o un instrumento ceremonial para canalizar fuerzas magnéticas? ¡Comenta tu teoría!",
     "retry_count": 0
+  },
+  {
+    "id": "3240865210ef",
+    "platform": "facebook",
+    "lang": "ja",
+    "video_id": "1910660690126964",
+    "publish_at_utc": "2026-12-25T10:30:00+00:00",
+    "comment_text": "0.1ミリという極小の金を、熱で溶かしきることなく表面だけを接合させる――。もしこの技術が現代の精密機器製造に応用されていたら、私たちの生活はどう変わっていたと思いますか？",
+    "retry_count": 0
+  },
+  {
+    "id": "0e4b449f0382",
+    "platform": "facebook",
+    "lang": "ko",
+    "video_id": "1173262601953001",
+    "publish_at_utc": "2026-12-25T11:00:00+00:00",
+    "comment_text": "현대의 최첨단 현미경과 레이저 용접 기술로도 재현하기 버거운 이 세공법을, 2,500년 전 고대인들은 과연 어떤 방식으로 완성했을까요? 여러분이 생각하는 그들만의 비밀은 무엇인가요?",
+    "retry_count": 0
+  },
+  {
+    "id": "28f66f7f8643",
+    "platform": "facebook",
+    "lang": "de",
+    "video_id": "1159626286851412",
+    "publish_at_utc": "2026-12-25T18:30:00+00:00",
+    "comment_text": "Wie konnten die Etrusker ohne moderne Mikroskope Goldkügelchen von weniger als einem Millimeter bruchfrei verlöten?",
+    "retry_count": 0
+  },
+  {
+    "id": "056cc4ab6fc6",
+    "platform": "facebook",
+    "lang": "fr",
+    "video_id": "1494949712750435",
+    "publish_at_utc": "2026-12-25T19:00:00+00:00",
+    "comment_text": "Si la soudure microscopique de ces granules était réalisée sans chaleur de fusion, quelle autre méthode de fixation auraient-ils pu employer selon vous ?",
+    "retry_count": 0
+  },
+  {
+    "id": "6c44221459ac",
+    "platform": "facebook",
+    "lang": "pt",
+    "video_id": "1180392318079786",
+    "publish_at_utc": "2026-12-25T23:00:00+00:00",
+    "comment_text": "Se a tecnologia atual ainda luta para replicar a granulação etrusca sem ajuda digital, o que isso sugere sobre o conhecimento perdido dos artesãos daquela era?",
+    "retry_count": 0
+  },
+  {
+    "id": "6c1bf5ba530e",
+    "platform": "facebook",
+    "lang": "en",
+    "video_id": "920481327794816",
+    "publish_at_utc": "2026-12-26T00:30:00+00:00",
+    "comment_text": "How did ancient Etruscan metalsmiths achieve flawless microscopic granulation centuries before the invention of high-powered magnification?",
+    "retry_count": 0
+  },
+  {
+    "id": "e4af2f215ac8",
+    "platform": "facebook",
+    "lang": "es",
+    "video_id": "2265318521081805",
+    "publish_at_utc": "2026-12-26T01:00:00+00:00",
+    "comment_text": "¿Crees que los etruscos poseían una técnica perdida de soldadura química, o estamos ante una prueba de tecnología avanzada que la historia oficial prefiere ignorar?",
+    "retry_count": 0
   }
 ]
