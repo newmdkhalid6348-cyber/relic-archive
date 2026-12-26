@@ -218,12 +218,13 @@ BDT_TZ = timezone(timedelta(hours=6))
 
 def resolve_alternating_long_format(target_publish_utc: datetime) -> str:
     """
-    Determine Long Video format by BDT target publish weekday:
-      - Saturday (5), Monday (0), Wednesday (2), Friday (4) -> medium (8-12 min)
-      - Sunday (6), Tuesday (1), Thursday (3) -> deep_dive (30-40 min)
+    Strictly alternate Long Video format every calendar day (never two same days in a row,
+    even across month/year boundaries) using BDT date ordinal parity:
+      - Even ordinal day -> medium (8-12 min)
+      - Odd ordinal day  -> deep_dive (30-40 min)
     """
     bdt_dt = target_publish_utc.astimezone(BDT_TZ)
-    if bdt_dt.weekday() in (5, 0, 2, 4):
+    if bdt_dt.date().toordinal() % 2 == 0:
         return "medium"
     return "deep_dive"
 

@@ -104,15 +104,16 @@ def test_country_prime_time_six_hour_early_conversion() -> None:
 
 
 def test_alternating_long_video_rotation_by_bdt_day() -> None:
-    # BDT weekdays: Sat(5), Mon(0), Wed(2), Fri(4) -> medium (8-12m)
-    # BDT weekdays: Sun(6), Tue(1), Thu(3) -> deep_dive (30-40m)
-    assert resolve_alternating_long_format(datetime(2026, 12, 12, 11, 40, tzinfo=timezone.utc)) == "medium"     # Sat BDT
-    assert resolve_alternating_long_format(datetime(2026, 12, 13, 11, 40, tzinfo=timezone.utc)) == "deep_dive"  # Sun BDT
-    assert resolve_alternating_long_format(datetime(2026, 12, 14, 11, 40, tzinfo=timezone.utc)) == "medium"     # Mon BDT
-    assert resolve_alternating_long_format(datetime(2026, 12, 15, 11, 40, tzinfo=timezone.utc)) == "deep_dive"  # Tue BDT
-    assert resolve_alternating_long_format(datetime(2026, 12, 16, 11, 40, tzinfo=timezone.utc)) == "medium"     # Wed BDT
-    assert resolve_alternating_long_format(datetime(2026, 12, 17, 11, 40, tzinfo=timezone.utc)) == "deep_dive"  # Thu BDT
-    assert resolve_alternating_long_format(datetime(2026, 12, 18, 11, 40, tzinfo=timezone.utc)) == "medium"     # Fri BDT
+    # Strict day-by-day alternation using BDT date ordinal parity (never 2 days in a row)
+    # 2026-12-27 BDT (odd) -> deep_dive, 2026-12-28 BDT (even) -> medium, etc.
+    seq = [
+        resolve_alternating_long_format(datetime(2026, 12, d, 11, 40, tzinfo=timezone.utc))
+        for d in range(26, 32)
+    ]
+    seq.append(resolve_alternating_long_format(datetime(2027, 1, 1, 11, 40, tzinfo=timezone.utc)))
+    assert seq == ["medium", "deep_dive", "medium", "deep_dive", "medium", "deep_dive", "medium"]
+    # Verify Dec 31 -> Jan 1 boundary also alternates cleanly
+    assert seq[-2] != seq[-1]
 
 
 def test_legacy_slot_and_mode_resolution() -> None:
@@ -122,7 +123,7 @@ def test_legacy_slot_and_mode_resolution() -> None:
         "asia",
     )
     channels = {c["language"]: c for c in get_channels("all")}
-    # Slot long on Monday Dec 14 2026 target (15:00 BDT = Mon -> medium)
+    # Slot long on 2026-12-14 BDT (even ordinal -> medium)
     slot, mode, _ = resolve_slot_and_mode(
         "auto",
         "all",
