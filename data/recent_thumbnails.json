@@ -82,5 +82,47 @@
     "theme": "emerald_bronze_center",
     "bg_hash": "832c9424c2a74c26",
     "hook_text": "눈에 보이지 않는 공학"
+  },
+  {
+    "ts_utc": "2026-12-26T04:13:33.851575+00:00",
+    "language": "es",
+    "theme": "emerald_bronze_center",
+    "bg_hash": "26d8ba44891807b7",
+    "hook_text": "CIENCIA IMPOSIBLE: 1800 AÑOS"
+  },
+  {
+    "ts_utc": "2026-12-26T04:52:37.190454+00:00",
+    "language": "fr",
+    "theme": "emerald_bronze_center",
+    "bg_hash": "9e4d7faa65362a7b",
+    "hook_text": "NANO-FILM IMPOSSIBLE ?"
+  },
+  {
+    "ts_utc": "2026-12-26T05:14:40.682177+00:00",
+    "language": "de",
+    "theme": "cobalt_myth_center",
+    "bg_hash": "587c24389bbc4d4f",
+    "hook_text": "UNMÖGLICHE ANTISEPTISCHE SCHICHT"
+  },
+  {
+    "ts_utc": "2026-12-26T05:20:58.596282+00:00",
+    "language": "pt",
+    "theme": "emerald_bronze_center",
+    "bg_hash": "f49255bc16c73804",
+    "hook_text": "QUÍMICA IMPOSSÍVEL"
+  },
+  {
+    "ts_utc": "2026-12-26T05:50:50.050772+00:00",
+    "language": "ja",
+    "theme": "crimson_amber_center",
+    "bg_hash": "5e84d01c96df7788",
+    "hook_text": "1800年前の「光学技術"
+  },
+  {
+    "ts_utc": "2026-12-26T06:33:06.863896+00:00",
+    "language": "ko",
+    "theme": "obsidian_gold_center",
+    "bg_hash": "440a4953ab1d4626",
+    "hook_text": "초정밀 은 나노 코팅"
   }
 ]

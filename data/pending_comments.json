@@ -88,5 +88,68 @@
     "publish_at_utc": "2026-12-26T19:30:00+00:00",
     "comment_text": "¿Crees que estos extraños símbolos son un lenguaje perdido o un mapa estelar olvidado?",
     "retry_count": 0
+  },
+  {
+    "id": "1df184c79ddb",
+    "platform": "facebook",
+    "lang": "ja",
+    "video_id": "3039534759746284",
+    "publish_at_utc": "2026-12-26T10:30:00+00:00",
+    "comment_text": "もしこの銀塩被膜が偶然ではなく意図的なものだとしたら、彼らは『光を固定する技術』の入り口に立っていたのでしょうか？皆さんはどう思われますか？",
+    "retry_count": 0
+  },
+  {
+    "id": "e0e71880cf1b",
+    "platform": "facebook",
+    "lang": "ko",
+    "video_id": "2517047782453170",
+    "publish_at_utc": "2026-12-26T11:00:00+00:00",
+    "comment_text": "만약 고대 로마인들이 이미 현대의 나노 단위 표면 처리 기술을 알고 있었다면, 이 지식은 왜 산업혁명 시기까지 단 한 줄의 기록도 남기지 못한 채 완전히 증발해 버렸을까요? 여러분의 생각을 남겨주세요.",
+    "retry_count": 0
+  },
+  {
+    "id": "a7f19590420a",
+    "platform": "facebook",
+    "lang": "de",
+    "video_id": "2381412376027318",
+    "publish_at_utc": "2026-12-26T18:30:00+00:00",
+    "comment_text": "Wenn diese antike Patina tatsächlich eine präzise chemische Behandlung war: Welches Ziel verfolgten die Römer mit einer derart hochentwickelten Lichtmanipulation?",
+    "retry_count": 0
+  },
+  {
+    "id": "12a97e336e27",
+    "platform": "facebook",
+    "lang": "fr",
+    "video_id": "1216526821064740",
+    "publish_at_utc": "2026-12-26T19:00:00+00:00",
+    "comment_text": "Pensez-vous que les artisans romains ont découvert l'halogénure d'argent par pur hasard alchimique, ou maîtrisaient-ils une forme oubliée de chimie optique ?",
+    "retry_count": 0
+  },
+  {
+    "id": "8dbea0e5075e",
+    "platform": "facebook",
+    "lang": "pt",
+    "video_id": "1340780678192516",
+    "publish_at_utc": "2026-12-26T23:00:00+00:00",
+    "comment_text": "Se os romanos dominavam a manipulação de camadas de prata em escala sub-mícron, que outros avanços ópticos podem ter sido perdidos com a queda do império?",
+    "retry_count": 0
+  },
+  {
+    "id": "64980f5eb165",
+    "platform": "facebook",
+    "lang": "en",
+    "video_id": "29554300737524121",
+    "publish_at_utc": "2026-12-27T00:30:00+00:00",
+    "comment_text": "If this sub-micron patina was an intentional engineering choice rather than an accident, what specific optical purpose did it serve for the elite of the Roman Empire?",
+    "retry_count": 0
+  },
+  {
+    "id": "a10d2601608c",
+    "platform": "facebook",
+    "lang": "es",
+    "video_id": "1836700927582407",
+    "publish_at_utc": "2026-12-27T01:00:00+00:00",
+    "comment_text": "¿Crees que la precisión sub-micrónica de estos espejos fue un descubrimiento accidental de los artesanos romanos o existe una ciencia perdida detrás de su creación?",
+    "retry_count": 0
   }
 ]

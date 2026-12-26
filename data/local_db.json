@@ -1076,6 +1076,13 @@
       "format_type": "short",
       "region": "auto",
       "created_at": "2026-12-26T00:03:30.313016+00:00"
+    },
+    {
+      "topic": "The 1,800-Year-Old Mysterious Sub-Micron Silver Halide Patina of Roman 'Black' Mirrors",
+      "normalized_topic": "the 1 800 year old mysterious sub micron silver halide patina of roman black mirrors",
+      "format_type": "deep_dive",
+      "region": "auto",
+      "created_at": "2026-12-26T04:02:29.633144+00:00"
     }
   ],
   "videos": [
@@ -5142,6 +5149,118 @@
       "facebook_video_id": "1511326347020418",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-26T19:30:00+00:00"
+    },
+    {
+      "id": "546de0c7-99b8-469f-a37d-96f433129d78",
+      "created_at": "2026-12-26T06:57:01.696886+00:00",
+      "run_id": "20261226_0402_607073",
+      "topic": "The 1,800-Year-Old Mysterious Sub-Micron Silver Halide Patina of Roman 'Black' Mirrors",
+      "language": "ja",
+      "format_type": "deep_dive",
+      "title": "現代の光学レンズが1800年前に？古代ローマ「黒い鏡」を覆う謎の感光層",
+      "duration_seconds": 2115.22,
+      "youtube_video_id": "APNxNCbEw1Y",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-26T10:30:00+00:00",
+      "facebook_video_id": "3039534759746284",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-26T10:30:00+00:00"
+    },
+    {
+      "id": "ca9c7362-c445-4fe9-8004-21960454a3e5",
+      "created_at": "2026-12-26T07:01:03.584547+00:00",
+      "run_id": "20261226_0402_607073",
+      "topic": "The 1,800-Year-Old Mysterious Sub-Micron Silver Halide Patina of Roman 'Black' Mirrors",
+      "language": "ko",
+      "format_type": "deep_dive",
+      "title": "로마의 검은 거울에 숨은 1,800년 전 나노 기술의 비밀",
+      "duration_seconds": 2256.5,
+      "youtube_video_id": "HMhgE8lBjjk",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-26T11:00:00+00:00",
+      "facebook_video_id": "2517047782453170",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-26T11:00:00+00:00"
+    },
+    {
+      "id": "42896a57-44de-4e4b-b142-07131fa73599",
+      "created_at": "2026-12-26T07:04:56.928698+00:00",
+      "run_id": "20261226_0402_607073",
+      "topic": "The 1,800-Year-Old Mysterious Sub-Micron Silver Halide Patina of Roman 'Black' Mirrors",
+      "language": "de",
+      "format_type": "deep_dive",
+      "title": "Römische Schwarz-Spiegel: Antike Nanotechnologie in unseren Händen?",
+      "duration_seconds": 2200.87,
+      "youtube_video_id": "nTbymZmVBgw",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-26T18:30:00+00:00",
+      "facebook_video_id": "2381412376027318",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-26T18:30:00+00:00"
+    },
+    {
+      "id": "b67c1785-4cc7-477a-b1c2-f444d5c751a7",
+      "created_at": "2026-12-26T07:08:13.019164+00:00",
+      "run_id": "20261226_0402_607073",
+      "topic": "The 1,800-Year-Old Mysterious Sub-Micron Silver Halide Patina of Roman 'Black' Mirrors",
+      "language": "fr",
+      "format_type": "deep_dive",
+      "title": "Miroirs noirs romains : Une technologie optique impossible ?",
+      "duration_seconds": 1819.08,
+      "youtube_video_id": "uKK95abQxmQ",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-26T19:00:00+00:00",
+      "facebook_video_id": "1216526821064740",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-26T19:00:00+00:00"
+    },
+    {
+      "id": "beecd30c-8ce9-485b-b194-9c411b9674f8",
+      "created_at": "2026-12-26T07:11:19.067265+00:00",
+      "run_id": "20261226_0402_607073",
+      "topic": "The 1,800-Year-Old Mysterious Sub-Micron Silver Halide Patina of Roman 'Black' Mirrors",
+      "language": "pt",
+      "format_type": "deep_dive",
+      "title": "Espelhos Negros de Roma: A Camada de Nanotecnologia de 1.800 Anos?",
+      "duration_seconds": 1884.7,
+      "youtube_video_id": "bJbM0IaSfs0",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-26T23:00:00+00:00",
+      "facebook_video_id": "1340780678192516",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-26T23:00:00+00:00"
+    },
+    {
+      "id": "827bc5d7-96af-432f-953e-c60538063bb0",
+      "created_at": "2026-12-26T07:14:42.809347+00:00",
+      "run_id": "20261226_0402_607073",
+      "topic": "The 1,800-Year-Old Mysterious Sub-Micron Silver Halide Patina of Roman 'Black' Mirrors",
+      "language": "en",
+      "format_type": "deep_dive",
+      "title": "Rome’s Impossible Black Mirrors: 1,800-Year-Old Nano-Tech Mystery",
+      "duration_seconds": 1894.01,
+      "youtube_video_id": "8O_tN2U65Dw",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-27T00:30:00+00:00",
+      "facebook_video_id": "29554300737524121",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-27T00:30:00+00:00"
+    },
+    {
+      "id": "c0005fa9-a272-41f1-818b-71ec7c1de57c",
+      "created_at": "2026-12-26T07:17:55.826173+00:00",
+      "run_id": "20261226_0402_607073",
+      "topic": "The 1,800-Year-Old Mysterious Sub-Micron Silver Halide Patina of Roman 'Black' Mirrors",
+      "language": "es",
+      "format_type": "deep_dive",
+      "title": "¿Espejos romanos con visión cuántica? El enigma de la pátina negra",
+      "duration_seconds": 1821.89,
+      "youtube_video_id": "l_660zsXxJY",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-27T01:00:00+00:00",
+      "facebook_video_id": "1836700927582407",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-27T01:00:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -7557,7 +7676,13 @@
     "pixabay:6951012",
     "pixabay:1329776",
     "pixabay:693152",
-    "pixabay:736887"
+    "pixabay:736887",
+    "pixabay:5621342",
+    "pixabay:2705402",
+    "pixabay:3389208",
+    "pixabay:2036309",
+    "pixabay:1666311",
+    "pixabay:7560392"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -8784,6 +8909,14 @@
       "message": "Started 20261226_0002_6879ba: The 7,000-Year-Old Undeciphered Proto-Writing of the Tartaria Tablets (short_2/short/all)",
       "metadata": {},
       "created_at": "2026-12-26T00:03:30.319046+00:00"
+    },
+    {
+      "run_id": "20261226_0402_607073",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261226_0402_607073: The 1,800-Year-Old Mysterious Sub-Micron Silver Halide Patina of Roman 'Black' Mirrors (long/deep_dive/all)",
+      "metadata": {},
+      "created_at": "2026-12-26T04:02:29.637131+00:00"
     }
   ],
   "commented_videos": {
@@ -8898,7 +9031,7 @@
     "facebook:1200687392519127": "2026-12-26T00:02:23.581357+00:00",
     "facebook:920481327794816": "2026-12-26T00:32:47.683066+00:00",
     "facebook:2265318521081805": "2026-12-26T01:02:48.682853+00:00",
-    "facebook:1162864749994576": "2026-12-26T04:32:44.505055+00:00",
-    "facebook:1813025909788959": "2026-12-26T05:03:04.976999+00:00"
+    "facebook:1162864749994576": "2026-12-26T07:17:59.898946+00:00",
+    "facebook:1813025909788959": "2026-12-26T07:18:00.475780+00:00"
   }
 }
