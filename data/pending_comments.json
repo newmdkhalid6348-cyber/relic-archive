@@ -61,5 +61,68 @@
     "publish_at_utc": "2026-12-26T14:30:00+00:00",
     "comment_text": "¿Crees que estas manos de bronce con incrustaciones de oro tenían una función meramente ritual o representaban una tecnología olvidada?",
     "retry_count": 0
+  },
+  {
+    "id": "1c050e7f790e",
+    "platform": "facebook",
+    "lang": "ja",
+    "video_id": "1162864749994576",
+    "publish_at_utc": "2026-12-26T04:30:00+00:00",
+    "comment_text": "7000年もの間、この記号が誰にも読まれていないという事実に震えます。もしこれが単なる模様ではなく、文明を超えた「共通言語」だとしたら、あなたは何が書かれていると思いますか？",
+    "retry_count": 0
+  },
+  {
+    "id": "f2ad1a634438",
+    "platform": "facebook",
+    "lang": "ko",
+    "video_id": "1813025909788959",
+    "publish_at_utc": "2026-12-26T05:00:00+00:00",
+    "comment_text": "점토판에 새겨진 기하학적 기호들이 단순한 장식인지, 아니면 현대의 프로그래밍 언어처럼 논리적인 정보를 담은 실제 문자 체계였을지 여러분의 의견은 어떠신가요?",
+    "retry_count": 0
+  },
+  {
+    "id": "10b22afc6c2c",
+    "platform": "facebook",
+    "lang": "de",
+    "video_id": "1707436251090167",
+    "publish_at_utc": "2026-12-26T13:00:00+00:00",
+    "comment_text": "Wenn diese Symbole tatsächlich eine strukturierte Sprache darstellen, warum finden wir keine Vorläufer in der Region? Was denkt ihr, was diese Tafeln wirklich kodieren?",
+    "retry_count": 0
+  },
+  {
+    "id": "08eff29afc83",
+    "platform": "facebook",
+    "lang": "fr",
+    "video_id": "2269652353764149",
+    "publish_at_utc": "2026-12-26T13:30:00+00:00",
+    "comment_text": "Pensez-vous que ces symboles géométriques soient un alphabet oublié ou un simple rituel chamanique ?",
+    "retry_count": 0
+  },
+  {
+    "id": "442585b5dbe7",
+    "platform": "facebook",
+    "lang": "pt",
+    "video_id": "1184181330763386",
+    "publish_at_utc": "2026-12-26T17:30:00+00:00",
+    "comment_text": "Se as Placas de Tartária forem um sistema de escrita real, a história da humanidade precisa ser reescrita. O que você acha que esses símbolos significam?",
+    "retry_count": 0
+  },
+  {
+    "id": "cbb579ae793b",
+    "platform": "facebook",
+    "lang": "en",
+    "video_id": "1115510051536329",
+    "publish_at_utc": "2026-12-26T19:00:00+00:00",
+    "comment_text": "Could these 7,000-year-old symbols be an ancient mnemonic device rather than a true written language?",
+    "retry_count": 0
+  },
+  {
+    "id": "19060fb3a0b2",
+    "platform": "facebook",
+    "lang": "es",
+    "video_id": "1511326347020418",
+    "publish_at_utc": "2026-12-26T19:30:00+00:00",
+    "comment_text": "¿Crees que estos extraños símbolos son un lenguaje perdido o un mapa estelar olvidado?",
+    "retry_count": 0
   }
 ]

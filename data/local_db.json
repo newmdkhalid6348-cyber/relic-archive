@@ -1069,6 +1069,13 @@
       "format_type": "short",
       "region": "auto",
       "created_at": "2026-12-25T19:02:52.139770+00:00"
+    },
+    {
+      "topic": "The 7,000-Year-Old Undeciphered Proto-Writing of the Tartaria Tablets",
+      "normalized_topic": "the 7 000 year old undeciphered proto writing of the tartaria tablets",
+      "format_type": "short",
+      "region": "auto",
+      "created_at": "2026-12-26T00:03:30.313016+00:00"
     }
   ],
   "videos": [
@@ -5023,6 +5030,118 @@
       "facebook_video_id": "1514008954261718",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-26T14:30:00+00:00"
+    },
+    {
+      "id": "5b348af0-4f0f-4df2-9424-3c32948501a3",
+      "created_at": "2026-12-26T00:16:43.195053+00:00",
+      "run_id": "20261226_0002_6879ba",
+      "topic": "The 7,000-Year-Old Undeciphered Proto-Writing of the Tartaria Tablets",
+      "language": "ja",
+      "format_type": "short",
+      "title": "文字の発明を覆す？7000年前の未解読「タルタリアの粘土板」第1話/全5回",
+      "duration_seconds": 45.67,
+      "youtube_video_id": "AGcscagpjBw",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-26T04:30:00+00:00",
+      "facebook_video_id": "1162864749994576",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-26T04:30:00+00:00"
+    },
+    {
+      "id": "8576e4cf-75c9-44b2-8788-9f0a51932289",
+      "created_at": "2026-12-26T00:18:01.144821+00:00",
+      "run_id": "20261226_0002_6879ba",
+      "topic": "The 7,000-Year-Old Undeciphered Proto-Writing of the Tartaria Tablets",
+      "language": "ko",
+      "format_type": "short",
+      "title": "7,000년 전 인류가 남긴 미지의 암호, 타르타리아 점토판의 정체는? 1부/5부",
+      "duration_seconds": 73.9,
+      "youtube_video_id": "usv-cpd49o4",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-26T05:00:00+00:00",
+      "facebook_video_id": "1813025909788959",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-26T05:00:00+00:00"
+    },
+    {
+      "id": "69995f73-d7f9-4788-8396-b1b986f010ba",
+      "created_at": "2026-12-26T00:19:02.639399+00:00",
+      "run_id": "20261226_0002_6879ba",
+      "topic": "The 7,000-Year-Old Undeciphered Proto-Writing of the Tartaria Tablets",
+      "language": "de",
+      "format_type": "short",
+      "title": "Tartaria-Tafeln: Ein 7.000 Jahre altes Betriebssystem? Teil 5/5",
+      "duration_seconds": 49.06,
+      "youtube_video_id": "GfbuQfbzJQk",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-26T13:00:00+00:00",
+      "facebook_video_id": "1707436251090167",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-26T13:00:00+00:00"
+    },
+    {
+      "id": "ff39e003-382d-4cd1-9dd7-3556ccf1910b",
+      "created_at": "2026-12-26T00:19:58.524032+00:00",
+      "run_id": "20261226_0002_6879ba",
+      "topic": "The 7,000-Year-Old Undeciphered Proto-Writing of the Tartaria Tablets",
+      "language": "fr",
+      "format_type": "short",
+      "title": "Tartaria : Et si c'était le premier code secret ? Partie 2/5",
+      "duration_seconds": 43.56,
+      "youtube_video_id": "3A1OaDB1aoA",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-26T13:30:00+00:00",
+      "facebook_video_id": "2269652353764149",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-26T13:30:00+00:00"
+    },
+    {
+      "id": "5460119b-14f7-46ed-90ae-2f7ce3e9388d",
+      "created_at": "2026-12-26T00:20:59.356937+00:00",
+      "run_id": "20261226_0002_6879ba",
+      "topic": "The 7,000-Year-Old Undeciphered Proto-Writing of the Tartaria Tablets",
+      "language": "pt",
+      "format_type": "short",
+      "title": "Escrita Mais Antiga da Terra? Placas de Tartária Parte 5/5",
+      "duration_seconds": 51.77,
+      "youtube_video_id": "1cTlIcNyXTc",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-26T17:30:00+00:00",
+      "facebook_video_id": "1184181330763386",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-26T17:30:00+00:00"
+    },
+    {
+      "id": "626882fd-cbb7-4b17-b7a3-4d59ac301bfd",
+      "created_at": "2026-12-26T00:22:07.267265+00:00",
+      "run_id": "20261226_0002_6879ba",
+      "topic": "The 7,000-Year-Old Undeciphered Proto-Writing of the Tartaria Tablets",
+      "language": "en",
+      "format_type": "short",
+      "title": "Tartaria's Forbidden Code Part 5/5",
+      "duration_seconds": 38.3,
+      "youtube_video_id": "ak4z7Fm0i-Q",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-26T19:00:00+00:00",
+      "facebook_video_id": "1115510051536329",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-26T19:00:00+00:00"
+    },
+    {
+      "id": "de66dcc2-1d67-4688-bc79-8b94dd813277",
+      "created_at": "2026-12-26T00:23:01.569563+00:00",
+      "run_id": "20261226_0002_6879ba",
+      "topic": "The 7,000-Year-Old Undeciphered Proto-Writing of the Tartaria Tablets",
+      "language": "es",
+      "format_type": "short",
+      "title": "¿Código oculto en arcilla? Las tablillas de Tartaria Parte 1/5",
+      "duration_seconds": 42.14,
+      "youtube_video_id": "O_7gT0nsdWA",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-26T19:30:00+00:00",
+      "facebook_video_id": "1511326347020418",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-26T19:30:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -8657,6 +8776,14 @@
       "message": "Started 20261225_1902_b52a12: The 1,800-Year-Old Mysterious Gold-Inlaid Bronze Hands of the Saalburg Roman Fort (short_1/short/all)",
       "metadata": {},
       "created_at": "2026-12-25T19:02:52.144802+00:00"
+    },
+    {
+      "run_id": "20261226_0002_6879ba",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261226_0002_6879ba: The 7,000-Year-Old Undeciphered Proto-Writing of the Tartaria Tablets (short_2/short/all)",
+      "metadata": {},
+      "created_at": "2026-12-26T00:03:30.319046+00:00"
     }
   ],
   "commented_videos": {
@@ -8768,6 +8895,6 @@
     "facebook:2432805110866268": "2026-12-25T19:32:46.759139+00:00",
     "facebook:1180392318079786": "2026-12-25T23:02:43.593804+00:00",
     "facebook:1211525364550188": "2026-12-25T23:32:40.321038+00:00",
-    "facebook:1200687392519127": "2026-12-26T00:02:41.067197+00:00"
+    "facebook:1200687392519127": "2026-12-26T00:02:23.581357+00:00"
   }
 }
