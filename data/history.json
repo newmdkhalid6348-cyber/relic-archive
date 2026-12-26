@@ -6175,50 +6175,225 @@
       "youtube_video_id": "l_660zsXxJY",
       "facebook_video_id": "1836700927582407",
       "recorded_at": "2026-12-26T07:17:55.821398+00:00"
+    },
+    {
+      "language": "ja",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 1,300-Year-Old Complex Acoustic Resonance of Ireland's Dowth Megalithic Passage Tomb",
+      "normalized_title": "もし古代の巨石がスピーカーだったら ダウス巨石墳墓の謎 第2話 全5回",
+      "title": "もし古代の巨石がスピーカーだったら？ダウス巨石墳墓の謎 第2話/全5回",
+      "description": "もし現代の音響設計が1300年前の古代アイルランドですでに完成していたとしたら？ダウス巨石墳墓に隠された驚異の音響共鳴の謎に迫ります。失われた古代の技術と音響科学の真相とは。\n\n#レリックアーカイブ #古代の謎 #ダウス巨石墳墓 #オーパーツ #失われた技術",
+      "description_signature": "d93a08818eda70de",
+      "hashtags": [
+        "#レリックアーカイブ",
+        "#古代の謎",
+        "#ダウス巨石墳墓",
+        "#オーパーツ",
+        "#失われた技術"
+      ],
+      "script_hash": "83fd6b9806ca6e65764b82c62eec9c4edd55a28f1b5eb6b32d53ac0d046409d7",
+      "series_id": "ja_20261226_0010",
+      "episode_num": 2,
+      "publish_date_bdt": "2026-12-27",
+      "publish_at_utc": "2026-12-26T23:30:00+00:00",
+      "youtube_video_id": "-3aqtiS3pvQ",
+      "facebook_video_id": "1698147271804135",
+      "recorded_at": "2026-12-26T19:12:06.613042+00:00"
+    },
+    {
+      "language": "ko",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 1,300-Year-Old Complex Acoustic Resonance of Ireland's Dowth Megalithic Passage Tomb",
+      "normalized_title": "현대 공학도 풀지 못한 아일랜드 고대 무덤의 소리 2부 5부",
+      "title": "현대 공학도 풀지 못한 아일랜드 고대 무덤의 소리, 2부/5부",
+      "description": "아일랜드 다우스(Dowth) 유적지에서 발견된 1,300년 전의 미스터리한 음향 공명 현상. 단순한 무덤인 줄 알았던 이 거대 석조 구조물에는 놀랍도록 정밀한 현대 공학적 설계가 숨겨져 있었습니다. 고대인은 무엇을 듣기 위해 이런 설계를 남겼을까요?\n\n이 거대한 돌무덤이 왜 특정한 주파수를 증폭시키도록 제작되었는지, 현대의 음향 공학적 관점에서 그 비밀을 파헤쳐 봅니다. 역사 속에 숨겨진 고대 인류의 초정밀 기술, 그 두 번째 이야기를 지금 확인하세요.\n\n#미스터리 #고대문명 #다우스무덤 #오파츠 #금지된고고학",
+      "description_signature": "16b66fe2534d682c",
+      "hashtags": [
+        "#미스터리",
+        "#고대문명",
+        "#다우스무덤",
+        "#오파츠",
+        "#금지된고고학"
+      ],
+      "script_hash": "35006b99610569e41afb136fcb536e1f75ce35632cb447c285ce2b5585020b23",
+      "series_id": "ko_20261226_0012",
+      "episode_num": 2,
+      "publish_date_bdt": "2026-12-27",
+      "publish_at_utc": "2026-12-27T00:00:00+00:00",
+      "youtube_video_id": "889nl25bliU",
+      "facebook_video_id": "1870919407554871",
+      "recorded_at": "2026-12-26T19:12:57.499949+00:00"
+    },
+    {
+      "language": "de",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 1,300-Year-Old Complex Acoustic Resonance of Ireland's Dowth Megalithic Passage Tomb",
+      "normalized_title": "akustik wunder von dowth ein antiker verstärker teil 1 5",
+      "title": "Akustik-Wunder von Dowth: Ein antiker Verstärker? Teil 1/5",
+      "description": "Entdecke das unglaubliche Geheimnis von Dowth, einer antiken Stätte in Irland, die mehr ist als nur ein Steinhaufen. Forscher haben herausgefunden, dass die präzise Architektur Schallwellen auf eine Weise manipuliert, die heute nur in High-End-Tonstudios möglich ist.\n\nWar dies eine rituelle Stätte oder eine hochkomplexe Maschine zur Manipulation des menschlichen Bewusstseins? Tauche ein in die Welt der Archäo-Akustik und finde heraus, was unsere Vorfahren wirklich wussten.\n\n#Dowth #Megalith #Archäologie #Geheimnis #Resonanz",
+      "description_signature": "d10f409f375d91c8",
+      "hashtags": [
+        "#Dowth",
+        "#Megalith",
+        "#Archäologie",
+        "#Geheimnis",
+        "#Resonanz"
+      ],
+      "script_hash": "d836a8a17d8ec20e6b873cb60fe50ae0605c0cd0a83fab328c4d604a525d8b5c",
+      "series_id": "de_20261226_1903",
+      "episode_num": 1,
+      "publish_date_bdt": "2026-12-27",
+      "publish_at_utc": "2026-12-27T08:00:00+00:00",
+      "youtube_video_id": "7tJhMgaCw-k",
+      "facebook_video_id": "1863114828069145",
+      "recorded_at": "2026-12-26T19:14:05.651414+00:00"
+    },
+    {
+      "language": "fr",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 1,300-Year-Old Complex Acoustic Resonance of Ireland's Dowth Megalithic Passage Tomb",
+      "normalized_title": "dowth l acoustique mégalithique impossible partie 3 5",
+      "title": "Dowth : L'acoustique mégalithique impossible ? Partie 3/5",
+      "description": "Et si les bâtisseurs de Dowth avaient conçu un amplificateur sonore sophistiqué il y a plus de mille ans ? Plongez au cœur d'une énigme acoustique qui défie notre technologie moderne.\n\n#Dowth #ArcheologieInterdite #Megalithe #MystereAntique #AcoustiqueAncienne",
+      "description_signature": "b4057bf30ae9fd40",
+      "hashtags": [
+        "#Dowth",
+        "#ArcheologieInterdite",
+        "#Megalithe",
+        "#MystereAntique",
+        "#AcoustiqueAncienne"
+      ],
+      "script_hash": "d410a74f887a37fd5e5296d29e82b44e2d820dbf6f9af9f12ed7d490a40d6312",
+      "series_id": "fr_20261225_1908",
+      "episode_num": 3,
+      "publish_date_bdt": "2026-12-27",
+      "publish_at_utc": "2026-12-27T08:30:00+00:00",
+      "youtube_video_id": "0BZiIn3BWfg",
+      "facebook_video_id": "4264204473713688",
+      "recorded_at": "2026-12-26T19:15:05.291285+00:00"
+    },
+    {
+      "language": "pt",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 1,300-Year-Old Complex Acoustic Resonance of Ireland's Dowth Megalithic Passage Tomb",
+      "normalized_title": "acústica secreta em dowth parte 1 5",
+      "title": "Acústica Secreta em Dowth? Parte 1/5",
+      "description": "E se a arquitetura megalítica da Irlanda escondesse uma tecnologia sonora avançada muito antes da era moderna? Descubra os segredos acústicos de Dowth nesta intrigante série de arqueologia proibida.\n\n#Dowth #Megalitos #ArqueologiaProibida #MistériosAntigos #RelicArchive",
+      "description_signature": "7fa6dc1e347461be",
+      "hashtags": [
+        "#Dowth",
+        "#Megalitos",
+        "#ArqueologiaProibida",
+        "#MistériosAntigos",
+        "#RelicArchive"
+      ],
+      "script_hash": "03f99eb46a4295c4cd604ac81da8ee42689a06804b3c514d77dd52ccdc7a4fb3",
+      "series_id": "pt_20261226_1907",
+      "episode_num": 1,
+      "publish_date_bdt": "2026-12-27",
+      "publish_at_utc": "2026-12-27T12:30:00+00:00",
+      "youtube_video_id": "aGwWXsdGEV4",
+      "facebook_video_id": "1225468970431453",
+      "recorded_at": "2026-12-26T19:15:58.324314+00:00"
+    },
+    {
+      "language": "en",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 1,300-Year-Old Complex Acoustic Resonance of Ireland's Dowth Megalithic Passage Tomb",
+      "normalized_title": "ireland s sonic stone secret dowth s hidden frequency part 1 5",
+      "title": "Ireland’s Sonic Stone Secret: Dowth’s Hidden Frequency Part 1/5",
+      "description": "Deep within the Megalithic tomb of Dowth, Ireland, researchers have uncovered an acoustic anomaly that defies historical explanation. Built thousands of years ago, this passage tomb isn't just stone—it’s a precision-engineered sound chamber.\n\nCould this ancient architecture have been designed to manipulate human consciousness through complex resonance? We explore the forbidden engineering of the Neolithic masters. Join us as we decode the silent, vibrating secrets trapped in stone.\n\n#Dowth #AncientTech #MegalithicMystery #ForbiddenArchaeology #RelicArchive",
+      "description_signature": "6e923f9136ec8358",
+      "hashtags": [
+        "#Dowth",
+        "#AncientTech",
+        "#MegalithicMystery",
+        "#ForbiddenArchaeology",
+        "#RelicArchive"
+      ],
+      "script_hash": "32ccbe84d56669ff8954d2b2291e046daef741896b65e5b7cb649114fb9b2578",
+      "series_id": "en_20261226_1903",
+      "episode_num": 1,
+      "publish_date_bdt": "2026-12-27",
+      "publish_at_utc": "2026-12-27T14:00:00+00:00",
+      "youtube_video_id": "JHiFQTBhO8c",
+      "facebook_video_id": "1209875211717163",
+      "recorded_at": "2026-12-26T19:17:05.629058+00:00"
+    },
+    {
+      "language": "es",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 1,300-Year-Old Complex Acoustic Resonance of Ireland's Dowth Megalithic Passage Tomb",
+      "normalized_title": "acústica milenaria en dowth parte 2 5",
+      "title": "¿Acústica milenaria en Dowth? Parte 2/5",
+      "description": "Exploramos el increíble diseño acústico de Dowth en Irlanda. Una estructura megalítica milenaria que amplifica frecuencias de forma imposible para su época.\n\n¿Qué secreto guardaban sus constructores en el interior de la piedra?\n\n#Dowth #ArqueologiaProhibida #Megalitos #MisteriosAntiguos #RelicArchive",
+      "description_signature": "fb8c6bf0f0c6eb98",
+      "hashtags": [
+        "#Dowth",
+        "#ArqueologiaProhibida",
+        "#Megalitos",
+        "#MisteriosAntiguos",
+        "#RelicArchive"
+      ],
+      "script_hash": "8108d05e32ceb8ffdb264b55d4ef572d7ed1a9b178e1fb1840ed7d5e0237f61d",
+      "series_id": "es_20261226_0003",
+      "episode_num": 2,
+      "publish_date_bdt": "2026-12-27",
+      "publish_at_utc": "2026-12-27T14:30:00+00:00",
+      "youtube_video_id": "mns8jBXgOuk",
+      "facebook_video_id": "2248693786021508",
+      "recorded_at": "2026-12-26T19:18:06.808775+00:00"
     }
   ],
   "series_state": {
     "fr": {
       "series_id": "fr_20261225_1908",
-      "episode": 2,
+      "episode": 3,
       "theme": "The 1,800-Year-Old Mysterious Gold-Inlaid Bronze Hands of the Saalburg Roman Fort",
-      "updated_at": "2026-12-26T00:19:58.518337+00:00"
+      "updated_at": "2026-12-26T19:15:05.291296+00:00"
     },
     "es": {
       "series_id": "es_20261226_0003",
-      "episode": 1,
+      "episode": 2,
       "theme": "The 7,000-Year-Old Undeciphered Proto-Writing of the Tartaria Tablets",
-      "updated_at": "2026-12-26T00:23:01.563959+00:00"
+      "updated_at": "2026-12-26T19:18:06.808787+00:00"
     },
     "pt": {
-      "series_id": "pt_20261223_0013",
-      "episode": 5,
-      "theme": "The 2,000-Year-Old Complex Hydraulic Pipes of the Hanging Gardens of Babylon",
-      "updated_at": "2026-12-26T00:20:59.351424+00:00"
+      "series_id": "pt_20261226_1907",
+      "episode": 1,
+      "theme": "The 1,300-Year-Old Complex Acoustic Resonance of Ireland's Dowth Megalithic Passage Tomb",
+      "updated_at": "2026-12-26T19:15:58.324326+00:00"
     },
     "en": {
-      "series_id": "en_20261223_0002",
-      "episode": 5,
-      "theme": "The 2,000-Year-Old Complex Hydraulic Pipes of the Hanging Gardens of Babylon",
-      "updated_at": "2026-12-26T00:22:07.261387+00:00"
+      "series_id": "en_20261226_1903",
+      "episode": 1,
+      "theme": "The 1,300-Year-Old Complex Acoustic Resonance of Ireland's Dowth Megalithic Passage Tomb",
+      "updated_at": "2026-12-26T19:17:05.629068+00:00"
     },
     "ja": {
       "series_id": "ja_20261226_0010",
-      "episode": 1,
+      "episode": 2,
       "theme": "The 7,000-Year-Old Undeciphered Proto-Writing of the Tartaria Tablets",
-      "updated_at": "2026-12-26T00:16:43.189373+00:00"
+      "updated_at": "2026-12-26T19:12:06.613053+00:00"
     },
     "ko": {
       "series_id": "ko_20261226_0012",
-      "episode": 1,
+      "episode": 2,
       "theme": "The 7,000-Year-Old Undeciphered Proto-Writing of the Tartaria Tablets",
-      "updated_at": "2026-12-26T00:18:01.139329+00:00"
+      "updated_at": "2026-12-26T19:12:57.499962+00:00"
     },
     "de": {
-      "series_id": "de_20261223_0002",
-      "episode": 5,
-      "theme": "The 2,000-Year-Old Complex Hydraulic Pipes of the Hanging Gardens of Babylon",
-      "updated_at": "2026-12-26T00:19:02.633645+00:00"
+      "series_id": "de_20261226_1903",
+      "episode": 1,
+      "theme": "The 1,300-Year-Old Complex Acoustic Resonance of Ireland's Dowth Megalithic Passage Tomb",
+      "updated_at": "2026-12-26T19:14:05.651426+00:00"
     }
   }
 }

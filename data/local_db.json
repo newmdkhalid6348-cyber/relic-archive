@@ -1083,6 +1083,13 @@
       "format_type": "deep_dive",
       "region": "auto",
       "created_at": "2026-12-26T04:02:29.633144+00:00"
+    },
+    {
+      "topic": "The 1,300-Year-Old Complex Acoustic Resonance of Ireland's Dowth Megalithic Passage Tomb",
+      "normalized_topic": "the 1 300 year old complex acoustic resonance of ireland s dowth megalithic passage tomb",
+      "format_type": "short",
+      "region": "auto",
+      "created_at": "2026-12-26T19:03:12.812298+00:00"
     }
   ],
   "videos": [
@@ -5261,6 +5268,118 @@
       "facebook_video_id": "1836700927582407",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-27T01:00:00+00:00"
+    },
+    {
+      "id": "2bff1e16-4b36-406e-ae0c-38d932ce5823",
+      "created_at": "2026-12-26T19:12:06.618196+00:00",
+      "run_id": "20261226_1902_af528f",
+      "topic": "The 1,300-Year-Old Complex Acoustic Resonance of Ireland's Dowth Megalithic Passage Tomb",
+      "language": "ja",
+      "format_type": "short",
+      "title": "もし古代の巨石がスピーカーだったら？ダウス巨石墳墓の謎 第2話/全5回",
+      "duration_seconds": 50.64,
+      "youtube_video_id": "-3aqtiS3pvQ",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-26T23:30:00+00:00",
+      "facebook_video_id": "1698147271804135",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-26T23:30:00+00:00"
+    },
+    {
+      "id": "ae5ba8a0-3d5b-4d85-9efe-e1cd0bc3ee16",
+      "created_at": "2026-12-26T19:12:57.504871+00:00",
+      "run_id": "20261226_1902_af528f",
+      "topic": "The 1,300-Year-Old Complex Acoustic Resonance of Ireland's Dowth Megalithic Passage Tomb",
+      "language": "ko",
+      "format_type": "short",
+      "title": "현대 공학도 풀지 못한 아일랜드 고대 무덤의 소리, 2부/5부",
+      "duration_seconds": 73.3,
+      "youtube_video_id": "889nl25bliU",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-27T00:00:00+00:00",
+      "facebook_video_id": "1870919407554871",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-27T00:00:00+00:00"
+    },
+    {
+      "id": "58a0eee3-ad40-4819-8fe5-a6829f50c429",
+      "created_at": "2026-12-26T19:14:05.656545+00:00",
+      "run_id": "20261226_1902_af528f",
+      "topic": "The 1,300-Year-Old Complex Acoustic Resonance of Ireland's Dowth Megalithic Passage Tomb",
+      "language": "de",
+      "format_type": "short",
+      "title": "Akustik-Wunder von Dowth: Ein antiker Verstärker? Teil 1/5",
+      "duration_seconds": 62.95,
+      "youtube_video_id": "7tJhMgaCw-k",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-27T08:00:00+00:00",
+      "facebook_video_id": "1863114828069145",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-27T08:00:00+00:00"
+    },
+    {
+      "id": "20672891-1122-488d-a139-677b5a144248",
+      "created_at": "2026-12-26T19:15:05.296059+00:00",
+      "run_id": "20261226_1902_af528f",
+      "topic": "The 1,300-Year-Old Complex Acoustic Resonance of Ireland's Dowth Megalithic Passage Tomb",
+      "language": "fr",
+      "format_type": "short",
+      "title": "Dowth : L'acoustique mégalithique impossible ? Partie 3/5",
+      "duration_seconds": 43.92,
+      "youtube_video_id": "0BZiIn3BWfg",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-27T08:30:00+00:00",
+      "facebook_video_id": "4264204473713688",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-27T08:30:00+00:00"
+    },
+    {
+      "id": "f1779be5-a081-4044-b63b-835fcec67ab0",
+      "created_at": "2026-12-26T19:15:58.329427+00:00",
+      "run_id": "20261226_1902_af528f",
+      "topic": "The 1,300-Year-Old Complex Acoustic Resonance of Ireland's Dowth Megalithic Passage Tomb",
+      "language": "pt",
+      "format_type": "short",
+      "title": "Acústica Secreta em Dowth? Parte 1/5",
+      "duration_seconds": 49.94,
+      "youtube_video_id": "aGwWXsdGEV4",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-27T12:30:00+00:00",
+      "facebook_video_id": "1225468970431453",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-27T12:30:00+00:00"
+    },
+    {
+      "id": "f3f1e2a9-fb9a-49cf-a78e-bf5e70b1a47e",
+      "created_at": "2026-12-26T19:17:05.633889+00:00",
+      "run_id": "20261226_1902_af528f",
+      "topic": "The 1,300-Year-Old Complex Acoustic Resonance of Ireland's Dowth Megalithic Passage Tomb",
+      "language": "en",
+      "format_type": "short",
+      "title": "Ireland’s Sonic Stone Secret: Dowth’s Hidden Frequency Part 1/5",
+      "duration_seconds": 39.5,
+      "youtube_video_id": "JHiFQTBhO8c",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-27T14:00:00+00:00",
+      "facebook_video_id": "1209875211717163",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-27T14:00:00+00:00"
+    },
+    {
+      "id": "2d1c5695-a18a-4127-8cda-24852c11162a",
+      "created_at": "2026-12-26T19:18:06.813940+00:00",
+      "run_id": "20261226_1902_af528f",
+      "topic": "The 1,300-Year-Old Complex Acoustic Resonance of Ireland's Dowth Megalithic Passage Tomb",
+      "language": "es",
+      "format_type": "short",
+      "title": "¿Acústica milenaria en Dowth? Parte 2/5",
+      "duration_seconds": 43.22,
+      "youtube_video_id": "mns8jBXgOuk",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-27T14:30:00+00:00",
+      "facebook_video_id": "2248693786021508",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-27T14:30:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -7682,7 +7801,19 @@
     "pixabay:3389208",
     "pixabay:2036309",
     "pixabay:1666311",
-    "pixabay:7560392"
+    "pixabay:7560392",
+    "pixabay:4889",
+    "pixabay:4730262",
+    "pixabay:7010810",
+    "pixabay:6893378",
+    "pixabay:1868353",
+    "pixabay:2661632",
+    "pixabay:2902623",
+    "pixabay:5661755",
+    "pixabay:208769",
+    "pixabay:5710425",
+    "pixabay:2297668",
+    "pixabay:3215596"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -8917,6 +9048,14 @@
       "message": "Started 20261226_0402_607073: The 1,800-Year-Old Mysterious Sub-Micron Silver Halide Patina of Roman 'Black' Mirrors (long/deep_dive/all)",
       "metadata": {},
       "created_at": "2026-12-26T04:02:29.637131+00:00"
+    },
+    {
+      "run_id": "20261226_1902_af528f",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261226_1902_af528f: The 1,300-Year-Old Complex Acoustic Resonance of Ireland's Dowth Megalithic Passage Tomb (short_1/short/all)",
+      "metadata": {},
+      "created_at": "2026-12-26T19:03:12.817157+00:00"
     }
   ],
   "commented_videos": {
@@ -9044,7 +9183,7 @@
     "facebook:1514008954261718": "2026-12-26T14:32:41.122843+00:00",
     "facebook:1184181330763386": "2026-12-26T17:32:46.521524+00:00",
     "facebook:2381412376027318": "2026-12-26T18:32:54.588871+00:00",
-    "facebook:1115510051536329": "2026-12-26T19:02:43.730455+00:00",
-    "facebook:1216526821064740": "2026-12-26T19:02:44.491872+00:00"
+    "facebook:1115510051536329": "2026-12-26T19:02:40.457272+00:00",
+    "facebook:1216526821064740": "2026-12-26T19:02:42.548454+00:00"
   }
 }

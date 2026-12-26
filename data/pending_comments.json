@@ -34,5 +34,68 @@
     "publish_at_utc": "2026-12-27T01:00:00+00:00",
     "comment_text": "¿Crees que la precisión sub-micrónica de estos espejos fue un descubrimiento accidental de los artesanos romanos o existe una ciencia perdida detrás de su creación?",
     "retry_count": 0
+  },
+  {
+    "id": "00e688406f54",
+    "platform": "facebook",
+    "lang": "ja",
+    "video_id": "1698147271804135",
+    "publish_at_utc": "2026-12-26T23:30:00+00:00",
+    "comment_text": "古代のアイルランド人がこの音響共鳴を何のために利用していたと思いますか？儀式のためなのか、それとも通信手段だったのか、あなたの推測をコメントで教えてください。",
+    "retry_count": 0
+  },
+  {
+    "id": "10d149d2b9e1",
+    "platform": "facebook",
+    "lang": "ko",
+    "video_id": "1870919407554871",
+    "publish_at_utc": "2026-12-27T00:00:00+00:00",
+    "comment_text": "만약 이 무덤이 단순한 매장지가 아니라 특정 주파수를 통해 의식을 유도하는 '소리의 기계'였다면, 당시 그들은 소리를 통해 어떤 존재와 교감하려 했던 것일까요?",
+    "retry_count": 0
+  },
+  {
+    "id": "7e066d4b1f4e",
+    "platform": "facebook",
+    "lang": "de",
+    "video_id": "1863114828069145",
+    "publish_at_utc": "2026-12-27T08:00:00+00:00",
+    "comment_text": "Glaubst du, dass 110 Hertz durch Zufall oder durch mathematische Planung in den Stein gemeißelt wurden?",
+    "retry_count": 0
+  },
+  {
+    "id": "d9761af58bb1",
+    "platform": "facebook",
+    "lang": "fr",
+    "video_id": "4264204473713688",
+    "publish_at_utc": "2026-12-27T08:30:00+00:00",
+    "comment_text": "Comment un tel piège à résonance sonore a-t-il pu être calibré sans aucun outil moderne ? Partagez vos théories !",
+    "retry_count": 0
+  },
+  {
+    "id": "2b77d959a1c7",
+    "platform": "facebook",
+    "lang": "pt",
+    "video_id": "1225468970431453",
+    "publish_at_utc": "2026-12-27T12:30:00+00:00",
+    "comment_text": "Como os construtores de Dowth conseguiram calcular frequências sonoras precisas sem nenhuma tecnologia moderna conhecida? Deixe sua teoria nos comentários!",
+    "retry_count": 0
+  },
+  {
+    "id": "8c8c29a47d79",
+    "platform": "facebook",
+    "lang": "en",
+    "video_id": "1209875211717163",
+    "publish_at_utc": "2026-12-27T14:00:00+00:00",
+    "comment_text": "If this chamber was built to amplify specific sound frequencies, what kind of rituals or states of consciousness were the ancient builders trying to induce here?",
+    "retry_count": 0
+  },
+  {
+    "id": "51790e9e097d",
+    "platform": "facebook",
+    "lang": "es",
+    "video_id": "2248693786021508",
+    "publish_at_utc": "2026-12-27T14:30:00+00:00",
+    "comment_text": "¿Crees que este diseño acústico en Dowth servía para rituales de trance o amplificar la voz?",
+    "retry_count": 0
   }
 ]
