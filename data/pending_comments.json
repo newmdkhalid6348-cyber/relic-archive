@@ -1,29 +1,11 @@
 [
   {
-    "id": "31a51951c8fb",
-    "platform": "facebook",
-    "lang": "en",
-    "video_id": "2571868329969489",
-    "publish_at_utc": "2026-12-27T19:00:00+00:00",
-    "comment_text": "If this gold-chloride bonding requires such high-precision chemical control, what tools were these ancient metallurgists actually using to avoid mass contamination?",
-    "retry_count": 0
-  },
-  {
     "id": "24d5c5611565",
     "platform": "facebook",
     "lang": "es",
     "video_id": "1144524838599887",
     "publish_at_utc": "2026-12-27T19:30:00+00:00",
     "comment_text": "¿Cómo pudo una civilización de hace 1.700 años dominar una reacción química tan compleja sin equipo de laboratorio moderno? ¿Qué opinan de este conocimiento técnico?",
-    "retry_count": 0
-  },
-  {
-    "id": "7a74c93c5bf9",
-    "platform": "facebook",
-    "lang": "fr",
-    "video_id": "2657946218047411",
-    "publish_at_utc": "2026-12-27T19:00:00+00:00",
-    "comment_text": "Comment une civilisation d'il y a 2000 ans a-t-elle pu maîtriser un procédé chimique que notre science moderne peine à répliquer parfaitement ?",
     "retry_count": 0
   },
   {
