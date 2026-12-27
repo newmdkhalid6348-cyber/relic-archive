@@ -1104,6 +1104,13 @@
       "format_type": "medium",
       "region": "auto",
       "created_at": "2026-12-27T04:02:58.607511+00:00"
+    },
+    {
+      "topic": "The 1,800-Year-Old Anomalous Carbon-Nanotube-Reinforced Mortar of Rome's Ostia Antica",
+      "normalized_topic": "the 1 800 year old anomalous carbon nanotube reinforced mortar of rome s ostia antica",
+      "format_type": "short",
+      "region": "auto",
+      "created_at": "2026-12-27T19:02:40.393050+00:00"
     }
   ],
   "videos": [
@@ -5618,6 +5625,118 @@
       "facebook_video_id": "2758011427964952",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-28T01:00:00+00:00"
+    },
+    {
+      "id": "ed7c9221-776f-4f31-956a-cc1b18d93969",
+      "created_at": "2026-12-27T19:15:24.872458+00:00",
+      "run_id": "20261227_1902_cac9d2",
+      "topic": "The 1,800-Year-Old Anomalous Carbon-Nanotube-Reinforced Mortar of Rome's Ostia Antica",
+      "language": "ja",
+      "format_type": "short",
+      "title": "もし古代ローマがナノテクノロジーを使っていたら？オスティア・アンティカの謎 第4話/全5回",
+      "duration_seconds": 56.78,
+      "youtube_video_id": "mCRNom57GEs",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-27T23:30:00+00:00",
+      "facebook_video_id": "2881010692296321",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-27T23:30:00+00:00"
+    },
+    {
+      "id": "994983ee-df84-42e4-8285-878ecd6835e3",
+      "created_at": "2026-12-27T19:16:27.763882+00:00",
+      "run_id": "20261227_1902_cac9d2",
+      "topic": "The 1,800-Year-Old Anomalous Carbon-Nanotube-Reinforced Mortar of Rome's Ostia Antica",
+      "language": "ko",
+      "format_type": "short",
+      "title": "로마가 숨긴 1,800년 전 나노 콘크리트의 비밀 4부/5부",
+      "duration_seconds": 40.32,
+      "youtube_video_id": "FvktO-mt_yg",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-28T00:00:00+00:00",
+      "facebook_video_id": "4565490127023516",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-28T00:00:00+00:00"
+    },
+    {
+      "id": "60d33a11-51e4-4d07-a2ff-962ac610f982",
+      "created_at": "2026-12-27T19:17:34.304492+00:00",
+      "run_id": "20261227_1902_cac9d2",
+      "topic": "The 1,800-Year-Old Anomalous Carbon-Nanotube-Reinforced Mortar of Rome's Ostia Antica",
+      "language": "de",
+      "format_type": "short",
+      "title": "Römer-Mörtel: Hightech aus der Antike? Teil 3/5",
+      "duration_seconds": 61.1,
+      "youtube_video_id": "pFn9DTS6q5A",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-28T08:00:00+00:00",
+      "facebook_video_id": "1233536795768611",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-28T08:00:00+00:00"
+    },
+    {
+      "id": "2e2071b2-bec4-4019-b4cd-8e6228c0d961",
+      "created_at": "2026-12-27T19:18:40.783075+00:00",
+      "run_id": "20261227_1902_cac9d2",
+      "topic": "The 1,800-Year-Old Anomalous Carbon-Nanotube-Reinforced Mortar of Rome's Ostia Antica",
+      "language": "fr",
+      "format_type": "short",
+      "title": "Béton romain : une nanotechnologie oubliée ? Partie 5/5",
+      "duration_seconds": 37.2,
+      "youtube_video_id": "Lh7hSRbX1dE",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-28T08:30:00+00:00",
+      "facebook_video_id": "4702988609940663",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-28T08:30:00+00:00"
+    },
+    {
+      "id": "03dbeed3-833f-4b21-b3a4-d77978bbb0e9",
+      "created_at": "2026-12-27T19:19:28.009498+00:00",
+      "run_id": "20261227_1902_cac9d2",
+      "topic": "The 1,800-Year-Old Anomalous Carbon-Nanotube-Reinforced Mortar of Rome's Ostia Antica",
+      "language": "pt",
+      "format_type": "short",
+      "title": "Cimento Romano Indestrutível? Parte 3/5",
+      "duration_seconds": 33.43,
+      "youtube_video_id": "M1ZcXvp7cOA",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-28T12:30:00+00:00",
+      "facebook_video_id": "1153135214213352",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-28T12:30:00+00:00"
+    },
+    {
+      "id": "088b98ba-5a3a-4ba7-a423-92af43d8b9b8",
+      "created_at": "2026-12-27T19:20:44.047073+00:00",
+      "run_id": "20261227_1902_cac9d2",
+      "topic": "The 1,800-Year-Old Anomalous Carbon-Nanotube-Reinforced Mortar of Rome's Ostia Antica",
+      "language": "en",
+      "format_type": "short",
+      "title": "Rome’s Nanotech Concrete: Forbidden Science Part 3/5",
+      "duration_seconds": 43.99,
+      "youtube_video_id": "DbjawlUCkug",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-28T14:00:00+00:00",
+      "facebook_video_id": "30255470740726475",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-28T14:00:00+00:00"
+    },
+    {
+      "id": "cde1923d-ae9a-4cab-8e0a-cc0bf67dc393",
+      "created_at": "2026-12-27T19:21:48.917691+00:00",
+      "run_id": "20261227_1902_cac9d2",
+      "topic": "The 1,800-Year-Old Anomalous Carbon-Nanotube-Reinforced Mortar of Rome's Ostia Antica",
+      "language": "es",
+      "format_type": "short",
+      "title": "¿Nanotecnología en Roma? El mortero de Ostia Parte 4/5",
+      "duration_seconds": 51.7,
+      "youtube_video_id": "wm36pXpXw6M",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-28T14:30:00+00:00",
+      "facebook_video_id": "1210916834775692",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-28T14:30:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -8081,7 +8200,8 @@
     "pixabay:4361882",
     "pixabay:4070966",
     "pixabay:5343437",
-    "pixabay:110987"
+    "pixabay:110987",
+    "pixabay:4824026"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -9340,6 +9460,14 @@
       "message": "Started 20261227_0402_a6ddd4: The 2,000-Year-Old Anomalous Non-Oxidizing Iron of the Adam's Peak Relics (long/medium/all)",
       "metadata": {},
       "created_at": "2026-12-27T04:02:58.614141+00:00"
+    },
+    {
+      "run_id": "20261227_1902_cac9d2",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261227_1902_cac9d2: The 1,800-Year-Old Anomalous Carbon-Nanotube-Reinforced Mortar of Rome's Ostia Antica (short_1/short/all)",
+      "metadata": {},
+      "created_at": "2026-12-27T19:02:40.397902+00:00"
     }
   ],
   "commented_videos": {
@@ -9488,7 +9616,7 @@
     "facebook:2248693786021508": "2026-12-27T14:32:49.647410+00:00",
     "facebook:2986224918442774": "2026-12-27T17:32:49.715836+00:00",
     "facebook:1200277712538822": "2026-12-27T18:32:46.698474+00:00",
-    "facebook:2571868329969489": "2026-12-27T19:02:44.076341+00:00",
-    "facebook:2657946218047411": "2026-12-27T19:02:44.335747+00:00"
+    "facebook:2571868329969489": "2026-12-27T19:02:24.881550+00:00",
+    "facebook:2657946218047411": "2026-12-27T19:02:27.097998+00:00"
   }
 }

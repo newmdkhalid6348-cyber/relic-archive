@@ -6700,50 +6700,225 @@
       "youtube_video_id": "usOVFNfeb7E",
       "facebook_video_id": "2758011427964952",
       "recorded_at": "2026-12-27T05:15:36.648205+00:00"
+    },
+    {
+      "language": "ja",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 1,800-Year-Old Anomalous Carbon-Nanotube-Reinforced Mortar of Rome's Ostia Antica",
+      "normalized_title": "もし古代ローマがナノテクノロジーを使っていたら オスティア アンティカの謎 第4話 全5回",
+      "title": "もし古代ローマがナノテクノロジーを使っていたら？オスティア・アンティカの謎 第4話/全5回",
+      "description": "1800年前のローマの遺跡から発見された、現代の技術を先取りするカーボンナノチューブ強化モルタル。古代人がいかにしてこの超技術を手に入れたのか、その驚愕の真実に迫るシリーズ第4弾。\n\n#オーパーツ #古代ローマ #超古代文明 #リリックアーカイブ #歴史の謎",
+      "description_signature": "728d20fef1445ae3",
+      "hashtags": [
+        "#オーパーツ",
+        "#古代ローマ",
+        "#超古代文明",
+        "#リリックアーカイブ",
+        "#歴史の謎"
+      ],
+      "script_hash": "fe36e87a143bd5728a37e3bf840df57537493d5f3831752e4ea4c1e916e226cd",
+      "series_id": "ja_20261226_0010",
+      "episode_num": 4,
+      "publish_date_bdt": "2026-12-28",
+      "publish_at_utc": "2026-12-27T23:30:00+00:00",
+      "youtube_video_id": "mCRNom57GEs",
+      "facebook_video_id": "2881010692296321",
+      "recorded_at": "2026-12-27T19:15:24.867257+00:00"
+    },
+    {
+      "language": "ko",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 1,800-Year-Old Anomalous Carbon-Nanotube-Reinforced Mortar of Rome's Ostia Antica",
+      "normalized_title": "로마가 숨긴 1 800년 전 나노 콘크리트의 비밀 4부 5부",
+      "title": "로마가 숨긴 1,800년 전 나노 콘크리트의 비밀 4부/5부",
+      "description": "고대 로마 오스티아 안티카 유적에서 발견된 1,800년 전 탄소 나노튜브 강화 모르타르의 놀라운 비밀을 파헤칩니다. 현대 공학도 풀지 못한 고대 건축 기술의 진실은 무엇일까요?\n\n#고대유적 #오스티아안티카 #로마건축 #고대나노기술 #미스터리",
+      "description_signature": "58161ff896d7d94e",
+      "hashtags": [
+        "#고대유적",
+        "#오스티아안티카",
+        "#로마건축",
+        "#고대나노기술",
+        "#미스터리"
+      ],
+      "script_hash": "92573e4e83cf00421a6292d32e6d8e18dacb770c1cd495b113c726f931954fac",
+      "series_id": "ko_20261226_0012",
+      "episode_num": 4,
+      "publish_date_bdt": "2026-12-28",
+      "publish_at_utc": "2026-12-28T00:00:00+00:00",
+      "youtube_video_id": "FvktO-mt_yg",
+      "facebook_video_id": "4565490127023516",
+      "recorded_at": "2026-12-27T19:16:27.759409+00:00"
+    },
+    {
+      "language": "de",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 1,800-Year-Old Anomalous Carbon-Nanotube-Reinforced Mortar of Rome's Ostia Antica",
+      "normalized_title": "römer mörtel hightech aus der antike teil 3 5",
+      "title": "Römer-Mörtel: Hightech aus der Antike? Teil 3/5",
+      "description": "In den Ruinen von Ostia Antica schlummert ein Geheimnis, das unsere moderne Bauweise in den Schatten stellt. Forscher entdeckten im 1.800 Jahre alten Mörtel Strukturen, die wir heute mühsam im Labor züchten: Kohlenstoff-Nanoröhren.\n\nWährend unsere heutigen Betonbauten nach wenigen Jahrzehnten bröckeln, scheint das römische Gemisch mit der Zeit sogar an Festigkeit zu gewinnen. War diese antike Nanotechnologie ein glücklicher Zufall der Natur oder das Ergebnis einer vergessenen molekularen Alchemie?\n\n#AntikeTechnik #OstiaAntica #Römer #Archäologie #Nanotechnologie",
+      "description_signature": "cbe32d7ff3e89273",
+      "hashtags": [
+        "#AntikeTechnik",
+        "#OstiaAntica",
+        "#Römer",
+        "#Archäologie",
+        "#Nanotechnologie"
+      ],
+      "script_hash": "b332810d85d75e70db1b7f2dbea43f058839101eaf5f161b7bf99ae1afc25e6d",
+      "series_id": "de_20261226_1903",
+      "episode_num": 3,
+      "publish_date_bdt": "2026-12-28",
+      "publish_at_utc": "2026-12-28T08:00:00+00:00",
+      "youtube_video_id": "pFn9DTS6q5A",
+      "facebook_video_id": "1233536795768611",
+      "recorded_at": "2026-12-27T19:17:34.299572+00:00"
+    },
+    {
+      "language": "fr",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 1,800-Year-Old Anomalous Carbon-Nanotube-Reinforced Mortar of Rome's Ostia Antica",
+      "normalized_title": "béton romain une nanotechnologie oubliée partie 5 5",
+      "title": "Béton romain : une nanotechnologie oubliée ? Partie 5/5",
+      "description": "Et si les Romains maîtrisaient la nanotechnologie il y a 2 000 ans ? À Ostia Antica, le mortier défie toutes les lois de la chimie moderne.\n\nNous analysons cette structure anormale qui résiste au temps là où nos bétons actuels s'effritent en quelques décennies. Une preuve de génie perdu ou un héritage technologique plus ancien ?\n\n#ArcheologieInterdite #RomeAntique #MystereHistorique #OstiaAntica #TechnologiePerdue",
+      "description_signature": "1f7ec85eeaa690c6",
+      "hashtags": [
+        "#ArcheologieInterdite",
+        "#RomeAntique",
+        "#MystereHistorique",
+        "#OstiaAntica",
+        "#TechnologiePerdue"
+      ],
+      "script_hash": "0df337dfa546e72c7a3656d952804a1b1691bce819ac4727a6ce7ef8d6b92283",
+      "series_id": "fr_20261225_1908",
+      "episode_num": 5,
+      "publish_date_bdt": "2026-12-28",
+      "publish_at_utc": "2026-12-28T08:30:00+00:00",
+      "youtube_video_id": "Lh7hSRbX1dE",
+      "facebook_video_id": "4702988609940663",
+      "recorded_at": "2026-12-27T19:18:40.778122+00:00"
+    },
+    {
+      "language": "pt",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 1,800-Year-Old Anomalous Carbon-Nanotube-Reinforced Mortar of Rome's Ostia Antica",
+      "normalized_title": "cimento romano indestrutível parte 3 5",
+      "title": "Cimento Romano Indestrutível? Parte 3/5",
+      "description": "E se a nossa tecnologia moderna estivesse apenas copiando segredos perdidos há dezoito séculos? As muralhas milenares de Ostia Antica escondem uma matriz de nanoestruturas de carbono que desafia completamente a lógica da engenharia atual. Como os construtores romanos conseguiram tal feito sem equipamentos avançados?\n\nDeixe sua teoria nos comentários e descubra os próximos enigmas desta série arqueológica.\n\n#OstiaAntica #ArqueologiaProibida #NanotecnologiaAntiga #EngenhariaRomana #MisteriosDaHistoria",
+      "description_signature": "ead3b7ee4d6e37f4",
+      "hashtags": [
+        "#OstiaAntica",
+        "#ArqueologiaProibida",
+        "#NanotecnologiaAntiga",
+        "#EngenhariaRomana",
+        "#MisteriosDaHistoria"
+      ],
+      "script_hash": "84df335a58ea759d810a40b6784489621bbb49217d0ff7e360ebcbcc79252006",
+      "series_id": "pt_20261226_1907",
+      "episode_num": 3,
+      "publish_date_bdt": "2026-12-28",
+      "publish_at_utc": "2026-12-28T12:30:00+00:00",
+      "youtube_video_id": "M1ZcXvp7cOA",
+      "facebook_video_id": "1153135214213352",
+      "recorded_at": "2026-12-27T19:19:28.004876+00:00"
+    },
+    {
+      "language": "en",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 1,800-Year-Old Anomalous Carbon-Nanotube-Reinforced Mortar of Rome's Ostia Antica",
+      "normalized_title": "rome s nanotech concrete forbidden science part 3 5",
+      "title": "Rome’s Nanotech Concrete: Forbidden Science Part 3/5",
+      "description": "Deep within the ruins of Ostia Antica, we uncover a architectural mystery that defies history. This 1,800-year-old mortar isn't just stone; it contains carbon-nanotube reinforcements typically reserved for modern space-age engineering.\n\nHow did Roman builders master molecular structures long before the industrial age? We peel back the layers of this anomalous substance to question if ancient Rome possessed a lost scientific mastery far beyond our current understanding.\n\n#OstiaAntica #AncientTechnology #ForbiddenArchaeology #RomanEngineering #RelicArchive",
+      "description_signature": "e351b84c30fd66a9",
+      "hashtags": [
+        "#OstiaAntica",
+        "#AncientTechnology",
+        "#ForbiddenArchaeology",
+        "#RomanEngineering",
+        "#RelicArchive"
+      ],
+      "script_hash": "00c9decb56c39f6fa270f2c6c5674a7d32d2bc9a2df60d2304b8255bbd8c8504",
+      "series_id": "en_20261226_1903",
+      "episode_num": 3,
+      "publish_date_bdt": "2026-12-28",
+      "publish_at_utc": "2026-12-28T14:00:00+00:00",
+      "youtube_video_id": "DbjawlUCkug",
+      "facebook_video_id": "30255470740726475",
+      "recorded_at": "2026-12-27T19:20:44.041677+00:00"
+    },
+    {
+      "language": "es",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 1,800-Year-Old Anomalous Carbon-Nanotube-Reinforced Mortar of Rome's Ostia Antica",
+      "normalized_title": "nanotecnología en roma el mortero de ostia parte 4 5",
+      "title": "¿Nanotecnología en Roma? El mortero de Ostia Parte 4/5",
+      "description": "Descubre el enigma molecular de Ostia Antica, donde el mortero romano desafía las leyes de la ingeniería moderna con estructuras que no deberían existir. ¿Es posible que la antigua Roma dominara la nanotecnología mucho antes que nosotros?\n\n#ArqueologíaProhibida #RomaAntica #MisteriosHistóricos #OstiaAntica #TecnologíaPerdida",
+      "description_signature": "9d7d4905b185dc41",
+      "hashtags": [
+        "#ArqueologíaProhibida",
+        "#RomaAntica",
+        "#MisteriosHistóricos",
+        "#OstiaAntica",
+        "#TecnologíaPerdida"
+      ],
+      "script_hash": "3b4d6f4f3d3556006aabc3c6403b1ee7a32befd0cb2f11b6e0ce64620053d362",
+      "series_id": "es_20261226_0003",
+      "episode_num": 4,
+      "publish_date_bdt": "2026-12-28",
+      "publish_at_utc": "2026-12-28T14:30:00+00:00",
+      "youtube_video_id": "wm36pXpXw6M",
+      "facebook_video_id": "1210916834775692",
+      "recorded_at": "2026-12-27T19:21:48.913015+00:00"
     }
   ],
   "series_state": {
     "fr": {
       "series_id": "fr_20261225_1908",
-      "episode": 4,
+      "episode": 5,
       "theme": "The 1,800-Year-Old Mysterious Gold-Inlaid Bronze Hands of the Saalburg Roman Fort",
-      "updated_at": "2026-12-27T00:16:40.574481+00:00"
+      "updated_at": "2026-12-27T19:18:40.778134+00:00"
     },
     "es": {
       "series_id": "es_20261226_0003",
-      "episode": 3,
+      "episode": 4,
       "theme": "The 7,000-Year-Old Undeciphered Proto-Writing of the Tartaria Tablets",
-      "updated_at": "2026-12-27T00:19:29.702912+00:00"
+      "updated_at": "2026-12-27T19:21:48.913026+00:00"
     },
     "pt": {
       "series_id": "pt_20261226_1907",
-      "episode": 2,
+      "episode": 3,
       "theme": "The 1,300-Year-Old Complex Acoustic Resonance of Ireland's Dowth Megalithic Passage Tomb",
-      "updated_at": "2026-12-27T00:17:31.253916+00:00"
+      "updated_at": "2026-12-27T19:19:28.004887+00:00"
     },
     "en": {
       "series_id": "en_20261226_1903",
-      "episode": 2,
+      "episode": 3,
       "theme": "The 1,300-Year-Old Complex Acoustic Resonance of Ireland's Dowth Megalithic Passage Tomb",
-      "updated_at": "2026-12-27T00:18:45.523787+00:00"
+      "updated_at": "2026-12-27T19:20:44.041689+00:00"
     },
     "ja": {
       "series_id": "ja_20261226_0010",
-      "episode": 3,
+      "episode": 4,
       "theme": "The 7,000-Year-Old Undeciphered Proto-Writing of the Tartaria Tablets",
-      "updated_at": "2026-12-27T00:13:37.423463+00:00"
+      "updated_at": "2026-12-27T19:15:24.867271+00:00"
     },
     "ko": {
       "series_id": "ko_20261226_0012",
-      "episode": 3,
+      "episode": 4,
       "theme": "The 7,000-Year-Old Undeciphered Proto-Writing of the Tartaria Tablets",
-      "updated_at": "2026-12-27T00:14:33.844262+00:00"
+      "updated_at": "2026-12-27T19:16:27.759420+00:00"
     },
     "de": {
       "series_id": "de_20261226_1903",
-      "episode": 2,
+      "episode": 3,
       "theme": "The 1,300-Year-Old Complex Acoustic Resonance of Ireland's Dowth Megalithic Passage Tomb",
-      "updated_at": "2026-12-27T00:15:27.170963+00:00"
+      "updated_at": "2026-12-27T19:17:34.299586+00:00"
     }
   }
 }

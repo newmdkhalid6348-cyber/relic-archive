@@ -34,5 +34,68 @@
     "publish_at_utc": "2026-12-28T01:00:00+00:00",
     "comment_text": "Si la metalurgia moderna necesita hornos de alta tecnología para evitar la oxidación, ¿cómo lograron este nivel de pureza molecular hace 2.000 años?",
     "retry_count": 0
+  },
+  {
+    "id": "a6e2bd6e590e",
+    "platform": "facebook",
+    "lang": "ja",
+    "video_id": "2881010692296321",
+    "publish_at_utc": "2026-12-27T23:30:00+00:00",
+    "comment_text": "現代科学でも解明が難しいナノ構造が、なぜ1800年前のローマのモルタルに存在したと思いますか？古代の偶然か、それとも失われた知恵の継承か、あなたの意見をコメントで教えてください！",
+    "retry_count": 0
+  },
+  {
+    "id": "08bf2cd95913",
+    "platform": "facebook",
+    "lang": "ko",
+    "video_id": "4565490127023516",
+    "publish_at_utc": "2026-12-28T00:00:00+00:00",
+    "comment_text": "최신 장비로 '로마가 숨긴 1,800년 전 나노 콘크리트의 비밀'을(를) 다시 정밀 조사한다면 가장 먼저 어떤 비밀이 밝혀질까요?",
+    "retry_count": 0
+  },
+  {
+    "id": "96c2ee78f154",
+    "platform": "facebook",
+    "lang": "de",
+    "video_id": "1233536795768611",
+    "publish_at_utc": "2026-12-28T08:00:00+00:00",
+    "comment_text": "Glaubst du, die Römer wussten genau, was sie da chemisch anmischten, oder war es reiner Zufall durch die Wahl der Vulkanasche?",
+    "retry_count": 0
+  },
+  {
+    "id": "f64cd803a12b",
+    "platform": "facebook",
+    "lang": "fr",
+    "video_id": "4702988609940663",
+    "publish_at_utc": "2026-12-28T08:30:00+00:00",
+    "comment_text": "Selon vous, s'agit-il d'une maîtrise volontaire des nanostructures ou d'un simple hasard chimique lié aux ingrédients volcaniques utilisés par les Romains ?",
+    "retry_count": 0
+  },
+  {
+    "id": "133d5ae2be45",
+    "platform": "facebook",
+    "lang": "pt",
+    "video_id": "1153135214213352",
+    "publish_at_utc": "2026-12-28T12:30:00+00:00",
+    "comment_text": "Como os construtores de Ostia Antica conseguiram alinhar nanotubos de carbono no cimento sem microscópios?",
+    "retry_count": 0
+  },
+  {
+    "id": "9cc089c59877",
+    "platform": "facebook",
+    "lang": "en",
+    "video_id": "30255470740726475",
+    "publish_at_utc": "2026-12-28T14:00:00+00:00",
+    "comment_text": "If this mortar was built to last for millennia, what other ancient structures are we misidentifying as simple stone? Could they be high-tech legacy tech?",
+    "retry_count": 0
+  },
+  {
+    "id": "bed44083d7a7",
+    "platform": "facebook",
+    "lang": "es",
+    "video_id": "1210916834775692",
+    "publish_at_utc": "2026-12-28T14:30:00+00:00",
+    "comment_text": "¿Crees que los romanos descubrieron esta fórmula por accidente o heredaron un conocimiento químico de una civilización aún más antigua?",
+    "retry_count": 0
   }
 ]
