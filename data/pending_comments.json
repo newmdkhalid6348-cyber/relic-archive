@@ -88,5 +88,68 @@
     "publish_at_utc": "2026-12-27T19:30:00+00:00",
     "comment_text": "¿Cómo pudo una civilización de hace 1.700 años dominar una reacción química tan compleja sin equipo de laboratorio moderno? ¿Qué opinan de este conocimiento técnico?",
     "retry_count": 0
+  },
+  {
+    "id": "db212b2f4f48",
+    "platform": "facebook",
+    "lang": "ja",
+    "video_id": "2262421401076986",
+    "publish_at_utc": "2026-12-27T10:30:00+00:00",
+    "comment_text": "この鉄が錆びない理由が単なる偶然の合金比率ではなく、意図的に施された特殊な表面処理だとしたら、古代人はどのような目的でこの「永遠の鉄」を創り出したのでしょうか？皆さんの考察をぜひお聞かせください。",
+    "retry_count": 0
+  },
+  {
+    "id": "ff2c770a3516",
+    "platform": "facebook",
+    "lang": "ko",
+    "video_id": "1182672827832232",
+    "publish_at_utc": "2026-12-27T11:00:00+00:00",
+    "comment_text": "현대 과학으로도 재현하기 힘든 2천 년 전의 비산화 철 기술, 고대인들은 과연 어떤 방식으로 산소의 부식을 완벽히 차단했을까요? 여러분의 의견을 댓글로 들려주세요.",
+    "retry_count": 0
+  },
+  {
+    "id": "7f10808c9168",
+    "platform": "facebook",
+    "lang": "de",
+    "video_id": "1200277712538822",
+    "publish_at_utc": "2026-12-27T18:30:00+00:00",
+    "comment_text": "Welcher antike Herstellungsprozess könnte deiner Meinung nach dieses 2.000 Jahre alte Eisen vor jeglicher Korrosion geschützt haben?",
+    "retry_count": 0
+  },
+  {
+    "id": "7a74c93c5bf9",
+    "platform": "facebook",
+    "lang": "fr",
+    "video_id": "2657946218047411",
+    "publish_at_utc": "2026-12-27T19:00:00+00:00",
+    "comment_text": "Comment une civilisation d'il y a 2000 ans a-t-elle pu maîtriser un procédé chimique que notre science moderne peine à répliquer parfaitement ?",
+    "retry_count": 0
+  },
+  {
+    "id": "37fcf9b95bf8",
+    "platform": "facebook",
+    "lang": "pt",
+    "video_id": "1766332668192256",
+    "publish_at_utc": "2026-12-27T23:00:00+00:00",
+    "comment_text": "Se os antigos ferreiros do Sri Lanka dominavam essa liga anticorrosiva há 2.000 anos, por que esse conhecimento refinado sumiu sem deixar tratados escritos?",
+    "retry_count": 0
+  },
+  {
+    "id": "7d39006ff6bc",
+    "platform": "facebook",
+    "lang": "en",
+    "video_id": "2396656881106851",
+    "publish_at_utc": "2026-12-28T00:30:00+00:00",
+    "comment_text": "How could a 2,000-year-old forge achieve a level of anti-oxidation purity that modern factories still struggle to replicate?",
+    "retry_count": 0
+  },
+  {
+    "id": "82084bc4497c",
+    "platform": "facebook",
+    "lang": "es",
+    "video_id": "2758011427964952",
+    "publish_at_utc": "2026-12-28T01:00:00+00:00",
+    "comment_text": "Si la metalurgia moderna necesita hornos de alta tecnología para evitar la oxidación, ¿cómo lograron este nivel de pureza molecular hace 2.000 años?",
+    "retry_count": 0
   }
 ]

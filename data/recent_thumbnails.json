@@ -124,5 +124,40 @@
     "theme": "obsidian_gold_center",
     "bg_hash": "440a4953ab1d4626",
     "hook_text": "초정밀 은 나노 코팅"
+  },
+  {
+    "ts_utc": "2026-12-27T04:08:41.872447+00:00",
+    "language": "de",
+    "theme": "obsidian_gold_center",
+    "bg_hash": "6e4ebe8b67789f53",
+    "hook_text": "ROSTFREI NACH 2 JAHRTAUSENDEN"
+  },
+  {
+    "ts_utc": "2026-12-27T04:31:47.741078+00:00",
+    "language": "fr",
+    "theme": "crimson_amber_center",
+    "bg_hash": "69266d51714a3f41",
+    "hook_text": "MÉTAL INVISIBLE"
+  },
+  {
+    "ts_utc": "2026-12-27T04:38:22.422139+00:00",
+    "language": "pt",
+    "theme": "obsidian_gold_center",
+    "bg_hash": "8c744449fac44b8d",
+    "hook_text": "NUNCA CRIOU FERRUGEM"
+  },
+  {
+    "ts_utc": "2026-12-27T04:38:42.094375+00:00",
+    "language": "ja",
+    "theme": "emerald_bronze_center",
+    "bg_hash": "d66dcecc9fee3bea",
+    "hook_text": "腐食なき鉄の謎"
+  },
+  {
+    "ts_utc": "2026-12-27T04:47:59.877115+00:00",
+    "language": "ko",
+    "theme": "cobalt_myth_center",
+    "bg_hash": "3cc36d36d753d906",
+    "hook_text": "단 한 점도 녹슬지"
   }
 ]

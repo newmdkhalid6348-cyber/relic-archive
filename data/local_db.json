@@ -1097,6 +1097,13 @@
       "format_type": "short",
       "region": "auto",
       "created_at": "2026-12-27T00:04:46.929156+00:00"
+    },
+    {
+      "topic": "The 2,000-Year-Old Anomalous Non-Oxidizing Iron of the Adam's Peak Relics",
+      "normalized_topic": "the 2 000 year old anomalous non oxidizing iron of the adam s peak relics",
+      "format_type": "medium",
+      "region": "auto",
+      "created_at": "2026-12-27T04:02:58.607511+00:00"
     }
   ],
   "videos": [
@@ -5499,6 +5506,118 @@
       "facebook_video_id": "1144524838599887",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-27T19:30:00+00:00"
+    },
+    {
+      "id": "22092844-be13-48c5-8d27-0a3825a384b6",
+      "created_at": "2026-12-27T05:05:40.861605+00:00",
+      "run_id": "20261227_0402_a6ddd4",
+      "topic": "The 2,000-Year-Old Anomalous Non-Oxidizing Iron of the Adam's Peak Relics",
+      "language": "ja",
+      "format_type": "medium",
+      "title": "2000年経っても錆びない？アダムス・ピークで発見された「禁断の鉄」の正体",
+      "duration_seconds": 702.72,
+      "youtube_video_id": "hm0pikW0q9g",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-27T10:30:00+00:00",
+      "facebook_video_id": "2262421401076986",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-27T10:30:00+00:00"
+    },
+    {
+      "id": "b3088399-6b6b-47aa-b2b5-285200090ee9",
+      "created_at": "2026-12-27T05:07:09.659125+00:00",
+      "run_id": "20261227_0402_a6ddd4",
+      "topic": "The 2,000-Year-Old Anomalous Non-Oxidizing Iron of the Adam's Peak Relics",
+      "language": "ko",
+      "format_type": "medium",
+      "title": "2천 년 동안 녹슬지 않은 철? 스리랑카 아담스 피크의 미스터리",
+      "duration_seconds": 707.02,
+      "youtube_video_id": "LeP5LtcgLYQ",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-27T11:00:00+00:00",
+      "facebook_video_id": "1182672827832232",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-27T11:00:00+00:00"
+    },
+    {
+      "id": "ce43edfa-fce4-4eda-bcff-fc6a67b91a2c",
+      "created_at": "2026-12-27T05:08:54.032971+00:00",
+      "run_id": "20261227_0402_a6ddd4",
+      "topic": "The 2,000-Year-Old Anomalous Non-Oxidizing Iron of the Adam's Peak Relics",
+      "language": "de",
+      "format_type": "medium",
+      "title": "Adam's Peak Eisen: Rostfrei nach 2.000 Jahren? Das Material-Rätsel",
+      "duration_seconds": 696.62,
+      "youtube_video_id": "yTcB15PuWw4",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-27T18:30:00+00:00",
+      "facebook_video_id": "1200277712538822",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-27T18:30:00+00:00"
+    },
+    {
+      "id": "0874aba7-c3f7-47f4-b63b-97fb44f67289",
+      "created_at": "2026-12-27T05:10:36.876266+00:00",
+      "run_id": "20261227_0402_a6ddd4",
+      "topic": "The 2,000-Year-Old Anomalous Non-Oxidizing Iron of the Adam's Peak Relics",
+      "language": "fr",
+      "format_type": "medium",
+      "title": "Adam's Peak : Et si le fer inoxydable avait 2000 ans d'avance ?",
+      "duration_seconds": 564.38,
+      "youtube_video_id": "k1kia_uZMbU",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-27T19:00:00+00:00",
+      "facebook_video_id": "2657946218047411",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-27T19:00:00+00:00"
+    },
+    {
+      "id": "b764cf71-4428-4f52-87d4-09859e7bd1b9",
+      "created_at": "2026-12-27T05:12:31.647565+00:00",
+      "run_id": "20261227_0402_a6ddd4",
+      "topic": "The 2,000-Year-Old Anomalous Non-Oxidizing Iron of the Adam's Peak Relics",
+      "language": "pt",
+      "format_type": "medium",
+      "title": "Nem a Engenharia Atual Explica Este Ferro de 2.000 Anos",
+      "duration_seconds": 633.12,
+      "youtube_video_id": "uBtK9vC1xYE",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-27T23:00:00+00:00",
+      "facebook_video_id": "1766332668192256",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-27T23:00:00+00:00"
+    },
+    {
+      "id": "f213af35-6a13-452e-8ff1-1540485692f0",
+      "created_at": "2026-12-27T05:14:12.821694+00:00",
+      "run_id": "20261227_0402_a6ddd4",
+      "topic": "The 2,000-Year-Old Anomalous Non-Oxidizing Iron of the Adam's Peak Relics",
+      "language": "en",
+      "format_type": "medium",
+      "title": "Why This 2,000-Year-Old Iron Refuses to Rust",
+      "duration_seconds": 701.18,
+      "youtube_video_id": "eJ4NGmpJkTk",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-28T00:30:00+00:00",
+      "facebook_video_id": "2396656881106851",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-28T00:30:00+00:00"
+    },
+    {
+      "id": "aaf76adb-3f83-4d5e-8bbe-4383c480cd1c",
+      "created_at": "2026-12-27T05:15:36.655108+00:00",
+      "run_id": "20261227_0402_a6ddd4",
+      "topic": "The 2,000-Year-Old Anomalous Non-Oxidizing Iron of the Adam's Peak Relics",
+      "language": "es",
+      "format_type": "medium",
+      "title": "¿Metal inmortal en Sri Lanka? El hierro que desafía la química",
+      "duration_seconds": 557.54,
+      "youtube_video_id": "usOVFNfeb7E",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-28T01:00:00+00:00",
+      "facebook_video_id": "2758011427964952",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-28T01:00:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -7944,7 +8063,25 @@
     "pixabay:8889871",
     "pixabay:4972945",
     "pixabay:8891187",
-    "pixabay:4374418"
+    "pixabay:4374418",
+    "pixabay:1621062",
+    "pixabay:7407805",
+    "pixabay:2007769",
+    "pixabay:6642023",
+    "pixabay:4416774",
+    "pixabay:3312216",
+    "pixabay:6975813",
+    "pixabay:3587265",
+    "pixabay:932218",
+    "pixabay:7720825",
+    "pixabay:9199819",
+    "pixabay:2565575",
+    "pixabay:2628535",
+    "pixabay:2566795",
+    "pixabay:4361882",
+    "pixabay:4070966",
+    "pixabay:5343437",
+    "pixabay:110987"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -9195,6 +9332,14 @@
       "message": "Started 20261227_0002_1bf54e: The 1,700-Year-Old Mysterious Gold-Chloride Chemical Gilding of Sasanian Bowls (short_2/short/all)",
       "metadata": {},
       "created_at": "2026-12-27T00:04:46.934165+00:00"
+    },
+    {
+      "run_id": "20261227_0402_a6ddd4",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261227_0402_a6ddd4: The 2,000-Year-Old Anomalous Non-Oxidizing Iron of the Adam's Peak Relics (long/medium/all)",
+      "metadata": {},
+      "created_at": "2026-12-27T04:02:58.614141+00:00"
     }
   ],
   "commented_videos": {
@@ -9330,7 +9475,7 @@
     "facebook:1870919407554871": "2026-12-27T00:02:54.428608+00:00",
     "facebook:29554300737524121": "2026-12-27T00:32:48.487359+00:00",
     "facebook:1836700927582407": "2026-12-27T01:02:48.653371+00:00",
-    "facebook:2194974944443459": "2026-12-27T04:32:40.627164+00:00",
-    "facebook:1729349025217408": "2026-12-27T05:02:46.733617+00:00"
+    "facebook:2194974944443459": "2026-12-27T05:15:40.397772+00:00",
+    "facebook:1729349025217408": "2026-12-27T05:15:41.200924+00:00"
   }
 }
