@@ -61,5 +61,68 @@
     "publish_at_utc": "2026-12-27T14:30:00+00:00",
     "comment_text": "¿Crees que este diseño acústico en Dowth servía para rituales de trance o amplificar la voz?",
     "retry_count": 0
+  },
+  {
+    "id": "8313f7b04ad1",
+    "platform": "facebook",
+    "lang": "ja",
+    "video_id": "2194974944443459",
+    "publish_at_utc": "2026-12-27T04:30:00+00:00",
+    "comment_text": "現代の最先端技術をも凌駕する1700年前の金化学処理。当時の職人たちはどのようなプロセスでこの技術を編み出したと思いますか？",
+    "retry_count": 0
+  },
+  {
+    "id": "e069f9b661c7",
+    "platform": "facebook",
+    "lang": "ko",
+    "video_id": "1729349025217408",
+    "publish_at_utc": "2026-12-27T05:00:00+00:00",
+    "comment_text": "1,700년 전 사람들이 현대 전기도금과 유사한 화학 공식을 이미 알고 있었다면, 그 지식은 대체 어디서 온 걸까요?",
+    "retry_count": 0
+  },
+  {
+    "id": "f9d1d0afe36b",
+    "platform": "facebook",
+    "lang": "de",
+    "video_id": "3447179949005033",
+    "publish_at_utc": "2026-12-27T13:00:00+00:00",
+    "comment_text": "Hätte man vor 1.700 Jahren bereits das Wissen über Ionenbindung gehabt, welche weiteren Legierungen könnten dann noch in verborgenen Schatzkammern schlummern?",
+    "retry_count": 0
+  },
+  {
+    "id": "48ac525c0cfe",
+    "platform": "facebook",
+    "lang": "fr",
+    "video_id": "924913840681141",
+    "publish_at_utc": "2026-12-27T13:30:00+00:00",
+    "comment_text": "Comment les artisans sassanides ont-ils maîtrisé une réaction chimique aussi complexe sans la moindre trace d'équipement moderne ?",
+    "retry_count": 0
+  },
+  {
+    "id": "217bc2a8eb65",
+    "platform": "facebook",
+    "lang": "pt",
+    "video_id": "2986224918442774",
+    "publish_at_utc": "2026-12-27T17:30:00+00:00",
+    "comment_text": "Como os artesãos sassânidas conseguiram fixar o ouro sem eletricidade ou ferramentas modernas? Deixe sua teoria.",
+    "retry_count": 0
+  },
+  {
+    "id": "31a51951c8fb",
+    "platform": "facebook",
+    "lang": "en",
+    "video_id": "2571868329969489",
+    "publish_at_utc": "2026-12-27T19:00:00+00:00",
+    "comment_text": "If this gold-chloride bonding requires such high-precision chemical control, what tools were these ancient metallurgists actually using to avoid mass contamination?",
+    "retry_count": 0
+  },
+  {
+    "id": "24d5c5611565",
+    "platform": "facebook",
+    "lang": "es",
+    "video_id": "1144524838599887",
+    "publish_at_utc": "2026-12-27T19:30:00+00:00",
+    "comment_text": "¿Cómo pudo una civilización de hace 1.700 años dominar una reacción química tan compleja sin equipo de laboratorio moderno? ¿Qué opinan de este conocimiento técnico?",
+    "retry_count": 0
   }
 ]

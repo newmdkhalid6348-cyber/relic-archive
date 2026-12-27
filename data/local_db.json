@@ -1090,6 +1090,13 @@
       "format_type": "short",
       "region": "auto",
       "created_at": "2026-12-26T19:03:12.812298+00:00"
+    },
+    {
+      "topic": "The 1,700-Year-Old Mysterious Gold-Chloride Chemical Gilding of Sasanian Bowls",
+      "normalized_topic": "the 1 700 year old mysterious gold chloride chemical gilding of sasanian bowls",
+      "format_type": "short",
+      "region": "auto",
+      "created_at": "2026-12-27T00:04:46.929156+00:00"
     }
   ],
   "videos": [
@@ -5380,6 +5387,118 @@
       "facebook_video_id": "2248693786021508",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-27T14:30:00+00:00"
+    },
+    {
+      "id": "e7a1a5e0-8181-470c-90bd-7bdf5010243f",
+      "created_at": "2026-12-27T00:13:37.428737+00:00",
+      "run_id": "20261227_0002_1bf54e",
+      "topic": "The 1,700-Year-Old Mysterious Gold-Chloride Chemical Gilding of Sasanian Bowls",
+      "language": "ja",
+      "format_type": "short",
+      "title": "もし現代の化学を先取りしていたら？ササン朝の黄金ガラス器の謎 第3話/全5回",
+      "duration_seconds": 55.25,
+      "youtube_video_id": "Akg1vZWPZEQ",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-27T04:30:00+00:00",
+      "facebook_video_id": "2194974944443459",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-27T04:30:00+00:00"
+    },
+    {
+      "id": "4f72f3ef-9658-42af-8e81-c25c610e38b7",
+      "created_at": "2026-12-27T00:14:33.849266+00:00",
+      "run_id": "20261227_0002_1bf54e",
+      "topic": "The 1,700-Year-Old Mysterious Gold-Chloride Chemical Gilding of Sasanian Bowls",
+      "language": "ko",
+      "format_type": "short",
+      "title": "현대 공학도 당황한 1,700년 전 나노 도금의 비밀 3부/5부",
+      "duration_seconds": 55.15,
+      "youtube_video_id": "euiQ-VLawtc",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-27T05:00:00+00:00",
+      "facebook_video_id": "1729349025217408",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-27T05:00:00+00:00"
+    },
+    {
+      "id": "8f372088-1c7c-4b11-851d-3281914b2371",
+      "created_at": "2026-12-27T00:15:27.175881+00:00",
+      "run_id": "20261227_0002_1bf54e",
+      "topic": "The 1,700-Year-Old Mysterious Gold-Chloride Chemical Gilding of Sasanian Bowls",
+      "language": "de",
+      "format_type": "short",
+      "title": "Sasaniden-Gold: Chemische Alchemie vor 1.700 Jahren? Teil 2/5",
+      "duration_seconds": 44.62,
+      "youtube_video_id": "2tRhgtlqq58",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-27T13:00:00+00:00",
+      "facebook_video_id": "3447179949005033",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-27T13:00:00+00:00"
+    },
+    {
+      "id": "d652c55b-a83f-46a4-ae1d-510e7c23928e",
+      "created_at": "2026-12-27T00:16:40.579520+00:00",
+      "run_id": "20261227_0002_1bf54e",
+      "topic": "The 1,700-Year-Old Mysterious Gold-Chloride Chemical Gilding of Sasanian Bowls",
+      "language": "fr",
+      "format_type": "short",
+      "title": "Sasanides : L'or chimique impossible ? Partie 4/5",
+      "duration_seconds": 37.92,
+      "youtube_video_id": "7Sl_1JqCw6M",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-27T13:30:00+00:00",
+      "facebook_video_id": "924913840681141",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-27T13:30:00+00:00"
+    },
+    {
+      "id": "78aa58a7-1d08-43dd-a7cc-9f2418ec379b",
+      "created_at": "2026-12-27T00:17:31.258976+00:00",
+      "run_id": "20261227_0002_1bf54e",
+      "topic": "The 1,700-Year-Old Mysterious Gold-Chloride Chemical Gilding of Sasanian Bowls",
+      "language": "pt",
+      "format_type": "short",
+      "title": "Ouro Líquido Persa: Alquimia Impossível? Parte 2/5",
+      "duration_seconds": 41.52,
+      "youtube_video_id": "yYOt6_jnNJ8",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-27T17:30:00+00:00",
+      "facebook_video_id": "2986224918442774",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-27T17:30:00+00:00"
+    },
+    {
+      "id": "1473d0ee-3427-449f-9a76-ee8670ba7cd6",
+      "created_at": "2026-12-27T00:18:45.528804+00:00",
+      "run_id": "20261227_0002_1bf54e",
+      "topic": "The 1,700-Year-Old Mysterious Gold-Chloride Chemical Gilding of Sasanian Bowls",
+      "language": "en",
+      "format_type": "short",
+      "title": "Sasanian Gold: The 1,700-Year-Old Forbidden Alchemy Part 2/5",
+      "duration_seconds": 41.76,
+      "youtube_video_id": "Xoo7hzrlV-4",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-27T19:00:00+00:00",
+      "facebook_video_id": "2571868329969489",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-27T19:00:00+00:00"
+    },
+    {
+      "id": "9858cf25-58ef-4da7-856c-abb4a6e0dff0",
+      "created_at": "2026-12-27T00:19:29.707980+00:00",
+      "run_id": "20261227_0002_1bf54e",
+      "topic": "The 1,700-Year-Old Mysterious Gold-Chloride Chemical Gilding of Sasanian Bowls",
+      "language": "es",
+      "format_type": "short",
+      "title": "¿Química prohibida en Persia? El oro imposible Parte 3/5",
+      "duration_seconds": 40.54,
+      "youtube_video_id": "BHR8vbGOt08",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-27T19:30:00+00:00",
+      "facebook_video_id": "1144524838599887",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-27T19:30:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -7813,7 +7932,19 @@
     "pixabay:208769",
     "pixabay:5710425",
     "pixabay:2297668",
-    "pixabay:3215596"
+    "pixabay:3215596",
+    "pixabay:7568043",
+    "pixabay:321695",
+    "pixabay:2134408",
+    "pixabay:4290290",
+    "pixabay:4319244",
+    "pixabay:1004535",
+    "pixabay:8194247",
+    "pixabay:4893559",
+    "pixabay:8889871",
+    "pixabay:4972945",
+    "pixabay:8891187",
+    "pixabay:4374418"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -9056,6 +9187,14 @@
       "message": "Started 20261226_1902_af528f: The 1,300-Year-Old Complex Acoustic Resonance of Ireland's Dowth Megalithic Passage Tomb (short_1/short/all)",
       "metadata": {},
       "created_at": "2026-12-26T19:03:12.817157+00:00"
+    },
+    {
+      "run_id": "20261227_0002_1bf54e",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261227_0002_1bf54e: The 1,700-Year-Old Mysterious Gold-Chloride Chemical Gilding of Sasanian Bowls (short_2/short/all)",
+      "metadata": {},
+      "created_at": "2026-12-27T00:04:46.934165+00:00"
     }
   ],
   "commented_videos": {
@@ -9188,6 +9327,6 @@
     "facebook:1511326347020418": "2026-12-26T19:32:50.289934+00:00",
     "facebook:1340780678192516": "2026-12-26T23:02:44.415979+00:00",
     "facebook:1698147271804135": "2026-12-26T23:32:44.978528+00:00",
-    "facebook:1870919407554871": "2026-12-27T00:02:38.756978+00:00"
+    "facebook:1870919407554871": "2026-12-27T00:02:54.428608+00:00"
   }
 }

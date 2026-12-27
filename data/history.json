@@ -6350,50 +6350,225 @@
       "youtube_video_id": "mns8jBXgOuk",
       "facebook_video_id": "2248693786021508",
       "recorded_at": "2026-12-26T19:18:06.808775+00:00"
+    },
+    {
+      "language": "ja",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The 1,700-Year-Old Mysterious Gold-Chloride Chemical Gilding of Sasanian Bowls",
+      "normalized_title": "もし現代の化学を先取りしていたら ササン朝の黄金ガラス器の謎 第3話 全5回",
+      "title": "もし現代の化学を先取りしていたら？ササン朝の黄金ガラス器の謎 第3話/全5回",
+      "description": "1700年以上前のササン朝ペルシャで作られたガラス器には、現代の化学でも再現が難しい金塩化物による高度な金彩技術が隠されていました。失われた古代の化学知識の正体に迫ります。\n\n#レリックアーカイブ #ササン朝 #古代技術 #オーパーツ #失われた文明",
+      "description_signature": "72716cbf8df7e8ce",
+      "hashtags": [
+        "#レリックアーカイブ",
+        "#ササン朝",
+        "#古代技術",
+        "#オーパーツ",
+        "#失われた文明"
+      ],
+      "script_hash": "6f94eef49e6141924ccbbee6194b6eb5f803aea1013659973b607f70dcef12db",
+      "series_id": "ja_20261226_0010",
+      "episode_num": 3,
+      "publish_date_bdt": "2026-12-27",
+      "publish_at_utc": "2026-12-27T04:30:00+00:00",
+      "youtube_video_id": "Akg1vZWPZEQ",
+      "facebook_video_id": "2194974944443459",
+      "recorded_at": "2026-12-27T00:13:37.423449+00:00"
+    },
+    {
+      "language": "ko",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The 1,700-Year-Old Mysterious Gold-Chloride Chemical Gilding of Sasanian Bowls",
+      "normalized_title": "현대 공학도 당황한 1 700년 전 나노 도금의 비밀 3부 5부",
+      "title": "현대 공학도 당황한 1,700년 전 나노 도금의 비밀 3부/5부",
+      "description": "1,700년 전 사산 왕조의 유물에서 발견된 초정밀 화학 도금의 미스터리를 파헤칩니다. 현대 반도체 공정에서나 가능한 원자 단위의 결합이 어떻게 고대 페르시아에서 가능했을까요?\n\n전기도 설비도 없던 시대에 구현된 이 나노 기술의 배후에는 우리가 모르는 고대 연금술의 비밀이 숨겨져 있습니다. 4부에서 이어질 충격적인 결말을 놓치지 마세요.\n\n#사산왕조 #고대문명 #오파츠 #화학도금 #미스터리",
+      "description_signature": "0f4fc9eb805b0efd",
+      "hashtags": [
+        "#사산왕조",
+        "#고대문명",
+        "#오파츠",
+        "#화학도금",
+        "#미스터리"
+      ],
+      "script_hash": "71c5fa6951b8c41417d22c5722d7e834e67834a5251ebd47f18a39b69e81a9cf",
+      "series_id": "ko_20261226_0012",
+      "episode_num": 3,
+      "publish_date_bdt": "2026-12-27",
+      "publish_at_utc": "2026-12-27T05:00:00+00:00",
+      "youtube_video_id": "euiQ-VLawtc",
+      "facebook_video_id": "1729349025217408",
+      "recorded_at": "2026-12-27T00:14:33.844249+00:00"
+    },
+    {
+      "language": "de",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The 1,700-Year-Old Mysterious Gold-Chloride Chemical Gilding of Sasanian Bowls",
+      "normalized_title": "sasaniden gold chemische alchemie vor 1 700 jahren teil 2 5",
+      "title": "Sasaniden-Gold: Chemische Alchemie vor 1.700 Jahren? Teil 2/5",
+      "description": "Die Sasaniden-Schalen stellen Chemiker vor ein Rätsel, das moderne Industriestandards in den Schatten stellt. Wie gelang diese präzise Gold-Chlorid-Veredelung ohne heutige Hochtechnologie?\n\nWir analysieren die molekulare Struktur dieses antiken Geheimnisses, das den Übergang von einfacher Handwerkskunst zur molekularen Manipulation markiert. War es Zufall oder hochkomplexes Wissen?\n\n#Sasaniden #Archäologie #GoldRätsel #AntikeTechnik #RelicArchive",
+      "description_signature": "24f2a31648817b95",
+      "hashtags": [
+        "#Sasaniden",
+        "#Archäologie",
+        "#GoldRätsel",
+        "#AntikeTechnik",
+        "#RelicArchive"
+      ],
+      "script_hash": "6136f12478e70fbc2bed2c24d616a13a3ab76887c5f90e0b64d7d51284c62ce0",
+      "series_id": "de_20261226_1903",
+      "episode_num": 2,
+      "publish_date_bdt": "2026-12-27",
+      "publish_at_utc": "2026-12-27T13:00:00+00:00",
+      "youtube_video_id": "2tRhgtlqq58",
+      "facebook_video_id": "3447179949005033",
+      "recorded_at": "2026-12-27T00:15:27.170953+00:00"
+    },
+    {
+      "language": "fr",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The 1,700-Year-Old Mysterious Gold-Chloride Chemical Gilding of Sasanian Bowls",
+      "normalized_title": "sasanides l or chimique impossible partie 4 5",
+      "title": "Sasanides : L'or chimique impossible ? Partie 4/5",
+      "description": "Et si la chimie moderne avait déjà été inventée il y a dix-sept siècles ? Analysons la dorure au chlorure d'or des bols sassanides, une maîtrise de l'or pur qui défie encore la science contemporaine. \n\nExplorez l'archéologie interdite et les artefacts impossibles avec Relic Archive Français.\n\n#Sasanides #ArchéologieInterdite #OrChimique #MystèreAntique #RelicArchive",
+      "description_signature": "acb54cc07f1d96d5",
+      "hashtags": [
+        "#Sasanides",
+        "#ArchéologieInterdite",
+        "#OrChimique",
+        "#MystèreAntique",
+        "#RelicArchive"
+      ],
+      "script_hash": "425b0f1b74db4cf5a335231de3cc0eb69b18dbe8766691342e9ae19bd8783286",
+      "series_id": "fr_20261225_1908",
+      "episode_num": 4,
+      "publish_date_bdt": "2026-12-27",
+      "publish_at_utc": "2026-12-27T13:30:00+00:00",
+      "youtube_video_id": "7Sl_1JqCw6M",
+      "facebook_video_id": "924913840681141",
+      "recorded_at": "2026-12-27T00:16:40.574468+00:00"
+    },
+    {
+      "language": "pt",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The 1,700-Year-Old Mysterious Gold-Chloride Chemical Gilding of Sasanian Bowls",
+      "normalized_title": "ouro líquido persa alquimia impossível parte 2 5",
+      "title": "Ouro Líquido Persa: Alquimia Impossível? Parte 2/5",
+      "description": "Como os antigos persas dominaram a cloreta de ouro há milênios sem a tecnologia moderna que conhecemos hoje? Esta técnica secreta desafia a ciência atual.\n\nAcompanhe esta jornada pelos mistérios da arqueologia proibida e artefatos perdidos.\n\n#RelicArchive #ArqueologiaProibida #ImperioPersa #MisteriosAntigos #HistoriaPerdida",
+      "description_signature": "9907a24a1597f386",
+      "hashtags": [
+        "#RelicArchive",
+        "#ArqueologiaProibida",
+        "#ImperioPersa",
+        "#MisteriosAntigos",
+        "#HistoriaPerdida"
+      ],
+      "script_hash": "0bc49abcab3f5dc85d1001d0efa3f39af79c5a0e3ad8910d19bfe40e6f1462c1",
+      "series_id": "pt_20261226_1907",
+      "episode_num": 2,
+      "publish_date_bdt": "2026-12-27",
+      "publish_at_utc": "2026-12-27T17:30:00+00:00",
+      "youtube_video_id": "yYOt6_jnNJ8",
+      "facebook_video_id": "2986224918442774",
+      "recorded_at": "2026-12-27T00:17:31.253904+00:00"
+    },
+    {
+      "language": "en",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The 1,700-Year-Old Mysterious Gold-Chloride Chemical Gilding of Sasanian Bowls",
+      "normalized_title": "sasanian gold the 1 700 year old forbidden alchemy part 2 5",
+      "title": "Sasanian Gold: The 1,700-Year-Old Forbidden Alchemy Part 2/5",
+      "description": "How did Sasanian artisans master chemical gilding 1,700 years ago? We explore the mind-bending gold-chloride process that modern science struggles to replicate with such precision. This is not just art; it is advanced molecular engineering hiding in plain sight.\n\nJoin us as we analyze the chemical anomalies found on these desert artifacts. Is this proof of a lost technological legacy, or a sophisticated mastery of chemistry we have yet to fully understand? Part 2 of our investigation into the Sasanian metallurgical enigma.\n\n#SasanianGold #AncientTechnology #ForbiddenArchaeology #LostScience #R",
+      "description_signature": "f54cea71592b4476",
+      "hashtags": [
+        "#SasanianGold",
+        "#AncientTechnology",
+        "#ForbiddenArchaeology",
+        "#LostScience",
+        "#RelicArchive"
+      ],
+      "script_hash": "0052cc02d594c5bcdd058cd910b433ea730f26127ed3e651a6e6063fd1dc0f04",
+      "series_id": "en_20261226_1903",
+      "episode_num": 2,
+      "publish_date_bdt": "2026-12-28",
+      "publish_at_utc": "2026-12-27T19:00:00+00:00",
+      "youtube_video_id": "Xoo7hzrlV-4",
+      "facebook_video_id": "2571868329969489",
+      "recorded_at": "2026-12-27T00:18:45.523776+00:00"
+    },
+    {
+      "language": "es",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The 1,700-Year-Old Mysterious Gold-Chloride Chemical Gilding of Sasanian Bowls",
+      "normalized_title": "química prohibida en persia el oro imposible parte 3 5",
+      "title": "¿Química prohibida en Persia? El oro imposible Parte 3/5",
+      "description": "Exploramos el enigma químico de los cuencos sasánidas. ¿Cómo lograron una técnica de dorado con cloruro de oro que desafía nuestra comprensión de la metalurgia antigua? Un proceso que parece ciencia moderna aplicada hace 1.700 años.\n\nAnalizamos la precisión técnica detrás de este brillo eterno. ¿Accidente o conocimiento avanzado perdido en el tiempo?\n\n#ArqueologiaProhibida #MisteriosAntiguos #RelicArchive #HistoriaOculta #CienciaArcana",
+      "description_signature": "d8a1e047584d9994",
+      "hashtags": [
+        "#ArqueologiaProhibida",
+        "#MisteriosAntiguos",
+        "#RelicArchive",
+        "#HistoriaOculta",
+        "#CienciaArcana"
+      ],
+      "script_hash": "6b8db1d7cf54375332f92f9b4c0571e204a58db43fc07b54257fc15bc848f2b8",
+      "series_id": "es_20261226_0003",
+      "episode_num": 3,
+      "publish_date_bdt": "2026-12-28",
+      "publish_at_utc": "2026-12-27T19:30:00+00:00",
+      "youtube_video_id": "BHR8vbGOt08",
+      "facebook_video_id": "1144524838599887",
+      "recorded_at": "2026-12-27T00:19:29.702901+00:00"
     }
   ],
   "series_state": {
     "fr": {
       "series_id": "fr_20261225_1908",
-      "episode": 3,
+      "episode": 4,
       "theme": "The 1,800-Year-Old Mysterious Gold-Inlaid Bronze Hands of the Saalburg Roman Fort",
-      "updated_at": "2026-12-26T19:15:05.291296+00:00"
+      "updated_at": "2026-12-27T00:16:40.574481+00:00"
     },
     "es": {
       "series_id": "es_20261226_0003",
-      "episode": 2,
+      "episode": 3,
       "theme": "The 7,000-Year-Old Undeciphered Proto-Writing of the Tartaria Tablets",
-      "updated_at": "2026-12-26T19:18:06.808787+00:00"
+      "updated_at": "2026-12-27T00:19:29.702912+00:00"
     },
     "pt": {
       "series_id": "pt_20261226_1907",
-      "episode": 1,
+      "episode": 2,
       "theme": "The 1,300-Year-Old Complex Acoustic Resonance of Ireland's Dowth Megalithic Passage Tomb",
-      "updated_at": "2026-12-26T19:15:58.324326+00:00"
+      "updated_at": "2026-12-27T00:17:31.253916+00:00"
     },
     "en": {
       "series_id": "en_20261226_1903",
-      "episode": 1,
+      "episode": 2,
       "theme": "The 1,300-Year-Old Complex Acoustic Resonance of Ireland's Dowth Megalithic Passage Tomb",
-      "updated_at": "2026-12-26T19:17:05.629068+00:00"
+      "updated_at": "2026-12-27T00:18:45.523787+00:00"
     },
     "ja": {
       "series_id": "ja_20261226_0010",
-      "episode": 2,
+      "episode": 3,
       "theme": "The 7,000-Year-Old Undeciphered Proto-Writing of the Tartaria Tablets",
-      "updated_at": "2026-12-26T19:12:06.613053+00:00"
+      "updated_at": "2026-12-27T00:13:37.423463+00:00"
     },
     "ko": {
       "series_id": "ko_20261226_0012",
-      "episode": 2,
+      "episode": 3,
       "theme": "The 7,000-Year-Old Undeciphered Proto-Writing of the Tartaria Tablets",
-      "updated_at": "2026-12-26T19:12:57.499962+00:00"
+      "updated_at": "2026-12-27T00:14:33.844262+00:00"
     },
     "de": {
       "series_id": "de_20261226_1903",
-      "episode": 1,
+      "episode": 2,
       "theme": "The 1,300-Year-Old Complex Acoustic Resonance of Ireland's Dowth Megalithic Passage Tomb",
-      "updated_at": "2026-12-26T19:14:05.651426+00:00"
+      "updated_at": "2026-12-27T00:15:27.170963+00:00"
     }
   }
 }
