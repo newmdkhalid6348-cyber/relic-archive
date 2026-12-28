@@ -7225,50 +7225,225 @@
       "youtube_video_id": "f-6t_5iajmc",
       "facebook_video_id": "1520291086722910",
       "recorded_at": "2026-12-28T06:42:21.672664+00:00"
+    },
+    {
+      "language": "ja",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 4,800-Year-Old Prosthetic Gold-Threaded Eyeball of Shahr-i Sokhta",
+      "normalized_title": "4800年前の義眼に刻まれた金糸 現代技術を凌駕する古代の謎 第1話 全5回",
+      "title": "4800年前の義眼に刻まれた金糸：現代技術を凌駕する古代の謎 第1話/全5回",
+      "description": "イランの砂漠に眠る「燃える都市」シャフリ・ソフテ。そこから発掘されたのは、4800年前に作られたとは信じがたい、精巧な金糸が埋め込まれた義眼でした。現代の医療技術を先取りしていたかのようなこの人工物は、当時の人々に何をもたらしたのでしょうか。\n\n失われた文明の謎を解き明かす全5回のシリーズ。第1話では、この義眼が持つ驚異的な構造と、当時の考古学の常識を覆す事実について迫ります。古代の知恵は、私たちが想像するよりも遥か彼方にあったのかもしれません。\n\n#シャフリソフテ #古代文明 #オーパーツ #考古学の謎 #歴史ミステリー",
+      "description_signature": "f724c2a638d9e2bc",
+      "hashtags": [
+        "#シャフリソフテ",
+        "#古代文明",
+        "#オーパーツ",
+        "#考古学の謎",
+        "#歴史ミステリー"
+      ],
+      "script_hash": "b01d7ed7d56c8c571743d2ae994a505f8cafbb5decb24b374bb4ec42b90ca991",
+      "series_id": "ja_20261228_1917",
+      "episode_num": 1,
+      "publish_date_bdt": "2026-12-29",
+      "publish_at_utc": "2026-12-28T23:30:00+00:00",
+      "youtube_video_id": "1V79lruTHm4",
+      "facebook_video_id": "1212104497823813",
+      "recorded_at": "2026-12-28T19:22:50.812666+00:00"
+    },
+    {
+      "language": "ko",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 4,800-Year-Old Prosthetic Gold-Threaded Eyeball of Shahr-i Sokhta",
+      "normalized_title": "4 800년 전의 인공 안구 현대 의학이 경악한 기술력의 비밀 1부 5부",
+      "title": "4,800년 전의 인공 안구, 현대 의학이 경악한 기술력의 비밀 1부/5부",
+      "description": "4,800년 전, 인류는 이미 정교한 인공 안구를 제작했습니다. 현대 의학조차 놀라게 한 샤르이 소흐타의 황금 실 인공 눈, 과연 누가, 어떤 목적으로 이 정밀한 장치를 만들었을까요?\n\n잊힌 문명의 흔적을 쫓는 5부작 시리즈, 그 첫 번째 이야기를 시작합니다. 이 기술이 정말 단순한 장식품이었을지, 아니면 우리가 모르는 고대 공학의 정점이었을지 함께 파헤쳐 봅니다.\n\n#고대미스터리 #샤르이소흐타 #고대문명 #미스터리 #고고학",
+      "description_signature": "52354233700f6487",
+      "hashtags": [
+        "#고대미스터리",
+        "#샤르이소흐타",
+        "#고대문명",
+        "#미스터리",
+        "#고고학"
+      ],
+      "script_hash": "498cbc452be91345e9702ab2617119aeaa5302c36fdd58ab987887cf23715c87",
+      "series_id": "ko_20261228_1917",
+      "episode_num": 1,
+      "publish_date_bdt": "2026-12-29",
+      "publish_at_utc": "2026-12-29T00:00:00+00:00",
+      "youtube_video_id": "CV0LwAsDfBo",
+      "facebook_video_id": "2228080687918883",
+      "recorded_at": "2026-12-28T19:24:08.070403+00:00"
+    },
+    {
+      "language": "de",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 4,800-Year-Old Prosthetic Gold-Threaded Eyeball of Shahr-i Sokhta",
+      "normalized_title": "bionik in der bronzezeit das gold auge von shahr i sokhta teil 5 5",
+      "title": "Bionik in der Bronzezeit? Das Gold-Auge von Shahr-i Sokhta Teil 5/5",
+      "description": "In den Ruinen von Shahr-i Sokhta im heutigen Iran entdeckten Archäologen eines der verblüffendsten Artefakte der Bronzezeit: eine rund 4.800 Jahre alte Augenprothese aus Bitumenpaste, durchzogen von hauchdünnen Goldfäden. Unter dem Mikroskop zeigt das Objekt feinste Linien von unter einem halben Millimeter Breite – präziser gearbeitet als viele Werkzeuge jener Epoche erlauben sollten.\n\nAbnutzungsspuren an den Rändern belegen, dass dieses glänzende Goldgeflecht tatsächlich über Jahre hinweg getragen wurde. Handelt es sich um ein reines Statussymbol, ein rituelles Kunstwerk oder den Beweis für l",
+      "description_signature": "c098addb486b8cf2",
+      "hashtags": [
+        "#ShahrISokhta",
+        "#Bronzezeit",
+        "#VerloreneTechnologie",
+        "#ArchäologieRätsel",
+        "#AntikeFunde"
+      ],
+      "script_hash": "97f7d8a2d75ff5b3f76d9156db36c159ec26d65322fd3ddadbe84aceaf86f4f2",
+      "series_id": "de_20261226_1903",
+      "episode_num": 5,
+      "publish_date_bdt": "2026-12-29",
+      "publish_at_utc": "2026-12-29T08:00:00+00:00",
+      "youtube_video_id": "M3GyGarW2cg",
+      "facebook_video_id": "3760675824087635",
+      "recorded_at": "2026-12-28T19:25:12.796433+00:00"
+    },
+    {
+      "language": "fr",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 4,800-Year-Old Prosthetic Gold-Threaded Eyeball of Shahr-i Sokhta",
+      "normalized_title": "l implant de 4 800 ans une science oubliée partie 2 5",
+      "title": "L'implant de 4 800 ans : une science oubliée ? Partie 2/5",
+      "description": "Découvrez l'incroyable prothèse oculaire de Shahr-i Sokhta, une merveille d'ingénierie vieille de 5 millénaires. Pourquoi des fils d'or dessinent-ils des vaisseaux sanguins sur une résine inconnue ?\n\nCette relique iranienne défie notre vision de l'histoire ancienne. Était-ce une simple parure ou le vestige d'une science biomédicale oubliée ?\n\n#ShahrISokhta #ArchéologieInterdite #Relique #MystèresAnciens #IranAntique",
+      "description_signature": "e756fa95a9ac5f7a",
+      "hashtags": [
+        "#ShahrISokhta",
+        "#ArchéologieInterdite",
+        "#Relique",
+        "#MystèresAnciens",
+        "#IranAntique"
+      ],
+      "script_hash": "ed5682c47f28a800c826ee76fada79c219bc68bddb13497a1f0bab892d8e3a41",
+      "series_id": "fr_20261228_0009",
+      "episode_num": 2,
+      "publish_date_bdt": "2026-12-29",
+      "publish_at_utc": "2026-12-29T08:30:00+00:00",
+      "youtube_video_id": "S7g9MuJBSP4",
+      "facebook_video_id": "2493397984401284",
+      "recorded_at": "2026-12-28T19:26:04.276119+00:00"
+    },
+    {
+      "language": "pt",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 4,800-Year-Old Prosthetic Gold-Threaded Eyeball of Shahr-i Sokhta",
+      "normalized_title": "olho artificial de 4 800 anos tecnologia perdida parte 5 5",
+      "title": "Olho Artificial de 4.800 Anos: Tecnologia Perdida? Parte 5/5",
+      "description": "Como uma civilização de 4.800 anos atrás criou uma prótese ocular com fios de ouro e precisão cirúrgica? Analisamos o artefato de Shahr-i Sokhta sob a ótica da engenharia moderna.\n\nSerá que nossos ancestrais possuíam conhecimentos médicos que perdemos ao longo do tempo? Esta peça única desafia tudo o que sabemos sobre a antiguidade.\n\n#ArqueologiaProibida #MistériosAntigos #ShahrISokhta #EngenhariaPerdida #RelicArchive",
+      "description_signature": "838fff0f76dbcc7d",
+      "hashtags": [
+        "#ArqueologiaProibida",
+        "#MistériosAntigos",
+        "#ShahrISokhta",
+        "#EngenhariaPerdida",
+        "#RelicArchive"
+      ],
+      "script_hash": "74357d3392fabc6b8eee3d1f8f25961132c8172dad4df060356e69b94a10505d",
+      "series_id": "pt_20261226_1907",
+      "episode_num": 5,
+      "publish_date_bdt": "2026-12-29",
+      "publish_at_utc": "2026-12-29T12:30:00+00:00",
+      "youtube_video_id": "e7Fc5u9_CQ0",
+      "facebook_video_id": "1186074004134248",
+      "recorded_at": "2026-12-28T19:26:53.034300+00:00"
+    },
+    {
+      "language": "en",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 4,800-Year-Old Prosthetic Gold-Threaded Eyeball of Shahr-i Sokhta",
+      "normalized_title": "ancient surgery or alien tech the golden eye part 5 5",
+      "title": "Ancient Surgery or Alien Tech? The Golden Eye Part 5/5",
+      "description": "Deep in the Burnt City, archaeologists unearthed a medical marvel that defies 3rd-millennium BCE capability. This gold-threaded prosthetic eyeball features microscopic capillaries and intricate wiring that suggest a level of surgical precision previously thought impossible for the era.\n\nCould this be evidence of lost ancient medical science, or does the gold-thread architecture hint at a technology far more advanced than our textbooks claim? Explore the mystery of Shahr-i Sokhta as we conclude our investigation into this anomalous relic.\n\n#ShahrISokhta #AncientTechnology #ForbiddenArchaeology ",
+      "description_signature": "2922d4bb5668acab",
+      "hashtags": [
+        "#ShahrISokhta",
+        "#AncientTechnology",
+        "#ForbiddenArchaeology",
+        "#RelicArchive",
+        "#AncientMysteries"
+      ],
+      "script_hash": "93cd9e39ba9df130dcc1c98139aabd8aaeb11a063675137940d1a920c4a9c757",
+      "series_id": "en_20261226_1903",
+      "episode_num": 5,
+      "publish_date_bdt": "2026-12-29",
+      "publish_at_utc": "2026-12-29T14:00:00+00:00",
+      "youtube_video_id": "Ej0ocukdgFE",
+      "facebook_video_id": "1645034443569912",
+      "recorded_at": "2026-12-28T19:27:49.293893+00:00"
+    },
+    {
+      "language": "es",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 4,800-Year-Old Prosthetic Gold-Threaded Eyeball of Shahr-i Sokhta",
+      "normalized_title": "este ojo de oro desafía la medicina moderna parte 1 5",
+      "title": "Este ojo de oro desafía la medicina moderna Parte 1/5",
+      "description": "En las arenas de Irán apareció una reliquia que parece sacada de un laboratorio moderno: una diminuta esfera de betún y pasta mineral de hace 4.800 años, surcada por capilares de oro más delgados que un cabello humano.\n\nEn esta primera parte exploramos cómo la ingeniería de la Edad del Bronce en Shahr-i Sokhta logró una precisión microscópica que aún desconcierta a la arqueología. ¿Qué técnica olvidada hizo posible esta prótesis ancestral?\n\n#ShahrISokhta #OjoDeOro #ArqueologiaProhibida #MisteriosAntiguos #HistoriaOculta",
+      "description_signature": "a7eb24b8a0df8176",
+      "hashtags": [
+        "#ShahrISokhta",
+        "#OjoDeOro",
+        "#ArqueologiaProhibida",
+        "#MisteriosAntiguos",
+        "#HistoriaOculta"
+      ],
+      "script_hash": "3e77f38ab09cf1b5692ce31b9c92de4f81fa7f0b19caf9a539bd47e5f3450d19",
+      "series_id": "es_20261228_1904",
+      "episode_num": 1,
+      "publish_date_bdt": "2026-12-29",
+      "publish_at_utc": "2026-12-29T14:30:00+00:00",
+      "youtube_video_id": "wEMUpVmnonY",
+      "facebook_video_id": "2641123253057272",
+      "recorded_at": "2026-12-28T19:28:52.841109+00:00"
     }
   ],
   "series_state": {
     "fr": {
       "series_id": "fr_20261228_0009",
-      "episode": 1,
+      "episode": 2,
       "theme": "The 1,200-Year-Old Complex Acoustic Resonance of Mexico's Pyramid of the Magician",
-      "updated_at": "2026-12-28T00:18:19.958491+00:00"
+      "updated_at": "2026-12-28T19:26:04.276132+00:00"
     },
     "es": {
-      "series_id": "es_20261226_0003",
-      "episode": 5,
-      "theme": "The 7,000-Year-Old Undeciphered Proto-Writing of the Tartaria Tablets",
-      "updated_at": "2026-12-28T00:21:09.324228+00:00"
+      "series_id": "es_20261228_1904",
+      "episode": 1,
+      "theme": "The 4,800-Year-Old Prosthetic Gold-Threaded Eyeball of Shahr-i Sokhta",
+      "updated_at": "2026-12-28T19:28:52.841123+00:00"
     },
     "pt": {
       "series_id": "pt_20261226_1907",
-      "episode": 4,
+      "episode": 5,
       "theme": "The 1,300-Year-Old Complex Acoustic Resonance of Ireland's Dowth Megalithic Passage Tomb",
-      "updated_at": "2026-12-28T00:19:11.917282+00:00"
+      "updated_at": "2026-12-28T19:26:53.034315+00:00"
     },
     "en": {
       "series_id": "en_20261226_1903",
-      "episode": 4,
+      "episode": 5,
       "theme": "The 1,300-Year-Old Complex Acoustic Resonance of Ireland's Dowth Megalithic Passage Tomb",
-      "updated_at": "2026-12-28T00:20:09.368081+00:00"
+      "updated_at": "2026-12-28T19:27:49.293907+00:00"
     },
     "ja": {
-      "series_id": "ja_20261226_0010",
-      "episode": 5,
-      "theme": "The 7,000-Year-Old Undeciphered Proto-Writing of the Tartaria Tablets",
-      "updated_at": "2026-12-28T00:14:59.208735+00:00"
+      "series_id": "ja_20261228_1917",
+      "episode": 1,
+      "theme": "The 4,800-Year-Old Prosthetic Gold-Threaded Eyeball of Shahr-i Sokhta",
+      "updated_at": "2026-12-28T19:22:50.812679+00:00"
     },
     "ko": {
-      "series_id": "ko_20261226_0012",
-      "episode": 5,
-      "theme": "The 7,000-Year-Old Undeciphered Proto-Writing of the Tartaria Tablets",
-      "updated_at": "2026-12-28T00:16:20.016585+00:00"
+      "series_id": "ko_20261228_1917",
+      "episode": 1,
+      "theme": "The 4,800-Year-Old Prosthetic Gold-Threaded Eyeball of Shahr-i Sokhta",
+      "updated_at": "2026-12-28T19:24:08.070416+00:00"
     },
     "de": {
       "series_id": "de_20261226_1903",
-      "episode": 4,
+      "episode": 5,
       "theme": "The 1,300-Year-Old Complex Acoustic Resonance of Ireland's Dowth Megalithic Passage Tomb",
-      "updated_at": "2026-12-28T00:17:10.593983+00:00"
+      "updated_at": "2026-12-28T19:25:12.796446+00:00"
     }
   }
 }

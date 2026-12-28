@@ -34,5 +34,68 @@
     "publish_at_utc": "2026-12-29T01:00:00+00:00",
     "comment_text": "¿Crees que Tiberio mandó ejecutar al inventor por proteger la economía del vidrio soplado o porque la fórmula ocultaba un secreto químico no humano?",
     "retry_count": 0
+  },
+  {
+    "id": "05fe9467c6c4",
+    "platform": "facebook",
+    "lang": "ja",
+    "video_id": "1212104497823813",
+    "publish_at_utc": "2026-12-28T23:30:00+00:00",
+    "comment_text": "この精巧な金糸の網目模様、単なる装飾だと思いますか？それとも、神経と接続するための何らかの機能があったのでしょうか？皆さんの考察をぜひ教えてください。",
+    "retry_count": 0
+  },
+  {
+    "id": "56064adf37bf",
+    "platform": "facebook",
+    "lang": "ko",
+    "video_id": "2228080687918883",
+    "publish_at_utc": "2026-12-29T00:00:00+00:00",
+    "comment_text": "4,800년 전의 기술력으로 미세한 혈관까지 묘사된 황금 실 안구, 단순히 시신을 꾸미기 위한 장식이었을까요, 아니면 당시 누군가가 실제로 사용했던 보조 기구였을까요?",
+    "retry_count": 0
+  },
+  {
+    "id": "d5f6d3b28e83",
+    "platform": "facebook",
+    "lang": "de",
+    "video_id": "3760675824087635",
+    "publish_at_utc": "2026-12-29T08:00:00+00:00",
+    "comment_text": "Wie konnten Kunsthandwerker vor 4.800 Jahren ohne moderne Linsen Goldlinien unter 0,5 Millimetern gravieren – reines Geschick oder verlorene Hilfsmittel?",
+    "retry_count": 0
+  },
+  {
+    "id": "c686a0e56475",
+    "platform": "facebook",
+    "lang": "fr",
+    "video_id": "2493397984401284",
+    "publish_at_utc": "2026-12-29T08:30:00+00:00",
+    "comment_text": "Si les fils d'or imitent les vaisseaux sanguins, cela signifie qu'ils comprenaient la circulation sanguine 4000 ans avant Harvey. Qu'en pensez-vous ?",
+    "retry_count": 0
+  },
+  {
+    "id": "dc557caabfa2",
+    "platform": "facebook",
+    "lang": "pt",
+    "video_id": "1186074004134248",
+    "publish_at_utc": "2026-12-29T12:30:00+00:00",
+    "comment_text": "Se a precisão deste olho artificial exigia microscópios rudimentares e técnicas de esterilização avançadas, que outras ferramentas perdidas eles escondiam?",
+    "retry_count": 0
+  },
+  {
+    "id": "47163bcfef2d",
+    "platform": "facebook",
+    "lang": "en",
+    "video_id": "1645034443569912",
+    "publish_at_utc": "2026-12-29T14:00:00+00:00",
+    "comment_text": "The gold-thread 'capillaries' show such intentional design—if this was a prosthetic, what kind of specialized tools were used to anchor it into the eye socket?",
+    "retry_count": 0
+  },
+  {
+    "id": "75c28d8f47f9",
+    "platform": "facebook",
+    "lang": "es",
+    "video_id": "2641123253057272",
+    "publish_at_utc": "2026-12-29T14:30:00+00:00",
+    "comment_text": "¿Qué herramienta crees que usaron hace 4.800 años para grabar surcos de medio milímetro e incrustar hilos de oro sin microscopios?",
+    "retry_count": 0
   }
 ]

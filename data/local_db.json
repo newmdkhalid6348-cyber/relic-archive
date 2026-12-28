@@ -1125,6 +1125,13 @@
       "format_type": "deep_dive",
       "region": "auto",
       "created_at": "2026-12-28T04:03:34.357534+00:00"
+    },
+    {
+      "topic": "The 4,800-Year-Old Prosthetic Gold-Threaded Eyeball of Shahr-i Sokhta",
+      "normalized_topic": "the 4 800 year old prosthetic gold threaded eyeball of shahr i sokhta",
+      "format_type": "short",
+      "region": "auto",
+      "created_at": "2026-12-28T19:04:14.091824+00:00"
     }
   ],
   "videos": [
@@ -5975,6 +5982,118 @@
       "facebook_video_id": "1520291086722910",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-29T01:00:00+00:00"
+    },
+    {
+      "id": "06ebb177-c388-4d6b-b448-fe26f94448f1",
+      "created_at": "2026-12-28T19:22:50.820126+00:00",
+      "run_id": "20261228_1902_0b912f",
+      "topic": "The 4,800-Year-Old Prosthetic Gold-Threaded Eyeball of Shahr-i Sokhta",
+      "language": "ja",
+      "format_type": "short",
+      "title": "4800年前の義眼に刻まれた金糸：現代技術を凌駕する古代の謎 第1話/全5回",
+      "duration_seconds": 58.25,
+      "youtube_video_id": "1V79lruTHm4",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-28T23:30:00+00:00",
+      "facebook_video_id": "1212104497823813",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-28T23:30:00+00:00"
+    },
+    {
+      "id": "0b3ceb46-b7e4-45e4-9425-e8d14d6aa3b3",
+      "created_at": "2026-12-28T19:24:08.077565+00:00",
+      "run_id": "20261228_1902_0b912f",
+      "topic": "The 4,800-Year-Old Prosthetic Gold-Threaded Eyeball of Shahr-i Sokhta",
+      "language": "ko",
+      "format_type": "short",
+      "title": "4,800년 전의 인공 안구, 현대 의학이 경악한 기술력의 비밀 1부/5부",
+      "duration_seconds": 73.03,
+      "youtube_video_id": "CV0LwAsDfBo",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-29T00:00:00+00:00",
+      "facebook_video_id": "2228080687918883",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-29T00:00:00+00:00"
+    },
+    {
+      "id": "67017525-cb18-4c22-b19d-f9949f67ce87",
+      "created_at": "2026-12-28T19:25:12.803452+00:00",
+      "run_id": "20261228_1902_0b912f",
+      "topic": "The 4,800-Year-Old Prosthetic Gold-Threaded Eyeball of Shahr-i Sokhta",
+      "language": "de",
+      "format_type": "short",
+      "title": "Bionik in der Bronzezeit? Das Gold-Auge von Shahr-i Sokhta Teil 5/5",
+      "duration_seconds": 60.86,
+      "youtube_video_id": "M3GyGarW2cg",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-29T08:00:00+00:00",
+      "facebook_video_id": "3760675824087635",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-29T08:00:00+00:00"
+    },
+    {
+      "id": "ff124992-f774-479d-a49d-67830f3190ca",
+      "created_at": "2026-12-28T19:26:04.283574+00:00",
+      "run_id": "20261228_1902_0b912f",
+      "topic": "The 4,800-Year-Old Prosthetic Gold-Threaded Eyeball of Shahr-i Sokhta",
+      "language": "fr",
+      "format_type": "short",
+      "title": "L'implant de 4 800 ans : une science oubliée ? Partie 2/5",
+      "duration_seconds": 45.12,
+      "youtube_video_id": "S7g9MuJBSP4",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-29T08:30:00+00:00",
+      "facebook_video_id": "2493397984401284",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-29T08:30:00+00:00"
+    },
+    {
+      "id": "92b72eeb-b44d-4e8c-b217-942f675fc56d",
+      "created_at": "2026-12-28T19:26:53.041981+00:00",
+      "run_id": "20261228_1902_0b912f",
+      "topic": "The 4,800-Year-Old Prosthetic Gold-Threaded Eyeball of Shahr-i Sokhta",
+      "language": "pt",
+      "format_type": "short",
+      "title": "Olho Artificial de 4.800 Anos: Tecnologia Perdida? Parte 5/5",
+      "duration_seconds": 53.23,
+      "youtube_video_id": "e7Fc5u9_CQ0",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-29T12:30:00+00:00",
+      "facebook_video_id": "1186074004134248",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-29T12:30:00+00:00"
+    },
+    {
+      "id": "74073fdd-0bc3-4fb6-b871-ffd720f77dd3",
+      "created_at": "2026-12-28T19:27:49.301129+00:00",
+      "run_id": "20261228_1902_0b912f",
+      "topic": "The 4,800-Year-Old Prosthetic Gold-Threaded Eyeball of Shahr-i Sokhta",
+      "language": "en",
+      "format_type": "short",
+      "title": "Ancient Surgery or Alien Tech? The Golden Eye Part 5/5",
+      "duration_seconds": 43.9,
+      "youtube_video_id": "Ej0ocukdgFE",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-29T14:00:00+00:00",
+      "facebook_video_id": "1645034443569912",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-29T14:00:00+00:00"
+    },
+    {
+      "id": "ffc31849-19f0-4064-98cc-a90058ed20aa",
+      "created_at": "2026-12-28T19:28:52.848681+00:00",
+      "run_id": "20261228_1902_0b912f",
+      "topic": "The 4,800-Year-Old Prosthetic Gold-Threaded Eyeball of Shahr-i Sokhta",
+      "language": "es",
+      "format_type": "short",
+      "title": "Este ojo de oro desafía la medicina moderna Parte 1/5",
+      "duration_seconds": 52.13,
+      "youtube_video_id": "wEMUpVmnonY",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-29T14:30:00+00:00",
+      "facebook_video_id": "2641123253057272",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-29T14:30:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -8457,7 +8576,13 @@
     "pixabay:4798051",
     "pixabay:2203648",
     "pixabay:3044634",
-    "pixabay:469798"
+    "pixabay:469798",
+    "pixabay:6768019",
+    "pixabay:4919334",
+    "pixabay:558122",
+    "pixabay:9826181",
+    "pixabay:4565366",
+    "pixabay:6257203"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -9740,6 +9865,14 @@
       "message": "Started 20261228_0402_44767a: The 2,000-Year-Old Anomalous Non-Reactive Roman-Era 'Flexile' Vitrum of Petronius (long/deep_dive/all)",
       "metadata": {},
       "created_at": "2026-12-28T04:03:34.362708+00:00"
+    },
+    {
+      "run_id": "20261228_1902_0b912f",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261228_1902_0b912f: The 4,800-Year-Old Prosthetic Gold-Threaded Eyeball of Shahr-i Sokhta (short_1/short/all)",
+      "metadata": {},
+      "created_at": "2026-12-28T19:04:14.098845+00:00"
     }
   ],
   "commented_videos": {
@@ -9909,7 +10042,7 @@
     "facebook:1210916834775692": "2026-12-28T14:32:45.930141+00:00",
     "facebook:1713609213442934": "2026-12-28T17:32:45.811341+00:00",
     "facebook:1943900550110139": "2026-12-28T18:32:52.310612+00:00",
-    "facebook:2408218160010433": "2026-12-28T19:02:48.164471+00:00",
-    "facebook:1161545596493751": "2026-12-28T19:02:49.255116+00:00"
+    "facebook:2408218160010433": "2026-12-28T19:02:31.724307+00:00",
+    "facebook:1161545596493751": "2026-12-28T19:02:34.620369+00:00"
   }
 }
