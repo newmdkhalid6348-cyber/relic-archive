@@ -6875,50 +6875,225 @@
       "youtube_video_id": "wm36pXpXw6M",
       "facebook_video_id": "1210916834775692",
       "recorded_at": "2026-12-27T19:21:48.913015+00:00"
+    },
+    {
+      "language": "ja",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The 1,200-Year-Old Complex Acoustic Resonance of Mexico's Pyramid of the Magician",
+      "normalized_title": "もし古代のピラミッドが音響兵器だったら ウシュマルの謎 第5話 全5回",
+      "title": "もし古代のピラミッドが音響兵器だったら？ウシュマルの謎 第5話/全5回",
+      "description": "メキシコ・ウシュマルの「魔法使いのピラミッド」に隠された、驚異的な1,200年前の音響共鳴技術の謎に迫ります。階段を上る足音が特定の鳥の鳴き声へと変貌する秘密とは？古代マヤの高度な音響工学の真相を解き明かす最終章。\n\n#レリックアーカイブ #古代文明 #オーパーツ #マヤ文明 #禁断の歴史",
+      "description_signature": "5e7de17985fbd2ec",
+      "hashtags": [
+        "#レリックアーカイブ",
+        "#古代文明",
+        "#オーパーツ",
+        "#マヤ文明",
+        "#禁断の歴史"
+      ],
+      "script_hash": "e2fc24f579cd1a8dcce92e5b943d7072bb0b4e3283f5a498eadf34da9cea464a",
+      "series_id": "ja_20261226_0010",
+      "episode_num": 5,
+      "publish_date_bdt": "2026-12-28",
+      "publish_at_utc": "2026-12-28T04:30:00+00:00",
+      "youtube_video_id": "ZoyzBQgtJoY",
+      "facebook_video_id": "1181710854362677",
+      "recorded_at": "2026-12-28T00:14:59.208724+00:00"
+    },
+    {
+      "language": "ko",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The 1,200-Year-Old Complex Acoustic Resonance of Mexico's Pyramid of the Magician",
+      "normalized_title": "현대 공학도 포기한 마야 피라미드의 기괴한 공명음 5부 5부",
+      "title": "현대 공학도 포기한 마야 피라미드의 기괴한 공명음 5부/5부",
+      "description": "현대의 최첨단 음향 공학으로도 재현하기 힘든 1,200년 전 마야의 놀라운 기술력을 확인해 보세요. 멕시코 욱스말의 '마법사의 피라미드'가 들려주는 신비로운 목소리는 단순한 우연일까요, 아니면 우리가 잊어버린 고대 초과학의 산물일까요?\n\n이 영상에서는 피라미드 계단이 어떻게 특정 소리를 새의 울음소리로 변조하는지, 그리고 왜 마야인들이 이런 정교한 설계를 건축에 녹여냈는지 그 비밀을 파헤칩니다.\n\n#마야문명 #고고학미스터리 #욱스말 #피라미드 #고대초과학",
+      "description_signature": "2d1805f8fbbfbbf4",
+      "hashtags": [
+        "#마야문명",
+        "#고고학미스터리",
+        "#욱스말",
+        "#피라미드",
+        "#고대초과학"
+      ],
+      "script_hash": "bdedff72e310682753c90dcbdbb74271fe79fed225bd3853d6356626442529df",
+      "series_id": "ko_20261226_0012",
+      "episode_num": 5,
+      "publish_date_bdt": "2026-12-28",
+      "publish_at_utc": "2026-12-28T05:00:00+00:00",
+      "youtube_video_id": "nHz-WUFz30k",
+      "facebook_video_id": "2419052985523126",
+      "recorded_at": "2026-12-28T00:16:20.016577+00:00"
+    },
+    {
+      "language": "de",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The 1,200-Year-Old Complex Acoustic Resonance of Mexico's Pyramid of the Magician",
+      "normalized_title": "pyramide der magier ein akustischer hochleistungsrechner teil 4 5",
+      "title": "Pyramide der Magier: Ein akustischer Hochleistungsrechner? Teil 4/5",
+      "description": "Was wäre, wenn die Maya keine bloßen Tempel, sondern komplexe akustische Maschinen bauten? Die Pyramide der Magier in Uxmal verbirgt resonante Kammern, die physikalische Gesetze sprengen. Wir analysieren die Frequenzen hinter dem Stein.\n\nIst dies ein Zufall der Architektur oder bewusste Akustik-Technik vor 1.200 Jahren? Diese Analyse bricht mit allem, was wir über antike Baukunst zu wissen glaubten.\n\n#RelicArchiveDeutsch #Archäologie #Maya #Uxmal #Akustik",
+      "description_signature": "6e87b8bdc3459d91",
+      "hashtags": [
+        "#RelicArchiveDeutsch",
+        "#Archäologie",
+        "#Maya",
+        "#Uxmal",
+        "#Akustik"
+      ],
+      "script_hash": "a10e31896f5ea1124faf5ed16b3d9d50b97af4d7a2adb707a042d63967d3541a",
+      "series_id": "de_20261226_1903",
+      "episode_num": 4,
+      "publish_date_bdt": "2026-12-28",
+      "publish_at_utc": "2026-12-28T13:00:00+00:00",
+      "youtube_video_id": "RfHd3cttAlo",
+      "facebook_video_id": "2537754637051913",
+      "recorded_at": "2026-12-28T00:17:10.593973+00:00"
+    },
+    {
+      "language": "fr",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The 1,200-Year-Old Complex Acoustic Resonance of Mexico's Pyramid of the Magician",
+      "normalized_title": "uxmal le piège sonore maya de 1 200 ans partie 1 5",
+      "title": "Uxmal : Le piège sonore maya de 1 200 ans ? Partie 1/5",
+      "description": "Et si la pyramide d'Uxmal cachait un amplificateur acoustique millénaire capable de reproduire le chant du quetzal ? Plongeons au cœur de cette énigme architecturale méconnue de la civilisation maya.\n\nExplorez les mystères oubliés de l'archéologie interdite avec Relic Archive Français.\n\n#Uxmal #AcoustiqueMaya #ArcheologieInterdite #MystereAntique #RelicArchive",
+      "description_signature": "01fd0d324b7caf6a",
+      "hashtags": [
+        "#Uxmal",
+        "#AcoustiqueMaya",
+        "#ArcheologieInterdite",
+        "#MystereAntique",
+        "#RelicArchive"
+      ],
+      "script_hash": "ce07de5bcf2d8bda0b18fdb6db9cc0f539885143d075b86d8cb0f20826ffa19d",
+      "series_id": "fr_20261228_0009",
+      "episode_num": 1,
+      "publish_date_bdt": "2026-12-28",
+      "publish_at_utc": "2026-12-28T13:30:00+00:00",
+      "youtube_video_id": "K43Y6BZpwn0",
+      "facebook_video_id": "1531213755188545",
+      "recorded_at": "2026-12-28T00:18:19.958480+00:00"
+    },
+    {
+      "language": "pt",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The 1,200-Year-Old Complex Acoustic Resonance of Mexico's Pyramid of the Magician",
+      "normalized_title": "eco maia secreto na pirâmide parte 4 5",
+      "title": "Eco Maia Secreto na Pirâmide? Parte 4/5",
+      "description": "E se a arquitetura maia escondesse um amplificador sônico de 1.200 anos capaz de reproduzir o canto de um pássaro sagrado? Descubramos como a Pirâmide do Adivinho manipula ondas sonoras desafiando a acústica moderna nesta Parte 4/5 do Relic Archive.\n\nExplore o mistério da engenharia ancestral em Uxmal e comente sua teoria sobre esses segredos milenares.\n\n#PiramideDoAdivinho #AcusticaAncestral #ArqueologiaProibida #MisteriosMaias #RelicArchive",
+      "description_signature": "1f5a73723c69a1ea",
+      "hashtags": [
+        "#PiramideDoAdivinho",
+        "#AcusticaAncestral",
+        "#ArqueologiaProibida",
+        "#MisteriosMaias",
+        "#RelicArchive"
+      ],
+      "script_hash": "d15f1ffc1733ab2837ccd35e9e647452bcbc79f74b13cd9358e5c510ac22379c",
+      "series_id": "pt_20261226_1907",
+      "episode_num": 4,
+      "publish_date_bdt": "2026-12-28",
+      "publish_at_utc": "2026-12-28T17:30:00+00:00",
+      "youtube_video_id": "TlnWR3BIBFg",
+      "facebook_video_id": "1713609213442934",
+      "recorded_at": "2026-12-28T00:19:11.917274+00:00"
+    },
+    {
+      "language": "en",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The 1,200-Year-Old Complex Acoustic Resonance of Mexico's Pyramid of the Magician",
+      "normalized_title": "ancient acoustic mystery mexico s sonic pyramid part 4 5",
+      "title": "Ancient Acoustic Mystery: Mexico's Sonic Pyramid Part 4/5",
+      "description": "Deep in Uxmal, Mexico, the 1,200-year-old Pyramid of the Magician holds an acoustic secret that continues to baffle modern audio engineers. When sound bounces off its towering limestone stairs, it creates a calculated echo echoing the sacred Quetzal bird.\n\nWas this sound-bending phenomenon pure chance, or did ancient builders master frequency modulation long before modern physics? Explore the acoustic marvels of Uxmal in Part 4 of our forbidden archaeology series.\n\n#PyramidOfTheMagician #AncientAcoustics #Uxmal #ForbiddenArchaeology #RelicArchive",
+      "description_signature": "da05be927fa34795",
+      "hashtags": [
+        "#PyramidOfTheMagician",
+        "#AncientAcoustics",
+        "#Uxmal",
+        "#ForbiddenArchaeology",
+        "#RelicArchive"
+      ],
+      "script_hash": "581ef869c1ed2a598ccc29c4b21cd8d8435b9f7de0ee388235613959787dd177",
+      "series_id": "en_20261226_1903",
+      "episode_num": 4,
+      "publish_date_bdt": "2026-12-29",
+      "publish_at_utc": "2026-12-28T19:00:00+00:00",
+      "youtube_video_id": "UrAxGzlhxxc",
+      "facebook_video_id": "2408218160010433",
+      "recorded_at": "2026-12-28T00:20:09.368072+00:00"
+    },
+    {
+      "language": "es",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The 1,200-Year-Old Complex Acoustic Resonance of Mexico's Pyramid of the Magician",
+      "normalized_title": "un sintetizador de piedra maya en uxmal parte 5 5",
+      "title": "¿Un sintetizador de piedra maya en Uxmal? Parte 5/5",
+      "description": "En lo más profundo de Yucatán se alza la Pirámide del Adivino, un monumento maya cuya escalinata transforma un simple aplauso en una frecuencia sonora imposible. Lo que parece piedra tallada al azar funciona en realidad como una compleja rejilla de difracción acústica.\n\nEn este cierre de serie descubrimos cómo los constructores de Uxmal lograron modular ondas sonoras y proyectar susurros hace más de doce siglos, mucho antes de la ingeniería moderna.\n\n#PiramideDelAdivino #Uxmal #AcusticaMaya #ArqueologiaProhibida #MisteriosAntiguos",
+      "description_signature": "c19a9b3d1e74ee3c",
+      "hashtags": [
+        "#PiramideDelAdivino",
+        "#Uxmal",
+        "#AcusticaMaya",
+        "#ArqueologiaProhibida",
+        "#MisteriosAntiguos"
+      ],
+      "script_hash": "dbe992d55a73272ed009be71bec51d22305375a5755f653795237bb8d6c87088",
+      "series_id": "es_20261226_0003",
+      "episode_num": 5,
+      "publish_date_bdt": "2026-12-29",
+      "publish_at_utc": "2026-12-28T19:30:00+00:00",
+      "youtube_video_id": "VuSOo1FqjW8",
+      "facebook_video_id": "4495939913989560",
+      "recorded_at": "2026-12-28T00:21:09.324220+00:00"
     }
   ],
   "series_state": {
     "fr": {
-      "series_id": "fr_20261225_1908",
-      "episode": 5,
-      "theme": "The 1,800-Year-Old Mysterious Gold-Inlaid Bronze Hands of the Saalburg Roman Fort",
-      "updated_at": "2026-12-27T19:18:40.778134+00:00"
+      "series_id": "fr_20261228_0009",
+      "episode": 1,
+      "theme": "The 1,200-Year-Old Complex Acoustic Resonance of Mexico's Pyramid of the Magician",
+      "updated_at": "2026-12-28T00:18:19.958491+00:00"
     },
     "es": {
       "series_id": "es_20261226_0003",
-      "episode": 4,
+      "episode": 5,
       "theme": "The 7,000-Year-Old Undeciphered Proto-Writing of the Tartaria Tablets",
-      "updated_at": "2026-12-27T19:21:48.913026+00:00"
+      "updated_at": "2026-12-28T00:21:09.324228+00:00"
     },
     "pt": {
       "series_id": "pt_20261226_1907",
-      "episode": 3,
+      "episode": 4,
       "theme": "The 1,300-Year-Old Complex Acoustic Resonance of Ireland's Dowth Megalithic Passage Tomb",
-      "updated_at": "2026-12-27T19:19:28.004887+00:00"
+      "updated_at": "2026-12-28T00:19:11.917282+00:00"
     },
     "en": {
       "series_id": "en_20261226_1903",
-      "episode": 3,
+      "episode": 4,
       "theme": "The 1,300-Year-Old Complex Acoustic Resonance of Ireland's Dowth Megalithic Passage Tomb",
-      "updated_at": "2026-12-27T19:20:44.041689+00:00"
+      "updated_at": "2026-12-28T00:20:09.368081+00:00"
     },
     "ja": {
       "series_id": "ja_20261226_0010",
-      "episode": 4,
+      "episode": 5,
       "theme": "The 7,000-Year-Old Undeciphered Proto-Writing of the Tartaria Tablets",
-      "updated_at": "2026-12-27T19:15:24.867271+00:00"
+      "updated_at": "2026-12-28T00:14:59.208735+00:00"
     },
     "ko": {
       "series_id": "ko_20261226_0012",
-      "episode": 4,
+      "episode": 5,
       "theme": "The 7,000-Year-Old Undeciphered Proto-Writing of the Tartaria Tablets",
-      "updated_at": "2026-12-27T19:16:27.759420+00:00"
+      "updated_at": "2026-12-28T00:16:20.016585+00:00"
     },
     "de": {
       "series_id": "de_20261226_1903",
-      "episode": 3,
+      "episode": 4,
       "theme": "The 1,300-Year-Old Complex Acoustic Resonance of Ireland's Dowth Megalithic Passage Tomb",
-      "updated_at": "2026-12-27T19:17:34.299586+00:00"
+      "updated_at": "2026-12-28T00:17:10.593983+00:00"
     }
   }
 }

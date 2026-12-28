@@ -1111,6 +1111,13 @@
       "format_type": "short",
       "region": "auto",
       "created_at": "2026-12-27T19:02:40.393050+00:00"
+    },
+    {
+      "topic": "The 1,200-Year-Old Complex Acoustic Resonance of Mexico's Pyramid of the Magician",
+      "normalized_topic": "the 1 200 year old complex acoustic resonance of mexico s pyramid of the magician",
+      "format_type": "short",
+      "region": "auto",
+      "created_at": "2026-12-28T00:02:41.871591+00:00"
     }
   ],
   "videos": [
@@ -5737,6 +5744,118 @@
       "facebook_video_id": "1210916834775692",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-28T14:30:00+00:00"
+    },
+    {
+      "id": "0ff4d0c3-8439-4903-b7c5-09ffa228d37e",
+      "created_at": "2026-12-28T00:14:59.215002+00:00",
+      "run_id": "20261228_0002_f305f7",
+      "topic": "The 1,200-Year-Old Complex Acoustic Resonance of Mexico's Pyramid of the Magician",
+      "language": "ja",
+      "format_type": "short",
+      "title": "もし古代のピラミッドが音響兵器だったら？ウシュマルの謎 第5話/全5回",
+      "duration_seconds": 42.7,
+      "youtube_video_id": "ZoyzBQgtJoY",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-28T04:30:00+00:00",
+      "facebook_video_id": "1181710854362677",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-28T04:30:00+00:00"
+    },
+    {
+      "id": "2f2c9c4b-d988-4097-87cb-7111d5378516",
+      "created_at": "2026-12-28T00:16:20.022413+00:00",
+      "run_id": "20261228_0002_f305f7",
+      "topic": "The 1,200-Year-Old Complex Acoustic Resonance of Mexico's Pyramid of the Magician",
+      "language": "ko",
+      "format_type": "short",
+      "title": "현대 공학도 포기한 마야 피라미드의 기괴한 공명음 5부/5부",
+      "duration_seconds": 57.74,
+      "youtube_video_id": "nHz-WUFz30k",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-28T05:00:00+00:00",
+      "facebook_video_id": "2419052985523126",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-28T05:00:00+00:00"
+    },
+    {
+      "id": "497c744a-ff8d-4262-9685-15cd63b332be",
+      "created_at": "2026-12-28T00:17:10.600490+00:00",
+      "run_id": "20261228_0002_f305f7",
+      "topic": "The 1,200-Year-Old Complex Acoustic Resonance of Mexico's Pyramid of the Magician",
+      "language": "de",
+      "format_type": "short",
+      "title": "Pyramide der Magier: Ein akustischer Hochleistungsrechner? Teil 4/5",
+      "duration_seconds": 48.19,
+      "youtube_video_id": "RfHd3cttAlo",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-28T13:00:00+00:00",
+      "facebook_video_id": "2537754637051913",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-28T13:00:00+00:00"
+    },
+    {
+      "id": "c3d32c29-5ade-4519-8632-ec1820e409e3",
+      "created_at": "2026-12-28T00:18:19.964628+00:00",
+      "run_id": "20261228_0002_f305f7",
+      "topic": "The 1,200-Year-Old Complex Acoustic Resonance of Mexico's Pyramid of the Magician",
+      "language": "fr",
+      "format_type": "short",
+      "title": "Uxmal : Le piège sonore maya de 1 200 ans ? Partie 1/5",
+      "duration_seconds": 48.79,
+      "youtube_video_id": "K43Y6BZpwn0",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-28T13:30:00+00:00",
+      "facebook_video_id": "1531213755188545",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-28T13:30:00+00:00"
+    },
+    {
+      "id": "6a4d0b9b-e2b3-42f2-884e-bb6df4ee636c",
+      "created_at": "2026-12-28T00:19:11.923178+00:00",
+      "run_id": "20261228_0002_f305f7",
+      "topic": "The 1,200-Year-Old Complex Acoustic Resonance of Mexico's Pyramid of the Magician",
+      "language": "pt",
+      "format_type": "short",
+      "title": "Eco Maia Secreto na Pirâmide? Parte 4/5",
+      "duration_seconds": 49.32,
+      "youtube_video_id": "TlnWR3BIBFg",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-28T17:30:00+00:00",
+      "facebook_video_id": "1713609213442934",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-28T17:30:00+00:00"
+    },
+    {
+      "id": "33ced272-94f8-4aaf-9901-2d555582a7e5",
+      "created_at": "2026-12-28T00:20:09.373569+00:00",
+      "run_id": "20261228_0002_f305f7",
+      "topic": "The 1,200-Year-Old Complex Acoustic Resonance of Mexico's Pyramid of the Magician",
+      "language": "en",
+      "format_type": "short",
+      "title": "Ancient Acoustic Mystery: Mexico's Sonic Pyramid Part 4/5",
+      "duration_seconds": 53.42,
+      "youtube_video_id": "UrAxGzlhxxc",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-28T19:00:00+00:00",
+      "facebook_video_id": "2408218160010433",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-28T19:00:00+00:00"
+    },
+    {
+      "id": "44bf6715-d499-475e-bc4a-b95d52f1f38d",
+      "created_at": "2026-12-28T00:21:09.329634+00:00",
+      "run_id": "20261228_0002_f305f7",
+      "topic": "The 1,200-Year-Old Complex Acoustic Resonance of Mexico's Pyramid of the Magician",
+      "language": "es",
+      "format_type": "short",
+      "title": "¿Un sintetizador de piedra maya en Uxmal? Parte 5/5",
+      "duration_seconds": 48.82,
+      "youtube_video_id": "VuSOo1FqjW8",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-28T19:30:00+00:00",
+      "facebook_video_id": "4495939913989560",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-28T19:30:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -9468,6 +9587,14 @@
       "message": "Started 20261227_1902_cac9d2: The 1,800-Year-Old Anomalous Carbon-Nanotube-Reinforced Mortar of Rome's Ostia Antica (short_1/short/all)",
       "metadata": {},
       "created_at": "2026-12-27T19:02:40.397902+00:00"
+    },
+    {
+      "run_id": "20261228_0002_f305f7",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261228_0002_f305f7: The 1,200-Year-Old Complex Acoustic Resonance of Mexico's Pyramid of the Magician (short_2/short/all)",
+      "metadata": {},
+      "created_at": "2026-12-28T00:02:41.877396+00:00"
     }
   ],
   "commented_videos": {
@@ -9621,6 +9748,6 @@
     "facebook:1144524838599887": "2026-12-27T19:33:00.866042+00:00",
     "facebook:1766332668192256": "2026-12-27T23:02:51.740815+00:00",
     "facebook:2881010692296321": "2026-12-27T23:32:52.175114+00:00",
-    "facebook:4565490127023516": "2026-12-28T00:03:02.974613+00:00"
+    "facebook:4565490127023516": "2026-12-28T00:02:24.553653+00:00"
   }
 }
