@@ -88,5 +88,68 @@
     "publish_at_utc": "2026-12-28T19:30:00+00:00",
     "comment_text": "¿Crees que los arquitectos mayas de Uxmal calcularon la difracción exacta de cada escalón a propósito o fue una coincidencia milenaria?",
     "retry_count": 0
+  },
+  {
+    "id": "4829e5123804",
+    "platform": "facebook",
+    "lang": "ja",
+    "video_id": "1177794981701687",
+    "publish_at_utc": "2026-12-28T10:30:00+00:00",
+    "comment_text": "もし皇帝がこの技術を保護し、ローマ帝国で量産されていたとしたら、私たちの現代社会はどう変わっていたと思いますか？職人が命をかけて守ろうとした「秘伝の添加物」の正体について、皆さんの考察を聞かせてください。",
+    "retry_count": 0
+  },
+  {
+    "id": "a39f2ecdc123",
+    "platform": "facebook",
+    "lang": "ko",
+    "video_id": "1039409051976868",
+    "publish_at_utc": "2026-12-28T11:00:00+00:00",
+    "comment_text": "만약 티베리우스 황제가 장인을 처형하지 않고 이 유연한 유리를 세상에 남겼다면, 오늘날 우리의 유리와 금속 문명은 어떻게 달라졌을까요? 여러분의 생각을 들려주세요.",
+    "retry_count": 0
+  },
+  {
+    "id": "5424a8309cd9",
+    "platform": "facebook",
+    "lang": "de",
+    "video_id": "1943900550110139",
+    "publish_at_utc": "2026-12-28T18:30:00+00:00",
+    "comment_text": "Erfand der antike Glasmacher zufällig ein amorphes Metall-Glas-Gemisch, oder ließ Tiberius die Erfindung aus Angst vor dem Kollaps der Goldwährung vernichten?",
+    "retry_count": 0
+  },
+  {
+    "id": "f6844014433e",
+    "platform": "facebook",
+    "lang": "fr",
+    "video_id": "1161545596493751",
+    "publish_at_utc": "2026-12-28T19:00:00+00:00",
+    "comment_text": "Si l'artisan avait pu commercialiser son verre flexible au lieu d'être exécuté, pensez-vous que Rome aurait pu conquérir le monde avec une avance technologique de 1500 ans ?",
+    "retry_count": 0
+  },
+  {
+    "id": "d69d14a747cc",
+    "platform": "facebook",
+    "lang": "pt",
+    "video_id": "1940703557293201",
+    "publish_at_utc": "2026-12-28T23:00:00+00:00",
+    "comment_text": "Se o vidro maleável não tivesse sido suprimido por Tibério para proteger o valor do ouro, como seria a nossa tecnologia hoje? Seria o fim da era dos metais?",
+    "retry_count": 0
+  },
+  {
+    "id": "594765b34338",
+    "platform": "facebook",
+    "lang": "en",
+    "video_id": "2403765967128009",
+    "publish_at_utc": "2026-12-29T00:30:00+00:00",
+    "comment_text": "If a single emperor's fear could bury a technology this advanced, how many other modern 'breakthroughs' are actually just rediscovering what the ancients already mastered?",
+    "retry_count": 0
+  },
+  {
+    "id": "a48df8f74987",
+    "platform": "facebook",
+    "lang": "es",
+    "video_id": "1520291086722910",
+    "publish_at_utc": "2026-12-29T01:00:00+00:00",
+    "comment_text": "¿Crees que Tiberio mandó ejecutar al inventor por proteger la economía del vidrio soplado o porque la fórmula ocultaba un secreto químico no humano?",
+    "retry_count": 0
   }
 ]

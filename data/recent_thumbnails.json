@@ -159,5 +159,54 @@
     "theme": "cobalt_myth_center",
     "bg_hash": "3cc36d36d753d906",
     "hook_text": "단 한 점도 녹슬지"
+  },
+  {
+    "ts_utc": "2026-12-28T04:17:19.188315+00:00",
+    "language": "en",
+    "theme": "cobalt_myth_center",
+    "bg_hash": "cf833f7ae6cd961f",
+    "hook_text": "BEYOND MODERN SCIENCE"
+  },
+  {
+    "ts_utc": "2026-12-28T04:27:32.619636+00:00",
+    "language": "es",
+    "theme": "crimson_amber_center",
+    "bg_hash": "f52901a94d424c5a",
+    "hook_text": "CRISTAL IMPOSIBLE"
+  },
+  {
+    "ts_utc": "2026-12-28T04:56:40.163992+00:00",
+    "language": "de",
+    "theme": "crimson_amber_center",
+    "bg_hash": "f70e857ae8bb54ad",
+    "hook_text": "UNMÖGLICHES BIEGSAMES GLAS"
+  },
+  {
+    "ts_utc": "2026-12-28T05:05:43.485261+00:00",
+    "language": "fr",
+    "theme": "cobalt_myth_center",
+    "bg_hash": "da8e3d780af1f66c",
+    "hook_text": "VERRE DÉFORMABLE ?"
+  },
+  {
+    "ts_utc": "2026-12-28T05:29:19.779081+00:00",
+    "language": "pt",
+    "theme": "crimson_amber_center",
+    "bg_hash": "5419862366f9fc6d",
+    "hook_text": "RELÍQUIA IMPOSSÍVEL"
+  },
+  {
+    "ts_utc": "2026-12-28T05:37:51.876538+00:00",
+    "language": "ja",
+    "theme": "cobalt_myth_center",
+    "bg_hash": "addf34afa9af02d8",
+    "hook_text": "皇帝が恐れた弾力"
+  },
+  {
+    "ts_utc": "2026-12-28T06:02:05.334292+00:00",
+    "language": "ko",
+    "theme": "emerald_bronze_center",
+    "bg_hash": "d0584df0b7ef397a",
+    "hook_text": "망치에도 휘어진 유리"
   }
 ]
