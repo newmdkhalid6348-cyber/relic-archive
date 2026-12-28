@@ -1,29 +1,11 @@
 [
   {
-    "id": "e626feceead2",
-    "platform": "facebook",
-    "lang": "en",
-    "video_id": "2408218160010433",
-    "publish_at_utc": "2026-12-28T19:00:00+00:00",
-    "comment_text": "Do you think the Quetzal acoustic echo at Uxmal was calculated by ancient architects, or just a lucky accident? Share your theory below!",
-    "retry_count": 0
-  },
-  {
     "id": "610de723ad6b",
     "platform": "facebook",
     "lang": "es",
     "video_id": "4495939913989560",
     "publish_at_utc": "2026-12-28T19:30:00+00:00",
     "comment_text": "¿Crees que los arquitectos mayas de Uxmal calcularon la difracción exacta de cada escalón a propósito o fue una coincidencia milenaria?",
-    "retry_count": 0
-  },
-  {
-    "id": "f6844014433e",
-    "platform": "facebook",
-    "lang": "fr",
-    "video_id": "1161545596493751",
-    "publish_at_utc": "2026-12-28T19:00:00+00:00",
-    "comment_text": "Si l'artisan avait pu commercialiser son verre flexible au lieu d'être exécuté, pensez-vous que Rome aurait pu conquérir le monde avec une avance technologique de 1500 ans ?",
     "retry_count": 0
   },
   {
