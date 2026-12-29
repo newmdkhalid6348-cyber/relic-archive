@@ -1,6 +1,6 @@
 # Relic Archive — Full-Archive Dual-Source Topic Audit Summary
 
-- **Generated (UTC):** `2026-12-29T11:03:31.579867+00:00`
+- **Generated (UTC):** `2026-12-29T11:32:12.574214+00:00`
 - **Scoring Blend:** `70%` all-time views & retention/engagement + `30%` 7–14 day momentum
 - **Weight Policy:** `75%` top performers / `25%` exploration (zero-cost rule-based)
 - **Maturity Filter:** excluded videos younger than `48h`
