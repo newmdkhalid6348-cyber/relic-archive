@@ -7750,50 +7750,225 @@
       "youtube_video_id": "RcHXSzV7VxM",
       "facebook_video_id": "1874766837103109",
       "recorded_at": "2026-12-29T05:04:07.302603+00:00"
+    },
+    {
+      "language": "ja",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 3,000-Year-Old Anomalous Magnetic Hematite Bar of the Olmec",
+      "normalized_title": "3000年前のオルメカ磁気棒 現代工学すら嘲笑う謎の方位遺物 第3話 全5回",
+      "title": "3000年前のオルメカ磁気棒：現代工学すら嘲笑う謎の方位遺物 第3話/全5回",
+      "description": "メキシコのオルメカ遺跡から発掘された「M-160ヘマタイトバー」は、中国の羅針盤を1000年以上も遡る世界最古級の磁器遺物です。現代の電子センサーに匹敵する極めて精密な直線加工と、特定の部位にのみ磁力を集中させる異常な極性配置が確認されています。\n\n鉄器を持たなかったとされるオルメカ文明が、どのようにして硬度の高いヘマタイトを精密に研磨し、現代の電磁着磁技術にも類似した磁気構造を与えたのか。オーパーツの謎に迫ります。\n\n#オルメカ文明 #オーパーツ #古代テクノロジー #オーパーツの謎 #オーパーツ考察",
+      "description_signature": "3a3dff4c48dc4d60",
+      "hashtags": [
+        "#オルメカ文明",
+        "#オーパーツ",
+        "#古代テクノロジー",
+        "#オーパーツの謎",
+        "#オーパーツ考察"
+      ],
+      "script_hash": "b039b6ffc6ebd71cbde8df37089598b860979eaed31855a2a909751691865f42",
+      "series_id": "ja_20261228_1917",
+      "episode_num": 3,
+      "publish_date_bdt": "2026-12-30",
+      "publish_at_utc": "2026-12-29T23:30:00+00:00",
+      "youtube_video_id": "-80kG-o97eU",
+      "facebook_video_id": "4736040663380131",
+      "recorded_at": "2026-12-29T19:14:57.312534+00:00"
+    },
+    {
+      "language": "ko",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 3,000-Year-Old Anomalous Magnetic Hematite Bar of the Olmec",
+      "normalized_title": "3 000년 전 현대 센서를 압도한 올멕의 자석 막대 비밀 3부 5부",
+      "title": "3,000년 전 현대 센서를 압도한 올멕의 자석 막대 비밀 3부/5부",
+      "description": "3,000년 전 올멕 문명 유적에서 발견된 정밀 연마 적철석 막대는 현대 공학자들조차 경악하게 만들었습니다. 중국의 공식 나침반 발명보다 천 년 이상 앞서 지구 자기장을 정확히 탐지하던 이 자성 유물은 초정밀 가공 기술의 미스터리를 간직하고 있습니다.\n\n#올멕문명 #고대미스터리 #고대기술 #적철석막대 #미스터리유물",
+      "description_signature": "dca7356ac93083d1",
+      "hashtags": [
+        "#올멕문명",
+        "#고대미스터리",
+        "#고대기술",
+        "#적철석막대",
+        "#미스터리유물"
+      ],
+      "script_hash": "c249cf195bc7e50934dd83ce31f078a64683db3d1fd7f9b06272a4a6fa41298d",
+      "series_id": "ko_20261228_1917",
+      "episode_num": 3,
+      "publish_date_bdt": "2026-12-30",
+      "publish_at_utc": "2026-12-30T00:00:00+00:00",
+      "youtube_video_id": "ktog2hIbwx4",
+      "facebook_video_id": "1504050398481088",
+      "recorded_at": "2026-12-29T19:15:55.236670+00:00"
+    },
+    {
+      "language": "de",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 3,000-Year-Old Anomalous Magnetic Hematite Bar of the Olmec",
+      "normalized_title": "olmek magnetstab 3 000 jahre alte technik anomalie teil 2 5",
+      "title": "Olmek-Magnetstab: 3.000 Jahre alte Technik-Anomalie Teil 2/5",
+      "description": "Ein 3.000 Jahre alter Hematit-Stab mit magnetischer Ausrichtung stellt die heutige Archäologie vor ein Rätsel. Wie konnten die Olmeken solch präzise magnetische Eigenschaften in Stein formen, ohne moderne Hochleistungslaser oder computergesteuerte Fertigungsanlagen? Wir analysieren die physikalische Anomalie dieses Objekts.\n\nBegleiten Sie uns in dieser Serie bei der Untersuchung verbotener Artefakte, die unser Verständnis der frühen Menschheitsgeschichte herausfordern. Teil 2 beleuchtet die mathematische Präzision, die eigentlich erst Jahrtausende später möglich sein dürfte.\n\n#Olmeken #Archäol",
+      "description_signature": "14467619ff84fdf7",
+      "hashtags": [
+        "#Olmeken",
+        "#ArchäologieRätsel",
+        "#VerboteneArchäologie",
+        "#AntikeTechnik",
+        "#RelicArchive"
+      ],
+      "script_hash": "8ca966927afb4c5f305d328f185107749e87fcf797856114f45f5b74c00d49b6",
+      "series_id": "de_20261229_0005",
+      "episode_num": 2,
+      "publish_date_bdt": "2026-12-30",
+      "publish_at_utc": "2026-12-30T08:00:00+00:00",
+      "youtube_video_id": "FdeHQbbEMDk",
+      "facebook_video_id": "1926074965409840",
+      "recorded_at": "2026-12-29T19:16:58.572925+00:00"
+    },
+    {
+      "language": "fr",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 3,000-Year-Old Anomalous Magnetic Hematite Bar of the Olmec",
+      "normalized_title": "olmèques la barre magnétique impossible partie 4 5",
+      "title": "Olmèques : La barre magnétique impossible ? Partie 4/5",
+      "description": "Et si les Olmèques possédaient une technologie de précision que nos tours modernes envient encore aujourd'hui ? Plongez au cœur du mystère de cette barre d'hématite magnétique vieille de 3 000 ans.\n\nUne énigme archéologique fascinante qui redéfinit l'histoire de la métallurgie ancienne et des civilisations disparues.\n\n#Olmèques #ArchéologieInterdite #MystèreAncien #RelicArchive #CivilisationPerdue",
+      "description_signature": "718ab84382cd07e7",
+      "hashtags": [
+        "#Olmèques",
+        "#ArchéologieInterdite",
+        "#MystèreAncien",
+        "#RelicArchive",
+        "#CivilisationPerdue"
+      ],
+      "script_hash": "f48ac5946684b036800bbb65d200f521153989ae09b264798bb2a0e17ed37997",
+      "series_id": "fr_20261228_0009",
+      "episode_num": 4,
+      "publish_date_bdt": "2026-12-30",
+      "publish_at_utc": "2026-12-30T08:30:00+00:00",
+      "youtube_video_id": "OFT1b9-g_CU",
+      "facebook_video_id": "1832264251318976",
+      "recorded_at": "2026-12-29T19:17:57.044974+00:00"
+    },
+    {
+      "language": "pt",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 3,000-Year-Old Anomalous Magnetic Hematite Bar of the Olmec",
+      "normalized_title": "bússola de 3 000 anos o enigma olmeca parte 2 5",
+      "title": "Bússola de 3.000 Anos? O Enigma Olmeca Parte 2/5",
+      "description": "Imagine encontrar um sensor magnético de alta precisão em uma civilização de 3.000 anos atrás. Esta pequena barra de hematita dos Olmecas desafia tudo o que sabemos sobre a evolução da bússola e da engenharia primitiva.\n\nComo foi possível polir e magnetizar um mineral com tal perfeição sem o uso de ferramentas modernas? Investigamos o artefato M-160 e sua conexão com tecnologias que a história oficial afirma não existirem na época.\n\n#Olmecas #ArqueologiaProibida #TecnologiaAntiga #MisteriosHistoricos #RelicArchive",
+      "description_signature": "bcb070298f549c4b",
+      "hashtags": [
+        "#Olmecas",
+        "#ArqueologiaProibida",
+        "#TecnologiaAntiga",
+        "#MisteriosHistoricos",
+        "#RelicArchive"
+      ],
+      "script_hash": "64657b41df86e29ae591f5d3799e724d903369db92a09089196f6881db019c12",
+      "series_id": "pt_20261229_0010",
+      "episode_num": 2,
+      "publish_date_bdt": "2026-12-30",
+      "publish_at_utc": "2026-12-30T12:30:00+00:00",
+      "youtube_video_id": "Rjp3dk93fPg",
+      "facebook_video_id": "1491657803089360",
+      "recorded_at": "2026-12-29T19:19:02.361848+00:00"
+    },
+    {
+      "language": "en",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 3,000-Year-Old Anomalous Magnetic Hematite Bar of the Olmec",
+      "normalized_title": "1 000 years early the olmec hematite bar part 2 5",
+      "title": "1,000 Years Early: The Olmec Hematite Bar Part 2/5",
+      "description": "In 1967, excavations at San Lorenzo revealed a grooved, 3,000-year-old hematite bar that shouldn't exist. Predating local iron tools and appearing a full millennium before China's earliest documented lodestone compasses, this small dark artifact snaps consistently to 35.5 degrees west of true north.\n\nEven more baffling, nearby Olmec temple plazas share that exact alignment. Did prehistoric Mesoamerican engineers float this magnetized pointer on liquid mercury to map monuments and stars? Watch Part 2/5 of our Relic Archive mini-series to uncover the mystery.\n\n#OlmecMystery #HematiteBar #SanLore",
+      "description_signature": "c60dc0f2559cb07e",
+      "hashtags": [
+        "#OlmecMystery",
+        "#HematiteBar",
+        "#SanLorenzo",
+        "#AncientCompass",
+        "#MesoamericanArtifacts"
+      ],
+      "script_hash": "09798813db7c4ee6e0d8c6944302ab36a468a9df87c540dc25bbd8e6081e5657",
+      "series_id": "en_20261229_0005",
+      "episode_num": 2,
+      "publish_date_bdt": "2026-12-30",
+      "publish_at_utc": "2026-12-30T14:00:00+00:00",
+      "youtube_video_id": "ObFKfXhYHk8",
+      "facebook_video_id": "1649639446433390",
+      "recorded_at": "2026-12-29T19:19:57.385364+00:00"
+    },
+    {
+      "language": "es",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 3,000-Year-Old Anomalous Magnetic Hematite Bar of the Olmec",
+      "normalized_title": "fresa cnc hace 3000 años la barra olmeca parte 3 5",
+      "title": "¿Fresa CNC hace 3000 años? La barra olmeca Parte 3/5",
+      "description": "En 1967 apareció en San Lorenzo una diminuta barra de hematita pulida con una ranura de paralelismo milimétrico y un magnetismo que aún hoy desconcierta a la arqueología. ¿Cómo lograron los olmecas trabajar y magnetizar un mineral tan frágil sin herramientas modernas?\n\nEn esta tercera entrega exploramos el enigmático artefacto M-160, su posible vínculo con la orientación de centros ceremoniales y por qué pudo adelantarse mil años a las brújulas conocidas.\n\n#ArqueologiaProhibida #Olmecas #EnigmasAntiguos #HistoriaOculta #ReliquiasPerdidas",
+      "description_signature": "94963da62906bd73",
+      "hashtags": [
+        "#ArqueologiaProhibida",
+        "#Olmecas",
+        "#EnigmasAntiguos",
+        "#HistoriaOculta",
+        "#ReliquiasPerdidas"
+      ],
+      "script_hash": "b53091f6b5477586c7bca04fcab55ccf6ec402c5f28ef37e62a19705cecd2e8e",
+      "series_id": "es_20261228_1904",
+      "episode_num": 3,
+      "publish_date_bdt": "2026-12-30",
+      "publish_at_utc": "2026-12-30T14:30:00+00:00",
+      "youtube_video_id": "xKgl_dGcJq0",
+      "facebook_video_id": "2274899803431641",
+      "recorded_at": "2026-12-29T19:21:16.242431+00:00"
     }
   ],
   "series_state": {
     "fr": {
       "series_id": "fr_20261228_0009",
-      "episode": 3,
+      "episode": 4,
       "theme": "The 1,200-Year-Old Complex Acoustic Resonance of Mexico's Pyramid of the Magician",
-      "updated_at": "2026-12-29T00:20:47.850580+00:00"
+      "updated_at": "2026-12-29T19:17:57.044983+00:00"
     },
     "es": {
       "series_id": "es_20261228_1904",
-      "episode": 2,
+      "episode": 3,
       "theme": "The 4,800-Year-Old Prosthetic Gold-Threaded Eyeball of Shahr-i Sokhta",
-      "updated_at": "2026-12-29T00:23:59.226276+00:00"
+      "updated_at": "2026-12-29T19:21:16.242440+00:00"
     },
     "pt": {
       "series_id": "pt_20261229_0010",
-      "episode": 1,
+      "episode": 2,
       "theme": "The 3,000-Year-Old Anomalous 'Magnetic' Gold-Foil Masks of the Mycenaeans",
-      "updated_at": "2026-12-29T00:21:49.384033+00:00"
+      "updated_at": "2026-12-29T19:19:02.361856+00:00"
     },
     "en": {
       "series_id": "en_20261229_0005",
-      "episode": 1,
+      "episode": 2,
       "theme": "The 3,000-Year-Old Anomalous 'Magnetic' Gold-Foil Masks of the Mycenaeans",
-      "updated_at": "2026-12-29T00:22:52.978911+00:00"
+      "updated_at": "2026-12-29T19:19:57.385372+00:00"
     },
     "ja": {
       "series_id": "ja_20261228_1917",
-      "episode": 2,
+      "episode": 3,
       "theme": "The 4,800-Year-Old Prosthetic Gold-Threaded Eyeball of Shahr-i Sokhta",
-      "updated_at": "2026-12-29T00:17:49.293370+00:00"
+      "updated_at": "2026-12-29T19:14:57.312543+00:00"
     },
     "ko": {
       "series_id": "ko_20261228_1917",
-      "episode": 2,
+      "episode": 3,
       "theme": "The 4,800-Year-Old Prosthetic Gold-Threaded Eyeball of Shahr-i Sokhta",
-      "updated_at": "2026-12-29T00:18:53.838090+00:00"
+      "updated_at": "2026-12-29T19:15:55.236678+00:00"
     },
     "de": {
       "series_id": "de_20261229_0005",
-      "episode": 1,
+      "episode": 2,
       "theme": "The 3,000-Year-Old Anomalous 'Magnetic' Gold-Foil Masks of the Mycenaeans",
-      "updated_at": "2026-12-29T00:19:37.926375+00:00"
+      "updated_at": "2026-12-29T19:16:58.572935+00:00"
     }
   }
 }

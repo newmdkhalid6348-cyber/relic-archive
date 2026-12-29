@@ -1146,6 +1146,13 @@
       "format_type": "medium",
       "region": "auto",
       "created_at": "2026-12-29T04:03:23.038527+00:00"
+    },
+    {
+      "topic": "The 3,000-Year-Old Anomalous Magnetic Hematite Bar of the Olmec",
+      "normalized_topic": "the 3 000 year old anomalous magnetic hematite bar of the olmec",
+      "format_type": "short",
+      "region": "auto",
+      "created_at": "2026-12-29T19:02:57.963792+00:00"
     }
   ],
   "videos": [
@@ -6332,6 +6339,118 @@
       "facebook_video_id": "1874766837103109",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-30T01:00:00+00:00"
+    },
+    {
+      "id": "a50a196f-8b18-436a-a35c-0400f90f8c4a",
+      "created_at": "2026-12-29T19:14:57.319142+00:00",
+      "run_id": "20261229_1902_b4c857",
+      "topic": "The 3,000-Year-Old Anomalous Magnetic Hematite Bar of the Olmec",
+      "language": "ja",
+      "format_type": "short",
+      "title": "3000年前のオルメカ磁気棒：現代工学すら嘲笑う謎の方位遺物 第3話/全5回",
+      "duration_seconds": 49.66,
+      "youtube_video_id": "-80kG-o97eU",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-29T23:30:00+00:00",
+      "facebook_video_id": "4736040663380131",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-29T23:30:00+00:00"
+    },
+    {
+      "id": "c768c83c-85c8-4aa7-816e-650c8d938326",
+      "created_at": "2026-12-29T19:15:55.243104+00:00",
+      "run_id": "20261229_1902_b4c857",
+      "topic": "The 3,000-Year-Old Anomalous Magnetic Hematite Bar of the Olmec",
+      "language": "ko",
+      "format_type": "short",
+      "title": "3,000년 전 현대 센서를 압도한 올멕의 자석 막대 비밀 3부/5부",
+      "duration_seconds": 62.54,
+      "youtube_video_id": "ktog2hIbwx4",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-30T00:00:00+00:00",
+      "facebook_video_id": "1504050398481088",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-30T00:00:00+00:00"
+    },
+    {
+      "id": "faa6acb7-b081-44df-ae72-74717921137a",
+      "created_at": "2026-12-29T19:16:58.579478+00:00",
+      "run_id": "20261229_1902_b4c857",
+      "topic": "The 3,000-Year-Old Anomalous Magnetic Hematite Bar of the Olmec",
+      "language": "de",
+      "format_type": "short",
+      "title": "Olmek-Magnetstab: 3.000 Jahre alte Technik-Anomalie Teil 2/5",
+      "duration_seconds": 56.06,
+      "youtube_video_id": "FdeHQbbEMDk",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-30T08:00:00+00:00",
+      "facebook_video_id": "1926074965409840",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-30T08:00:00+00:00"
+    },
+    {
+      "id": "11f1a61a-3dd4-4729-8390-f31fc86164cd",
+      "created_at": "2026-12-29T19:17:57.051431+00:00",
+      "run_id": "20261229_1902_b4c857",
+      "topic": "The 3,000-Year-Old Anomalous Magnetic Hematite Bar of the Olmec",
+      "language": "fr",
+      "format_type": "short",
+      "title": "Olmèques : La barre magnétique impossible ? Partie 4/5",
+      "duration_seconds": 38.06,
+      "youtube_video_id": "OFT1b9-g_CU",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-30T08:30:00+00:00",
+      "facebook_video_id": "1832264251318976",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-30T08:30:00+00:00"
+    },
+    {
+      "id": "d9547cb4-2bbe-4465-b965-5519733c63b7",
+      "created_at": "2026-12-29T19:19:02.367941+00:00",
+      "run_id": "20261229_1902_b4c857",
+      "topic": "The 3,000-Year-Old Anomalous Magnetic Hematite Bar of the Olmec",
+      "language": "pt",
+      "format_type": "short",
+      "title": "Bússola de 3.000 Anos? O Enigma Olmeca Parte 2/5",
+      "duration_seconds": 57.19,
+      "youtube_video_id": "Rjp3dk93fPg",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-30T12:30:00+00:00",
+      "facebook_video_id": "1491657803089360",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-30T12:30:00+00:00"
+    },
+    {
+      "id": "ca8930fe-c5a9-4f7a-ac0c-9710ae7941d5",
+      "created_at": "2026-12-29T19:19:57.391718+00:00",
+      "run_id": "20261229_1902_b4c857",
+      "topic": "The 3,000-Year-Old Anomalous Magnetic Hematite Bar of the Olmec",
+      "language": "en",
+      "format_type": "short",
+      "title": "1,000 Years Early: The Olmec Hematite Bar Part 2/5",
+      "duration_seconds": 55.56,
+      "youtube_video_id": "ObFKfXhYHk8",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-30T14:00:00+00:00",
+      "facebook_video_id": "1649639446433390",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-30T14:00:00+00:00"
+    },
+    {
+      "id": "10c6df38-102a-40f5-abea-c2841507d410",
+      "created_at": "2026-12-29T19:21:16.248693+00:00",
+      "run_id": "20261229_1902_b4c857",
+      "topic": "The 3,000-Year-Old Anomalous Magnetic Hematite Bar of the Olmec",
+      "language": "es",
+      "format_type": "short",
+      "title": "¿Fresa CNC hace 3000 años? La barra olmeca Parte 3/5",
+      "duration_seconds": 56.06,
+      "youtube_video_id": "xKgl_dGcJq0",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-30T14:30:00+00:00",
+      "facebook_video_id": "2274899803431641",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-30T14:30:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -10157,6 +10276,14 @@
       "message": "Started 20261229_0402_b53345: The 2,200-Year-Old Mysterious Complex Star-Map Ceiling of Tombs in Inner Mongolia (long/medium/all)",
       "metadata": {},
       "created_at": "2026-12-29T04:03:23.044053+00:00"
+    },
+    {
+      "run_id": "20261229_1902_b4c857",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261229_1902_b4c857: The 3,000-Year-Old Anomalous Magnetic Hematite Bar of the Olmec (short_1/short/all)",
+      "metadata": {},
+      "created_at": "2026-12-29T19:02:57.969996+00:00"
     }
   ],
   "commented_videos": {
@@ -10347,7 +10474,7 @@
     "facebook:2641123253057272": "2026-12-29T14:32:49.348112+00:00",
     "facebook:1675965110152593": "2026-12-29T17:32:51.779058+00:00",
     "facebook:1204734658906290": "2026-12-29T18:32:53.146465+00:00",
-    "facebook:2264216094132746": "2026-12-29T19:02:52.136755+00:00",
-    "facebook:1924553885212674": "2026-12-29T19:02:53.025445+00:00"
+    "facebook:2264216094132746": "2026-12-29T19:02:17.137147+00:00",
+    "facebook:1924553885212674": "2026-12-29T19:02:19.350006+00:00"
   }
 }

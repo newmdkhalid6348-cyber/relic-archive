@@ -34,5 +34,68 @@
     "publish_at_utc": "2026-12-30T01:00:00+00:00",
     "comment_text": "¿Crees que la alineación perfecta de estas estrellas fue solo una coincidencia ritual o una advertencia grabada para quienes miraran hacia el cielo milenios después?",
     "retry_count": 0
+  },
+  {
+    "id": "4295c69f78c6",
+    "platform": "facebook",
+    "lang": "ja",
+    "video_id": "4736040663380131",
+    "publish_at_utc": "2026-12-29T23:30:00+00:00",
+    "comment_text": "鉄器を持たないオルメカ人が、ダイヤモンド並みに硬いヘマタイトを完璧に研磨し、意図的な磁気配列を与えた方法とは何だったと思いますか？皆さんの仮説をコメントで教えてください！",
+    "retry_count": 0
+  },
+  {
+    "id": "9f518ea2bab9",
+    "platform": "facebook",
+    "lang": "ko",
+    "video_id": "1504050398481088",
+    "publish_at_utc": "2026-12-30T00:00:00+00:00",
+    "comment_text": "3천 년 전 지구 자기장을 정밀 측정했던 올멕인들의 기술, 과연 단순한 나침반이었을까요 아니면 4부에서 밝혀질 거대한 에너지 장치의 일부였을까요?",
+    "retry_count": 0
+  },
+  {
+    "id": "a1b5dfead76b",
+    "platform": "facebook",
+    "lang": "de",
+    "video_id": "1926074965409840",
+    "publish_at_utc": "2026-12-30T08:00:00+00:00",
+    "comment_text": "Wenn dieses Objekt ein Kompass war: Welche weit entfernten Orte könnten die Olmeken damit kartografiert haben, von denen wir bis heute nichts wissen?",
+    "retry_count": 0
+  },
+  {
+    "id": "60dde93814dd",
+    "platform": "facebook",
+    "lang": "fr",
+    "video_id": "1832264251318976",
+    "publish_at_utc": "2026-12-30T08:30:00+00:00",
+    "comment_text": "Comment un peuple sans tour mécanique a-t-il pu façonner un aimant aussi parfait ? Votre avis ?",
+    "retry_count": 0
+  },
+  {
+    "id": "bb15d95b5017",
+    "platform": "facebook",
+    "lang": "pt",
+    "video_id": "1491657803089360",
+    "publish_at_utc": "2026-12-30T12:30:00+00:00",
+    "comment_text": "Se esta barra for realmente uma bússola de 3.000 anos, toda a cronologia da navegação precisa ser reescrita. O que você acha que era o sulco central?",
+    "retry_count": 0
+  },
+  {
+    "id": "b84fcff03651",
+    "platform": "facebook",
+    "lang": "en",
+    "video_id": "1649639446433390",
+    "publish_at_utc": "2026-12-30T14:00:00+00:00",
+    "comment_text": "Why do you think the Olmec aligned both this hematite bar and their entire San Lorenzo plaza to 35.5 degrees west of north—for star tracking or ritual?",
+    "retry_count": 0
+  },
+  {
+    "id": "863ed8e53298",
+    "platform": "facebook",
+    "lang": "es",
+    "video_id": "2274899803431641",
+    "publish_at_utc": "2026-12-30T14:30:00+00:00",
+    "comment_text": "¿Crees que la barra M-160 era una brújula ritual para alinear templos o parte de un instrumento mayor que aún desconocemos?",
+    "retry_count": 0
   }
 ]
