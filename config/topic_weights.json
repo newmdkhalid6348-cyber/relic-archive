@@ -1,6 +1,6 @@
 {
   "project": "Relic Archive",
-  "updated_at_utc": "2026-12-29T10:39:25.442338+00:00",
+  "updated_at_utc": "2026-12-29T11:03:31.579867+00:00",
   "policy": {
     "blend": "70% all-time views & retention/engagement + 30% recent 7-14 day momentum",
     "min_age_hours": 48.0,
@@ -8,7 +8,7 @@
     "exploration_share": 0.25
   },
   "channels": {
-    "eligible_videos": 339,
+    "eligible_videos": 340,
     "skipped_younger_than_48h": 42,
     "total_views": 24380,
     "top_performers_share": 0.75,
@@ -69,9 +69,9 @@
       },
       {
         "topic": "general_ancient_relic",
-        "video_count": 19,
+        "video_count": 20,
         "total_views": 37,
-        "avg_blended_score": 11.28
+        "avg_blended_score": 10.72
       },
       {
         "topic": "sunken_submerged_ruins",
@@ -309,7 +309,7 @@
   },
   "pages": {
     "eligible_videos": 355,
-    "skipped_younger_than_48h": 28,
+    "skipped_younger_than_48h": 29,
     "total_views": 98,
     "top_performers_share": 0.75,
     "exploration_share": 0.25,
