@@ -55,11 +55,19 @@ END_DOC_TEASERS: Dict[str, str] = {
 }
 
 HOOK_ANGLES: List[str] = [
-    "Angle A (Astonishing Number): Lead with a concrete, mind-bending number, age, weight, or measurement.",
-    "Angle B (Direct Question): Lead with a sharp, provocative question that challenges mainstream history.",
-    "Angle C (Comparison / What-If Twist): Compare this ancient anomaly to modern engineering or ask 'What if...' to reframe the mystery.",
-    "Angle D (Hidden Little-Known Fact): Reveal an obscure forensic or archival detail almost nobody knows.",
+    "Angle A (Bold Fact + Exact Number/Age): Lead in the first 2 seconds with a specific impossible number, age, alloy, or weight (e.g., 2,500-year-old chrome, 160-ton monolith, 3,000 underground chambers).",
+    "Angle B (Either/Or Curiosity Question): Open with a sharp either/or tech question challenging mainstream history (e.g., 'Sacred temple — or acoustic resonance chamber?').",
+    "Angle C (Modern Engineering 'What-If' Comparison): Reframe the relic against modern tech or ask 'What if modern lathes/metallurgy...?' (proven top winner on JA/KO 1,100+ view Shorts).",
+    "Angle D (Story Cliffhanger / Forbidden Anomaly): Open mid-discovery with a haunting, forbidden anomaly that leaves one impossible detail unresolved until the end (Part X/5 momentum).",
 ]
+
+WINNING_PATTERN_DIRECTIVE = (
+    "PROVEN RELIC WINNING PATTERNS (from live 7-channel audit — apply strictly):\n"
+    "- Prioritize concrete ancient-tech angles: impossible metallurgy/nano-plating, acoustic/resonance temples, "
+    "precision stone cutting, hydraulic/optical anomalies, vitrified forts, and sealed underground labyrinths.\n"
+    "- Keep Shorts pacing tight and punchy with visual contrast every 2-3 seconds and ONE clean focal artifact.\n"
+    "- Always frame the episode naturally as a serialized mystery (Part X/5 equivalent) WITHOUT duplicating the episode tag (never write '(2부) (2부/5부)')."
+)
 
 NATIVE_SPOKEN_HOOK_GUIDES: Dict[str, str] = {
     "en": "Use natural, tense spoken American/British documentary cadence (short punchy opening line, zero textbook stiffness).",
@@ -513,7 +521,8 @@ Niche: {NICHE_DESCRIPTION}.
 Master Topic: "{master_topic}"
 Format: short ({length_guidance}).
 REQUIRED HOOK ANGLE: {hook_angle}
-NATIVE SPOKEN HOOK STYLE: {native_hook_guide}{recent_block}
+NATIVE SPOKEN HOOK STYLE: {native_hook_guide}
+{WINNING_PATTERN_DIRECTIVE}{recent_block}
 {funnel_rules}
 {extra_avoid}
 
@@ -614,7 +623,8 @@ Return valid JSON only:
 Master Topic: "{master_topic}"
 Niche: {NICHE_DESCRIPTION}.
 REQUIRED HOOK ANGLE: {hook_angle}
-NATIVE SPOKEN HOOK STYLE: {native_hook_guide}{recent_block}
+NATIVE SPOKEN HOOK STYLE: {native_hook_guide}
+{WINNING_PATTERN_DIRECTIVE}{recent_block}
 
 Create a {num_chapters}-chapter documentary outline for a {target_min_label} archaeological mystery film.
 For a 30-40 minute film, plant escalating narrative twists and curiosity re-hooks every ~4-5 minutes.
@@ -772,6 +782,13 @@ Return JSON only:
         if not cleaned:
             cleaned = "Ancient Mystery"
         if series_badge and series_badge.lower() not in cleaned.lower():
+            # Strip trailing duplicate short episode label like "(2부)" or "Part 2" before appending full badge
+            cleaned = re.sub(
+                r"\s*[\(\[]?(?:Part|Parte|Partie|Teil)\s*\d+|\d+부|第\d+話[\)\]]?\s*$",
+                "",
+                cleaned,
+                flags=re.IGNORECASE,
+            ).strip(" -|:,")
             badge_suffix = f" ({series_badge})"
             head_limit = max(20, max_chars - len(badge_suffix))
             if len(cleaned) > head_limit:

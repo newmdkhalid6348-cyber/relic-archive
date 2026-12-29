@@ -88,7 +88,21 @@ def sanitize_youtube_title(
             suffix = " #Shorts"
             head_limit = max(20, max_chars - len(suffix))
             if len(clean) > head_limit:
-                clean = clean[:head_limit].rsplit(" ", 1)[0].strip(" ,.-:") or clean[:head_limit]
+                # Preserve trailing Part/Teil/Parte/Partie/episode badge instead of chopping it to "Teil #Shorts"
+                badge_m = re.search(
+                    r"\s*[\(\[]?(?:Part|Parte|Partie|Teil)\s*\d+/\d+|第\d+話/全\d+回|\d+부/\d+부[\)\]]?$",
+                    clean,
+                    flags=re.IGNORECASE,
+                )
+                if badge_m:
+                    badge_str = badge_m.group(0).strip()
+                    prefix = clean[: badge_m.start()].strip(" -|:,")
+                    avail = max(12, head_limit - len(badge_str) - 1)
+                    if len(prefix) > avail:
+                        prefix = prefix[:avail].rsplit(" ", 1)[0].strip(" ,.-:") or prefix[:avail]
+                    clean = f"{prefix} {badge_str}".strip()
+                else:
+                    clean = clean[:head_limit].rsplit(" ", 1)[0].strip(" ,.-:") or clean[:head_limit]
             base = f"{clean}{suffix}"
         else:
             if len(clean) > max_chars:
