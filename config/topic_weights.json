@@ -1,0 +1,610 @@
+{
+  "project": "Relic Archive",
+  "updated_at_utc": "2026-12-29T10:13:27.861179+00:00",
+  "policy": {
+    "blend": "70% all-time views & retention/engagement + 30% recent 7-14 day momentum",
+    "min_age_hours": 48.0,
+    "top_performers_share": 0.75,
+    "exploration_share": 0.25
+  },
+  "channels": {
+    "eligible_videos": 338,
+    "skipped_younger_than_48h": 42,
+    "total_views": 24378,
+    "top_performers_share": 0.75,
+    "exploration_share": 0.25,
+    "topic_weights": {
+      "precision_megaliths_stone": 0.3465,
+      "ancient_astronomy_ciphers": 0.2592,
+      "acoustic_resonance_temples": 0.1443,
+      "ancient_metallurgy_nano": 0.0417,
+      "underground_labyrinths": 0.0417,
+      "hydraulic_optical_engineering": 0.0417,
+      "vitrified_heat_anomalies": 0.0417,
+      "general_ancient_relic": 0.0417,
+      "sunken_submerged_ruins": 0.0417
+    },
+    "ranked_topics": [
+      {
+        "topic": "precision_megaliths_stone",
+        "video_count": 19,
+        "total_views": 4702,
+        "avg_blended_score": 228.3
+      },
+      {
+        "topic": "ancient_astronomy_ciphers",
+        "video_count": 6,
+        "total_views": 761,
+        "avg_blended_score": 170.78
+      },
+      {
+        "topic": "acoustic_resonance_temples",
+        "video_count": 7,
+        "total_views": 751,
+        "avg_blended_score": 95.1
+      },
+      {
+        "topic": "ancient_metallurgy_nano",
+        "video_count": 263,
+        "total_views": 17280,
+        "avg_blended_score": 66.18
+      },
+      {
+        "topic": "underground_labyrinths",
+        "video_count": 10,
+        "total_views": 483,
+        "avg_blended_score": 48.58
+      },
+      {
+        "topic": "hydraulic_optical_engineering",
+        "video_count": 10,
+        "total_views": 318,
+        "avg_blended_score": 33.46
+      },
+      {
+        "topic": "vitrified_heat_anomalies",
+        "video_count": 5,
+        "total_views": 47,
+        "avg_blended_score": 13.81
+      },
+      {
+        "topic": "general_ancient_relic",
+        "video_count": 18,
+        "total_views": 36,
+        "avg_blended_score": 12.2
+      },
+      {
+        "topic": "sunken_submerged_ruins",
+        "video_count": 0,
+        "total_views": 0,
+        "avg_blended_score": 0.0
+      }
+    ],
+    "per_language_top": {
+      "de": [
+        {
+          "video_id": "Tex_NEunl2M",
+          "format": "short",
+          "topic_bucket": "ancient_metallurgy_nano",
+          "views": 34,
+          "likes": 1,
+          "comments": 0,
+          "blended_score": 44.92,
+          "title": "Das Aero-Rätsel der Quimbaya: Teil 2/5 #Shorts #Quimbaya #AntikeHightech #RätselDerGeschic"
+        },
+        {
+          "video_id": "ZewRGJfbW48",
+          "format": "short",
+          "topic_bucket": "ancient_metallurgy_nano",
+          "views": 23,
+          "likes": 2,
+          "comments": 0,
+          "blended_score": 44.72,
+          "title": "Saalburg-Bronzehände: Antike Platine aus Gold? Teil 4/5 #Shorts #Saalburg #Römer #Archäolo"
+        },
+        {
+          "video_id": "M09Bu8MVlyA",
+          "format": "short",
+          "topic_bucket": "ancient_metallurgy_nano",
+          "views": 38,
+          "likes": 0,
+          "comments": 0,
+          "blended_score": 35.78,
+          "title": "Jebel Faya: Römisches Sternen-Glas oder Hochtechnologie? Teil #Shorts #JebelFaya #SternenG"
+        }
+      ],
+      "en": [
+        {
+          "video_id": "YZunaWLBRNA",
+          "format": "short",
+          "topic_bucket": "ancient_metallurgy_nano",
+          "views": 449,
+          "likes": 14,
+          "comments": 0,
+          "blended_score": 493.51,
+          "title": "Impossible 2,500-Year-Old Chrome Tech on Goujian’s Sword | #Shorts"
+        },
+        {
+          "video_id": "43l9uNPaLYU",
+          "format": "short",
+          "topic_bucket": "ancient_metallurgy_nano",
+          "views": 360,
+          "likes": 3,
+          "comments": 0,
+          "blended_score": 351.24,
+          "title": "Dacia’s Impossible Zinc Alloy: Part 3/5 #Shorts"
+        },
+        {
+          "video_id": "Blzzx2dfMio",
+          "format": "short",
+          "topic_bucket": "ancient_metallurgy_nano",
+          "views": 74,
+          "likes": 1,
+          "comments": 0,
+          "blended_score": 60.06,
+          "title": "Costa Rica's Singing Spheres Part 1/5 #Shorts"
+        }
+      ],
+      "es": [
+        {
+          "video_id": "WLKdCzQhTD4",
+          "format": "short",
+          "topic_bucket": "ancient_metallurgy_nano",
+          "views": 344,
+          "likes": 5,
+          "comments": 1,
+          "blended_score": 339.39,
+          "title": "Newgrange: ¿Santuario o caja de resonancia? Parte 2/5 #Shorts"
+        },
+        {
+          "video_id": "fu2qKXEvjQU",
+          "format": "short",
+          "topic_bucket": "ancient_metallurgy_nano",
+          "views": 189,
+          "likes": 4,
+          "comments": 0,
+          "blended_score": 161.5,
+          "title": "El Enigma de los Fuertes Vitrificados de Escocia | Arqueología Prohibida #Shorts"
+        },
+        {
+          "video_id": "BtTCU5mI0zU",
+          "format": "short",
+          "topic_bucket": "acoustic_resonance_temples",
+          "views": 141,
+          "likes": 2,
+          "comments": 1,
+          "blended_score": 146.8,
+          "title": "El Rugido de Chavín: ¿Tecnología Acústica? Parte 3/5 #Shorts"
+        }
+      ],
+      "fr": [
+        {
+          "video_id": "ehWvSKGZPts",
+          "format": "long",
+          "topic_bucket": "ancient_metallurgy_nano",
+          "views": 405,
+          "likes": 0,
+          "comments": 0,
+          "blended_score": 434.45,
+          "title": "Hawara : 3 000 pièces creusées à l'aveugle ou super-ordinateur"
+        },
+        {
+          "video_id": "StGfnZe0RZY",
+          "format": "short",
+          "topic_bucket": "underground_labyrinths",
+          "views": 381,
+          "likes": 1,
+          "comments": 0,
+          "blended_score": 365.39,
+          "title": "Chavín : Le labyrinthe sonore interdit. Partie 2/5 #Shorts #ChavinDeHuantar #ArcheologieIn"
+        },
+        {
+          "video_id": "jQeikrnQ6Y0",
+          "format": "short",
+          "topic_bucket": "hydraulic_optical_engineering",
+          "views": 239,
+          "likes": 2,
+          "comments": 1,
+          "blended_score": 232.88,
+          "title": "Le secret sismique de Pachacamac Partie 5/5 #Shorts"
+        }
+      ],
+      "ja": [
+        {
+          "video_id": "XnStmgWjrzY",
+          "format": "short",
+          "topic_bucket": "precision_megaliths_stone",
+          "views": 1174,
+          "likes": 2,
+          "comments": 0,
+          "blended_score": 1100.67,
+          "title": "もし現代の旋盤加工なら？インド900年前の謎の柱 第4話/全5回 #Shorts"
+        },
+        {
+          "video_id": "nHQR80SaP1A",
+          "format": "short",
+          "topic_bucket": "ancient_metallurgy_nano",
+          "views": 1083,
+          "likes": 6,
+          "comments": 0,
+          "blended_score": 1027.84,
+          "title": "もし青銅器時代の印章が天体計算機だったら？インダス文明の謎 第3話/全5回 #Shorts"
+        },
+        {
+          "video_id": "PtaMU4BSpi8",
+          "format": "short",
+          "topic_bucket": "ancient_metallurgy_nano",
+          "views": 1093,
+          "likes": 2,
+          "comments": 0,
+          "blended_score": 1001.53,
+          "title": "3000年前の超高精度ガラス？ハルシュ塔ト文化の奇妙なオーパーツ 第1話/全5回 #Shorts"
+        }
+      ],
+      "ko": [
+        {
+          "video_id": "oJQiHMQirgI",
+          "format": "short",
+          "topic_bucket": "ancient_metallurgy_nano",
+          "views": 1246,
+          "likes": 3,
+          "comments": 0,
+          "blended_score": 1187.85,
+          "title": "서멕시코 투명 합금, 현대 야금학이 흉내도 못 내는 이유는? 1부/5부 #Shorts #렐릭아카이브 #서멕시코유물 #고대금속공학 #미스터리유물"
+        },
+        {
+          "video_id": "joL-LxedAYE",
+          "format": "short",
+          "topic_bucket": "precision_megaliths_stone",
+          "views": 1169,
+          "likes": 10,
+          "comments": 0,
+          "blended_score": 1090.72,
+          "title": "5천 년 전 수정 단검에 숨겨진 미지의 정밀 가공 기술 (2부) (2부/5부) #Shorts"
+        },
+        {
+          "video_id": "I4w10nBO8ic",
+          "format": "short",
+          "topic_bucket": "ancient_metallurgy_nano",
+          "views": 1213,
+          "likes": 1,
+          "comments": 1,
+          "blended_score": 1052.71,
+          "title": "일본 숲속 160톤 거석의 미스터리, 마스다이와후네의 비밀 [1부/5부] #Shorts"
+        }
+      ],
+      "pt": [
+        {
+          "video_id": "RzNbAPxKGgs",
+          "format": "short",
+          "topic_bucket": "ancient_metallurgy_nano",
+          "views": 283,
+          "likes": 3,
+          "comments": 0,
+          "blended_score": 225.09,
+          "title": "O Mistério Impossível dos Fortes Vitrificados da Escócia #Shorts"
+        },
+        {
+          "video_id": "CXnLM8r2ClI",
+          "format": "short",
+          "topic_bucket": "ancient_metallurgy_nano",
+          "views": 103,
+          "likes": 0,
+          "comments": 0,
+          "blended_score": 90.87,
+          "title": "O Mistério das Rodas de Rio Tinto - Parte 2/5 #Shorts"
+        },
+        {
+          "video_id": "6Jh5A3K37g4",
+          "format": "long",
+          "topic_bucket": "ancient_astronomy_ciphers",
+          "views": 78,
+          "likes": 0,
+          "comments": 1,
+          "blended_score": 80.77,
+          "title": "O Mapa Estelar Proibido: O Mistério do Fígado de Bronze Etrusco"
+        }
+      ]
+    }
+  },
+  "pages": {
+    "eligible_videos": 355,
+    "skipped_younger_than_48h": 27,
+    "total_views": 98,
+    "top_performers_share": 0.75,
+    "exploration_share": 0.25,
+    "topic_weights": {
+      "hydraulic_optical_engineering": 0.2966,
+      "general_ancient_relic": 0.231,
+      "underground_labyrinths": 0.2224,
+      "ancient_astronomy_ciphers": 0.0417,
+      "ancient_metallurgy_nano": 0.0417,
+      "precision_megaliths_stone": 0.0417,
+      "vitrified_heat_anomalies": 0.0417,
+      "acoustic_resonance_temples": 0.0417,
+      "sunken_submerged_ruins": 0.0417
+    },
+    "ranked_topics": [
+      {
+        "topic": "hydraulic_optical_engineering",
+        "video_count": 13,
+        "total_views": 6,
+        "avg_blended_score": 15.46
+      },
+      {
+        "topic": "general_ancient_relic",
+        "video_count": 127,
+        "total_views": 28,
+        "avg_blended_score": 12.04
+      },
+      {
+        "topic": "underground_labyrinths",
+        "video_count": 14,
+        "total_views": 6,
+        "avg_blended_score": 11.59
+      },
+      {
+        "topic": "ancient_astronomy_ciphers",
+        "video_count": 14,
+        "total_views": 3,
+        "avg_blended_score": 11.33
+      },
+      {
+        "topic": "ancient_metallurgy_nano",
+        "video_count": 112,
+        "total_views": 39,
+        "avg_blended_score": 11.0
+      },
+      {
+        "topic": "precision_megaliths_stone",
+        "video_count": 40,
+        "total_views": 4,
+        "avg_blended_score": 10.39
+      },
+      {
+        "topic": "vitrified_heat_anomalies",
+        "video_count": 10,
+        "total_views": 4,
+        "avg_blended_score": 9.25
+      },
+      {
+        "topic": "acoustic_resonance_temples",
+        "video_count": 25,
+        "total_views": 8,
+        "avg_blended_score": 7.4
+      },
+      {
+        "topic": "sunken_submerged_ruins",
+        "video_count": 0,
+        "total_views": 0,
+        "avg_blended_score": 0.0
+      }
+    ],
+    "per_language_top": {
+      "de": [
+        {
+          "video_id": "2237980067151388",
+          "format": "long",
+          "topic_bucket": "precision_megaliths_stone",
+          "views": 0,
+          "likes": 0,
+          "comments": 2,
+          "blended_score": 26.0,
+          "title": "Skorba: Das akustische Rätsel der maltesischen Megalith-Anlagen"
+        },
+        {
+          "video_id": "1890204032292366",
+          "format": "long",
+          "topic_bucket": "underground_labyrinths",
+          "views": 1,
+          "likes": 0,
+          "comments": 1,
+          "blended_score": 14.04,
+          "title": "Das Hawara-Labyrinth: Hatten die Ägypter ein unterirdisches Internet?"
+        },
+        {
+          "video_id": "1697822385072545",
+          "format": "short",
+          "topic_bucket": "hydraulic_optical_engineering",
+          "views": 1,
+          "likes": 0,
+          "comments": 1,
+          "blended_score": 14.03,
+          "title": "Babylons geheime Wasserleitungen: Antike Hightech? Teil 1/5"
+        }
+      ],
+      "en": [
+        {
+          "video_id": "2450518359087187",
+          "format": "short",
+          "topic_bucket": "ancient_metallurgy_nano",
+          "views": 2,
+          "likes": 0,
+          "comments": 2,
+          "blended_score": 27.83,
+          "title": "Dacia’s Impossible Zinc Alloy: Part 3/5"
+        },
+        {
+          "video_id": "1214297687799354",
+          "format": "short",
+          "topic_bucket": "vitrified_heat_anomalies",
+          "views": 1,
+          "likes": 0,
+          "comments": 2,
+          "blended_score": 26.92,
+          "title": "Tut’s Silica Glass: Alien Tech or Impact Relic? Part 4/5"
+        },
+        {
+          "video_id": "1695912765411412",
+          "format": "short",
+          "topic_bucket": "general_ancient_relic",
+          "views": 1,
+          "likes": 0,
+          "comments": 2,
+          "blended_score": 26.9,
+          "title": "Ancient Paracas Tech: Circuits from 2000 Years Ago? Part 1/5"
+        }
+      ],
+      "es": [
+        {
+          "video_id": "1468901691980464",
+          "format": "long",
+          "topic_bucket": "general_ancient_relic",
+          "views": 1,
+          "likes": 0,
+          "comments": 3,
+          "blended_score": 39.9,
+          "title": "El enigma sísmico oculto en las ruinas de Copán: ¿Tecnología perdida?"
+        },
+        {
+          "video_id": "4286831024941477",
+          "format": "long",
+          "topic_bucket": "general_ancient_relic",
+          "views": 1,
+          "likes": 0,
+          "comments": 2,
+          "blended_score": 26.92,
+          "title": "¿Tecnología de precisión hace 50.000 años? El brazalete de Denisova"
+        },
+        {
+          "video_id": "1650669090195147",
+          "format": "short",
+          "topic_bucket": "general_ancient_relic",
+          "views": 1,
+          "likes": 0,
+          "comments": 2,
+          "blended_score": 26.9,
+          "title": "¿Ingeniería del futuro hace 1500 años? Parte 2/5"
+        }
+      ],
+      "fr": [
+        {
+          "video_id": "1529733679023044",
+          "format": "long",
+          "topic_bucket": "ancient_metallurgy_nano",
+          "views": 0,
+          "likes": 0,
+          "comments": 2,
+          "blended_score": 26.0,
+          "title": "Sanxingdui : L'anomalie de bronze qui défie notre technologie"
+        },
+        {
+          "video_id": "1239165298466570",
+          "format": "short",
+          "topic_bucket": "general_ancient_relic",
+          "views": 0,
+          "likes": 0,
+          "comments": 2,
+          "blended_score": 26.0,
+          "title": "Fuente Magna : Écriture sumérienne en Bolivie ? Partie 4/5"
+        },
+        {
+          "video_id": "1830622135360851",
+          "format": "short",
+          "topic_bucket": "hydraulic_optical_engineering",
+          "views": 0,
+          "likes": 0,
+          "comments": 2,
+          "blended_score": 26.0,
+          "title": "L'Hydraulique Impossible d'Anticythère Partie 3/5"
+        }
+      ],
+      "ja": [
+        {
+          "video_id": "3305361916327768",
+          "format": "short",
+          "topic_bucket": "precision_megaliths_stone",
+          "views": 0,
+          "likes": 0,
+          "comments": 2,
+          "blended_score": 26.0,
+          "title": "もし現代の旋盤加工なら？インド900年前の謎の柱 第4話/全5回"
+        },
+        {
+          "video_id": "1703583314692853",
+          "format": "short",
+          "topic_bucket": "ancient_astronomy_ciphers",
+          "views": 0,
+          "likes": 0,
+          "comments": 2,
+          "blended_score": 26.0,
+          "title": "もし青銅器時代の印章が天体計算機だったら？インダス文明の謎 第3話/全5回"
+        },
+        {
+          "video_id": "1824013968867683",
+          "format": "long",
+          "topic_bucket": "ancient_metallurgy_nano",
+          "views": 0,
+          "likes": 0,
+          "comments": 2,
+          "blended_score": 26.0,
+          "title": "インダス印章が「古代の天文計算機」だとしたら？現代工学に迫る青銅器時代の謎"
+        }
+      ],
+      "ko": [
+        {
+          "video_id": "2674093846387465",
+          "format": "short",
+          "topic_bucket": "general_ancient_relic",
+          "views": 0,
+          "likes": 0,
+          "comments": 2,
+          "blended_score": 26.0,
+          "title": "티칼의 2,000년 된 제올라이트 필터, 현대 정수 공학의 원점일까? 4부/5부"
+        },
+        {
+          "video_id": "1843317423409827",
+          "format": "short",
+          "topic_bucket": "general_ancient_relic",
+          "views": 0,
+          "likes": 0,
+          "comments": 2,
+          "blended_score": 26.0,
+          "title": "2,500년 전 설계된 완벽한 인체 부품, 3부/5부"
+        },
+        {
+          "video_id": "1166359736264342",
+          "format": "long",
+          "topic_bucket": "ancient_metallurgy_nano",
+          "views": 0,
+          "likes": 0,
+          "comments": 2,
+          "blended_score": 26.0,
+          "title": "현대 3D 프린터가 굴복한 2,500년 전 에트루리아 청동 폐의 비밀"
+        }
+      ],
+      "pt": [
+        {
+          "video_id": "1493624066217580",
+          "format": "long",
+          "topic_bucket": "ancient_metallurgy_nano",
+          "views": 0,
+          "likes": 0,
+          "comments": 3,
+          "blended_score": 39.0,
+          "title": "Fortalezas Vitrificadas: Tecnologia Laser na Escócia Antiga?"
+        },
+        {
+          "video_id": "2660033694424586",
+          "format": "short",
+          "topic_bucket": "ancient_metallurgy_nano",
+          "views": 2,
+          "likes": 0,
+          "comments": 2,
+          "blended_score": 27.8,
+          "title": "Vidro com Ouro: Tecnologia Perdida em Roma? Parte 1/5"
+        },
+        {
+          "video_id": "2244853263102845",
+          "format": "long",
+          "topic_bucket": "ancient_metallurgy_nano",
+          "views": 2,
+          "likes": 0,
+          "comments": 2,
+          "blended_score": 27.79,
+          "title": "Nanotecnologia Romana? O Enigma dos Cristais de Ouro"
+        }
+      ]
+    }
+  }
+}
