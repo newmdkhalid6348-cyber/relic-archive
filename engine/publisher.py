@@ -408,6 +408,43 @@ class Publisher:
             return {"status": "error", "http": resp.status_code, "detail": resp.text[:200]}
         return {"status": "updated", "page_id": page_id}
 
+    def fetch_facebook_video_insights(
+        self,
+        channel: Dict[str, Any],
+        video_id: str,
+        metrics: Optional[list[str]] = None,
+    ) -> Dict[str, Any]:
+        """
+        Safely fetch Facebook Graph API video_insights (requires `read_insights` scope on token).
+        Never logs or returns access tokens.
+        """
+        token = os.getenv(channel["fb_token_env"], "").strip()
+        vid = str(video_id or "").strip()
+        if not token or not vid:
+            return {"status": "skipped", "reason": "Missing FB token or video_id"}
+        metric_list = metrics or [
+            "total_video_views",
+            "total_video_impressions",
+            "total_video_avg_time_watched",
+        ]
+        try:
+            resp = requests.get(
+                f"{GRAPH_URL}/{vid}/video_insights",
+                params={"metric": ",".join(metric_list), "access_token": token},
+                timeout=20,
+            )
+            if not resp.ok:
+                return {"status": "error", "http": resp.status_code, "video_id": vid}
+            parsed: Dict[str, Any] = {}
+            for item in (resp.json() or {}).get("data", []):
+                name = item.get("name")
+                vals = item.get("values") or []
+                if name and vals:
+                    parsed[name] = vals[0].get("value")
+            return {"status": "ok", "video_id": vid, "metrics": parsed}
+        except Exception as exc:
+            return {"status": "error", "video_id": vid, "detail": type(exc).__name__}
+
     def _ensure_fb_schedule_ts(self, publish_at_utc: datetime) -> int:
         now = datetime.now(timezone.utc)
         min_allowed = now + timedelta(minutes=16)

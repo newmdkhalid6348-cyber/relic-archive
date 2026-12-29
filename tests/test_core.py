@@ -1190,6 +1190,43 @@ def test_youtube_auto_comment_disabled_and_watermark_filter(tmp_path: Path) -> N
     assert "no National Geographic yellow border" in sanitized
 
 
+def test_fetch_facebook_video_insights_safe_handling(monkeypatch) -> None:
+    pub = Publisher()
+    ch = get_channels("all")[0]
+    monkeypatch.setenv(ch["fb_token_env"], "fake_token_never_logged")
+
+    class DummyResp:
+        def __init__(self, ok: bool, status_code: int, payload: dict):
+            self.ok = ok
+            self.status_code = status_code
+            self._payload = payload
+
+        def json(self):
+            return self._payload
+
+    monkeypatch.setattr(
+        "engine.publisher.requests.get",
+        lambda *a, **kw: DummyResp(
+            True,
+            200,
+            {"data": [{"name": "total_video_views", "values": [{"value": 125}]}]},
+        ),
+    )
+    ok_res = pub.fetch_facebook_video_insights(ch, "vid_123")
+    assert ok_res["status"] == "ok"
+    assert ok_res["metrics"]["total_video_views"] == 125
+    assert "fake_token_never_logged" not in str(ok_res)
+
+    monkeypatch.setattr(
+        "engine.publisher.requests.get",
+        lambda *a, **kw: DummyResp(False, 403, {}),
+    )
+    err_res = pub.fetch_facebook_video_insights(ch, "vid_123")
+    assert err_res["status"] == "error"
+    assert err_res["http"] == 403
+    assert "fake_token_never_logged" not in str(err_res)
+
+
 
 
 
