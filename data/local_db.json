@@ -1132,6 +1132,13 @@
       "format_type": "short",
       "region": "auto",
       "created_at": "2026-12-28T19:04:14.091824+00:00"
+    },
+    {
+      "topic": "The 3,000-Year-Old Anomalous 'Magnetic' Gold-Foil Masks of the Mycenaeans",
+      "normalized_topic": "the 3 000 year old anomalous magnetic gold foil masks of the mycenaeans",
+      "format_type": "short",
+      "region": "auto",
+      "created_at": "2026-12-29T00:05:05.365921+00:00"
     }
   ],
   "videos": [
@@ -6094,6 +6101,118 @@
       "facebook_video_id": "2641123253057272",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-29T14:30:00+00:00"
+    },
+    {
+      "id": "1642f2ad-16a4-4d7e-8f4f-36f00d68192d",
+      "created_at": "2026-12-29T00:17:49.301187+00:00",
+      "run_id": "20261229_0002_a6cc42",
+      "topic": "The 3,000-Year-Old Anomalous 'Magnetic' Gold-Foil Masks of the Mycenaeans",
+      "language": "ja",
+      "format_type": "short",
+      "title": "現代技術でも再現困難？3000年前の黄金マスクに宿る謎の磁性 第2話/全5回",
+      "duration_seconds": 43.8,
+      "youtube_video_id": "vzo5jngvRXI",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-29T04:30:00+00:00",
+      "facebook_video_id": "1181171804503339",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-29T04:30:00+00:00"
+    },
+    {
+      "id": "0ff0e0e1-3c3d-4e10-83e3-ed52350e41f6",
+      "created_at": "2026-12-29T00:18:53.845396+00:00",
+      "run_id": "20261229_0002_a6cc42",
+      "topic": "The 3,000-Year-Old Anomalous 'Magnetic' Gold-Foil Masks of the Mycenaeans",
+      "language": "ko",
+      "format_type": "short",
+      "title": "3천 년 전 미케네 황금 가면이 철덩어리를 끌어당긴 이유 2부/5부",
+      "duration_seconds": 68.81,
+      "youtube_video_id": "pwsrB_boZsk",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-29T05:00:00+00:00",
+      "facebook_video_id": "1573101411306274",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-29T05:00:00+00:00"
+    },
+    {
+      "id": "260db279-a383-46b9-b016-b2b312e54328",
+      "created_at": "2026-12-29T00:19:37.934102+00:00",
+      "run_id": "20261229_0002_a6cc42",
+      "topic": "The 3,000-Year-Old Anomalous 'Magnetic' Gold-Foil Masks of the Mycenaeans",
+      "language": "de",
+      "format_type": "short",
+      "title": "Magnetisches Mykene-Gold: Das Material-Rätsel Teil 1/5",
+      "duration_seconds": 65.83,
+      "youtube_video_id": "YNCzOq_ws6g",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-29T13:00:00+00:00",
+      "facebook_video_id": "1199875829184687",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-29T13:00:00+00:00"
+    },
+    {
+      "id": "54633839-8ad3-4701-ad29-085db08432e5",
+      "created_at": "2026-12-29T00:20:47.858070+00:00",
+      "run_id": "20261229_0002_a6cc42",
+      "topic": "The 3,000-Year-Old Anomalous 'Magnetic' Gold-Foil Masks of the Mycenaeans",
+      "language": "fr",
+      "format_type": "short",
+      "title": "Mycènes : L'or magnétique qui défie la science ? Partie 3/5",
+      "duration_seconds": 47.52,
+      "youtube_video_id": "DkXN2jE8tv8",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-29T13:30:00+00:00",
+      "facebook_video_id": "1206448158489195",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-29T13:30:00+00:00"
+    },
+    {
+      "id": "f592a351-38fa-4e5d-9565-a403e28cacf6",
+      "created_at": "2026-12-29T00:21:49.391518+00:00",
+      "run_id": "20261229_0002_a6cc42",
+      "topic": "The 3,000-Year-Old Anomalous 'Magnetic' Gold-Foil Masks of the Mycenaeans",
+      "language": "pt",
+      "format_type": "short",
+      "title": "Máscaras de Ouro 'Magnéticas'? O Mistério Micênico Parte 1/5",
+      "duration_seconds": 43.46,
+      "youtube_video_id": "PVFXRnDI6UE",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-29T17:30:00+00:00",
+      "facebook_video_id": "1675965110152593",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-29T17:30:00+00:00"
+    },
+    {
+      "id": "b69a9ede-0e12-4375-88ed-c2244e9653c0",
+      "created_at": "2026-12-29T00:22:52.986529+00:00",
+      "run_id": "20261229_0002_a6cc42",
+      "topic": "The 3,000-Year-Old Anomalous 'Magnetic' Gold-Foil Masks of the Mycenaeans",
+      "language": "en",
+      "format_type": "short",
+      "title": "The Magnetic Gold Masks of Mycenae Part 1/5",
+      "duration_seconds": 44.35,
+      "youtube_video_id": "VgvrQHOaNM0",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-29T19:00:00+00:00",
+      "facebook_video_id": "2264216094132746",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-29T19:00:00+00:00"
+    },
+    {
+      "id": "026f0197-4a0a-4dca-8886-c357f0aee159",
+      "created_at": "2026-12-29T00:23:59.233569+00:00",
+      "run_id": "20261229_0002_a6cc42",
+      "topic": "The 3,000-Year-Old Anomalous 'Magnetic' Gold-Foil Masks of the Mycenaeans",
+      "language": "es",
+      "format_type": "short",
+      "title": "¿Máscaras con memoria? El enigma magnético micénico Parte 2/5",
+      "duration_seconds": 53.9,
+      "youtube_video_id": "4XzXFj4UNms",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-29T19:30:00+00:00",
+      "facebook_video_id": "1401812695255209",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-29T19:30:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -8582,7 +8701,19 @@
     "pixabay:558122",
     "pixabay:9826181",
     "pixabay:4565366",
-    "pixabay:6257203"
+    "pixabay:6257203",
+    "pixabay:7109258",
+    "pixabay:3232758",
+    "pixabay:2603643",
+    "pixabay:4348015",
+    "pixabay:99484",
+    "pixabay:2450921",
+    "pixabay:8891625",
+    "pixabay:1971492",
+    "pixabay:684541",
+    "pixabay:6362566",
+    "pixabay:2635321",
+    "pixabay:4181246"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -9873,6 +10004,14 @@
       "message": "Started 20261228_1902_0b912f: The 4,800-Year-Old Prosthetic Gold-Threaded Eyeball of Shahr-i Sokhta (short_1/short/all)",
       "metadata": {},
       "created_at": "2026-12-28T19:04:14.098845+00:00"
+    },
+    {
+      "run_id": "20261229_0002_a6cc42",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261229_0002_a6cc42: The 3,000-Year-Old Anomalous 'Magnetic' Gold-Foil Masks of the Mycenaeans (short_2/short/all)",
+      "metadata": {},
+      "created_at": "2026-12-29T00:05:05.373350+00:00"
     }
   ],
   "commented_videos": {
@@ -10047,6 +10186,6 @@
     "facebook:4495939913989560": "2026-12-28T19:32:56.118720+00:00",
     "facebook:1940703557293201": "2026-12-28T23:02:41.162927+00:00",
     "facebook:1212104497823813": "2026-12-28T23:32:47.619064+00:00",
-    "facebook:2228080687918883": "2026-12-29T00:02:42.549478+00:00"
+    "facebook:2228080687918883": "2026-12-29T00:02:25.852079+00:00"
   }
 }

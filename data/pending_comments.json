@@ -61,5 +61,68 @@
     "publish_at_utc": "2026-12-29T14:30:00+00:00",
     "comment_text": "¿Qué herramienta crees que usaron hace 4.800 años para grabar surcos de medio milímetro e incrustar hilos de oro sin microscopios?",
     "retry_count": 0
+  },
+  {
+    "id": "d24177a83200",
+    "platform": "facebook",
+    "lang": "ja",
+    "video_id": "1181171804503339",
+    "publish_at_utc": "2026-12-29T04:30:00+00:00",
+    "comment_text": "純金に磁石が反応すること自体が現代物理の常識を覆しますが、もし特定の微量元素が意図的に配合されていたとしたら、3000年前にナノレベルの合金技術が存在したのでしょうか？皆さんの仮説をお聞かせください。",
+    "retry_count": 0
+  },
+  {
+    "id": "c998e234758e",
+    "platform": "facebook",
+    "lang": "ko",
+    "video_id": "1573101411306274",
+    "publish_at_utc": "2026-12-29T05:00:00+00:00",
+    "comment_text": "순금으로 만든 가면이 철을 끌어당기는 자기장을 뿜어낸다면, 고대인들은 어떤 합금 기술이나 에너지 장치를 알고 있었던 걸까요? 여러분의 의견을 남겨주세요!",
+    "retry_count": 0
+  },
+  {
+    "id": "379602e00852",
+    "platform": "facebook",
+    "lang": "de",
+    "video_id": "1199875829184687",
+    "publish_at_utc": "2026-12-29T13:00:00+00:00",
+    "comment_text": "Glaubst du, dass die mykenischen Schmiede die magnetischen Eiseneinschlüsse gezielt genutzt haben, oder war es ein Zufall beim Schmelzen?",
+    "retry_count": 0
+  },
+  {
+    "id": "258604d68189",
+    "platform": "facebook",
+    "lang": "fr",
+    "video_id": "1206448158489195",
+    "publish_at_utc": "2026-12-29T13:30:00+00:00",
+    "comment_text": "Pourquoi utiliser l'or, le meilleur conducteur au monde, pour de simples masques funéraires ? Et si la forme de ces feuilles servait à canaliser un flux d'énergie précis ?",
+    "retry_count": 0
+  },
+  {
+    "id": "216ac576c330",
+    "platform": "facebook",
+    "lang": "pt",
+    "video_id": "1675965110152593",
+    "publish_at_utc": "2026-12-29T17:30:00+00:00",
+    "comment_text": "Como o ouro puro dessas máscaras milenares pode reagir a campos magnéticos sem impurezas de ferro? Deixe sua teoria.",
+    "retry_count": 0
+  },
+  {
+    "id": "71afbf217223",
+    "platform": "facebook",
+    "lang": "en",
+    "video_id": "2264216094132746",
+    "publish_at_utc": "2026-12-29T19:00:00+00:00",
+    "comment_text": "How could a 3,000-year-old gold foil mask exhibit a localized magnetic pull without any iron core?",
+    "retry_count": 0
+  },
+  {
+    "id": "14746d340ead",
+    "platform": "facebook",
+    "lang": "es",
+    "video_id": "1401812695255209",
+    "publish_at_utc": "2026-12-29T19:30:00+00:00",
+    "comment_text": "¿Podría el patrón de las incisiones en el oro actuar como un circuito rudimentario para interactuar con campos magnéticos? ¿Qué opinan sobre esta hipótesis técnica?",
+    "retry_count": 0
   }
 ]

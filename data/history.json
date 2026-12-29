@@ -7400,50 +7400,225 @@
       "youtube_video_id": "wEMUpVmnonY",
       "facebook_video_id": "2641123253057272",
       "recorded_at": "2026-12-28T19:28:52.841109+00:00"
+    },
+    {
+      "language": "ja",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The 3,000-Year-Old Anomalous 'Magnetic' Gold-Foil Masks of the Mycenaeans",
+      "normalized_title": "現代技術でも再現困難 3000年前の黄金マスクに宿る謎の磁性 第2話 全5回",
+      "title": "現代技術でも再現困難？3000年前の黄金マスクに宿る謎の磁性 第2話/全5回",
+      "description": "古代ギリシャ・ミケーネ文明の地下円形墓群から発掘された、約3000年前の打出し黄金マスク。純金であるならば磁性を帯びることは物理的にあり得ないはずですが、最新の非破壊検査により、表面のごく一部に不可解な磁気応答を示す領域が確認されました。\n\n現代の最先端電磁波シールド技術と極めて類似する金属構造は、単なる死者の装飾具だったのか、それとも未知の物理現象を意図した機能的アーティファクトだったのでしょうか。古代の失われたテクノロジーの謎に迫ります。\n\n#ミケーネ文明 #古代ミステリー #オーパーツ #失われた技術 #考古学",
+      "description_signature": "f9439fca14dc1e2f",
+      "hashtags": [
+        "#ミケーネ文明",
+        "#古代ミステリー",
+        "#オーパーツ",
+        "#失われた技術",
+        "#考古学"
+      ],
+      "script_hash": "6999701ca7ea6463dc78c1aa3e0b00117342883daa92cbab143e30d38170af5e",
+      "series_id": "ja_20261228_1917",
+      "episode_num": 2,
+      "publish_date_bdt": "2026-12-29",
+      "publish_at_utc": "2026-12-29T04:30:00+00:00",
+      "youtube_video_id": "vzo5jngvRXI",
+      "facebook_video_id": "1181171804503339",
+      "recorded_at": "2026-12-29T00:17:49.293360+00:00"
+    },
+    {
+      "language": "ko",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The 3,000-Year-Old Anomalous 'Magnetic' Gold-Foil Masks of the Mycenaeans",
+      "normalized_title": "3천 년 전 미케네 황금 가면이 철덩어리를 끌어당긴 이유 2부 5부",
+      "title": "3천 년 전 미케네 황금 가면이 철덩어리를 끌어당긴 이유 2부/5부",
+      "description": "3천 년 전 미케네 유적에서 출토된 의문의 금박 가면. 현대 과학 분석 결과, 순금이라 믿었던 가면에서 설명할 수 없는 강력한 자기적 성질이 검출되었습니다. 고대 그리스인들은 어떻게 황금에 자성을 부여했을까요? 렐릭 아카이브에서 고대 문명의 숨겨진 기술 비밀을 파헤칩니다.\n\n#미케네가면 #고대자기장 #황금미스터리 #고대오스만 #유물비밀",
+      "description_signature": "7d98d104310fa353",
+      "hashtags": [
+        "#미케네가면",
+        "#고대자기장",
+        "#황금미스터리",
+        "#고대오스만",
+        "#유물비밀"
+      ],
+      "script_hash": "a4de75bff7ebc0b6615dc49a8a7d79ded0f16bd329be9909cc1a0a7b60341553",
+      "series_id": "ko_20261228_1917",
+      "episode_num": 2,
+      "publish_date_bdt": "2026-12-29",
+      "publish_at_utc": "2026-12-29T05:00:00+00:00",
+      "youtube_video_id": "pwsrB_boZsk",
+      "facebook_video_id": "1573101411306274",
+      "recorded_at": "2026-12-29T00:18:53.838082+00:00"
+    },
+    {
+      "language": "de",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The 3,000-Year-Old Anomalous 'Magnetic' Gold-Foil Masks of the Mycenaeans",
+      "normalized_title": "magnetisches mykene gold das material rätsel teil 1 5",
+      "title": "Magnetisches Mykene-Gold: Das Material-Rätsel Teil 1/5",
+      "description": "In den antiken Gräbern von Mykene stießen Archäologen auf verblüffende Goldfolien mit unerklärlichen Eigenschaften. Physikalischer Fakt: Reines Gold reagiert absolut nicht auf Magnetfelder. Doch neuere Analysen zeigen eine präzise Ausrichtung von Mikro-Eisenpartikeln im Metall.\n\nHandelt es sich um ein zufälliges Naturphänomen oder besaßen die Goldschmiede der Bronzezeit ein überraschendes Verständnis von Materialwissenschaften? Begleite uns in Teil 1/5 dieser Spurensuche.\n\n#Mykene #AntikeTechnologie #Archäologie #Geschichte #RätselDerAntike",
+      "description_signature": "ed5904f80c766efd",
+      "hashtags": [
+        "#Mykene",
+        "#AntikeTechnologie",
+        "#Archäologie",
+        "#Geschichte",
+        "#RätselDerAntike"
+      ],
+      "script_hash": "91d69636ac3074166715270c7c61a84aee86a960263dac5557534d4863d922b0",
+      "series_id": "de_20261229_0005",
+      "episode_num": 1,
+      "publish_date_bdt": "2026-12-29",
+      "publish_at_utc": "2026-12-29T13:00:00+00:00",
+      "youtube_video_id": "YNCzOq_ws6g",
+      "facebook_video_id": "1199875829184687",
+      "recorded_at": "2026-12-29T00:19:37.926365+00:00"
+    },
+    {
+      "language": "fr",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The 3,000-Year-Old Anomalous 'Magnetic' Gold-Foil Masks of the Mycenaeans",
+      "normalized_title": "mycènes l or magnétique qui défie la science partie 3 5",
+      "title": "Mycènes : L'or magnétique qui défie la science ? Partie 3/5",
+      "description": "Découvrez l'incroyable anomalie des masques de Mycènes. Pourquoi ces feuilles d'or de 3 000 ans possèdent-elles une précision technique comparable à nos processeurs modernes ?\n\nCertains chercheurs suggèrent que ces reliques n'étaient pas des parures funéraires, mais des composants d'une technologie énergétique oubliée. Entre conductivité parfaite et résonance magnétique inexpliquée, l'histoire de la Grèce antique pourrait être bien différente de ce qu'on nous enseigne.\n\n#Archeologie #Mystere #Mycenes #TechnologiePerdue #HistoireInterdite",
+      "description_signature": "a83a42bc6862d54e",
+      "hashtags": [
+        "#Archeologie",
+        "#Mystere",
+        "#Mycenes",
+        "#TechnologiePerdue",
+        "#HistoireInterdite"
+      ],
+      "script_hash": "b4563db3d5364cb16bc4137cd64b1fa486b2a0114357480d30c65e5d072a8346",
+      "series_id": "fr_20261228_0009",
+      "episode_num": 3,
+      "publish_date_bdt": "2026-12-29",
+      "publish_at_utc": "2026-12-29T13:30:00+00:00",
+      "youtube_video_id": "DkXN2jE8tv8",
+      "facebook_video_id": "1206448158489195",
+      "recorded_at": "2026-12-29T00:20:47.850571+00:00"
+    },
+    {
+      "language": "pt",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The 3,000-Year-Old Anomalous 'Magnetic' Gold-Foil Masks of the Mycenaeans",
+      "normalized_title": "máscaras de ouro magnéticas o mistério micênico parte 1 5",
+      "title": "Máscaras de Ouro 'Magnéticas'? O Mistério Micênico Parte 1/5",
+      "description": "E se civilizações antigas dominassem propriedades físicas inexplicáveis há três milênios? Estas máscaras de ouro desafiam a metalurgia moderna com anomalias magnéticas chocantes que a ciência ainda não consegue explicar totalmente.\n\nDescubra os segredos ocultos da arqueologia proibida e artefatos impossíveis nesta jornada de mistérios históricos. Deixe sua opinião nos comentários!\n\n#RelicArchive #ArqueologiaProibida #MisteriosAntigos #Micenas #CivilizacoesPerdidas",
+      "description_signature": "5fda0b6ea29755bc",
+      "hashtags": [
+        "#RelicArchive",
+        "#ArqueologiaProibida",
+        "#MisteriosAntigos",
+        "#Micenas",
+        "#CivilizacoesPerdidas"
+      ],
+      "script_hash": "5112d99eea40423103daee68ad56cf0a7ab00b9b43a987787d48fdb039803e26",
+      "series_id": "pt_20261229_0010",
+      "episode_num": 1,
+      "publish_date_bdt": "2026-12-29",
+      "publish_at_utc": "2026-12-29T17:30:00+00:00",
+      "youtube_video_id": "PVFXRnDI6UE",
+      "facebook_video_id": "1675965110152593",
+      "recorded_at": "2026-12-29T00:21:49.384024+00:00"
+    },
+    {
+      "language": "en",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The 3,000-Year-Old Anomalous 'Magnetic' Gold-Foil Masks of the Mycenaeans",
+      "normalized_title": "the magnetic gold masks of mycenae part 1 5",
+      "title": "The Magnetic Gold Masks of Mycenae Part 1/5",
+      "description": "What if an ancient funerary mask was engineered with hidden magnetic properties thousands of years before modern compasses existed? We investigate the anomalous gold foil artifacts left behind by the mysterious Mycenaean civilization.\n\nDive deep into forbidden archaeology and unsolved historical artifacts that challenge everything we know about ancient metallurgy.\n\n#RelicArchive #MycenaeanGold #AncientMysteries #ForbiddenArchaeology #LostCivilization",
+      "description_signature": "c94ff3b8aa1edc2e",
+      "hashtags": [
+        "#RelicArchive",
+        "#MycenaeanGold",
+        "#AncientMysteries",
+        "#ForbiddenArchaeology",
+        "#LostCivilization"
+      ],
+      "script_hash": "39b3f4d9b63112ad6002d9d6596b033d267440e8d9a62456129c7eb94f16953b",
+      "series_id": "en_20261229_0005",
+      "episode_num": 1,
+      "publish_date_bdt": "2026-12-30",
+      "publish_at_utc": "2026-12-29T19:00:00+00:00",
+      "youtube_video_id": "VgvrQHOaNM0",
+      "facebook_video_id": "2264216094132746",
+      "recorded_at": "2026-12-29T00:22:52.978902+00:00"
+    },
+    {
+      "language": "es",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The 3,000-Year-Old Anomalous 'Magnetic' Gold-Foil Masks of the Mycenaeans",
+      "normalized_title": "máscaras con memoria el enigma magnético micénico parte 2 5",
+      "title": "¿Máscaras con memoria? El enigma magnético micénico Parte 2/5",
+      "description": "Las máscaras de oro micénicas no solo eran un símbolo de estatus, sino que esconden una anomalía física que desafía la metalurgia antigua. ¿Cómo lograron una precisión magnética que hoy requeriría tecnología avanzada? Analizamos el material imposible que los arqueólogos prefieren ignorar. \n\n¿Estamos ante una tecnología olvidada capaz de manipular campos energéticos? En esta segunda parte, profundizamos en la estructura atómica de estas piezas halladas en tumbas reales. La historia nos dice que era simple decoración, pero los datos sugieren una función técnica que hoy, tras tres milenios, apena",
+      "description_signature": "c652508535e53224",
+      "hashtags": [
+        "#ArqueologiaProhibida",
+        "#MisteriosAntiguos",
+        "#Micenas",
+        "#RelicArchive",
+        "#TecnologiaAncestral"
+      ],
+      "script_hash": "9b2edb528aef32335b0cc4452d9561e9f69fba2cf0c670ca7ae242fd4cd3861a",
+      "series_id": "es_20261228_1904",
+      "episode_num": 2,
+      "publish_date_bdt": "2026-12-30",
+      "publish_at_utc": "2026-12-29T19:30:00+00:00",
+      "youtube_video_id": "4XzXFj4UNms",
+      "facebook_video_id": "1401812695255209",
+      "recorded_at": "2026-12-29T00:23:59.226268+00:00"
     }
   ],
   "series_state": {
     "fr": {
       "series_id": "fr_20261228_0009",
-      "episode": 2,
+      "episode": 3,
       "theme": "The 1,200-Year-Old Complex Acoustic Resonance of Mexico's Pyramid of the Magician",
-      "updated_at": "2026-12-28T19:26:04.276132+00:00"
+      "updated_at": "2026-12-29T00:20:47.850580+00:00"
     },
     "es": {
       "series_id": "es_20261228_1904",
-      "episode": 1,
+      "episode": 2,
       "theme": "The 4,800-Year-Old Prosthetic Gold-Threaded Eyeball of Shahr-i Sokhta",
-      "updated_at": "2026-12-28T19:28:52.841123+00:00"
+      "updated_at": "2026-12-29T00:23:59.226276+00:00"
     },
     "pt": {
-      "series_id": "pt_20261226_1907",
-      "episode": 5,
-      "theme": "The 1,300-Year-Old Complex Acoustic Resonance of Ireland's Dowth Megalithic Passage Tomb",
-      "updated_at": "2026-12-28T19:26:53.034315+00:00"
+      "series_id": "pt_20261229_0010",
+      "episode": 1,
+      "theme": "The 3,000-Year-Old Anomalous 'Magnetic' Gold-Foil Masks of the Mycenaeans",
+      "updated_at": "2026-12-29T00:21:49.384033+00:00"
     },
     "en": {
-      "series_id": "en_20261226_1903",
-      "episode": 5,
-      "theme": "The 1,300-Year-Old Complex Acoustic Resonance of Ireland's Dowth Megalithic Passage Tomb",
-      "updated_at": "2026-12-28T19:27:49.293907+00:00"
+      "series_id": "en_20261229_0005",
+      "episode": 1,
+      "theme": "The 3,000-Year-Old Anomalous 'Magnetic' Gold-Foil Masks of the Mycenaeans",
+      "updated_at": "2026-12-29T00:22:52.978911+00:00"
     },
     "ja": {
       "series_id": "ja_20261228_1917",
-      "episode": 1,
+      "episode": 2,
       "theme": "The 4,800-Year-Old Prosthetic Gold-Threaded Eyeball of Shahr-i Sokhta",
-      "updated_at": "2026-12-28T19:22:50.812679+00:00"
+      "updated_at": "2026-12-29T00:17:49.293370+00:00"
     },
     "ko": {
       "series_id": "ko_20261228_1917",
-      "episode": 1,
+      "episode": 2,
       "theme": "The 4,800-Year-Old Prosthetic Gold-Threaded Eyeball of Shahr-i Sokhta",
-      "updated_at": "2026-12-28T19:24:08.070416+00:00"
+      "updated_at": "2026-12-29T00:18:53.838090+00:00"
     },
     "de": {
-      "series_id": "de_20261226_1903",
-      "episode": 5,
-      "theme": "The 1,300-Year-Old Complex Acoustic Resonance of Ireland's Dowth Megalithic Passage Tomb",
-      "updated_at": "2026-12-28T19:25:12.796446+00:00"
+      "series_id": "de_20261229_0005",
+      "episode": 1,
+      "theme": "The 3,000-Year-Old Anomalous 'Magnetic' Gold-Foil Masks of the Mycenaeans",
+      "updated_at": "2026-12-29T00:19:37.926375+00:00"
     }
   }
 }
