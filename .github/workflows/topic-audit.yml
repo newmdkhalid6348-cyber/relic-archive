@@ -57,6 +57,96 @@ jobs:
           FB_PAGE_ACCESS_TOKEN_KO: ${{ secrets.FB_PAGE_ACCESS_TOKEN_KO }}
         run: python scripts/audit_topic_weights.py
 
+      - name: Send Telegram audit report
+        if: always()
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          AUDIT_STATUS: ${{ job.status }}
+        run: |
+          python - << 'EOF'
+          import html, json, os, re, urllib.request
+          from pathlib import Path
+
+          token = os.getenv("TELEGRAM_BOT_TOKEN", "").strip()
+          chat_id = os.getenv("TELEGRAM_CHAT_ID", "").strip()
+          status = os.getenv("AUDIT_STATUS", "unknown").upper()
+          if not token or not chat_id:
+              print("Telegram secrets not configured; skipping notification.")
+              raise SystemExit(0)
+
+          report_path = Path("reports/topic_audit_latest.md")
+          if not report_path.exists():
+              report_path = Path("reports/topic_audit_summary.md")
+
+          icon = "✅" if status == "SUCCESS" else "⚠️"
+          lines = [f"{icon} <b>Relic Archive</b> — Weekly Topic Audit ({html.escape(status)})"]
+
+          if report_path.exists():
+              raw = report_path.read_text(encoding="utf-8", errors="ignore")
+              section = ""
+              yt_picks, fb_picks, notes = [], [], []
+              for ln in raw.splitlines():
+                  s = ln.strip()
+                  if s.startswith("## Channels"):
+                      section = "yt"
+                  elif s.startswith("## Pages"):
+                      section = "fb"
+                  elif s.startswith("## Non-Fatal"):
+                      section = "notes"
+                  elif s.startswith("| `") and section in ("yt", "fb"):
+                      cols = [c.strip().strip("`") for c in s.strip("|").split("|")]
+                      if len(cols) >= 5:
+                          bucket, _vids, views, _sc, weight = cols[:5]
+                          entry = f"{bucket} ({weight}, {views}v)"
+                          if section == "yt" and len(yt_picks) < 3:
+                              yt_picks.append(entry)
+                          elif section == "fb" and len(fb_picks) < 3:
+                              fb_picks.append(entry)
+                          if views == "0" and section == "yt":
+                              notes.append(f"YT 0v: {bucket}")
+                          elif views == "0" and section == "fb":
+                              notes.append(f"FB 0v: {bucket}")
+                  elif s.startswith("- ") and section == "notes" and len(notes) < 5:
+                      notes.append(s[2:][:100])
+                  elif s.startswith("- Eligible Videos:") and section == "yt":
+                      lines.append("YT: " + html.escape(s[2:].replace("`", "")))
+                  elif s.startswith("- Eligible Videos:") and section == "fb":
+                      lines.append("FB: " + html.escape(s[2:].replace("`", "")))
+              if yt_picks:
+                  lines.append("📺 <b>Channels Top:</b> " + html.escape(", ".join(yt_picks)))
+              if fb_picks:
+                  lines.append("📘 <b>Pages Top:</b> " + html.escape(", ".join(fb_picks)))
+              if notes:
+                  lines.append("ℹ️ <b>Notes:</b> " + html.escape("; ".join(notes[:5])))
+          else:
+              lines.append("Report file not found (audit may have failed early).")
+
+          msg = "\n".join(lines)[:3900]
+          url = f"https://api.telegram.org/bot{token}/sendMessage"
+          for use_html in (True, False):
+              payload = {
+                  "chat_id": chat_id,
+                  "text": msg if use_html else re.sub(r"<[^>]+>", "", msg)[:3900],
+                  "disable_web_page_preview": True,
+              }
+              if use_html:
+                  payload["parse_mode"] = "HTML"
+              req = urllib.request.Request(
+                  url,
+                  data=json.dumps(payload).encode("utf-8"),
+                  headers={"Content-Type": "application/json"},
+              )
+              try:
+                  with urllib.request.urlopen(req, timeout=20) as resp:
+                      if 200 <= resp.status < 300:
+                          print(f"Telegram notification sent (status={status}).")
+                          break
+              except Exception:
+                  if not use_html:
+                      print("Telegram notification failed (suppressed safely).")
+          EOF
+
       - name: Commit and push audit cache, weights, and report
         run: |
           git config user.name "Relic Archive Bot"
