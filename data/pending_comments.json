@@ -88,5 +88,68 @@
     "publish_at_utc": "2026-12-29T19:30:00+00:00",
     "comment_text": "¿Podría el patrón de las incisiones en el oro actuar como un circuito rudimentario para interactuar con campos magnéticos? ¿Qué opinan sobre esta hipótesis técnica?",
     "retry_count": 0
+  },
+  {
+    "id": "97445c9459ea",
+    "platform": "facebook",
+    "lang": "ja",
+    "video_id": "1155005660895855",
+    "publish_at_utc": "2026-12-29T10:30:00+00:00",
+    "comment_text": "肉眼での観測が不可能とされる星々がなぜ紀元前の墓室天井に精密に描かれていたのか、皆さんはどんな文明の関与があったと思いますか？",
+    "retry_count": 0
+  },
+  {
+    "id": "de40e8a4c362",
+    "platform": "facebook",
+    "lang": "ko",
+    "video_id": "1711838197200893",
+    "publish_at_utc": "2026-12-29T11:00:00+00:00",
+    "comment_text": "만약 2,200년 전 고대인들이 육안만으로는 식별하기 어려운 정밀한 천체 좌표를 새길 수 있었다면, 그들은 도대체 무엇을 보고 있었던 걸까요? 여러분은 고대 문명이 현대보다 앞선 천문 지식을 보유했을 가능성에 대해 어떻게 생각하시나요?",
+    "retry_count": 0
+  },
+  {
+    "id": "5d7686f78eab",
+    "platform": "facebook",
+    "lang": "de",
+    "video_id": "1204734658906290",
+    "publish_at_utc": "2026-12-29T18:30:00+00:00",
+    "comment_text": "Wenn diese Sternenkarte keine bloße Dekoration ist, sondern eine präzise Navigationskarte – welche kosmischen Ziele könnten die Erbauer damals im Blick gehabt haben?",
+    "retry_count": 0
+  },
+  {
+    "id": "6a76bec94ae8",
+    "platform": "facebook",
+    "lang": "fr",
+    "video_id": "1924553885212674",
+    "publish_at_utc": "2026-12-29T19:00:00+00:00",
+    "comment_text": "Pensez-vous que cette voûte céleste servait de guide spirituel ou de véritable outil de calcul astronomique devançant notre ère ? Partagez votre théorie !",
+    "retry_count": 0
+  },
+  {
+    "id": "d95c4e7908d3",
+    "platform": "facebook",
+    "lang": "pt",
+    "video_id": "4631017890471066",
+    "publish_at_utc": "2026-12-29T23:00:00+00:00",
+    "comment_text": "E se o mapa estelar no teto desta tumba não fosse apenas arte sagrada, mas um catálogo astronômico real? Qual constelação você acha que eles tentavam registrar?",
+    "retry_count": 0
+  },
+  {
+    "id": "6ed7c111e8ae",
+    "platform": "facebook",
+    "lang": "en",
+    "video_id": "1676839237530926",
+    "publish_at_utc": "2026-12-30T00:30:00+00:00",
+    "comment_text": "If this star map were purely ornamental, why does it contain precise celestial data that wasn't officially 'discovered' by humanity until centuries later?",
+    "retry_count": 0
+  },
+  {
+    "id": "d11f09eb0d37",
+    "platform": "facebook",
+    "lang": "es",
+    "video_id": "1874766837103109",
+    "publish_at_utc": "2026-12-30T01:00:00+00:00",
+    "comment_text": "¿Crees que la alineación perfecta de estas estrellas fue solo una coincidencia ritual o una advertencia grabada para quienes miraran hacia el cielo milenios después?",
+    "retry_count": 0
   }
 ]

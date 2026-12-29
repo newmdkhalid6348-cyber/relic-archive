@@ -1139,6 +1139,13 @@
       "format_type": "short",
       "region": "auto",
       "created_at": "2026-12-29T00:05:05.365921+00:00"
+    },
+    {
+      "topic": "The 2,200-Year-Old Mysterious Complex Star-Map Ceiling of Tombs in Inner Mongolia",
+      "normalized_topic": "the 2 200 year old mysterious complex star map ceiling of tombs in inner mongolia",
+      "format_type": "medium",
+      "region": "auto",
+      "created_at": "2026-12-29T04:03:23.038527+00:00"
     }
   ],
   "videos": [
@@ -6213,6 +6220,118 @@
       "facebook_video_id": "1401812695255209",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-29T19:30:00+00:00"
+    },
+    {
+      "id": "2e46357a-39f4-47f5-9149-054b1a7bc3e7",
+      "created_at": "2026-12-29T04:55:43.999878+00:00",
+      "run_id": "20261229_0402_b53345",
+      "topic": "The 2,200-Year-Old Mysterious Complex Star-Map Ceiling of Tombs in Inner Mongolia",
+      "language": "ja",
+      "format_type": "medium",
+      "title": "もし紀元前の墓室に現代の天文コンピュータが眠っていたら？内蒙古の星図天井が暴く禁断の謎",
+      "duration_seconds": 747.96,
+      "youtube_video_id": "-M7oSS3X1i4",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-29T10:30:00+00:00",
+      "facebook_video_id": "1155005660895855",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-29T10:30:00+00:00"
+    },
+    {
+      "id": "1ab822cf-052e-44c5-b9f7-94d973388f8a",
+      "created_at": "2026-12-29T04:57:12.173558+00:00",
+      "run_id": "20261229_0402_b53345",
+      "topic": "The 2,200-Year-Old Mysterious Complex Star-Map Ceiling of Tombs in Inner Mongolia",
+      "language": "ko",
+      "format_type": "medium",
+      "title": "2,200년 전 내몽골 무덤 천장에 그려진 정밀한 별자리, 누가 현대 천문학을 미리 알고 있었나?",
+      "duration_seconds": 680.59,
+      "youtube_video_id": "kazy6VinF6A",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-29T11:00:00+00:00",
+      "facebook_video_id": "1711838197200893",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-29T11:00:00+00:00"
+    },
+    {
+      "id": "1fd8dc5a-7b4d-4715-ac65-d5b372614f71",
+      "created_at": "2026-12-29T04:58:41.067115+00:00",
+      "run_id": "20261229_0402_b53345",
+      "topic": "The 2,200-Year-Old Mysterious Complex Star-Map Ceiling of Tombs in Inner Mongolia",
+      "language": "de",
+      "format_type": "medium",
+      "title": "Sternenkarte der Vorzeit: Wer baute das Inner-Mongolei-Rätsel?",
+      "duration_seconds": 704.64,
+      "youtube_video_id": "Kd7egWcHTDg",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-29T18:30:00+00:00",
+      "facebook_video_id": "1204734658906290",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-29T18:30:00+00:00"
+    },
+    {
+      "id": "1ad2dd35-769b-4859-a3bc-afdad937b6a6",
+      "created_at": "2026-12-29T05:00:09.342428+00:00",
+      "run_id": "20261229_0402_b53345",
+      "topic": "The 2,200-Year-Old Mysterious Complex Star-Map Ceiling of Tombs in Inner Mongolia",
+      "language": "fr",
+      "format_type": "medium",
+      "title": "Mongolie-Intérieure : Un dôme spatial vieux de 2 200 ans ?",
+      "duration_seconds": 648.5,
+      "youtube_video_id": "iwunoTLbPwM",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-29T19:00:00+00:00",
+      "facebook_video_id": "1924553885212674",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-29T19:00:00+00:00"
+    },
+    {
+      "id": "324f1eaa-0815-4f17-9549-1b37518dba34",
+      "created_at": "2026-12-29T05:01:32.238717+00:00",
+      "run_id": "20261229_0402_b53345",
+      "topic": "The 2,200-Year-Old Mysterious Complex Star-Map Ceiling of Tombs in Inner Mongolia",
+      "language": "pt",
+      "format_type": "medium",
+      "title": "E Se Este Teto Antigo Previu a Astronomia Moderna Há 2.200 Anos?",
+      "duration_seconds": 699.62,
+      "youtube_video_id": "gD6m-s6pG8c",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-29T23:00:00+00:00",
+      "facebook_video_id": "4631017890471066",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-29T23:00:00+00:00"
+    },
+    {
+      "id": "29ba527d-3b49-43ce-81e6-45349db131e7",
+      "created_at": "2026-12-29T05:02:47.918729+00:00",
+      "run_id": "20261229_0402_b53345",
+      "topic": "The 2,200-Year-Old Mysterious Complex Star-Map Ceiling of Tombs in Inner Mongolia",
+      "language": "en",
+      "format_type": "medium",
+      "title": "The Forbidden 2,200-Year-Old Star Map Hidden Beneath Inner Mongolia",
+      "duration_seconds": 578.59,
+      "youtube_video_id": "WbzVqKEpahs",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-30T00:30:00+00:00",
+      "facebook_video_id": "1676839237530926",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-30T00:30:00+00:00"
+    },
+    {
+      "id": "2cd9f037-d67a-4ef0-a5f6-320d2a08665f",
+      "created_at": "2026-12-29T05:04:07.309111+00:00",
+      "run_id": "20261229_0402_b53345",
+      "topic": "The 2,200-Year-Old Mysterious Complex Star-Map Ceiling of Tombs in Inner Mongolia",
+      "language": "es",
+      "format_type": "medium",
+      "title": "El mapa estelar de Mongolia: ¿Ingeniería alienígena de hace 2200 años?",
+      "duration_seconds": 724.63,
+      "youtube_video_id": "RcHXSzV7VxM",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-30T01:00:00+00:00",
+      "facebook_video_id": "1874766837103109",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-30T01:00:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -8713,7 +8832,25 @@
     "pixabay:684541",
     "pixabay:6362566",
     "pixabay:2635321",
-    "pixabay:4181246"
+    "pixabay:4181246",
+    "pixabay:2600980",
+    "pixabay:4481774",
+    "pixabay:4867721",
+    "pixabay:2407262",
+    "pixabay:9599975",
+    "pixabay:1527501",
+    "pixabay:4923333",
+    "pixabay:7443430",
+    "pixabay:94193",
+    "pixabay:1869537",
+    "pixabay:274062",
+    "pixabay:4710782",
+    "pixabay:8590965",
+    "pixabay:7351884",
+    "pixabay:2041063",
+    "pixabay:3812027",
+    "pixabay:5959457",
+    "pixabay:7949342"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -10012,6 +10149,14 @@
       "message": "Started 20261229_0002_a6cc42: The 3,000-Year-Old Anomalous 'Magnetic' Gold-Foil Masks of the Mycenaeans (short_2/short/all)",
       "metadata": {},
       "created_at": "2026-12-29T00:05:05.373350+00:00"
+    },
+    {
+      "run_id": "20261229_0402_b53345",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261229_0402_b53345: The 2,200-Year-Old Mysterious Complex Star-Map Ceiling of Tombs in Inner Mongolia (long/medium/all)",
+      "metadata": {},
+      "created_at": "2026-12-29T04:03:23.044053+00:00"
     }
   ],
   "commented_videos": {
@@ -10189,7 +10334,7 @@
     "facebook:2228080687918883": "2026-12-29T00:02:25.852079+00:00",
     "facebook:2403765967128009": "2026-12-29T00:32:53.897032+00:00",
     "facebook:1520291086722910": "2026-12-29T01:02:51.022120+00:00",
-    "facebook:1181171804503339": "2026-12-29T04:32:47.237523+00:00",
-    "facebook:1573101411306274": "2026-12-29T05:02:53.872509+00:00"
+    "facebook:1181171804503339": "2026-12-29T05:04:10.978675+00:00",
+    "facebook:1573101411306274": "2026-12-29T05:04:11.554643+00:00"
   }
 }

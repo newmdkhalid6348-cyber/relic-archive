@@ -1,47 +1,5 @@
 [
   {
-    "ts_utc": "2026-12-24T04:07:14.044376+00:00",
-    "language": "de",
-    "theme": "obsidian_gold_center",
-    "bg_hash": "17ba550a91547c9d",
-    "hook_text": "METEORITEN-GOLD AUS DER BRONZEZEIT"
-  },
-  {
-    "ts_utc": "2026-12-24T04:07:48.467570+00:00",
-    "language": "es",
-    "theme": "cobalt_myth_center",
-    "bg_hash": "76e5c3b5e9ebd115",
-    "hook_text": "HIERRO DEL ESPACIO"
-  },
-  {
-    "ts_utc": "2026-12-24T04:09:38.590210+00:00",
-    "language": "en",
-    "theme": "crimson_amber_center",
-    "bg_hash": "8468b7ecc371e40e",
-    "hook_text": "FROM THE STARS"
-  },
-  {
-    "ts_utc": "2026-12-24T04:26:34.737954+00:00",
-    "language": "fr",
-    "theme": "crimson_amber_center",
-    "bg_hash": "3e79070294a2ca55",
-    "hook_text": "FER SPATIAL INTERDIT"
-  },
-  {
-    "ts_utc": "2026-12-24T04:33:42.639634+00:00",
-    "language": "ja",
-    "theme": "obsidian_gold_center",
-    "bg_hash": "227e94300e9f22bb",
-    "hook_text": "禁断の隕石鉄"
-  },
-  {
-    "ts_utc": "2026-12-24T04:48:10.895164+00:00",
-    "language": "ko",
-    "theme": "cobalt_myth_center",
-    "bg_hash": "fa32eb60ad3c3112",
-    "hook_text": "청동기 속 우주철"
-  },
-  {
     "ts_utc": "2026-12-25T04:25:34.472848+00:00",
     "language": "es",
     "theme": "obsidian_gold_center",
@@ -208,5 +166,47 @@
     "theme": "emerald_bronze_center",
     "bg_hash": "d0584df0b7ef397a",
     "hook_text": "망치에도 휘어진 유리"
+  },
+  {
+    "ts_utc": "2026-12-29T04:09:24.303646+00:00",
+    "language": "de",
+    "theme": "cobalt_myth_center",
+    "bg_hash": "b9cab25d8ab1cd34",
+    "hook_text": "2200 JAHRE ASTRONOMIE"
+  },
+  {
+    "ts_utc": "2026-12-29T04:19:02.126588+00:00",
+    "language": "es",
+    "theme": "cobalt_myth_center",
+    "bg_hash": "c648f2e613a6a06a",
+    "hook_text": "Tecnología estelar imposible"
+  },
+  {
+    "ts_utc": "2026-12-29T04:24:47.538777+00:00",
+    "language": "fr",
+    "theme": "emerald_bronze_center",
+    "bg_hash": "b43af482ed1da1f0",
+    "hook_text": "ORBITES DÉJÀ CALCULÉES ?"
+  },
+  {
+    "ts_utc": "2026-12-29T04:29:00.673316+00:00",
+    "language": "pt",
+    "theme": "cobalt_myth_center",
+    "bg_hash": "3b3e690e56571625",
+    "hook_text": "MAPA ESTELAR IMPOSSÍVEL"
+  },
+  {
+    "ts_utc": "2026-12-29T04:39:17.927677+00:00",
+    "language": "ja",
+    "theme": "crimson_amber_center",
+    "bg_hash": "8a577c8bb3b4a9bb",
+    "hook_text": "紀元前の超精密天文書"
+  },
+  {
+    "ts_utc": "2026-12-29T04:44:07.977537+00:00",
+    "language": "ko",
+    "theme": "obsidian_gold_center",
+    "bg_hash": "2537549ea939d40b",
+    "hook_text": "고대인의 우주 지도"
   }
 ]
