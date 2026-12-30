@@ -1153,6 +1153,13 @@
       "format_type": "short",
       "region": "auto",
       "created_at": "2026-12-29T19:02:57.963792+00:00"
+    },
+    {
+      "topic": "The 1,800-Year-Old Mysterious 'Hidden Image' Magic Mirrors of Japan",
+      "normalized_topic": "the 1 800 year old mysterious hidden image magic mirrors of japan",
+      "format_type": "short",
+      "region": "auto",
+      "created_at": "2026-12-30T00:04:22.341221+00:00"
     }
   ],
   "videos": [
@@ -6451,6 +6458,118 @@
       "facebook_video_id": "2274899803431641",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-30T14:30:00+00:00"
+    },
+    {
+      "id": "d51a35dd-1034-4166-a24c-2221be51434e",
+      "created_at": "2026-12-30T00:16:38.820074+00:00",
+      "run_id": "20261230_0003_288b36",
+      "topic": "The 1,800-Year-Old Mysterious 'Hidden Image' Magic Mirrors of Japan",
+      "language": "ja",
+      "format_type": "short",
+      "title": "もし現代の超精密レーザーでも偽造不能なら？1800年前の魔鏡が隠す禁断の光学迷宮 第4話/全5回",
+      "duration_seconds": 40.68,
+      "youtube_video_id": "ZzwoFVxLiTk",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-30T04:30:00+00:00",
+      "facebook_video_id": "1816498766109186",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-30T04:30:00+00:00"
+    },
+    {
+      "id": "4fda83ab-585f-401b-8427-66c74fa81b6e",
+      "created_at": "2026-12-30T00:17:48.313286+00:00",
+      "run_id": "20261230_0003_288b36",
+      "topic": "The 1,800-Year-Old Mysterious 'Hidden Image' Magic Mirrors of Japan",
+      "language": "ko",
+      "format_type": "short",
+      "title": "빛을 통과시키면 나타나는 1,800년 전의 그림자, 마법 거울의 진실 4부/5부",
+      "duration_seconds": 50.66,
+      "youtube_video_id": "zsUheQUY7Us",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-30T05:00:00+00:00",
+      "facebook_video_id": "1623401336263635",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-30T05:00:00+00:00"
+    },
+    {
+      "id": "8b8f3387-dd28-470b-8ac9-58157d26a834",
+      "created_at": "2026-12-30T00:19:02.840028+00:00",
+      "run_id": "20261230_0003_288b36",
+      "topic": "The 1,800-Year-Old Mysterious 'Hidden Image' Magic Mirrors of Japan",
+      "language": "de",
+      "format_type": "short",
+      "title": "Japans Magischer Bronzespiegel: Nano-Optik vor 1.800 Jahren? Teil 3/5",
+      "duration_seconds": 57.86,
+      "youtube_video_id": "p4xjx6hkv10",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-30T13:00:00+00:00",
+      "facebook_video_id": "2072974073390144",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-30T13:00:00+00:00"
+    },
+    {
+      "id": "1abbcc50-cd07-4691-93b3-d7dc60cece52",
+      "created_at": "2026-12-30T00:20:09.045252+00:00",
+      "run_id": "20261230_0003_288b36",
+      "topic": "The 1,800-Year-Old Mysterious 'Hidden Image' Magic Mirrors of Japan",
+      "language": "fr",
+      "format_type": "short",
+      "title": "Japon : L'optique impossible de 1 800 ans ? Partie 5/5",
+      "duration_seconds": 60.41,
+      "youtube_video_id": "kB0stcXfgv8",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-30T13:30:00+00:00",
+      "facebook_video_id": "2684548912035109",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-30T13:30:00+00:00"
+    },
+    {
+      "id": "53d8f91c-e647-41eb-8847-44f945032148",
+      "created_at": "2026-12-30T00:21:23.606882+00:00",
+      "run_id": "20261230_0003_288b36",
+      "topic": "The 1,800-Year-Old Mysterious 'Hidden Image' Magic Mirrors of Japan",
+      "language": "pt",
+      "format_type": "short",
+      "title": "Lasers Modernos Explicariam Este Espelho? Parte 3/5",
+      "duration_seconds": 61.46,
+      "youtube_video_id": "8BY1YJntfYE",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-30T17:30:00+00:00",
+      "facebook_video_id": "1686072013315809",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-30T17:30:00+00:00"
+    },
+    {
+      "id": "81359541-67b9-43a5-80fd-29d93e2de723",
+      "created_at": "2026-12-30T00:22:30.585090+00:00",
+      "run_id": "20261230_0003_288b36",
+      "topic": "The 1,800-Year-Old Mysterious 'Hidden Image' Magic Mirrors of Japan",
+      "language": "en",
+      "format_type": "short",
+      "title": "What If Ancient Bronze Cast Hidden Images? Part 3/5",
+      "duration_seconds": 41.76,
+      "youtube_video_id": "byOc5QrtjKE",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-30T19:00:00+00:00",
+      "facebook_video_id": "1018818844201048",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-30T19:00:00+00:00"
+    },
+    {
+      "id": "f61cc990-cd63-47c0-89c5-1cc51b5c14c1",
+      "created_at": "2026-12-30T00:23:38.582974+00:00",
+      "run_id": "20261230_0003_288b36",
+      "topic": "The 1,800-Year-Old Mysterious 'Hidden Image' Magic Mirrors of Japan",
+      "language": "es",
+      "format_type": "short",
+      "title": "Espejos mágicos de Japón: ¿Nanoóptica ancestral? Parte 4/5",
+      "duration_seconds": 50.38,
+      "youtube_video_id": "_E925AGDgxk",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-30T19:30:00+00:00",
+      "facebook_video_id": "1744926410538935",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-30T19:30:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -8969,7 +9088,9 @@
     "pixabay:2041063",
     "pixabay:3812027",
     "pixabay:5959457",
-    "pixabay:7949342"
+    "pixabay:7949342",
+    "pixabay:3728729",
+    "pixabay:4693866"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -10284,6 +10405,14 @@
       "message": "Started 20261229_1902_b4c857: The 3,000-Year-Old Anomalous Magnetic Hematite Bar of the Olmec (short_1/short/all)",
       "metadata": {},
       "created_at": "2026-12-29T19:02:57.969996+00:00"
+    },
+    {
+      "run_id": "20261230_0003_288b36",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261230_0003_288b36: The 1,800-Year-Old Mysterious 'Hidden Image' Magic Mirrors of Japan (short_2/short/all)",
+      "metadata": {},
+      "created_at": "2026-12-30T00:04:22.346619+00:00"
     }
   ],
   "commented_videos": {
@@ -10479,6 +10608,6 @@
     "facebook:1401812695255209": "2026-12-29T19:32:50.603271+00:00",
     "facebook:4631017890471066": "2026-12-29T23:02:51.754210+00:00",
     "facebook:4736040663380131": "2026-12-29T23:32:43.200253+00:00",
-    "facebook:1504050398481088": "2026-12-30T00:02:41.561464+00:00"
+    "facebook:1504050398481088": "2026-12-30T00:03:04.630373+00:00"
   }
 }

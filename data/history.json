@@ -7925,50 +7925,225 @@
       "youtube_video_id": "xKgl_dGcJq0",
       "facebook_video_id": "2274899803431641",
       "recorded_at": "2026-12-29T19:21:16.242431+00:00"
+    },
+    {
+      "language": "ja",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The 1,800-Year-Old Mysterious 'Hidden Image' Magic Mirrors of Japan",
+      "normalized_title": "もし現代の超精密レーザーでも偽造不能なら 1800年前の魔鏡が隠す禁断の光学迷宮 第4話 全5回",
+      "title": "もし現代の超精密レーザーでも偽造不能なら？1800年前の魔鏡が隠す禁断の光学迷宮 第4話/全5回",
+      "description": "厚さわずか数ミリの青銅板が、なぜ太陽光を当てたとたん壁面に鮮明な仏像を映し出すのか。現代の最新金属加工技術ですら完全再現が困難とされる、日本の「魔鏡」に秘められた1800年前のオーパーツ的技術の謎に迫ります。古代の職人たちは、いかにして肉眼で見えない光の暗号を金属に刻んだのでしょうか。\n\n#レリックアーカイブ #魔鏡 #古代技術 #オーパーツ #日本史の謎",
+      "description_signature": "9acaaf7291ad3e2e",
+      "hashtags": [
+        "#レリックアーカイブ",
+        "#魔鏡",
+        "#古代技術",
+        "#オーパーツ",
+        "#日本史の謎"
+      ],
+      "script_hash": "ac1a05747a998f40bb387fe5bc324cd625021ee505bf4ae92044fdce205585fa",
+      "series_id": "ja_20261228_1917",
+      "episode_num": 4,
+      "publish_date_bdt": "2026-12-30",
+      "publish_at_utc": "2026-12-30T04:30:00+00:00",
+      "youtube_video_id": "ZzwoFVxLiTk",
+      "facebook_video_id": "1816498766109186",
+      "recorded_at": "2026-12-30T00:16:38.813882+00:00"
+    },
+    {
+      "language": "ko",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The 1,800-Year-Old Mysterious 'Hidden Image' Magic Mirrors of Japan",
+      "normalized_title": "빛을 통과시키면 나타나는 1 800년 전의 그림자 마법 거울의 진실 4부 5부",
+      "title": "빛을 통과시키면 나타나는 1,800년 전의 그림자, 마법 거울의 진실 4부/5부",
+      "description": "1,800년 전 일본의 고대 거울이 빛을 비추자 벽면에 숨겨진 문양이 투영됩니다. 현대의 정밀 나노 공정으로도 재현하기 힘든 이 미스터리한 광학 설계는 과연 고대인의 기술일까요, 아니면 잊힌 외계 지식의 산물일까요? 마법 거울 속에 담긴 금속 공학의 한계를 파헤쳐 봅니다.\n\n고대 유물과 미스터리에 관심이 많다면 구독과 함께 여러분의 의견을 남겨주세요. 5부에서 최종 결론을 확인하실 수 있습니다.\n\n#고대유물 #마법거울 #미스터리 #고대기술 #오파츠",
+      "description_signature": "36be9883c7d3f64b",
+      "hashtags": [
+        "#고대유물",
+        "#마법거울",
+        "#미스터리",
+        "#고대기술",
+        "#오파츠"
+      ],
+      "script_hash": "43a0cc296c7ca0d19494746e1658c7224b7b4e33cc27e2dbd9c8192e3c4e8d87",
+      "series_id": "ko_20261228_1917",
+      "episode_num": 4,
+      "publish_date_bdt": "2026-12-30",
+      "publish_at_utc": "2026-12-30T05:00:00+00:00",
+      "youtube_video_id": "zsUheQUY7Us",
+      "facebook_video_id": "1623401336263635",
+      "recorded_at": "2026-12-30T00:17:48.307307+00:00"
+    },
+    {
+      "language": "de",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The 1,800-Year-Old Mysterious 'Hidden Image' Magic Mirrors of Japan",
+      "normalized_title": "japans magischer bronzespiegel nano optik vor 1 800 jahren teil 3 5",
+      "title": "Japans Magischer Bronzespiegel: Nano-Optik vor 1.800 Jahren? Teil 3/5",
+      "description": "Ein unscheinbarer Bronzespiegel aus dem alten Japan birgt ein optisches Rätsel, das selbst moderne Ingenieure staunen lässt. Auf den ersten Blick wirkt die polierte Oberfläche völlig makellos – doch im richtigen Licht enthüllt das Metall eine verborgene Botschaft.\n\nIn Teil 3 unserer Reihe schauen wir tief in die Metallurgie der sogenannten Makyo-Spiegel und fragen: Wie entstand diese Präzision im Nanometerbereich vor 1.800 Jahren?\n\n#MagischeSpiegel #JapanischeAntike #VerboteneArchäologie #AntikeOptik #UngelösteRätsel",
+      "description_signature": "29ae708d919b7b24",
+      "hashtags": [
+        "#MagischeSpiegel",
+        "#JapanischeAntike",
+        "#VerboteneArchäologie",
+        "#AntikeOptik",
+        "#UngelösteRätsel"
+      ],
+      "script_hash": "250fc58579b85a8564ce035f224c9fa6bd109e4d52e585d9e667b95d922bbc07",
+      "series_id": "de_20261229_0005",
+      "episode_num": 3,
+      "publish_date_bdt": "2026-12-30",
+      "publish_at_utc": "2026-12-30T13:00:00+00:00",
+      "youtube_video_id": "p4xjx6hkv10",
+      "facebook_video_id": "2072974073390144",
+      "recorded_at": "2026-12-30T00:19:02.833820+00:00"
+    },
+    {
+      "language": "fr",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The 1,800-Year-Old Mysterious 'Hidden Image' Magic Mirrors of Japan",
+      "normalized_title": "japon l optique impossible de 1 800 ans partie 5 5",
+      "title": "Japon : L'optique impossible de 1 800 ans ? Partie 5/5",
+      "description": "Découvrez le secret des miroirs magiques du Japon antique, une prouesse technologique qui semble défier les lois de la métallurgie classique. Comment les artisans de l'ère Kofun ont-ils pu graver des images invisibles à l'œil nu dans du bronze massif ?\n\nCette science de la réflexion lumineuse, digne de nos laboratoires modernes, reste une énigme totale pour les ingénieurs d'aujourd'hui.\n\n#ArcheologieInterdite #JaponAntique #MysteresHistoire #ReliquesPerdues #Metallurgie",
+      "description_signature": "282bb8cf9d32f9b8",
+      "hashtags": [
+        "#ArcheologieInterdite",
+        "#JaponAntique",
+        "#MysteresHistoire",
+        "#ReliquesPerdues",
+        "#Metallurgie"
+      ],
+      "script_hash": "b06536884463630a84cec55b24084dba2cf815864202d776236a0818c3d937e3",
+      "series_id": "fr_20261228_0009",
+      "episode_num": 5,
+      "publish_date_bdt": "2026-12-30",
+      "publish_at_utc": "2026-12-30T13:30:00+00:00",
+      "youtube_video_id": "kB0stcXfgv8",
+      "facebook_video_id": "2684548912035109",
+      "recorded_at": "2026-12-30T00:20:09.039105+00:00"
+    },
+    {
+      "language": "pt",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The 1,800-Year-Old Mysterious 'Hidden Image' Magic Mirrors of Japan",
+      "normalized_title": "lasers modernos explicariam este espelho parte 3 5",
+      "title": "Lasers Modernos Explicariam Este Espelho? Parte 3/5",
+      "description": "Engenheiros ópticos modernos afirmam que projetar imagens através de metal maciço exige lasers ou fresamento nanométrico. No entanto, no Japão antigo, os espelhos Makkyo realizavam exatamente esse fenômeno há mais de dezoito séculos.\n\nComo artesãos do período Kofun conseguiram criar microcurvaturas invisíveis capazes de projetar símbolos sagrados usando apenas a luz solar? Uma tecnologia óptica perdida que desafia a nossa ciência moderna.\n\n#EspelhoMagico #ArqueologiaProibida #TecnologiaAntiga #MisteriosDoPassado #RelicArchive",
+      "description_signature": "74f461907f6305b5",
+      "hashtags": [
+        "#EspelhoMagico",
+        "#ArqueologiaProibida",
+        "#TecnologiaAntiga",
+        "#MisteriosDoPassado",
+        "#RelicArchive"
+      ],
+      "script_hash": "0ddb529f9360990bac2045051afab9952cfc19c924af50cbd49083c6332f19a1",
+      "series_id": "pt_20261229_0010",
+      "episode_num": 3,
+      "publish_date_bdt": "2026-12-30",
+      "publish_at_utc": "2026-12-30T17:30:00+00:00",
+      "youtube_video_id": "8BY1YJntfYE",
+      "facebook_video_id": "1686072013315809",
+      "recorded_at": "2026-12-30T00:21:23.600578+00:00"
+    },
+    {
+      "language": "en",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The 1,800-Year-Old Mysterious 'Hidden Image' Magic Mirrors of Japan",
+      "normalized_title": "what if ancient bronze cast hidden images part 3 5",
+      "title": "What If Ancient Bronze Cast Hidden Images? Part 3/5",
+      "description": "How did ancient Japanese artisans engineer solid bronze mirrors to project hidden images in bright sunlight? Modern metallurgy still struggles to replicate this nano-scale precision. Join us as we examine the forbidden optics of Japan's magic mirrors.\n\n#MagicMirrors #ForbiddenHistory #AncientTech #RelicArchive #LostCivilizations",
+      "description_signature": "7f19d61c314ef538",
+      "hashtags": [
+        "#MagicMirrors",
+        "#ForbiddenHistory",
+        "#AncientTech",
+        "#RelicArchive",
+        "#LostCivilizations"
+      ],
+      "script_hash": "6433e4a2b18da2a34a8ed51640a07c3f447ca09d23ddf55e93333aa328b454ab",
+      "series_id": "en_20261229_0005",
+      "episode_num": 3,
+      "publish_date_bdt": "2026-12-31",
+      "publish_at_utc": "2026-12-30T19:00:00+00:00",
+      "youtube_video_id": "byOc5QrtjKE",
+      "facebook_video_id": "1018818844201048",
+      "recorded_at": "2026-12-30T00:22:30.578750+00:00"
+    },
+    {
+      "language": "es",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The 1,800-Year-Old Mysterious 'Hidden Image' Magic Mirrors of Japan",
+      "normalized_title": "espejos mágicos de japón nanoóptica ancestral parte 4 5",
+      "title": "Espejos mágicos de Japón: ¿Nanoóptica ancestral? Parte 4/5",
+      "description": "Los espejos Makkyo del antiguo Japón esconden un secreto que la física moderna tardó siglos en comprender. A simple vista parecen discos de bronce común, pero al reflejar luz proyectan imágenes ocultas totalmente invisibles en su superficie lisa.\n\n¿Es posible que los artesanos de la era Yayoi dominaran la deformación micrométrica de metales y la refracción óptica sin tecnología láser ni computadoras? Descubre la ingeniería imposible de estas reliquias sagradas.\n\n#EspejosMagicos #Makkyo #ArqueologiaProhibida #MisteriosDelJapon #RelicArchive",
+      "description_signature": "4d66789f719bb89f",
+      "hashtags": [
+        "#EspejosMagicos",
+        "#Makkyo",
+        "#ArqueologiaProhibida",
+        "#MisteriosDelJapon",
+        "#RelicArchive"
+      ],
+      "script_hash": "beb8307dfa2b8517099c4ed518fac9908de0e463587063a7078c111dda86d6d7",
+      "series_id": "es_20261228_1904",
+      "episode_num": 4,
+      "publish_date_bdt": "2026-12-31",
+      "publish_at_utc": "2026-12-30T19:30:00+00:00",
+      "youtube_video_id": "_E925AGDgxk",
+      "facebook_video_id": "1744926410538935",
+      "recorded_at": "2026-12-30T00:23:38.576620+00:00"
     }
   ],
   "series_state": {
     "fr": {
       "series_id": "fr_20261228_0009",
-      "episode": 4,
+      "episode": 5,
       "theme": "The 1,200-Year-Old Complex Acoustic Resonance of Mexico's Pyramid of the Magician",
-      "updated_at": "2026-12-29T19:17:57.044983+00:00"
+      "updated_at": "2026-12-30T00:20:09.039117+00:00"
     },
     "es": {
       "series_id": "es_20261228_1904",
-      "episode": 3,
+      "episode": 4,
       "theme": "The 4,800-Year-Old Prosthetic Gold-Threaded Eyeball of Shahr-i Sokhta",
-      "updated_at": "2026-12-29T19:21:16.242440+00:00"
+      "updated_at": "2026-12-30T00:23:38.576629+00:00"
     },
     "pt": {
       "series_id": "pt_20261229_0010",
-      "episode": 2,
+      "episode": 3,
       "theme": "The 3,000-Year-Old Anomalous 'Magnetic' Gold-Foil Masks of the Mycenaeans",
-      "updated_at": "2026-12-29T19:19:02.361856+00:00"
+      "updated_at": "2026-12-30T00:21:23.600588+00:00"
     },
     "en": {
       "series_id": "en_20261229_0005",
-      "episode": 2,
+      "episode": 3,
       "theme": "The 3,000-Year-Old Anomalous 'Magnetic' Gold-Foil Masks of the Mycenaeans",
-      "updated_at": "2026-12-29T19:19:57.385372+00:00"
+      "updated_at": "2026-12-30T00:22:30.578760+00:00"
     },
     "ja": {
       "series_id": "ja_20261228_1917",
-      "episode": 3,
+      "episode": 4,
       "theme": "The 4,800-Year-Old Prosthetic Gold-Threaded Eyeball of Shahr-i Sokhta",
-      "updated_at": "2026-12-29T19:14:57.312543+00:00"
+      "updated_at": "2026-12-30T00:16:38.813891+00:00"
     },
     "ko": {
       "series_id": "ko_20261228_1917",
-      "episode": 3,
+      "episode": 4,
       "theme": "The 4,800-Year-Old Prosthetic Gold-Threaded Eyeball of Shahr-i Sokhta",
-      "updated_at": "2026-12-29T19:15:55.236678+00:00"
+      "updated_at": "2026-12-30T00:17:48.307316+00:00"
     },
     "de": {
       "series_id": "de_20261229_0005",
-      "episode": 2,
+      "episode": 3,
       "theme": "The 3,000-Year-Old Anomalous 'Magnetic' Gold-Foil Masks of the Mycenaeans",
-      "updated_at": "2026-12-29T19:16:58.572935+00:00"
+      "updated_at": "2026-12-30T00:19:02.833850+00:00"
     }
   }
 }

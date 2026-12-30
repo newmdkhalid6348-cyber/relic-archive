@@ -61,5 +61,68 @@
     "publish_at_utc": "2026-12-30T14:30:00+00:00",
     "comment_text": "¿Crees que la barra M-160 era una brújula ritual para alinear templos o parte de un instrumento mayor que aún desconocemos?",
     "retry_count": 0
+  },
+  {
+    "id": "53fd5b08b53e",
+    "platform": "facebook",
+    "lang": "ja",
+    "video_id": "1816498766109186",
+    "publish_at_utc": "2026-12-30T04:30:00+00:00",
+    "comment_text": "現代の超精密旋盤やレーザー彫刻機でも再現が難しいとされる鏡面裏側の微細な凹凸。1800年前の職人は、肉眼で見えない影像を一体どのように計算して青銅に刻んだと思いますか？",
+    "retry_count": 0
+  },
+  {
+    "id": "d5630041210a",
+    "platform": "facebook",
+    "lang": "ko",
+    "video_id": "1623401336263635",
+    "publish_at_utc": "2026-12-30T05:00:00+00:00",
+    "comment_text": "빛을 비추는 각도에 따라 전혀 다른 형상이 나타나는 이 기술, 과연 1,800년 전의 주조 기술로 어떻게 나노 단위의 정밀도를 구현했을까요? 여러분의 의견을 댓글로 들려주세요.",
+    "retry_count": 0
+  },
+  {
+    "id": "50c5f50b8ff0",
+    "platform": "facebook",
+    "lang": "de",
+    "video_id": "2072974073390144",
+    "publish_at_utc": "2026-12-30T13:00:00+00:00",
+    "comment_text": "Wie konnten Handwerker vor 1.800 Jahren ohne Mikroskope Spannungsunterschiede im Nanometerbereich so exakt kontrollieren – Zufall oder verlorene Technik?",
+    "retry_count": 0
+  },
+  {
+    "id": "784e39d91af8",
+    "platform": "facebook",
+    "lang": "fr",
+    "video_id": "2684548912035109",
+    "publish_at_utc": "2026-12-30T13:30:00+00:00",
+    "comment_text": "D'après vous, comment ont-ils pu calculer la courbure du bronze au micron près sans outils de mesure modernes ?",
+    "retry_count": 0
+  },
+  {
+    "id": "d21707dd66d6",
+    "platform": "facebook",
+    "lang": "pt",
+    "video_id": "1686072013315809",
+    "publish_at_utc": "2026-12-30T17:30:00+00:00",
+    "comment_text": "Se o metal é 100% maciço e opaco, como os artesãos de 1.800 anos atrás previam o desenho da projeção sem vê-lo durante o polimento?",
+    "retry_count": 0
+  },
+  {
+    "id": "d2eed3f54726",
+    "platform": "facebook",
+    "lang": "en",
+    "video_id": "1018818844201048",
+    "publish_at_utc": "2026-12-30T19:00:00+00:00",
+    "comment_text": "How could artisans achieve sub-micron mirror curvature without modern laser scanners or digital lathes?",
+    "retry_count": 0
+  },
+  {
+    "id": "debac1b328ff",
+    "platform": "facebook",
+    "lang": "es",
+    "video_id": "1744926410538935",
+    "publish_at_utc": "2026-12-30T19:30:00+00:00",
+    "comment_text": "¿Crees que el efecto Makkyo fue un descubrimiento accidental al pulir el bronce o un dominio deliberado de la óptica micrométrica?",
+    "retry_count": 0
   }
 ]
