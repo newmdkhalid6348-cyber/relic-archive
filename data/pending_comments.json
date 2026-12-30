@@ -1,29 +1,11 @@
 [
   {
-    "id": "d2eed3f54726",
-    "platform": "facebook",
-    "lang": "en",
-    "video_id": "1018818844201048",
-    "publish_at_utc": "2026-12-30T19:00:00+00:00",
-    "comment_text": "How could artisans achieve sub-micron mirror curvature without modern laser scanners or digital lathes?",
-    "retry_count": 0
-  },
-  {
     "id": "debac1b328ff",
     "platform": "facebook",
     "lang": "es",
     "video_id": "1744926410538935",
     "publish_at_utc": "2026-12-30T19:30:00+00:00",
     "comment_text": "¿Crees que el efecto Makkyo fue un descubrimiento accidental al pulir el bronce o un dominio deliberado de la óptica micrométrica?",
-    "retry_count": 0
-  },
-  {
-    "id": "2d3abf70c169",
-    "platform": "facebook",
-    "lang": "fr",
-    "video_id": "1676137176909419",
-    "publish_at_utc": "2026-12-30T19:00:00+00:00",
-    "comment_text": "Si les forgerons de l'époque avaient réellement accès à des outils de précision nanométriques, quel autre artefact méconnu pourrait cacher une technologie similaire ?",
     "retry_count": 0
   },
   {
