@@ -115,5 +115,14 @@
     "publish_at_utc": "2026-12-30T23:00:00+00:00",
     "comment_text": "Se a metalurgia moderna exige condições controladas de laboratório para evitar a oxidação, como você explicaria essa durabilidade em pleno ar livre há 23 séculos?",
     "retry_count": 0
+  },
+  {
+    "id": "408e41838af4",
+    "platform": "facebook",
+    "lang": "es",
+    "video_id": "3778863548961367",
+    "publish_at_utc": "2026-12-31T01:00:00+00:00",
+    "comment_text": "¿Podría este nivel de pureza en el hierro haber sido alcanzado mediante un proceso acústico o catalítico olvidado por nuestra civilización moderna?",
+    "retry_count": 0
   }
 ]

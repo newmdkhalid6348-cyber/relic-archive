@@ -1,12 +1,5 @@
 [
   {
-    "ts_utc": "2026-12-26T04:52:37.190454+00:00",
-    "language": "fr",
-    "theme": "emerald_bronze_center",
-    "bg_hash": "9e4d7faa65362a7b",
-    "hook_text": "NANO-FILM IMPOSSIBLE ?"
-  },
-  {
     "ts_utc": "2026-12-26T05:14:40.682177+00:00",
     "language": "de",
     "theme": "cobalt_myth_center",
@@ -208,5 +201,12 @@
     "theme": "crimson_amber_center",
     "bg_hash": "40281b2cad4384a5",
     "hook_text": "녹슬지 않는 고대 철의"
+  },
+  {
+    "ts_utc": "2026-12-30T09:00:03.912136+00:00",
+    "language": "es",
+    "theme": "obsidian_gold_center",
+    "bg_hash": "0b9df1b854aebe43",
+    "hook_text": "HIERRO INOXIDABLE ANTIGUO"
   }
 ]
