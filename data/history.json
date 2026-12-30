@@ -8250,50 +8250,225 @@
       "youtube_video_id": "WZqoMhrJNl0",
       "facebook_video_id": "1069595539506695",
       "recorded_at": "2026-12-30T10:31:45.679370+00:00"
+    },
+    {
+      "language": "ja",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 1,500-Year-Old Complex Acoustic Echo Chamber of Malta's Ħal Saflieni Hypogeum Oracle Room",
+      "normalized_title": "現代音響工学の敗北 5000年前の地下迷宮が放つ 禁断の110hz 第5話 全5回",
+      "title": "現代音響工学の敗北？5000年前の地下迷宮が放つ「禁断の110Hz」 第5話/全5回",
+      "description": "地下10メートルに刻まれた、5,000年前の精密な音響空間。マルタ島のハル・サフリエニ地下墳墓にある「神託の部屋」は、現代の科学者をも驚愕させる謎に満ちています。特定の周波数で建物全体が共鳴する設計は、単なる偶然なのでしょうか、それとも高度な科学の産物なのでしょうか。\n\n#オーパーツ #古代文明 #ハルサフリエニ #考古学 #未解決事件",
+      "description_signature": "fde930b3e3971af9",
+      "hashtags": [
+        "#オーパーツ",
+        "#古代文明",
+        "#ハルサフリエニ",
+        "#考古学",
+        "#未解決事件"
+      ],
+      "script_hash": "9716f352d892a70512ce8495ed707fb4c6f7338e18b7f350338eb35dcc64b852",
+      "series_id": "ja_20261228_1917",
+      "episode_num": 5,
+      "publish_date_bdt": "2026-12-31",
+      "publish_at_utc": "2026-12-30T23:30:00+00:00",
+      "youtube_video_id": "5La3NZrog64",
+      "facebook_video_id": "29907433355583021",
+      "recorded_at": "2026-12-30T19:12:42.197225+00:00"
+    },
+    {
+      "language": "ko",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 1,500-Year-Old Complex Acoustic Echo Chamber of Malta's Ħal Saflieni Hypogeum Oracle Room",
+      "normalized_title": "현대 스피커 기술을 압도하는 1 500년 전 지하 메아리 방의 비밀 5부 5부",
+      "title": "현대 스피커 기술을 압도하는 1,500년 전 지하 메아리 방의 비밀 5부/5부",
+      "description": "몰타의 지하 미궁 하랄 사플리에니 속 오라클 룸은 1,500년 전 건축되었다고 믿기 힘든 정교한 공명 구조를 품고 있습니다. 특정 주파수만 증폭시키는 이 고대 음향 기술의 진짜 목적은 무엇이었을까요? 렐릭 아카이브에서 고대 미스터리의 진실을 추적합니다.\n\n#렐릭아카이브 #고대미스터리 #오라클룸 #지하미궁 #음향공명",
+      "description_signature": "1c6484ec9ccfd1ae",
+      "hashtags": [
+        "#렐릭아카이브",
+        "#고대미스터리",
+        "#오라클룸",
+        "#지하미궁",
+        "#음향공명"
+      ],
+      "script_hash": "efb2149c6d2ebf534f38c7be7aac43be19e6e220d200fbd46161ccedb14b7bfa",
+      "series_id": "ko_20261228_1917",
+      "episode_num": 5,
+      "publish_date_bdt": "2026-12-31",
+      "publish_at_utc": "2026-12-31T00:00:00+00:00",
+      "youtube_video_id": "_cmX6njxFU4",
+      "facebook_video_id": "1716832653171809",
+      "recorded_at": "2026-12-30T19:13:42.407747+00:00"
+    },
+    {
+      "language": "de",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 1,500-Year-Old Complex Acoustic Echo Chamber of Malta's Ħal Saflieni Hypogeum Oracle Room",
+      "normalized_title": "maltas hypogäum rätsel akustik wunder vor 5 000 jahren teil 4 5",
+      "title": "Maltas Hypogäum-Rätsel: Akustik-Wunder vor 5.000 Jahren? Teil 4/5",
+      "description": "Wie konnten die Erbauer des Hypogäums von Ħal Saflieni solch präzise akustische Kammern schaffen? Moderne Ingenieure rätseln noch heute über die Frequenz-Resonanz dieser unterirdischen Anlage. Eine Architektur, die physikalisch eigentlich unmöglich scheint.\n\nWir analysieren das 'Orakel-Zimmer' und die mathematische Präzision, die weit über das Wissen der damaligen Zeit hinausging. Ist dies reine Steinmetzkunst oder ein versteckter High-Tech-Vorteil der Antike?\n\n#MaltaRätsel #Hypogäum #VerloreneTechnik #ArchitekturWunder #RelicArchive",
+      "description_signature": "cabdf44572c3aa99",
+      "hashtags": [
+        "#MaltaRätsel",
+        "#Hypogäum",
+        "#VerloreneTechnik",
+        "#ArchitekturWunder",
+        "#RelicArchive"
+      ],
+      "script_hash": "80f7570b4795cf3b1adcbda90719b05e93adb693167ba9d6b871805f6fae0d76",
+      "series_id": "de_20261229_0005",
+      "episode_num": 4,
+      "publish_date_bdt": "2026-12-31",
+      "publish_at_utc": "2026-12-31T08:00:00+00:00",
+      "youtube_video_id": "NLIy9_4oyhU",
+      "facebook_video_id": "1211610961290401",
+      "recorded_at": "2026-12-30T19:14:55.738228+00:00"
+    },
+    {
+      "language": "fr",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 1,500-Year-Old Complex Acoustic Echo Chamber of Malta's Ħal Saflieni Hypogeum Oracle Room",
+      "normalized_title": "sous malte une chambre d écho taillée au millimètre partie 1 5",
+      "title": "Sous Malte, une chambre d'écho taillée au millimètre ? Partie 1/5",
+      "description": "Sous l'île de Malte, une salle souterraine vieille de 1 500 ans défie nos ingénieurs du son modernes. Dans l'Hypogée de Ħal Saflieni, une simple cavité sculptée dans le calcaire amplifie uniquement les fréquences graves autour de 110 hertz.\n\nComment des bâtisseurs ont-ils pu calibrer une telle caisse de résonance souterraine sans capteurs ni électronique ? Découvrez le premier chapitre de cette énigme acoustique.\n\n#Malte #Hypogée #ArchéologieInterdite #AcoustiqueAntique #MystèreSouterrain",
+      "description_signature": "27af455759bebc9e",
+      "hashtags": [
+        "#Malte",
+        "#Hypogée",
+        "#ArchéologieInterdite",
+        "#AcoustiqueAntique",
+        "#MystèreSouterrain"
+      ],
+      "script_hash": "1d002875a19f4245e199949340c3635e015eec3d50d250b26a681a52ed0f5c59",
+      "series_id": "fr_20261230_1905",
+      "episode_num": 1,
+      "publish_date_bdt": "2026-12-31",
+      "publish_at_utc": "2026-12-31T08:30:00+00:00",
+      "youtube_video_id": "3s43P_a-nCA",
+      "facebook_video_id": "1721551476226774",
+      "recorded_at": "2026-12-30T19:16:00.965110+00:00"
+    },
+    {
+      "language": "pt",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 1,500-Year-Old Complex Acoustic Echo Chamber of Malta's Ħal Saflieni Hypogeum Oracle Room",
+      "normalized_title": "eco perfeito em pedra de 1 500 anos parte 4 5",
+      "title": "Eco Perfeito em Pedra de 1.500 Anos? Parte 4/5",
+      "description": "Como um sistema de som subterrâneo de 1.500 anos foi esculpido com precisão acústica perfeita em Malta? O Hipogeu de Ħal Saflieni continua desafiando a engenharia moderna. Descubra os segredos desta câmara secreta.\n\n#hipogeudemalta #acusticaantiga #arqueologiarestrita #misteriosdahistoria #relicarchive",
+      "description_signature": "c93c685d1c96c889",
+      "hashtags": [
+        "#hipogeudemalta",
+        "#acusticaantiga",
+        "#arqueologiarestrita",
+        "#misteriosdahistoria",
+        "#relicarchive"
+      ],
+      "script_hash": "228c40d0d1e39b2b5938122483d8f0c6419355627b158e1bb95bf5348aa3c741",
+      "series_id": "pt_20261229_0010",
+      "episode_num": 4,
+      "publish_date_bdt": "2026-12-31",
+      "publish_at_utc": "2026-12-31T12:30:00+00:00",
+      "youtube_video_id": "zuiN6PY5E2Y",
+      "facebook_video_id": "1512602994158519",
+      "recorded_at": "2026-12-30T19:17:04.183156+00:00"
+    },
+    {
+      "language": "en",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 1,500-Year-Old Complex Acoustic Echo Chamber of Malta's Ħal Saflieni Hypogeum Oracle Room",
+      "normalized_title": "malta s impossible sound chamber ancient tech part 4 5",
+      "title": "Malta’s Impossible Sound Chamber: Ancient Tech? Part 4/5",
+      "description": "Deep beneath Malta lies the Ħal Saflieni Hypogeum, a subterranean labyrinth containing an 'Oracle Room' engineered with baffling acoustic precision. Could a 5,000-year-old society have mastered sound-wave manipulation that rivals our modern high-end recording studios?\n\nJoin us as we analyze the impossible geometry of this Neolithic wonder. We examine if this chamber was designed as a prehistoric frequency generator, potentially altering human consciousness through resonance. Is this the ultimate proof of forgotten ancient acoustics?\n\n#HalSaflieni #AncientTechnology #AcousticArchaeology #LostCi",
+      "description_signature": "1fc66087268fd443",
+      "hashtags": [
+        "#HalSaflieni",
+        "#AncientTechnology",
+        "#AcousticArchaeology",
+        "#LostCivilization",
+        "#RelicArchive"
+      ],
+      "script_hash": "00eed819ca1f7007a6b4d66ad172e91b26d18295eb648e02563b4e96954a595e",
+      "series_id": "en_20261229_0005",
+      "episode_num": 4,
+      "publish_date_bdt": "2026-12-31",
+      "publish_at_utc": "2026-12-31T14:00:00+00:00",
+      "youtube_video_id": "raNj9TP7DyA",
+      "facebook_video_id": "2990011498049277",
+      "recorded_at": "2026-12-30T19:17:51.001602+00:00"
+    },
+    {
+      "language": "es",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 1,500-Year-Old Complex Acoustic Echo Chamber of Malta's Ħal Saflieni Hypogeum Oracle Room",
+      "normalized_title": "un amplificador de voz de hace 5000 años parte 5 5",
+      "title": "¿Un amplificador de voz de hace 5000 años? Parte 5/5",
+      "description": "Descubre el misterio oculto en las cámaras subterráneas de Malta y su asombrosa ingeniería acústica que desafía el tiempo. ¿Cómo lograron una resonancia perfecta antes de la tecnología moderna?\n\n#Malta #Hipogeo #ArqueologíaProhibida #MisteriosAntiguos #RelicArchive",
+      "description_signature": "4ba932e472e06f89",
+      "hashtags": [
+        "#Malta",
+        "#Hipogeo",
+        "#ArqueologíaProhibida",
+        "#MisteriosAntiguos",
+        "#RelicArchive"
+      ],
+      "script_hash": "e6e5ce95c75bceabb8ce33e00014f940d860bf4d56589fb407b281dd3dae256e",
+      "series_id": "es_20261228_1904",
+      "episode_num": 5,
+      "publish_date_bdt": "2026-12-31",
+      "publish_at_utc": "2026-12-31T14:30:00+00:00",
+      "youtube_video_id": "wTrl952Lgpo",
+      "facebook_video_id": "2233271350901219",
+      "recorded_at": "2026-12-30T19:18:53.165692+00:00"
     }
   ],
   "series_state": {
     "fr": {
-      "series_id": "fr_20261228_0009",
-      "episode": 5,
-      "theme": "The 1,200-Year-Old Complex Acoustic Resonance of Mexico's Pyramid of the Magician",
-      "updated_at": "2026-12-30T00:20:09.039117+00:00"
+      "series_id": "fr_20261230_1905",
+      "episode": 1,
+      "theme": "The 1,500-Year-Old Complex Acoustic Echo Chamber of Malta's Ħal Saflieni Hypogeum Oracle Room",
+      "updated_at": "2026-12-30T19:16:00.965121+00:00"
     },
     "es": {
       "series_id": "es_20261228_1904",
-      "episode": 4,
+      "episode": 5,
       "theme": "The 4,800-Year-Old Prosthetic Gold-Threaded Eyeball of Shahr-i Sokhta",
-      "updated_at": "2026-12-30T00:23:38.576629+00:00"
+      "updated_at": "2026-12-30T19:18:53.165704+00:00"
     },
     "pt": {
       "series_id": "pt_20261229_0010",
-      "episode": 3,
+      "episode": 4,
       "theme": "The 3,000-Year-Old Anomalous 'Magnetic' Gold-Foil Masks of the Mycenaeans",
-      "updated_at": "2026-12-30T00:21:23.600588+00:00"
+      "updated_at": "2026-12-30T19:17:04.183167+00:00"
     },
     "en": {
       "series_id": "en_20261229_0005",
-      "episode": 3,
+      "episode": 4,
       "theme": "The 3,000-Year-Old Anomalous 'Magnetic' Gold-Foil Masks of the Mycenaeans",
-      "updated_at": "2026-12-30T00:22:30.578760+00:00"
+      "updated_at": "2026-12-30T19:17:51.001613+00:00"
     },
     "ja": {
       "series_id": "ja_20261228_1917",
-      "episode": 4,
+      "episode": 5,
       "theme": "The 4,800-Year-Old Prosthetic Gold-Threaded Eyeball of Shahr-i Sokhta",
-      "updated_at": "2026-12-30T00:16:38.813891+00:00"
+      "updated_at": "2026-12-30T19:12:42.197237+00:00"
     },
     "ko": {
       "series_id": "ko_20261228_1917",
-      "episode": 4,
+      "episode": 5,
       "theme": "The 4,800-Year-Old Prosthetic Gold-Threaded Eyeball of Shahr-i Sokhta",
-      "updated_at": "2026-12-30T00:17:48.307316+00:00"
+      "updated_at": "2026-12-30T19:13:42.407759+00:00"
     },
     "de": {
       "series_id": "de_20261229_0005",
-      "episode": 3,
+      "episode": 4,
       "theme": "The 3,000-Year-Old Anomalous 'Magnetic' Gold-Foil Masks of the Mycenaeans",
-      "updated_at": "2026-12-30T00:19:02.833850+00:00"
+      "updated_at": "2026-12-30T19:14:55.738239+00:00"
     }
   }
 }

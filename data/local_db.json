@@ -1167,6 +1167,13 @@
       "format_type": "deep_dive",
       "region": "auto",
       "created_at": "2026-12-30T04:04:34.788482+00:00"
+    },
+    {
+      "topic": "The 1,500-Year-Old Complex Acoustic Echo Chamber of Malta's Ħal Saflieni Hypogeum Oracle Room",
+      "normalized_topic": "the 1 500 year old complex acoustic echo chamber of malta s al saflieni hypogeum oracle room",
+      "format_type": "short",
+      "region": "auto",
+      "created_at": "2026-12-30T19:03:32.916652+00:00"
     }
   ],
   "videos": [
@@ -6673,6 +6680,118 @@
       "facebook_video_id": "1069595539506695",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-31T00:30:00+00:00"
+    },
+    {
+      "id": "15cf96c5-9158-4724-a9de-a047ae24b45e",
+      "created_at": "2026-12-30T19:12:42.203898+00:00",
+      "run_id": "20261230_1902_362fcc",
+      "topic": "The 1,500-Year-Old Complex Acoustic Echo Chamber of Malta's Ħal Saflieni Hypogeum Oracle Room",
+      "language": "ja",
+      "format_type": "short",
+      "title": "現代音響工学の敗北？5000年前の地下迷宮が放つ「禁断の110Hz」 第5話/全5回",
+      "duration_seconds": 49.8,
+      "youtube_video_id": "5La3NZrog64",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-30T23:30:00+00:00",
+      "facebook_video_id": "29907433355583021",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-30T23:30:00+00:00"
+    },
+    {
+      "id": "59c923d2-e3fc-46be-94e0-eaec97647ac3",
+      "created_at": "2026-12-30T19:13:42.414262+00:00",
+      "run_id": "20261230_1902_362fcc",
+      "topic": "The 1,500-Year-Old Complex Acoustic Echo Chamber of Malta's Ħal Saflieni Hypogeum Oracle Room",
+      "language": "ko",
+      "format_type": "short",
+      "title": "현대 스피커 기술을 압도하는 1,500년 전 지하 메아리 방의 비밀 5부/5부",
+      "duration_seconds": 56.14,
+      "youtube_video_id": "_cmX6njxFU4",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-31T00:00:00+00:00",
+      "facebook_video_id": "1716832653171809",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-31T00:00:00+00:00"
+    },
+    {
+      "id": "cc99f3f9-af65-4109-8441-e60604aec591",
+      "created_at": "2026-12-30T19:14:55.744726+00:00",
+      "run_id": "20261230_1902_362fcc",
+      "topic": "The 1,500-Year-Old Complex Acoustic Echo Chamber of Malta's Ħal Saflieni Hypogeum Oracle Room",
+      "language": "de",
+      "format_type": "short",
+      "title": "Maltas Hypogäum-Rätsel: Akustik-Wunder vor 5.000 Jahren? Teil 4/5",
+      "duration_seconds": 44.02,
+      "youtube_video_id": "NLIy9_4oyhU",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-31T08:00:00+00:00",
+      "facebook_video_id": "1211610961290401",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-31T08:00:00+00:00"
+    },
+    {
+      "id": "61bf0c06-3b2f-4ad2-b9c2-b30bae364452",
+      "created_at": "2026-12-30T19:16:00.971687+00:00",
+      "run_id": "20261230_1902_362fcc",
+      "topic": "The 1,500-Year-Old Complex Acoustic Echo Chamber of Malta's Ħal Saflieni Hypogeum Oracle Room",
+      "language": "fr",
+      "format_type": "short",
+      "title": "Sous Malte, une chambre d'écho taillée au millimètre ? Partie 1/5",
+      "duration_seconds": 41.23,
+      "youtube_video_id": "3s43P_a-nCA",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-31T08:30:00+00:00",
+      "facebook_video_id": "1721551476226774",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-31T08:30:00+00:00"
+    },
+    {
+      "id": "6fa57611-7640-40b3-a719-c030d307d39f",
+      "created_at": "2026-12-30T19:17:04.189607+00:00",
+      "run_id": "20261230_1902_362fcc",
+      "topic": "The 1,500-Year-Old Complex Acoustic Echo Chamber of Malta's Ħal Saflieni Hypogeum Oracle Room",
+      "language": "pt",
+      "format_type": "short",
+      "title": "Eco Perfeito em Pedra de 1.500 Anos? Parte 4/5",
+      "duration_seconds": 45.7,
+      "youtube_video_id": "zuiN6PY5E2Y",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-31T12:30:00+00:00",
+      "facebook_video_id": "1512602994158519",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-31T12:30:00+00:00"
+    },
+    {
+      "id": "a543b26d-86b4-4274-bafa-c08c7341c552",
+      "created_at": "2026-12-30T19:17:51.008003+00:00",
+      "run_id": "20261230_1902_362fcc",
+      "topic": "The 1,500-Year-Old Complex Acoustic Echo Chamber of Malta's Ħal Saflieni Hypogeum Oracle Room",
+      "language": "en",
+      "format_type": "short",
+      "title": "Malta’s Impossible Sound Chamber: Ancient Tech? Part 4/5",
+      "duration_seconds": 41.35,
+      "youtube_video_id": "raNj9TP7DyA",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-31T14:00:00+00:00",
+      "facebook_video_id": "2990011498049277",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-31T14:00:00+00:00"
+    },
+    {
+      "id": "9a53b349-fd27-409b-8253-5cfb5397b3c3",
+      "created_at": "2026-12-30T19:18:53.172393+00:00",
+      "run_id": "20261230_1902_362fcc",
+      "topic": "The 1,500-Year-Old Complex Acoustic Echo Chamber of Malta's Ħal Saflieni Hypogeum Oracle Room",
+      "language": "es",
+      "format_type": "short",
+      "title": "¿Un amplificador de voz de hace 5000 años? Parte 5/5",
+      "duration_seconds": 44.76,
+      "youtube_video_id": "wTrl952Lgpo",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-31T14:30:00+00:00",
+      "facebook_video_id": "2233271350901219",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-31T14:30:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -9227,7 +9346,19 @@
     "pixabay:4902163",
     "pixabay:5155252",
     "pixabay:3786987",
-    "pixabay:4426223"
+    "pixabay:4426223",
+    "pixabay:4880653",
+    "pixabay:2390302",
+    "pixabay:1734494",
+    "pixabay:21079",
+    "pixabay:7307627",
+    "pixabay:5815477",
+    "pixabay:7044162",
+    "pixabay:4829796",
+    "pixabay:5583565",
+    "pixabay:21498",
+    "pixabay:358650",
+    "pixabay:8142339"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -10582,6 +10713,14 @@
       "message": "Started 20261230_0919_9c2c5c: The 2,300-Year-Old Anomalous Non-Oxidizing Iron Pillar of Delhi (long/deep_dive/en)",
       "metadata": {},
       "created_at": "2026-12-30T09:19:17.493875+00:00"
+    },
+    {
+      "run_id": "20261230_1902_362fcc",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261230_1902_362fcc: The 1,500-Year-Old Complex Acoustic Echo Chamber of Malta's Ħal Saflieni Hypogeum Oracle Room (short_1/short/all)",
+      "metadata": {},
+      "created_at": "2026-12-30T19:03:32.922619+00:00"
     }
   ],
   "commented_videos": {
@@ -10793,7 +10932,7 @@
     "facebook:2274899803431641": "2026-12-30T14:32:47.778581+00:00",
     "facebook:1686072013315809": "2026-12-30T17:32:47.336353+00:00",
     "facebook:2027132255123762": "2026-12-30T18:33:07.648717+00:00",
-    "facebook:1018818844201048": "2026-12-30T19:02:46.330452+00:00",
-    "facebook:1676137176909419": "2026-12-30T19:02:49.939403+00:00"
+    "facebook:1018818844201048": "2026-12-30T19:02:46.366426+00:00",
+    "facebook:1676137176909419": "2026-12-30T19:02:50.042893+00:00"
   }
 }
