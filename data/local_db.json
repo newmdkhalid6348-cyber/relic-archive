@@ -1160,6 +1160,13 @@
       "format_type": "short",
       "region": "auto",
       "created_at": "2026-12-30T00:04:22.341221+00:00"
+    },
+    {
+      "topic": "The 2,300-Year-Old Anomalous Non-Oxidizing Iron Pillar of Delhi",
+      "normalized_topic": "the 2 300 year old anomalous non oxidizing iron pillar of delhi",
+      "format_type": "deep_dive",
+      "region": "auto",
+      "created_at": "2026-12-30T04:04:34.788482+00:00"
     }
   ],
   "videos": [
@@ -6570,6 +6577,86 @@
       "facebook_video_id": "1744926410538935",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2026-12-30T19:30:00+00:00"
+    },
+    {
+      "id": "899637d4-f9c6-44e0-9540-7945b5ec5957",
+      "created_at": "2026-12-30T07:38:58.299549+00:00",
+      "run_id": "20261230_0402_16cbe2",
+      "topic": "The 2,300-Year-Old Anomalous Non-Oxidizing Iron Pillar of Delhi",
+      "language": "ja",
+      "format_type": "deep_dive",
+      "title": "現代の防錆技術を凌駕する2300年前の「錆びない鉄柱」：科学が沈黙するデリーの謎",
+      "duration_seconds": 2047.22,
+      "youtube_video_id": "UVBMecJam1k",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-30T10:30:00+00:00",
+      "facebook_video_id": "1203227885483862",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-30T10:30:00+00:00"
+    },
+    {
+      "id": "ce9c5b3b-ea59-4443-b1c1-b16360bafcf0",
+      "created_at": "2026-12-30T07:42:07.721630+00:00",
+      "run_id": "20261230_0402_16cbe2",
+      "topic": "The 2,300-Year-Old Anomalous Non-Oxidizing Iron Pillar of Delhi",
+      "language": "ko",
+      "format_type": "deep_dive",
+      "title": "2,300년 동안 녹슬지 않은 델리의 철기둥, 현대 공학으로도 불가능한 연금술의 실체",
+      "duration_seconds": 2434.46,
+      "youtube_video_id": "5MBJQ5e1W5A",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-30T11:00:00+00:00",
+      "facebook_video_id": "2257017021562992",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-30T11:00:00+00:00"
+    },
+    {
+      "id": "5b5420df-de3b-4730-9675-42008fe3e573",
+      "created_at": "2026-12-30T07:44:40.492637+00:00",
+      "run_id": "20261230_0402_16cbe2",
+      "topic": "The 2,300-Year-Old Anomalous Non-Oxidizing Iron Pillar of Delhi",
+      "language": "de",
+      "format_type": "deep_dive",
+      "title": "Delhis eiserne Säule: Warum rostet dieses 2.300 Jahre alte Rätsel",
+      "duration_seconds": 2074.32,
+      "youtube_video_id": "h5hCLGZeB40",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-30T18:30:00+00:00",
+      "facebook_video_id": "2027132255123762",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-30T18:30:00+00:00"
+    },
+    {
+      "id": "09eac377-a8da-4881-8f69-d597d5c579fc",
+      "created_at": "2026-12-30T07:47:20.384086+00:00",
+      "run_id": "20261230_0402_16cbe2",
+      "topic": "The 2,300-Year-Old Anomalous Non-Oxidizing Iron Pillar of Delhi",
+      "language": "fr",
+      "format_type": "deep_dive",
+      "title": "Delhi : Le métal impossible qui terrifie la métallurgie moderne",
+      "duration_seconds": 1930.99,
+      "youtube_video_id": "Iom3yvgmEWo",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-30T19:00:00+00:00",
+      "facebook_video_id": "1676137176909419",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-30T19:00:00+00:00"
+    },
+    {
+      "id": "b430945d-2fb0-442f-a4fe-7cb7d94730fe",
+      "created_at": "2026-12-30T07:49:47.594957+00:00",
+      "run_id": "20261230_0402_16cbe2",
+      "topic": "The 2,300-Year-Old Anomalous Non-Oxidizing Iron Pillar of Delhi",
+      "language": "pt",
+      "format_type": "deep_dive",
+      "title": "Aço de 2.300 Anos que Nunca Enferruja: Engenharia Impossível?",
+      "duration_seconds": 2289.26,
+      "youtube_video_id": "r0BJkpVYRRg",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-30T23:00:00+00:00",
+      "facebook_video_id": "1519258760159686",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-30T23:00:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -9090,7 +9177,14 @@
     "pixabay:5959457",
     "pixabay:7949342",
     "pixabay:3728729",
-    "pixabay:4693866"
+    "pixabay:4693866",
+    "pixabay:3063283",
+    "pixabay:3469942",
+    "pixabay:8332727",
+    "pixabay:7897827",
+    "pixabay:189852",
+    "pixabay:4609119",
+    "pixabay:3726995"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -10413,6 +10507,30 @@
       "message": "Started 20261230_0003_288b36: The 1,800-Year-Old Mysterious 'Hidden Image' Magic Mirrors of Japan (short_2/short/all)",
       "metadata": {},
       "created_at": "2026-12-30T00:04:22.346619+00:00"
+    },
+    {
+      "run_id": "20261230_0402_16cbe2",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261230_0402_16cbe2: The 2,300-Year-Old Anomalous Non-Oxidizing Iron Pillar of Delhi (long/deep_dive/all)",
+      "metadata": {},
+      "created_at": "2026-12-30T04:04:34.795989+00:00"
+    },
+    {
+      "run_id": "20261230_0402_16cbe2",
+      "level": "INFO",
+      "component": "pipeline_error",
+      "message": "Language es failed in 20261230_0402_16cbe2: Command '['ffmpeg', '-y', '-f', 'concat', '-safe', '0', '-i', '/home/runner/work/relic-archive/relic-archive/temp/20261230_0402_16cbe2/es/clips.concat.txt', '-i', '/home/runner/work/relic-archive/relic-archive/temp/20261230_0402_16cbe2/es/m",
+      "metadata": {},
+      "created_at": "2026-12-30T05:03:11.543467+00:00"
+    },
+    {
+      "run_id": "20261230_0402_16cbe2",
+      "level": "INFO",
+      "component": "pipeline_error",
+      "message": "Language en failed in 20261230_0402_16cbe2: Command '['ffmpeg', '-y', '-f', 'concat', '-safe', '0', '-i', '/home/runner/work/relic-archive/relic-archive/temp/20261230_0402_16cbe2/en/clips.concat.txt', '-i', '/home/runner/work/relic-archive/relic-archive/temp/20261230_0402_16cbe2/en/m",
+      "metadata": {},
+      "created_at": "2026-12-30T05:08:56.159977+00:00"
     }
   ],
   "commented_videos": {
@@ -10611,7 +10729,7 @@
     "facebook:1504050398481088": "2026-12-30T00:03:04.630373+00:00",
     "facebook:1676839237530926": "2026-12-30T00:32:47.875246+00:00",
     "facebook:1874766837103109": "2026-12-30T01:02:47.914915+00:00",
-    "facebook:1816498766109186": "2026-12-30T04:32:41.201491+00:00",
-    "facebook:1623401336263635": "2026-12-30T05:02:47.633960+00:00"
+    "facebook:1816498766109186": "2026-12-30T07:49:51.897718+00:00",
+    "facebook:1623401336263635": "2026-12-30T07:49:52.356682+00:00"
   }
 }

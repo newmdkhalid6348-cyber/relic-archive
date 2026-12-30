@@ -88,5 +88,50 @@
     "publish_at_utc": "2026-12-30T19:30:00+00:00",
     "comment_text": "¿Crees que el efecto Makkyo fue un descubrimiento accidental al pulir el bronce o un dominio deliberado de la óptica micrométrica?",
     "retry_count": 0
+  },
+  {
+    "id": "e9bfb382e934",
+    "platform": "facebook",
+    "lang": "ja",
+    "video_id": "1203227885483862",
+    "publish_at_utc": "2026-12-30T10:30:00+00:00",
+    "comment_text": "もし仮に、この鉄柱の「錆びない特性」が偶然の産物ではなく、あらかじめ計算されたナノレベルのコーティング技術だとしたら、当時の職人はどのような理論でこの鉄を精錬したのだと思いますか？あなたの仮説を教えてください。",
+    "retry_count": 0
+  },
+  {
+    "id": "4d18bc8485ad",
+    "platform": "facebook",
+    "lang": "ko",
+    "video_id": "2257017021562992",
+    "publish_at_utc": "2026-12-30T11:00:00+00:00",
+    "comment_text": "현대 과학으로도 재현하기 힘든 이 완벽한 부식 방지 기술이 2,300년 전의 대장장이들에게서 나왔다는 사실이 믿어지시나요? 만약 이것이 단순한 우연이 아니라면, 인류가 잊어버린 금속학의 정점은 어디까지였을까요?",
+    "retry_count": 0
+  },
+  {
+    "id": "d7ff33976abc",
+    "platform": "facebook",
+    "lang": "de",
+    "video_id": "2027132255123762",
+    "publish_at_utc": "2026-12-30T18:30:00+00:00",
+    "comment_text": "Wenn moderne Hochöfen heute noch auf seltene Legierungselemente angewiesen sind, um Rost zu verhindern – wie schafften es antike Schmiede ohne Strom, dieses Ergebnis zu übertreffen?",
+    "retry_count": 0
+  },
+  {
+    "id": "2d3abf70c169",
+    "platform": "facebook",
+    "lang": "fr",
+    "video_id": "1676137176909419",
+    "publish_at_utc": "2026-12-30T19:00:00+00:00",
+    "comment_text": "Si les forgerons de l'époque avaient réellement accès à des outils de précision nanométriques, quel autre artefact méconnu pourrait cacher une technologie similaire ?",
+    "retry_count": 0
+  },
+  {
+    "id": "7c16afbf6a75",
+    "platform": "facebook",
+    "lang": "pt",
+    "video_id": "1519258760159686",
+    "publish_at_utc": "2026-12-30T23:00:00+00:00",
+    "comment_text": "Se a metalurgia moderna exige condições controladas de laboratório para evitar a oxidação, como você explicaria essa durabilidade em pleno ar livre há 23 séculos?",
+    "retry_count": 0
   }
 ]
