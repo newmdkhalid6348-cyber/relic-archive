@@ -359,7 +359,7 @@ def run_pipeline(
         shared_dir.mkdir(parents=True, exist_ok=True)
         scene_locks: Dict[int, threading.Lock] = {}
         locks_guard = threading.Lock()
-        max_workers = 1 if len(channels) == 1 else (2 if format_type == "deep_dive" else 3)
+        max_workers = 1 if (len(channels) == 1 or format_type == "deep_dive") else 3
 
         rendered: List[Dict[str, Any]] = []
         failed_langs: List[str] = []

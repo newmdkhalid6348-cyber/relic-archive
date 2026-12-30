@@ -40,6 +40,15 @@ def _ken_burns_expr(
     )
 
 
+def _safe_drawtext(text: str) -> str:
+    """Sanitize text for FFmpeg drawtext so special chars (%, :, ', ,, ;, \\, [, ]) never break filtergraph."""
+    s = (text or "").replace("\\N", " ")
+    for ch in ("'", '"', ":", ";", "\\", "[", "]", ",", "{", "}"):
+        s = s.replace(ch, "")
+    s = s.replace("%", " pct")
+    return " ".join(s.split()).strip()
+
+
 def _generate_motion_hud_assets(
     work_dir: Path, width: int, height: int, is_portrait: bool
 ) -> Tuple[Path, Path, int]:
@@ -132,7 +141,7 @@ def compose_video(
             ],
             capture_output=True,
             check=True,
-            timeout=600,
+            timeout=900,
         )
         clip_paths.append(clip_path)
 
@@ -169,7 +178,7 @@ def compose_video(
             max_box_px=int(spec.width * 0.65),
             max_lines=1,
         )
-        safe_badge = badge_txt.replace("'", "").replace(":", "").replace("\\N", " ")
+        safe_badge = _safe_drawtext(badge_txt)
         vf_parts.append(
             f"drawtext=text='{safe_badge}'{font_arg}:fontcolor=0x0B0C10:fontsize={badge_fs}:"
             f"box=1:boxcolor=0xD4AF37@0.94:boxborderw=14:x=48:y=215:enable='between(t,0,3.5)'"
@@ -184,7 +193,7 @@ def compose_video(
             max_box_px=int(spec.width * 0.78),
             max_lines=2,
         )
-        hook_lines = [ln.replace("'", "").replace(":", "").strip() for ln in hook_wrapped.split("\\N") if ln.strip()]
+        hook_lines = [_safe_drawtext(ln) for ln in hook_wrapped.split("\\N") if _safe_drawtext(ln)]
         base_y = 320 if is_portrait else 96
         hook_palette = ("0xFFD466", "0xFF8C42", "0x63F2E8", "0xD4AF37")
         top_color = hook_palette[language_index % len(hook_palette)]
@@ -219,7 +228,7 @@ def compose_video(
             max_box_px=int(spec.width * 0.68),
             max_lines=1,
         )
-        safe_fact = fact_txt.replace("'", "").replace(":", "").replace("\\N", " ").strip()
+        safe_fact = _safe_drawtext(fact_txt)
         if not safe_fact:
             continue
         b_start = round(sc.start_sec + 0.15, 2)
@@ -253,51 +262,60 @@ def compose_video(
     )
 
     out_video.parent.mkdir(parents=True, exist_ok=True)
-    subprocess.run(
-        [
-            "ffmpeg",
-            "-y",
-            "-f",
-            "concat",
-            "-safe",
-            "0",
-            "-i",
-            str(concat_txt),
-            "-i",
-            str(mixed_audio),
-            "-loop",
-            "1",
-            "-i",
-            str(hud_frame_path),
-            "-loop",
-            "1",
-            "-i",
-            str(hud_bar_path),
-            "-filter_complex",
-            filter_complex,
-            "-map",
-            "[outv]",
-            "-map",
-            "1:a",
-            "-c:v",
-            "libx264",
-            "-preset",
-            spec.ffmpeg_preset,
-            "-crf",
-            "21",
-            "-threads",
-            "0",
-            "-c:a",
-            "aac",
-            "-b:a",
-            "192k",
-            "-shortest",
-            "-movflags",
-            "+faststart",
-            str(out_video),
-        ],
-        capture_output=True,
-        check=True,
-        timeout=1800,
-    )
-    return out_video
+    concat_timeout = 3600 if format_type == "deep_dive" else 1800
+    cmd = [
+        "ffmpeg",
+        "-y",
+        "-f",
+        "concat",
+        "-safe",
+        "0",
+        "-i",
+        str(concat_txt),
+        "-i",
+        str(mixed_audio),
+        "-loop",
+        "1",
+        "-i",
+        str(hud_frame_path),
+        "-loop",
+        "1",
+        "-i",
+        str(hud_bar_path),
+        "-filter_complex",
+        filter_complex,
+        "-map",
+        "[outv]",
+        "-map",
+        "1:a",
+        "-c:v",
+        "libx264",
+        "-preset",
+        spec.ffmpeg_preset,
+        "-crf",
+        "21",
+        "-threads",
+        "0",
+        "-c:a",
+        "aac",
+        "-b:a",
+        "192k",
+        "-shortest",
+        "-movflags",
+        "+faststart",
+        str(out_video),
+    ]
+    last_err = ""
+    for attempt in range(2):
+        try:
+            subprocess.run(cmd, capture_output=True, text=True, check=True, timeout=concat_timeout)
+            return out_video
+        except subprocess.TimeoutExpired:
+            last_err = f"FFmpeg concat timed out after {concat_timeout}s ({format_type})"
+        except subprocess.CalledProcessError as exc:
+            tail = (exc.stderr or "").strip().splitlines()
+            reason = tail[-1][:180] if tail else f"exit code {exc.returncode}"
+            last_err = f"FFmpeg concat failed (code {exc.returncode}): {reason}"
+        if attempt == 0:
+            out_video.unlink(missing_ok=True)
+    raise RuntimeError(last_err)
