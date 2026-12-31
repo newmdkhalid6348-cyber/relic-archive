@@ -8775,50 +8775,225 @@
       "youtube_video_id": "FqjsV-SP8x4",
       "facebook_video_id": "998458579795144",
       "recorded_at": "2026-12-31T05:14:12.088489+00:00"
+    },
+    {
+      "language": "ja",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 8,000-Year-Old Mirror-Polished Obsidian Mirrors of Çatalhöyük",
+      "normalized_title": "現代の精密研磨が敗北 8000年前の 漆黒の黒曜石鏡 第2話 全5回",
+      "title": "現代の精密研磨が敗北？8000年前の「漆黒の黒曜石鏡」 第2話/全5回",
+      "description": "8000年前の新石器時代、トルコのチャタル・ヒュユクで、現代の精密工作機械でも困難なレベルの鏡面加工が施された黒曜石の鏡が発見されました。金属工具すら存在しない時代に、なぜ傷一つない完璧な平滑面を作り出せたのでしょうか？\n\nその驚愕の研磨精度は、単なる装飾品を超えた「未知の光学技術」の存在を予感させます。考古学界が沈黙する、失われたオーパーツの謎に迫ります。\n\n#オーパーツ #チャタルヒュユク #古代文明 #黒曜石 #ロストテクノロジー",
+      "description_signature": "84caf1e03b8e394c",
+      "hashtags": [
+        "#オーパーツ",
+        "#チャタルヒュユク",
+        "#古代文明",
+        "#黒曜石",
+        "#ロストテクノロジー"
+      ],
+      "script_hash": "5689d1de0172224f927fb15af643c31eeca9f74c596a3e58b01c1d0a99f5d468",
+      "series_id": "ja_20261231_0009",
+      "episode_num": 2,
+      "publish_date_bdt": "2027-01-01",
+      "publish_at_utc": "2026-12-31T23:30:00+00:00",
+      "youtube_video_id": "f1A5FOxFsN4",
+      "facebook_video_id": "3795870474127376",
+      "recorded_at": "2026-12-31T19:13:30.376313+00:00"
+    },
+    {
+      "language": "ko",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 8,000-Year-Old Mirror-Polished Obsidian Mirrors of Çatalhöyük",
+      "normalized_title": "현대 광학 레이저도 혀를 찬 8 000년 전 흑요석 거울의 비밀 2부 5부",
+      "title": "현대 광학 레이저도 혀를 찬 8,000년 전 흑요석 거울의 비밀 2부/5부",
+      "description": "8,000년 전 터키 차탈회위크 유적에서 발견된 흑요석 거울은 현대 정밀 공학자들을 충격에 빠뜨렸습니다. 금속 도구조차 없던 신석기 시대에 수 미크론 단위의 광학 렌즈급 평탄도를 구현한 연마 기법은 기존 역사학의 통념을 뒤흔듭니다.\n\n전자현미경 분석 결과 연마 흔적조차 발견되지 않은 미지의 세공 기술. 과연 고대인들은 현대 정밀 선반도 없이 어떻게 이 화산 유리를 다루었을까요?\n\n#흑요석거울 #차탈회위크 #고대미스테리 #오파츠 #고대기술",
+      "description_signature": "a0fea15632296b09",
+      "hashtags": [
+        "#흑요석거울",
+        "#차탈회위크",
+        "#고대미스테리",
+        "#오파츠",
+        "#고대기술"
+      ],
+      "script_hash": "dc587398217543ef44cacd7d67151257f27780970678165fe5f17b813def23f7",
+      "series_id": "ko_20261231_0012",
+      "episode_num": 2,
+      "publish_date_bdt": "2027-01-01",
+      "publish_at_utc": "2027-01-01T00:00:00+00:00",
+      "youtube_video_id": "ZHUF4BpWMQs",
+      "facebook_video_id": "3272113479649985",
+      "recorded_at": "2026-12-31T19:14:30.557707+00:00"
+    },
+    {
+      "language": "de",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 8,000-Year-Old Mirror-Polished Obsidian Mirrors of Çatalhöyük",
+      "normalized_title": "çatalhöyük 8 000 jahre alter high tech spiegel teil 1 5",
+      "title": "Çatalhöyük: 8.000 Jahre alter High-Tech Spiegel? Teil 1/5",
+      "description": "Wie konnten Menschen vor 8.000 Jahren Obsidian so perfekt polieren, dass ein moderner Spiegel blass aussieht? Wir untersuchen die rätselhaften Funde von Çatalhöyük, die unsere Vorstellung von antiker Technologie völlig auf den Kopf stellen. \n\nIst dies ein Werkzeug, ein rituelles Objekt oder ein Beweis für längst vergessenes Wissen über Optik? Begleiten Sie uns auf eine Reise in die tiefe Vergangenheit, wo Steinbearbeitung die Grenzen des heute physikalisch Möglichen sprengt.\n\n#Çatalhöyük #ObsidianSpiegel #AntikeTechnik #ArchäologieRätsel #VerboteneGeschichte",
+      "description_signature": "b0a80ed5bf3df102",
+      "hashtags": [
+        "#Çatalhöyük",
+        "#ObsidianSpiegel",
+        "#AntikeTechnik",
+        "#ArchäologieRätsel",
+        "#VerboteneGeschichte"
+      ],
+      "script_hash": "32894ec4d92cb575223952aa517e343aadf78fea05f2dd27359764b9f2444fa8",
+      "series_id": "de_20261231_1904",
+      "episode_num": 1,
+      "publish_date_bdt": "2027-01-01",
+      "publish_at_utc": "2027-01-01T08:00:00+00:00",
+      "youtube_video_id": "7I_OgK6pQBc",
+      "facebook_video_id": "1187828727552467",
+      "recorded_at": "2026-12-31T19:15:41.171950+00:00"
+    },
+    {
+      "language": "fr",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 8,000-Year-Old Mirror-Polished Obsidian Mirrors of Çatalhöyük",
+      "normalized_title": "obsidienne polie à 8000 ans un miroir impossible partie 3 5",
+      "title": "Obsidienne polie à 8000 ans : Un miroir impossible ? Partie 3/5",
+      "description": "Comment un peuple néolithique a-t-il pu polir une roche volcanique avec une précision que nos lasers peinent à égaler ? Plongez au cœur du mystère technologique de Çatalhöyük et de ses miroirs impossibles.\n\n#Çatalhöyük #ArchéologieInterdite #MiroirObsidienne #MystèreAncien #RelicArchive",
+      "description_signature": "38d6a8c844948d24",
+      "hashtags": [
+        "#Çatalhöyük",
+        "#ArchéologieInterdite",
+        "#MiroirObsidienne",
+        "#MystèreAncien",
+        "#RelicArchive"
+      ],
+      "script_hash": "fcb699b929c173fc61274a04c9cd1dd3e44b18915098f1d0f64aee43dc5cfa51",
+      "series_id": "fr_20261230_1905",
+      "episode_num": 3,
+      "publish_date_bdt": "2027-01-01",
+      "publish_at_utc": "2027-01-01T08:30:00+00:00",
+      "youtube_video_id": "FPL_ZJFDZQA",
+      "facebook_video_id": "1196067796122293",
+      "recorded_at": "2026-12-31T19:16:52.591215+00:00"
+    },
+    {
+      "language": "pt",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 8,000-Year-Old Mirror-Polished Obsidian Mirrors of Çatalhöyük",
+      "normalized_title": "espelho de obsidiana de 8 000 anos exige laser parte 1 5",
+      "title": "Espelho de Obsidiana de 8.000 Anos Exige Laser? Parte 1/5",
+      "description": "E se a tecnologia de polimento espelhado não nasceu na era moderna? Descubra o enigma dos artefatos de Çatalhöyük moldados há oito milênios.\n\n#Çatalhöyük #ArqueologiaProibida #MistériosAntigos #TecnologiaPerdida #RelicArchive",
+      "description_signature": "969ed19f9a960759",
+      "hashtags": [
+        "#Çatalhöyük",
+        "#ArqueologiaProibida",
+        "#MistériosAntigos",
+        "#TecnologiaPerdida",
+        "#RelicArchive"
+      ],
+      "script_hash": "f5b801e5083e81871e45e40d161189c557334426e44ba493b37a4f5949389e99",
+      "series_id": "pt_20261231_1907",
+      "episode_num": 1,
+      "publish_date_bdt": "2027-01-01",
+      "publish_at_utc": "2027-01-01T12:30:00+00:00",
+      "youtube_video_id": "9RR30AnvjHs",
+      "facebook_video_id": "1500875568049902",
+      "recorded_at": "2026-12-31T19:18:02.147446+00:00"
+    },
+    {
+      "language": "en",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 8,000-Year-Old Mirror-Polished Obsidian Mirrors of Çatalhöyük",
+      "normalized_title": "what if modern lathes shaped 8 000 year old obsidian part 1 5",
+      "title": "What If Modern Lathes Shaped 8,000-Year-Old Obsidian? Part 1/5",
+      "description": "Could ancient craftsmen grind volcanic glass to optical perfection without modern tech? Uncover the astonishing mirror-polished obsidian artifacts of Çatalhöyük that defy conventional history. Discover how these Neolithic masterworks rival modern precision instruments in our ongoing journey into forbidden archaeology.\n\n#Catalhoyuk #AncientTech #ObsidianMirror #ForbiddenHistory #RelicArchive",
+      "description_signature": "86fba9316c25220b",
+      "hashtags": [
+        "#Catalhoyuk",
+        "#AncientTech",
+        "#ObsidianMirror",
+        "#ForbiddenHistory",
+        "#RelicArchive"
+      ],
+      "script_hash": "6759b210bb6f030e0595a653cb27cdb29d22de1de1a09938808c61ecde72d04e",
+      "series_id": "en_20261231_1904",
+      "episode_num": 1,
+      "publish_date_bdt": "2027-01-01",
+      "publish_at_utc": "2027-01-01T14:00:00+00:00",
+      "youtube_video_id": "nZpASYHHyYs",
+      "facebook_video_id": "1481809803938407",
+      "recorded_at": "2026-12-31T19:19:07.357184+00:00"
+    },
+    {
+      "language": "es",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 8,000-Year-Old Mirror-Polished Obsidian Mirrors of Çatalhöyük",
+      "normalized_title": "reflejo imposible en la edad de piedra parte 2 5",
+      "title": "¿Reflejo imposible en la Edad de Piedra? Parte 2/5",
+      "description": "Los espejos de obsidiana de Çatalhöyük desafían todo lo que sabemos sobre el Neolítico. Fabricados hace más de 8.000 años, exhiben una curvatura ópticamente perfecta y una superficie plana sin rayaduras visibles, algo que hoy requeriría pulidoras industriales con puntas de diamante.\n\n¿Cómo lograron cazadores-recolectores moldear un vidrio volcánico tan frágil con semejante precisión geométrica? Acompáñanos en este análisis de la ingeniería olvidada del pasado.\n\n#Catalhoyuk #ArqueologiaProhibida #MisteriosDelPasado #EspejoDeObsidiana #RelicArchive",
+      "description_signature": "c97681825e879c1d",
+      "hashtags": [
+        "#Catalhoyuk",
+        "#ArqueologiaProhibida",
+        "#MisteriosDelPasado",
+        "#EspejoDeObsidiana",
+        "#RelicArchive"
+      ],
+      "script_hash": "34c0648dc66661831e4f732ae3e15acc038ab5b72861f7be794c2306a977b64b",
+      "series_id": "es_20261231_0004",
+      "episode_num": 2,
+      "publish_date_bdt": "2027-01-01",
+      "publish_at_utc": "2027-01-01T14:30:00+00:00",
+      "youtube_video_id": "v7G5AWwMqqE",
+      "facebook_video_id": "1515383380556716",
+      "recorded_at": "2026-12-31T19:20:03.449721+00:00"
     }
   ],
   "series_state": {
     "fr": {
       "series_id": "fr_20261230_1905",
-      "episode": 2,
+      "episode": 3,
       "theme": "The 1,500-Year-Old Complex Acoustic Echo Chamber of Malta's Ħal Saflieni Hypogeum Oracle Room",
-      "updated_at": "2026-12-31T00:18:16.395474+00:00"
+      "updated_at": "2026-12-31T19:16:52.591222+00:00"
     },
     "es": {
       "series_id": "es_20261231_0004",
-      "episode": 1,
+      "episode": 2,
       "theme": "The 2,800-Year-Old Anomalous 'Magnetic' Gold-Inlaid Bronze of the Urartian Kingdom",
-      "updated_at": "2026-12-31T00:21:32.531411+00:00"
+      "updated_at": "2026-12-31T19:20:03.449729+00:00"
     },
     "pt": {
-      "series_id": "pt_20261229_0010",
-      "episode": 5,
-      "theme": "The 3,000-Year-Old Anomalous 'Magnetic' Gold-Foil Masks of the Mycenaeans",
-      "updated_at": "2026-12-31T00:19:18.400715+00:00"
+      "series_id": "pt_20261231_1907",
+      "episode": 1,
+      "theme": "The 8,000-Year-Old Mirror-Polished Obsidian Mirrors of Çatalhöyük",
+      "updated_at": "2026-12-31T19:18:02.147454+00:00"
     },
     "en": {
-      "series_id": "en_20261229_0005",
-      "episode": 5,
-      "theme": "The 3,000-Year-Old Anomalous 'Magnetic' Gold-Foil Masks of the Mycenaeans",
-      "updated_at": "2026-12-31T00:20:30.402121+00:00"
+      "series_id": "en_20261231_1904",
+      "episode": 1,
+      "theme": "The 8,000-Year-Old Mirror-Polished Obsidian Mirrors of Çatalhöyük",
+      "updated_at": "2026-12-31T19:19:07.357191+00:00"
     },
     "ja": {
       "series_id": "ja_20261231_0009",
-      "episode": 1,
+      "episode": 2,
       "theme": "The 2,800-Year-Old Anomalous 'Magnetic' Gold-Inlaid Bronze of the Urartian Kingdom",
-      "updated_at": "2026-12-31T00:14:56.766699+00:00"
+      "updated_at": "2026-12-31T19:13:30.376320+00:00"
     },
     "ko": {
       "series_id": "ko_20261231_0012",
-      "episode": 1,
+      "episode": 2,
       "theme": "The 2,800-Year-Old Anomalous 'Magnetic' Gold-Inlaid Bronze of the Urartian Kingdom",
-      "updated_at": "2026-12-31T00:16:02.500498+00:00"
+      "updated_at": "2026-12-31T19:14:30.557716+00:00"
     },
     "de": {
-      "series_id": "de_20261229_0005",
-      "episode": 5,
-      "theme": "The 3,000-Year-Old Anomalous 'Magnetic' Gold-Foil Masks of the Mycenaeans",
-      "updated_at": "2026-12-31T00:17:13.114135+00:00"
+      "series_id": "de_20261231_1904",
+      "episode": 1,
+      "theme": "The 8,000-Year-Old Mirror-Polished Obsidian Mirrors of Çatalhöyük",
+      "updated_at": "2026-12-31T19:15:41.171960+00:00"
     }
   }
 }

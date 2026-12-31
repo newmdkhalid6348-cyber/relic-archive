@@ -1188,6 +1188,13 @@
       "format_type": "medium",
       "region": "auto",
       "created_at": "2026-12-31T04:03:21.473653+00:00"
+    },
+    {
+      "topic": "The 8,000-Year-Old Mirror-Polished Obsidian Mirrors of Çatalhöyük",
+      "normalized_topic": "the 8 000 year old mirror polished obsidian mirrors of atalh y k",
+      "format_type": "short",
+      "region": "auto",
+      "created_at": "2026-12-31T19:04:48.897930+00:00"
     }
   ],
   "videos": [
@@ -7030,6 +7037,118 @@
       "facebook_video_id": "998458579795144",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2027-01-01T01:00:00+00:00"
+    },
+    {
+      "id": "f5308a79-7134-4e4e-b733-dbad3434c753",
+      "created_at": "2026-12-31T19:13:30.381594+00:00",
+      "run_id": "20261231_1902_7fcadb",
+      "topic": "The 8,000-Year-Old Mirror-Polished Obsidian Mirrors of Çatalhöyük",
+      "language": "ja",
+      "format_type": "short",
+      "title": "現代の精密研磨が敗北？8000年前の「漆黒の黒曜石鏡」 第2話/全5回",
+      "duration_seconds": 52.13,
+      "youtube_video_id": "f1A5FOxFsN4",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2026-12-31T23:30:00+00:00",
+      "facebook_video_id": "3795870474127376",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2026-12-31T23:30:00+00:00"
+    },
+    {
+      "id": "782f95d8-ce9f-419b-9a4a-d881cfc081e1",
+      "created_at": "2026-12-31T19:14:30.563802+00:00",
+      "run_id": "20261231_1902_7fcadb",
+      "topic": "The 8,000-Year-Old Mirror-Polished Obsidian Mirrors of Çatalhöyük",
+      "language": "ko",
+      "format_type": "short",
+      "title": "현대 광학 레이저도 혀를 찬 8,000년 전 흑요석 거울의 비밀 2부/5부",
+      "duration_seconds": 48.6,
+      "youtube_video_id": "ZHUF4BpWMQs",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2027-01-01T00:00:00+00:00",
+      "facebook_video_id": "3272113479649985",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2027-01-01T00:00:00+00:00"
+    },
+    {
+      "id": "3f4321bb-3b2d-4dd2-bac4-ffa44aea6d5f",
+      "created_at": "2026-12-31T19:15:41.178300+00:00",
+      "run_id": "20261231_1902_7fcadb",
+      "topic": "The 8,000-Year-Old Mirror-Polished Obsidian Mirrors of Çatalhöyük",
+      "language": "de",
+      "format_type": "short",
+      "title": "Çatalhöyük: 8.000 Jahre alter High-Tech Spiegel? Teil 1/5",
+      "duration_seconds": 49.49,
+      "youtube_video_id": "7I_OgK6pQBc",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2027-01-01T08:00:00+00:00",
+      "facebook_video_id": "1187828727552467",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2027-01-01T08:00:00+00:00"
+    },
+    {
+      "id": "e758194b-c3ba-4b9f-a9dd-fdb759815720",
+      "created_at": "2026-12-31T19:16:52.597167+00:00",
+      "run_id": "20261231_1902_7fcadb",
+      "topic": "The 8,000-Year-Old Mirror-Polished Obsidian Mirrors of Çatalhöyük",
+      "language": "fr",
+      "format_type": "short",
+      "title": "Obsidienne polie à 8000 ans : Un miroir impossible ? Partie 3/5",
+      "duration_seconds": 42.98,
+      "youtube_video_id": "FPL_ZJFDZQA",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2027-01-01T08:30:00+00:00",
+      "facebook_video_id": "1196067796122293",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2027-01-01T08:30:00+00:00"
+    },
+    {
+      "id": "9ccb4271-c4eb-47f9-9b15-4b3df8ee99b0",
+      "created_at": "2026-12-31T19:18:02.153245+00:00",
+      "run_id": "20261231_1902_7fcadb",
+      "topic": "The 8,000-Year-Old Mirror-Polished Obsidian Mirrors of Çatalhöyük",
+      "language": "pt",
+      "format_type": "short",
+      "title": "Espelho de Obsidiana de 8.000 Anos Exige Laser? Parte 1/5",
+      "duration_seconds": 42.14,
+      "youtube_video_id": "9RR30AnvjHs",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2027-01-01T12:30:00+00:00",
+      "facebook_video_id": "1500875568049902",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2027-01-01T12:30:00+00:00"
+    },
+    {
+      "id": "e37ff07a-a804-40ec-8384-9bfa769da0fc",
+      "created_at": "2026-12-31T19:19:07.363009+00:00",
+      "run_id": "20261231_1902_7fcadb",
+      "topic": "The 8,000-Year-Old Mirror-Polished Obsidian Mirrors of Çatalhöyük",
+      "language": "en",
+      "format_type": "short",
+      "title": "What If Modern Lathes Shaped 8,000-Year-Old Obsidian? Part 1/5",
+      "duration_seconds": 50.57,
+      "youtube_video_id": "nZpASYHHyYs",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2027-01-01T14:00:00+00:00",
+      "facebook_video_id": "1481809803938407",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2027-01-01T14:00:00+00:00"
+    },
+    {
+      "id": "79249b9e-e45f-4e97-91fd-f1de4e2c69d3",
+      "created_at": "2026-12-31T19:20:03.455101+00:00",
+      "run_id": "20261231_1902_7fcadb",
+      "topic": "The 8,000-Year-Old Mirror-Polished Obsidian Mirrors of Çatalhöyük",
+      "language": "es",
+      "format_type": "short",
+      "title": "¿Reflejo imposible en la Edad de Piedra? Parte 2/5",
+      "duration_seconds": 49.1,
+      "youtube_video_id": "v7G5AWwMqqE",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2027-01-01T14:30:00+00:00",
+      "facebook_video_id": "1515383380556716",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2027-01-01T14:30:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -9640,7 +9759,8 @@
     "pixabay:5122748",
     "pixabay:52358",
     "pixabay:6203278",
-    "pixabay:2116019"
+    "pixabay:2116019",
+    "pixabay:5262477"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -11019,6 +11139,14 @@
       "message": "Started 20261231_0402_c51b46: The 2,200-Year-Old Mysterious Radioactive 'Thunder-Stone' of the Nabta Playa Megaliths (long/medium/all)",
       "metadata": {},
       "created_at": "2026-12-31T04:03:21.480584+00:00"
+    },
+    {
+      "run_id": "20261231_1902_7fcadb",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20261231_1902_7fcadb: The 8,000-Year-Old Mirror-Polished Obsidian Mirrors of Çatalhöyük (short_1/short/all)",
+      "metadata": {},
+      "created_at": "2026-12-31T19:04:48.902849+00:00"
     }
   ],
   "commented_videos": {
@@ -11250,7 +11378,7 @@
     "facebook:2233271350901219": "2026-12-31T14:32:45.419253+00:00",
     "facebook:2126413074665373": "2026-12-31T17:32:54.405050+00:00",
     "facebook:2404665440281278": "2026-12-31T18:32:43.880279+00:00",
-    "facebook:1721606016264245": "2026-12-31T19:02:43.879949+00:00",
-    "facebook:1210461018021429": "2026-12-31T19:02:44.604114+00:00"
+    "facebook:1721606016264245": "2026-12-31T19:02:15.166924+00:00",
+    "facebook:1210461018021429": "2026-12-31T19:02:18.067590+00:00"
   }
 }
