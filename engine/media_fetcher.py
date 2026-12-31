@@ -66,6 +66,79 @@ STRICT_NO_HUMAN_SUFFIX = (
     "purely inanimate environment, architecture, artifacts, or cosmic scenery"
 )
 
+OFF_TOPIC_STOCK_BLOCKLIST = {
+    "schoolbus",
+    "bus",
+    "pumpkin",
+    "pumpkins",
+    "halloween",
+    "flower",
+    "flowers",
+    "floral",
+    "rose",
+    "roses",
+    "tulip",
+    "blossom",
+    "bouquet",
+    "car",
+    "cars",
+    "automobile",
+    "vehicle",
+    "vehicles",
+    "traffic",
+    "highway",
+    "truck",
+    "drone",
+    "drones",
+    "quadcopter",
+    "uav",
+    "code",
+    "coding",
+    "programming",
+    "programmer",
+    "laptop",
+    "computer",
+    "software",
+    "keyboard",
+    "smartphone",
+    "office",
+    "cyber",
+    "food",
+    "coffee",
+    "cooking",
+    "cat",
+    "dog",
+    "wedding",
+    "party",
+    "beach",
+    "shopping",
+    "fashion",
+    "makeup",
+    "soccer",
+    "football",
+}
+
+OFF_TOPIC_PHRASES = (
+    "school bus",
+    "source code",
+    "computer screen",
+    "modern car",
+    "sports car",
+    "aerial drone",
+)
+
+RELIC_DOMAIN_ANCHORS = {
+    "ancient", "archaeolog", "relic", "artifact", "artefact", "ruin", "temple", "stone",
+    "monolith", "megalith", "pyramid", "tomb", "bronze", "gold", "iron", "alloy", "metal",
+    "metallurg", "forge", "pillar", "carving", "architecture", "arch", "tunnel", "cavern",
+    "labyrinth", "museum", "inscription", "tablet", "scroll", "chamber", "vault", "granite",
+}
+
+NEGATIVE_BROLL_SUFFIX = (
+    "no school bus, no pumpkin, no flowers, no cars, no drones, no computer code, "
+    "no modern vehicles, no laptops, no modern electronics, no off-topic stock imagery"
+)
+
 THIRD_PARTY_WATERMARK_TERMS = {
     "national geographic",
     "natgeo",
@@ -124,14 +197,15 @@ def sanitize_flux_prompt(raw_prompt: str) -> str:
     cleaned = re.sub(r"\s{2,}", " ", cleaned).strip(" ,.-")
     return (
         f"{cleaned}. Stylized dark cinematic digital illustration, ancient artwork, "
-        "dramatic shadows, Dark Obsidian shadows, Antique Gold rim lighting, "
-        f"{STRICT_NO_HUMAN_SUFFIX}, no text, no watermarks, no third-party logos, "
-        "no National Geographic yellow border, no magazine frame, ultra detailed museum atmosphere."
+        "archaeology metallurgy and ancient architecture focus, dramatic shadows, Dark Obsidian shadows, "
+        f"Antique Gold rim lighting, {STRICT_NO_HUMAN_SUFFIX}, {NEGATIVE_BROLL_SUFFIX}, "
+        "no text, no watermarks, no third-party logos, no National Geographic yellow border, "
+        "no magazine frame, ultra detailed museum atmosphere."
     )
 
 
 def is_clean_inanimate_hit(hit: Dict[str, Any]) -> bool:
-    """Reject low-resolution or human/portrait stock items."""
+    """Reject low-res, human/portrait, watermarked, or off-topic (bus/pumpkin/flower/car/drone/code) stock."""
     w = int(hit.get("imageWidth") or 0)
     h = int(hit.get("imageHeight") or 0)
     if (w and w < 800) or (h and h < 800):
@@ -148,33 +222,41 @@ def is_clean_inanimate_hit(hit: Dict[str, Any]) -> bool:
     combined = " ".join(parts).lower()
     if any(term in combined for term in THIRD_PARTY_WATERMARK_TERMS):
         return False
+    if any(phrase in combined for phrase in OFF_TOPIC_PHRASES):
+        return False
     tokens = set(re.findall(r"[a-z]+", combined))
-    return not bool(tokens & HUMAN_BLOCKLIST)
+    if tokens & HUMAN_BLOCKLIST:
+        return False
+    if tokens & OFF_TOPIC_STOCK_BLOCKLIST:
+        return False
+    return True
 
 
 def build_inanimate_stock_queries(prompt: str) -> List[str]:
-    """Build explicit inanimate stock-search queries excluding human and ambiguous words."""
-    blocked = HUMAN_BLOCKLIST | AMBIGUOUS_QUERY_WORDS
+    """Build explicit archaeology/metallurgy/architecture queries excluding human & off-topic words."""
+    blocked = HUMAN_BLOCKLIST | AMBIGUOUS_QUERY_WORDS | OFF_TOPIC_STOCK_BLOCKLIST
     raw_words = re.findall(r"[a-zA-Z]{4,}", prompt or "")
     clean_words = [w.lower() for w in raw_words if w.lower() not in blocked]
-    # Deduplicate preserving order
     seen = set()
     query_words = [w for w in clean_words if not (w in seen or seen.add(w))][:4]
 
     candidates: List[str] = []
     if query_words:
-        candidates.append(" ".join(query_words))
+        q_str = " ".join(query_words)
+        has_anchor = any(a in q_str for a in RELIC_DOMAIN_ANCHORS)
+        candidates.append(q_str if has_anchor else f"ancient archaeology {q_str}")
         if len(query_words) > 2:
-            candidates.append(" ".join(query_words[:2]))
+            q_short = " ".join(query_words[:2])
+            candidates.append(q_short if has_anchor else f"ancient ruins {q_short}")
 
     candidates.extend(
         [
             "ancient stone ruins architecture",
-            "antique clockwork gears",
-            "deep space galaxies cosmos nebula",
-            "quantum physics fluid waves",
-            "egypt pyramid monument",
+            "ancient bronze artifact museum",
             "subterranean stone chamber temple",
+            "egypt pyramid monolith architecture",
+            "antique metal engraving relic",
+            "archaeological excavation stone walls",
         ]
     )
     return candidates
@@ -187,6 +269,7 @@ class MediaFetcher:
         self.cf_token = os.getenv("CLOUDFLARE_API_TOKEN", "").strip()
         self.pixabay_key = os.getenv("PIXABAY_API_KEY", "").strip()
         self.flux_exhausted = False
+        self._session_used_ids: set[str] = set()
 
     def fetch_scene_image(
         self,
@@ -195,6 +278,7 @@ class MediaFetcher:
         width: int,
         height: int,
         language: str = "en",
+        exclude_ids: Optional[set[str]] = None,
     ) -> Path:
         out_path.parent.mkdir(parents=True, exist_ok=True)
         safe_prompt = sanitize_flux_prompt(prompt)
@@ -204,10 +288,18 @@ class MediaFetcher:
             if self._try_cloudflare_flux(safe_prompt, out_path, width, height):
                 return out_path
 
-        # 2. Secondary: Pixabay HD still photos (never video/audio, deduplicated)
+        # 2. Secondary: Pixabay HD still photos (never video/audio, never repeated within a video)
         if self.pixabay_key:
             orientation = "vertical" if height > width else "horizontal"
-            if self._try_pixabay_photo(prompt, out_path, width, height, orientation, language):
+            if self._try_pixabay_photo(
+                prompt,
+                out_path,
+                width,
+                height,
+                orientation,
+                language,
+                exclude_ids=exclude_ids,
+            ):
                 return out_path
 
         # 3. Emergency atmospheric Obsidian & Gold fallback plate
@@ -258,8 +350,12 @@ class MediaFetcher:
         height: int,
         orientation: str,
         language: str,
+        exclude_ids: Optional[set[str]] = None,
     ) -> bool:
         candidates = build_inanimate_stock_queries(prompt)
+        blocked_ids = set(self._session_used_ids)
+        if exclude_ids:
+            blocked_ids.update(exclude_ids)
 
         fallback_hits = []
         for q in candidates:
@@ -285,20 +381,28 @@ class MediaFetcher:
                             continue
                         mid = str(hit.get("id", ""))
                         img_url = hit.get("largeImageURL") or hit.get("webformatURL")
-                        if not mid or not img_url:
+                        if not mid or not img_url or mid in blocked_ids:
                             continue
                         if self.db.is_media_used(mid, "pixabay"):
                             fallback_hits.append((mid, img_url))
                             continue
                         if self._download_pixabay_hit(img_url, out_path, width, height):
                             self.db.record_used_media(mid, "pixabay", language)
+                            self._session_used_ids.add(mid)
+                            if exclude_ids is not None:
+                                exclude_ids.add(mid)
                             return True
                 except Exception:
                     continue
 
-        # Final resort before plain geometric plate: reuse a previously vetted HD photo
-        for _, img_url in fallback_hits[:5]:
+        # Final resort before plain geometric plate: reuse a previously vetted HD photo NOT used in this video
+        for mid, img_url in fallback_hits[:10]:
+            if mid in blocked_ids:
+                continue
             if self._download_pixabay_hit(img_url, out_path, width, height):
+                self._session_used_ids.add(mid)
+                if exclude_ids is not None:
+                    exclude_ids.add(mid)
                 return True
         return False
 

@@ -64,8 +64,8 @@ FORMAT_SPECS: Dict[str, FormatSpec] = {
         target_duration=56,
         min_words=100,
         max_words=135,
-        min_scenes=12,
-        max_scenes=14,
+        min_scenes=14,
+        max_scenes=18,
         ffmpeg_preset="veryfast",
     ),
     "medium": FormatSpec(

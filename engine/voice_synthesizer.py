@@ -429,7 +429,7 @@ def _write_ass_subtitles(
 ) -> None:
     is_portrait = height > width
     is_cjk = language in {"ja", "ko"}
-    base_font_size = (58 if is_cjk else 66) if is_portrait else 50
+    base_font_size = (62 if is_cjk else 70) if is_portrait else 52
     margin_l = 100 if is_portrait else 192
     margin_r = 215 if is_portrait else 192
     margin_v = 540 if is_portrait else 72
@@ -449,7 +449,7 @@ ScaledBorderAndShadow: yes
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Default,{font_name},{base_font_size},&H00FFFFFF,{gold_ass},&H000B0C10,&H90000000,-1,0,0,0,100,100,0,0,1,5,2,2,{margin_l},{margin_r},{margin_v},1
+Style: Default,{font_name},{base_font_size},&H00FFFFFF,{gold_ass},&H000B0C10,&H90000000,-1,0,0,0,100,100,0,0,1,6,2,2,{margin_l},{margin_r},{margin_v},1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text

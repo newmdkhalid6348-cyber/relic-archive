@@ -65,7 +65,9 @@ WINNING_PATTERN_DIRECTIVE = (
     "PROVEN RELIC WINNING PATTERNS (from live 7-channel audit — apply strictly):\n"
     "- Prioritize concrete ancient-tech angles: impossible metallurgy/nano-plating, acoustic/resonance temples, "
     "precision stone cutting, hydraulic/optical anomalies, vitrified forts, and sealed underground labyrinths.\n"
-    "- Keep Shorts pacing tight and punchy with visual contrast every 2-3 seconds and ONE clean focal artifact.\n"
+    "- STRICT B-ROLL ALIGNMENT: Every scene visual_prompt MUST depict archaeology, metallurgy, or ancient architecture "
+    "directly tied to the narration (NEVER school bus, pumpkin, flowers, car, drone, code, or modern off-topic objects).\n"
+    "- Keep Shorts pacing crisp with a fresh visual or meaningful motion cut every 2-4 seconds and ONE clean focal artifact.\n"
     "- Always frame the episode naturally as a serialized mystery (Part X/5 equivalent) WITHOUT duplicating the episode tag (never write '(2부) (2부/5부)')."
 )
 
@@ -490,8 +492,8 @@ Return JSON only:
             funnel_rules = f"""5-PART MINI-SERIES & CONVERSION RULES:
 - Episode label: "{series_badge}" (include this exact episode tag cleanly in the title).
 - FIRST 1.5-3 SECONDS PATTERN INTERRUPT: Open IMMEDIATELY with a high-tension Curiosity Gap, astonishing number, or provocative question. STRICTLY BAN generic intros ("Welcome back", "Today we will talk about", "In this video", "Let's dive in", or local equivalents).
-- VISUAL PACING: Write 10-12 concise scenes so visuals cut every 2.5-3.5 seconds. Scene 1's visual_prompt MUST depict ONE single dominant, uncluttered ancient relic or monument with dramatic lighting (clean Shorts cover).
-- SMOOTH LOOP / ENGAGING CLOSING: End the final scene with either a seamless loop-back line connecting right back into Scene 1's opening OR a sharp thought-provoking twist teasing Part {next_ep}/5 that sparks viewer comments.
+- VISUAL PACING: Write 14-18 concise scenes so visuals cut every 2-4 seconds (never repeat the same shot). Scene 1's visual_prompt MUST depict ONE single dominant, uncluttered ancient relic or monument with dramatic lighting (clean Shorts cover).
+- FINAL 3-5 SECONDS CTA & CURIOSITY: End the final scene with a strong, curiosity-driven CTA + tease for Part {next_ep}/5 that makes viewers stay, comment, and anticipate the next episode (connecting naturally back toward Scene 1).
 - STRICTLY BAN generic phrases like "like and subscribe", "smash the like button", or "follow for more"."""
 
         length_guidance = (

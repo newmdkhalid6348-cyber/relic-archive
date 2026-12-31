@@ -1227,6 +1227,32 @@ def test_fetch_facebook_video_insights_safe_handling(monkeypatch) -> None:
     assert "fake_token_never_logged" not in str(err_res)
 
 
+def test_off_topic_broll_filter_and_negative_prompt_hardening() -> None:
+    from engine.media_fetcher import build_inanimate_stock_queries
+
+    bad_samples = [
+        "yellow school bus parked outside",
+        "autumn pumpkin halloween harvest",
+        "colorful flowers bouquet garden",
+        "modern sports car highway",
+        "aerial drone flying city",
+        "programming code on laptop screen",
+    ]
+    for tags in bad_samples:
+        assert not is_clean_inanimate_hit({"tags": tags, "imageWidth": 1920, "imageHeight": 1080}), tags
+
+    assert is_clean_inanimate_hit(
+        {"tags": "ancient bronze relic temple architecture", "imageWidth": 1920, "imageHeight": 1080}
+    )
+
+    sanitized = sanitize_flux_prompt("Forgotten bronze chamber in ancient mountain")
+    for neg in ("no school bus", "no pumpkin", "no flowers", "no cars", "no drones", "no computer code"):
+        assert neg in sanitized
+
+    queries = build_inanimate_stock_queries("school bus pumpkin glowing alloy drone code")
+    assert all(w not in queries[0].lower() for w in ("bus", "pumpkin", "drone", "code"))
+
+
 
 
 
