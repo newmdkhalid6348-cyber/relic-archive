@@ -88,5 +88,68 @@
     "publish_at_utc": "2026-12-31T19:30:00+00:00",
     "comment_text": "¿Cómo lograron una incrustación de oro con magnetismo anómalo hace 2,800 años sin fundición moderna?",
     "retry_count": 0
+  },
+  {
+    "id": "3dab9dd31037",
+    "platform": "facebook",
+    "lang": "ja",
+    "video_id": "1223663290109581",
+    "publish_at_utc": "2026-12-31T10:30:00+00:00",
+    "comment_text": "もしこの「雷石」が、現代の原子炉における制御棒のような役割を果たしていたとしたら、ナブタ・プラヤは単なる儀式場ではなく、巨大なエネルギー施設だった可能性はないでしょうか？皆さんは、この石が放つ「意図的な放射線」の目的は何だったと思いますか？",
+    "retry_count": 0
+  },
+  {
+    "id": "3501fbda9cab",
+    "platform": "facebook",
+    "lang": "ko",
+    "video_id": "1244805234783970",
+    "publish_at_utc": "2026-12-31T11:00:00+00:00",
+    "comment_text": "나브타 플라야의 돌들이 단순히 별자리를 관측하기 위한 도구였다면, 왜 그중 일부에서만 유독 높은 방사능 수치가 감지되는 걸까요? 당시 인류가 에너지를 다루는 방식에 대해 여러분은 어떻게 생각하시나요?",
+    "retry_count": 0
+  },
+  {
+    "id": "8dc512c20d17",
+    "platform": "facebook",
+    "lang": "de",
+    "video_id": "2404665440281278",
+    "publish_at_utc": "2026-12-31T18:30:00+00:00",
+    "comment_text": "Glaubt ihr, dass die Strahlung dieses Steins natürlichen Ursprungs ist oder von einer vergessenen Technologie zeugt?",
+    "retry_count": 0
+  },
+  {
+    "id": "44ca4be08104",
+    "platform": "facebook",
+    "lang": "fr",
+    "video_id": "1210461018021429",
+    "publish_at_utc": "2026-12-31T19:00:00+00:00",
+    "comment_text": "Comment une roche vieille de plusieurs millénaires peut-elle présenter une telle signature radioactive et une coupe aussi parfaite sans aucun outil moderne connu ?",
+    "retry_count": 0
+  },
+  {
+    "id": "7e9c6b7170c8",
+    "platform": "facebook",
+    "lang": "pt",
+    "video_id": "1532972458776110",
+    "publish_at_utc": "2026-12-31T23:00:00+00:00",
+    "comment_text": "Como uma pedra com radiação anômala foi esculpida com precisão milimétrica há milhares de anos no meio do deserto?",
+    "retry_count": 0
+  },
+  {
+    "id": "8c3fc8b57f9c",
+    "platform": "facebook",
+    "lang": "en",
+    "video_id": "1545493330791180",
+    "publish_at_utc": "2027-01-01T00:30:00+00:00",
+    "comment_text": "Do you think the radioactive anomalies in the Nabta Playa stone are natural mineral concentrations or proof of an ancient, forgotten energy technology?",
+    "retry_count": 0
+  },
+  {
+    "id": "19fb5b9263c7",
+    "platform": "facebook",
+    "lang": "es",
+    "video_id": "998458579795144",
+    "publish_at_utc": "2027-01-01T01:00:00+00:00",
+    "comment_text": "¿Crees que los constructores de Nabta Playa utilizaban la radiación natural de esta piedra con fines energéticos o rituales?",
+    "retry_count": 0
   }
 ]

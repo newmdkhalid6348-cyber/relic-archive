@@ -1,47 +1,5 @@
 [
   {
-    "ts_utc": "2026-12-26T05:14:40.682177+00:00",
-    "language": "de",
-    "theme": "cobalt_myth_center",
-    "bg_hash": "587c24389bbc4d4f",
-    "hook_text": "UNMÖGLICHE ANTISEPTISCHE SCHICHT"
-  },
-  {
-    "ts_utc": "2026-12-26T05:20:58.596282+00:00",
-    "language": "pt",
-    "theme": "emerald_bronze_center",
-    "bg_hash": "f49255bc16c73804",
-    "hook_text": "QUÍMICA IMPOSSÍVEL"
-  },
-  {
-    "ts_utc": "2026-12-26T05:50:50.050772+00:00",
-    "language": "ja",
-    "theme": "crimson_amber_center",
-    "bg_hash": "5e84d01c96df7788",
-    "hook_text": "1800年前の「光学技術"
-  },
-  {
-    "ts_utc": "2026-12-26T06:33:06.863896+00:00",
-    "language": "ko",
-    "theme": "obsidian_gold_center",
-    "bg_hash": "440a4953ab1d4626",
-    "hook_text": "초정밀 은 나노 코팅"
-  },
-  {
-    "ts_utc": "2026-12-27T04:08:41.872447+00:00",
-    "language": "de",
-    "theme": "obsidian_gold_center",
-    "bg_hash": "6e4ebe8b67789f53",
-    "hook_text": "ROSTFREI NACH 2 JAHRTAUSENDEN"
-  },
-  {
-    "ts_utc": "2026-12-27T04:31:47.741078+00:00",
-    "language": "fr",
-    "theme": "crimson_amber_center",
-    "bg_hash": "69266d51714a3f41",
-    "hook_text": "MÉTAL INVISIBLE"
-  },
-  {
     "ts_utc": "2026-12-27T04:38:22.422139+00:00",
     "language": "pt",
     "theme": "obsidian_gold_center",
@@ -208,5 +166,47 @@
     "theme": "emerald_bronze_center",
     "bg_hash": "34166f1128ce0dcf",
     "hook_text": "DEFIES MODERN SCIENCE"
+  },
+  {
+    "ts_utc": "2026-12-31T04:09:05.224102+00:00",
+    "language": "en",
+    "theme": "cobalt_myth_center",
+    "bg_hash": "8c2649920e5eeefa",
+    "hook_text": "BURIED SECRET"
+  },
+  {
+    "ts_utc": "2026-12-31T04:26:34.756051+00:00",
+    "language": "fr",
+    "theme": "cobalt_myth_center",
+    "bg_hash": "bc953650cd38eba9",
+    "hook_text": "PIÈGE RADIOACTIF DE 2"
+  },
+  {
+    "ts_utc": "2026-12-31T04:26:47.554628+00:00",
+    "language": "de",
+    "theme": "obsidian_gold_center",
+    "bg_hash": "eba6d44abacf4b61",
+    "hook_text": "RADIOAKTIVER DONNERSTEIN"
+  },
+  {
+    "ts_utc": "2026-12-31T04:28:08.260210+00:00",
+    "language": "pt",
+    "theme": "crimson_amber_center",
+    "bg_hash": "3a3de8a50ccbda78",
+    "hook_text": "ENERGIA ANCESTRAL OCULTA"
+  },
+  {
+    "ts_utc": "2026-12-31T04:48:02.299063+00:00",
+    "language": "ja",
+    "theme": "obsidian_gold_center",
+    "bg_hash": "09d6321ed68ef0dd",
+    "hook_text": "禁断のエネルギー"
+  },
+  {
+    "ts_utc": "2026-12-31T04:54:21.921454+00:00",
+    "language": "ko",
+    "theme": "cobalt_myth_center",
+    "bg_hash": "a98dcd0191a11a98",
+    "hook_text": "고대 핵융합의 흔적?"
   }
 ]
