@@ -8425,50 +8425,225 @@
       "youtube_video_id": "wTrl952Lgpo",
       "facebook_video_id": "2233271350901219",
       "recorded_at": "2026-12-30T19:18:53.165692+00:00"
+    },
+    {
+      "language": "ja",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The 2,800-Year-Old Anomalous 'Magnetic' Gold-Inlaid Bronze of the Urartian Kingdom",
+      "normalized_title": "もし現代の工作機械でも不可能なら 2800年前の磁性帯びる黄金青銅の謎 第1話 全5回",
+      "title": "もし現代の工作機械でも不可能なら？2800年前の磁性帯びる黄金青銅の謎 第1話/全5回",
+      "description": "ウラルトゥ王国の遺物が隠す、現代の精密加工すら凌駕する驚異の磁気と黄金象嵌の謎に迫る。失われた古代テクノロジーの真相とは？\n\n#ウラルトゥ王国 #オーパーツ #古代技術 #磁性青銅 #レリックアーカイブ",
+      "description_signature": "db8e6830cf04556a",
+      "hashtags": [
+        "#ウラルトゥ王国",
+        "#オーパーツ",
+        "#古代技術",
+        "#磁性青銅",
+        "#レリックアーカイブ"
+      ],
+      "script_hash": "d165241d666fb32815284675a8406896c7aebbe3b8a251d1426ee80f098ddec0",
+      "series_id": "ja_20261231_0009",
+      "episode_num": 1,
+      "publish_date_bdt": "2026-12-31",
+      "publish_at_utc": "2026-12-31T04:30:00+00:00",
+      "youtube_video_id": "G_Yfg1nv9RA",
+      "facebook_video_id": "3501752810009234",
+      "recorded_at": "2026-12-31T00:14:56.766691+00:00"
+    },
+    {
+      "language": "ko",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The 2,800-Year-Old Anomalous 'Magnetic' Gold-Inlaid Bronze of the Urartian Kingdom",
+      "normalized_title": "2 800년 전 우라르투 청동검이 현대 자석처럼 철을 끌어당긴 이유 1부 5부",
+      "title": "2,800년 전 우라르투 청동검이 현대 자석처럼 철을 끌어당긴 이유 1부/5부",
+      "description": "2,800년 전 우라르투 왕국의 금박 청동 유물이 현대 첨단 자석처럼 철을 끌어당기는 미스터리, 과연 당시 고대인들은 어떻게 자성 금속을 제어했을까요? 금속 공학의 상식을 깬 고대 문명의 잊혀진 기술력을 추적합니다.\n\n#고대유물 #우라르투 #미스터리 #오버테크놀로지 #렐릭아카이브",
+      "description_signature": "c7383bae23027171",
+      "hashtags": [
+        "#고대유물",
+        "#우라르투",
+        "#미스터리",
+        "#오버테크놀로지",
+        "#렐릭아카이브"
+      ],
+      "script_hash": "37538ff97e97bfeeadf74a136a42a414647c9889ce4645227cd24678cb321675",
+      "series_id": "ko_20261231_0012",
+      "episode_num": 1,
+      "publish_date_bdt": "2026-12-31",
+      "publish_at_utc": "2026-12-31T05:00:00+00:00",
+      "youtube_video_id": "FE808yaMSKc",
+      "facebook_video_id": "1649812626401039",
+      "recorded_at": "2026-12-31T00:16:02.500490+00:00"
+    },
+    {
+      "language": "de",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The 2,800-Year-Old Anomalous 'Magnetic' Gold-Inlaid Bronze of the Urartian Kingdom",
+      "normalized_title": "urartu bronze antike nanotechnologie oder rätsel teil 5 5",
+      "title": "Urartu-Bronze: Antike Nanotechnologie oder Rätsel? Teil 5/5",
+      "description": "Was wäre, wenn antike Schmiede bereits moderne Hochpräzision kannten? Wir untersuchen die rätselhafte, magnetische Goldinlay-Bronze des Urartu-Reiches aus der Eisenzeit. Ein metallurgisches Anomalie-Rätsel, das selbst heutige Ingenieure vor ein ungelöstes Rätsel stellt.\n\n#Urartu #VerloreneTechnologie #Archäologie #AntikeRätsel #RelicArchive",
+      "description_signature": "456095758b57fbde",
+      "hashtags": [
+        "#Urartu",
+        "#VerloreneTechnologie",
+        "#Archäologie",
+        "#AntikeRätsel",
+        "#RelicArchive"
+      ],
+      "script_hash": "bd3cc139d1b5e7122d7977f9587b953fc36bf3ac81fad9f1dc609a43353e43d2",
+      "series_id": "de_20261229_0005",
+      "episode_num": 5,
+      "publish_date_bdt": "2026-12-31",
+      "publish_at_utc": "2026-12-31T13:00:00+00:00",
+      "youtube_video_id": "sHe3MmUANYU",
+      "facebook_video_id": "1148165934878705",
+      "recorded_at": "2026-12-31T00:17:13.114126+00:00"
+    },
+    {
+      "language": "fr",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The 2,800-Year-Old Anomalous 'Magnetic' Gold-Inlaid Bronze of the Urartian Kingdom",
+      "normalized_title": "urartu le bronze magnétique que nos lasers n expliquent pas",
+      "title": "Urartu : Le bronze magnétique que nos lasers n'expliquent pas ?",
+      "description": "Il y a 2 800 ans, le royaume d'Urartu forgeait des artefacts en bronze incrustés de filigranes d'or d'une précision microscopique. Mais l'analyse moderne a révélé une anomalie encore plus perturbante : le métal possède des propriétés magnétiques ciblées, infaisables sans une maîtrise thermique de niveau industriel.\n\nComment une telle cohésion atomique entre le fer, le bronze et l'or a-t-elle pu être réalisée dans l'Antiquité sans détruire la finesse des détails ? Découvrez les mystères de cette métallurgie oubliée dans ce deuxième épisode.\n\n#Urartu #ArcheologieInterdite #HistoireMysterieuse #M",
+      "description_signature": "9f339afd4662ec1f",
+      "hashtags": [
+        "#Urartu",
+        "#ArcheologieInterdite",
+        "#HistoireMysterieuse",
+        "#Metallurgie",
+        "#RelicArchive"
+      ],
+      "script_hash": "e193d5d8c365a8dd8823a336ff15688d6069feb3f7dacac59a53055eae8534c3",
+      "series_id": "fr_20261230_1905",
+      "episode_num": 2,
+      "publish_date_bdt": "2026-12-31",
+      "publish_at_utc": "2026-12-31T13:30:00+00:00",
+      "youtube_video_id": "ktkWaFQo3vE",
+      "facebook_video_id": "1737406354632464",
+      "recorded_at": "2026-12-31T00:18:16.395465+00:00"
+    },
+    {
+      "language": "pt",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The 2,800-Year-Old Anomalous 'Magnetic' Gold-Inlaid Bronze of the Urartian Kingdom",
+      "normalized_title": "metal de 2 800 anos requer lasers modernos parte 5 5",
+      "title": "Metal de 2.800 Anos Requer Lasers Modernos? Parte 5/5",
+      "description": "O reino antigo de Urartu produziu uma liga de bronze magnético com incrustações de ouro puro perfeitamente fundidas sem solda. Como engenheiros de 2.800 anos atrás conseguiram uma união molecular que hoje exigiria equipamentos a laser?\n\nExplore os enigmas da metalurgia avançada do passado e entenda como este artefato desafia a cronologia da ciência moderna.\n\n#Urartu #ArqueologiaProibida #MetalurgiaImpossivel #ArtefatoAnomalo #RelicArchive",
+      "description_signature": "de292fdf93989809",
+      "hashtags": [
+        "#Urartu",
+        "#ArqueologiaProibida",
+        "#MetalurgiaImpossivel",
+        "#ArtefatoAnomalo",
+        "#RelicArchive"
+      ],
+      "script_hash": "a7abd1b07a810e35bab0735e2da3b74712dc0fc16463745897b40b5edf46b93c",
+      "series_id": "pt_20261229_0010",
+      "episode_num": 5,
+      "publish_date_bdt": "2026-12-31",
+      "publish_at_utc": "2026-12-31T17:30:00+00:00",
+      "youtube_video_id": "V7FW0dR0Hg0",
+      "facebook_video_id": "2126413074665373",
+      "recorded_at": "2026-12-31T00:19:18.400706+00:00"
+    },
+    {
+      "language": "en",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The 2,800-Year-Old Anomalous 'Magnetic' Gold-Inlaid Bronze of the Urartian Kingdom",
+      "normalized_title": "could modern tech forge urartu s magnetic bronze part 5 5",
+      "title": "Could Modern Tech Forge Urartu’s Magnetic Bronze? Part 5/5",
+      "description": "Deep near Lake Van, archaeologists uncovered 2,800-year-old Urartian bronze inlaid with pure gold and exhibiting bizarre magnetic behavior. With zero solder seams and microscopic crystal alignment, how did Iron Age smiths pull off a metallurgical feat that challenges modern thermal engineering?\n\nExplore the final chapter of our 5-part series on impossible ancient alloys and forgotten precision craftsmanship.\n\n#UrartianBronze #AncientMetallurgy #MagneticRelic #LostTechnology #RelicArchive",
+      "description_signature": "48d7efcf9ccf8339",
+      "hashtags": [
+        "#UrartianBronze",
+        "#AncientMetallurgy",
+        "#MagneticRelic",
+        "#LostTechnology",
+        "#RelicArchive"
+      ],
+      "script_hash": "afb9eb4c38e9d45d4dcba619f80289c89f48cb908c2eba808aa9ae6b234b29dc",
+      "series_id": "en_20261229_0005",
+      "episode_num": 5,
+      "publish_date_bdt": "2027-01-01",
+      "publish_at_utc": "2026-12-31T19:00:00+00:00",
+      "youtube_video_id": "1HKN9ARbao4",
+      "facebook_video_id": "1721606016264245",
+      "recorded_at": "2026-12-31T00:20:30.402111+00:00"
+    },
+    {
+      "language": "es",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The 2,800-Year-Old Anomalous 'Magnetic' Gold-Inlaid Bronze of the Urartian Kingdom",
+      "normalized_title": "aleación imposible hace 2800 años el bronce de urartu parte 1 5",
+      "title": "¿Aleación imposible hace 2800 años? El bronce de Urartu Parte 1/5",
+      "description": "Exploramos el enigma metalúrgico del reino de Urartu, donde un artefacto de bronce incrustado de oro exhibe un comportamiento magnético inexplicable para la tecnología de hace 2,800 años. ¿Cómo lograron esta precisión molecular sin herramientas modernas?\n\nDescubre los misterios ocultos de civilizaciones perdidas y tecnología ancestral en nuestra serie exclusiva de arqueología prohibida.\n\n#Urartu #ArqueologiaProhibida #MisteriosAntiguos #RelicArchive #TecnologiaAncestral",
+      "description_signature": "39eb27fc7fe0414a",
+      "hashtags": [
+        "#Urartu",
+        "#ArqueologiaProhibida",
+        "#MisteriosAntiguos",
+        "#RelicArchive",
+        "#TecnologiaAncestral"
+      ],
+      "script_hash": "fa11fb81ba229da29967a2fe4a1e8af9ca27132f01cb8fd1c194c55dfba6d889",
+      "series_id": "es_20261231_0004",
+      "episode_num": 1,
+      "publish_date_bdt": "2027-01-01",
+      "publish_at_utc": "2026-12-31T19:30:00+00:00",
+      "youtube_video_id": "Wp8CKmClFoA",
+      "facebook_video_id": "1860075942791196",
+      "recorded_at": "2026-12-31T00:21:32.531401+00:00"
     }
   ],
   "series_state": {
     "fr": {
       "series_id": "fr_20261230_1905",
-      "episode": 1,
+      "episode": 2,
       "theme": "The 1,500-Year-Old Complex Acoustic Echo Chamber of Malta's Ħal Saflieni Hypogeum Oracle Room",
-      "updated_at": "2026-12-30T19:16:00.965121+00:00"
+      "updated_at": "2026-12-31T00:18:16.395474+00:00"
     },
     "es": {
-      "series_id": "es_20261228_1904",
-      "episode": 5,
-      "theme": "The 4,800-Year-Old Prosthetic Gold-Threaded Eyeball of Shahr-i Sokhta",
-      "updated_at": "2026-12-30T19:18:53.165704+00:00"
+      "series_id": "es_20261231_0004",
+      "episode": 1,
+      "theme": "The 2,800-Year-Old Anomalous 'Magnetic' Gold-Inlaid Bronze of the Urartian Kingdom",
+      "updated_at": "2026-12-31T00:21:32.531411+00:00"
     },
     "pt": {
       "series_id": "pt_20261229_0010",
-      "episode": 4,
+      "episode": 5,
       "theme": "The 3,000-Year-Old Anomalous 'Magnetic' Gold-Foil Masks of the Mycenaeans",
-      "updated_at": "2026-12-30T19:17:04.183167+00:00"
+      "updated_at": "2026-12-31T00:19:18.400715+00:00"
     },
     "en": {
       "series_id": "en_20261229_0005",
-      "episode": 4,
+      "episode": 5,
       "theme": "The 3,000-Year-Old Anomalous 'Magnetic' Gold-Foil Masks of the Mycenaeans",
-      "updated_at": "2026-12-30T19:17:51.001613+00:00"
+      "updated_at": "2026-12-31T00:20:30.402121+00:00"
     },
     "ja": {
-      "series_id": "ja_20261228_1917",
-      "episode": 5,
-      "theme": "The 4,800-Year-Old Prosthetic Gold-Threaded Eyeball of Shahr-i Sokhta",
-      "updated_at": "2026-12-30T19:12:42.197237+00:00"
+      "series_id": "ja_20261231_0009",
+      "episode": 1,
+      "theme": "The 2,800-Year-Old Anomalous 'Magnetic' Gold-Inlaid Bronze of the Urartian Kingdom",
+      "updated_at": "2026-12-31T00:14:56.766699+00:00"
     },
     "ko": {
-      "series_id": "ko_20261228_1917",
-      "episode": 5,
-      "theme": "The 4,800-Year-Old Prosthetic Gold-Threaded Eyeball of Shahr-i Sokhta",
-      "updated_at": "2026-12-30T19:13:42.407759+00:00"
+      "series_id": "ko_20261231_0012",
+      "episode": 1,
+      "theme": "The 2,800-Year-Old Anomalous 'Magnetic' Gold-Inlaid Bronze of the Urartian Kingdom",
+      "updated_at": "2026-12-31T00:16:02.500498+00:00"
     },
     "de": {
       "series_id": "de_20261229_0005",
-      "episode": 4,
+      "episode": 5,
       "theme": "The 3,000-Year-Old Anomalous 'Magnetic' Gold-Foil Masks of the Mycenaeans",
-      "updated_at": "2026-12-30T19:14:55.738239+00:00"
+      "updated_at": "2026-12-31T00:17:13.114135+00:00"
     }
   }
 }
