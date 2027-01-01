@@ -40,6 +40,20 @@ def _ken_burns_expr(
     )
 
 
+def _split_scene_durations(
+    dur: float, max_seg: float = 4.0, target_seg: float = 3.0
+) -> List[float]:
+    """Split any scene longer than max_seg into balanced sub-segments (~2.5-3.5s for Shorts)."""
+    total = max(1.0, float(dur))
+    if total <= max_seg:
+        return [total]
+    parts = max(2, int(round(total / target_seg)))
+    while (total / parts) > max_seg:
+        parts += 1
+    seg = total / parts
+    return [seg] * parts
+
+
 def _safe_drawtext(text: str) -> str:
     """Sanitize text for FFmpeg drawtext so special chars (%, :, ', ,, ;, \\, [, ]) never break filtergraph."""
     s = (text or "").replace("\\N", " ")
@@ -113,37 +127,45 @@ def compose_video(
     spec = FORMAT_SPECS[format_type]
     clip_paths: List[Path] = []
 
+    is_short_fmt = format_type == "short"
+    max_seg = 4.0 if is_short_fmt else 12.0
+    target_seg = 3.0 if is_short_fmt else 8.0
+    sub_counter = 0
+
     for idx, (img_path, sc) in enumerate(zip(scene_images, timed_scenes)):
         dur = max(1.0, sc.end_sec - sc.start_sec)
-        frames = max(spec.fps, int(round(dur * spec.fps)))
-        zp = _ken_burns_expr(idx + language_index, frames, spec.width, spec.height, fps=spec.fps)
-        clip_path = work_dir / f"clip_{idx:03d}.mp4"
-        subprocess.run(
-            [
-                "ffmpeg",
-                "-y",
-                "-loop",
-                "1",
-                "-i",
-                str(img_path),
-                "-vf",
-                f"scale={spec.width * 2}:{spec.height * 2},{zp},format=yuv420p",
-                "-t",
-                f"{dur:.3f}",
-                "-c:v",
-                "libx264",
-                "-preset",
-                spec.ffmpeg_preset,
-                "-threads",
-                "0",
-                "-an",
-                str(clip_path),
-            ],
-            capture_output=True,
-            check=True,
-            timeout=900,
-        )
-        clip_paths.append(clip_path)
+        seg_durs = _split_scene_durations(dur, max_seg=max_seg, target_seg=target_seg)
+        for s_idx, seg_dur in enumerate(seg_durs):
+            frames = max(spec.fps, int(round(seg_dur * spec.fps)))
+            zp = _ken_burns_expr(sub_counter + language_index, frames, spec.width, spec.height, fps=spec.fps)
+            sub_counter += 1
+            clip_path = work_dir / f"clip_{idx:03d}_{s_idx:02d}.mp4"
+            subprocess.run(
+                [
+                    "ffmpeg",
+                    "-y",
+                    "-loop",
+                    "1",
+                    "-i",
+                    str(img_path),
+                    "-vf",
+                    f"scale={spec.width * 2}:{spec.height * 2},{zp},format=yuv420p",
+                    "-t",
+                    f"{seg_dur:.3f}",
+                    "-c:v",
+                    "libx264",
+                    "-preset",
+                    spec.ffmpeg_preset,
+                    "-threads",
+                    "0",
+                    "-an",
+                    str(clip_path),
+                ],
+                capture_output=True,
+                check=True,
+                timeout=900,
+            )
+            clip_paths.append(clip_path)
 
     concat_txt = work_dir / "clips.concat.txt"
     concat_txt.write_text(
@@ -163,8 +185,8 @@ def compose_video(
         font_arg = f":fontfile='{font_esc}'"
 
     wm_filter = (
-        f"drawtext=text='{safe_wm}'{font_arg}:fontcolor=0xD4AF37@0.58:"
-        f"fontsize={wm_size}:{wm_pos}"
+        f"drawtext=text='{safe_wm}'{font_arg}:fontcolor=0xD4AF37@0.92:"
+        f"fontsize={wm_size}:box=1:boxcolor=0x0B0C10@0.72:boxborderw=10:{wm_pos}"
     )
 
     vf_parts = [f"ass='{ass_escaped}'", wm_filter]

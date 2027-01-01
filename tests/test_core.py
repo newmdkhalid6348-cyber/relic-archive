@@ -1253,6 +1253,34 @@ def test_off_topic_broll_filter_and_negative_prompt_hardening() -> None:
     assert all(w not in queries[0].lower() for w in ("bus", "pumpkin", "drone", "code"))
 
 
+def test_artifact_cutout_filter_and_dynamic_scene_splitting() -> None:
+    from engine.video_composer import _split_scene_durations
+
+    for bad_tag in (
+        "ancient relic GBOY synthetic text",
+        "bronze plate TRIACT label",
+        "pastel background 2d cutout temple",
+        "isolated on white clipart vector",
+    ):
+        assert not is_clean_inanimate_hit({"tags": bad_tag, "imageWidth": 1920, "imageHeight": 1080}), bad_tag
+
+    sanitized = sanitize_flux_prompt("Carved obsidian mirror")
+    assert "no gibberish text" in sanitized
+    assert "no 2D cutouts" in sanitized
+    assert "no pastel background" in sanitized
+
+    # Scenes <= 4.0s stay whole; > 4.0s split into 2.5-3.5s balanced sub-segments
+    assert _split_scene_durations(3.2) == [3.2]
+    segs = _split_scene_durations(6.4)
+    assert len(segs) >= 2
+    assert all(2.5 <= s <= 3.5 for s in segs)
+    assert round(sum(segs), 3) == 6.4
+
+    segs_long = _split_scene_durations(9.0)
+    assert len(segs_long) == 3
+    assert all(2.5 <= s <= 3.5 for s in segs_long)
+
+
 
 
 

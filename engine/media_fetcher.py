@@ -136,7 +136,40 @@ RELIC_DOMAIN_ANCHORS = {
 
 NEGATIVE_BROLL_SUFFIX = (
     "no school bus, no pumpkin, no flowers, no cars, no drones, no computer code, "
-    "no modern vehicles, no laptops, no modern electronics, no off-topic stock imagery"
+    "no modern vehicles, no laptops, no modern electronics, no off-topic stock imagery, "
+    "no gibberish text, no broken letters, no synthetic words on artifacts, "
+    "no random English letters on textures, no 2D cutouts, no flat clipart, "
+    "no pastel background, no bright white isolated background, no stickers, no infographic labels"
+)
+
+ARTIFACT_AND_CUTOUT_TERMS = {
+    "cutout",
+    "clipart",
+    "vector",
+    "sticker",
+    "stickers",
+    "pastel",
+    "cartoon",
+    "flat",
+    "infographic",
+    "mockup",
+    "flyer",
+    "poster",
+    "typography",
+    "gibberish",
+    "gboy",
+    "triact",
+}
+
+ARTIFACT_AND_CUTOUT_PHRASES = (
+    "white background",
+    "pastel background",
+    "2d cutout",
+    "flat design",
+    "isolated on white",
+    "broken text",
+    "garbled text",
+    "synthetic text",
 )
 
 THIRD_PARTY_WATERMARK_TERMS = {
@@ -224,10 +257,14 @@ def is_clean_inanimate_hit(hit: Dict[str, Any]) -> bool:
         return False
     if any(phrase in combined for phrase in OFF_TOPIC_PHRASES):
         return False
+    if any(phrase in combined for phrase in ARTIFACT_AND_CUTOUT_PHRASES):
+        return False
     tokens = set(re.findall(r"[a-z]+", combined))
     if tokens & HUMAN_BLOCKLIST:
         return False
     if tokens & OFF_TOPIC_STOCK_BLOCKLIST:
+        return False
+    if tokens & ARTIFACT_AND_CUTOUT_TERMS:
         return False
     return True
 

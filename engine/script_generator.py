@@ -493,7 +493,7 @@ Return JSON only:
 - Episode label: "{series_badge}" (include this exact episode tag cleanly in the title).
 - FIRST 1.5-3 SECONDS PATTERN INTERRUPT: Open IMMEDIATELY with a high-tension Curiosity Gap, astonishing number, or provocative question. STRICTLY BAN generic intros ("Welcome back", "Today we will talk about", "In this video", "Let's dive in", or local equivalents).
 - VISUAL PACING: Write 14-18 concise scenes so visuals cut every 2-4 seconds (never repeat the same shot). Scene 1's visual_prompt MUST depict ONE single dominant, uncluttered ancient relic or monument with dramatic lighting (clean Shorts cover).
-- FINAL 3-5 SECONDS CTA & CURIOSITY: End the final scene with a strong, curiosity-driven CTA + tease for Part {next_ep}/5 that makes viewers stay, comment, and anticipate the next episode (connecting naturally back toward Scene 1).
+- FINAL 3-5 SECONDS VIRAL CLOSER & CTA: End the final scene with an unanswered high-curiosity twist teasing Part {next_ep}/5 + a natural, non-spammy CTA (e.g., asking viewers what they think caused the anomaly and inviting them to catch Part {next_ep}/5 before it vanishes from the feed), bridging smoothly back toward Scene 1.
 - STRICTLY BAN generic phrases like "like and subscribe", "smash the like button", or "follow for more"."""
 
         length_guidance = (
