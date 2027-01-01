@@ -9300,50 +9300,225 @@
       "youtube_video_id": "oPsfNQpjR8U",
       "facebook_video_id": "29759986213623159",
       "recorded_at": "2027-01-01T07:57:47.566119+00:00"
+    },
+    {
+      "language": "ja",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 2,500-Year-Old Anomalous High-Frequency Resonance of the Ggantija Temples",
+      "normalized_title": "現代の音響兵器が敗北 2500年前のジャガンティーヤ神殿に潜む 禁断の共鳴 第4話 全5回",
+      "title": "現代の音響兵器が敗北？2500年前のジャガンティーヤ神殿に潜む「禁断の共鳴」 第4話/全5回",
+      "description": "なぜ古代人はこの神殿で特定の周波数を増幅させたのか？現代の物理学を凌駕する石造建築の秘密に迫る。第4話では、神殿内部で観測される異常な音響現象の正体を解明します。\n\nこの古代の共鳴装置が何のために存在したのか、あなたは歴史の真実をどう考えますか？コメント欄で考察を聞かせてください。\n\n#古代遺跡 #オーパーツ #ジャガンティーヤ #未解決事件 #歴史の謎",
+      "description_signature": "08ea433d287a96e7",
+      "hashtags": [
+        "#古代遺跡",
+        "#オーパーツ",
+        "#ジャガンティーヤ",
+        "#未解決事件",
+        "#歴史の謎"
+      ],
+      "script_hash": "3282d4e31712a1c5b0dc5cf4de952a8b67e7d40f188a6aab6f1414114cf4cf8b",
+      "series_id": "ja_20261231_0009",
+      "episode_num": 4,
+      "publish_date_bdt": "2027-01-02",
+      "publish_at_utc": "2027-01-01T23:30:00+00:00",
+      "youtube_video_id": "hW0hj1M0r80",
+      "facebook_video_id": "1549387740584677",
+      "recorded_at": "2027-01-01T19:18:10.006621+00:00"
+    },
+    {
+      "language": "ko",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 2,500-Year-Old Anomalous High-Frequency Resonance of the Ggantija Temples",
+      "normalized_title": "현대 음향학도 풀지 못한 간티야 신전의 2 500년 전 공명 현상 4부 5부",
+      "title": "현대 음향학도 풀지 못한 간티야 신전의 2,500년 전 공명 현상 4부/5부",
+      "description": "몰타의 거대 신전 간티야, 이곳은 단순히 돌을 쌓아 만든 유적이 아닙니다. 현대의 정밀 음향 측정 장비로도 설명할 수 없는 특정 주파수의 진동이 2,500년이 지난 지금도 감지되고 있습니다. 도대체 고대인들은 어떤 기술로 돌 내부에 소리를 가둘 수 있었던 걸까요?\n\n현대 공학의 상식을 뛰어넘는 고대 건축의 미스터리를 추적합니다. 거대한 석조 구조물이 어떻게 악기처럼 진동하는지, 그 충격적인 실체를 4부에서 확인하세요. 여러분은 이 신전이 당시 어떤 용도로 쓰였다고 생각하시나요?\n\n#간티야신전 #고대미스터리 #오파츠 #미지의기술 #릴릭아카이브",
+      "description_signature": "63cb1756377868f0",
+      "hashtags": [
+        "#간티야신전",
+        "#고대미스터리",
+        "#오파츠",
+        "#미지의기술",
+        "#릴릭아카이브"
+      ],
+      "script_hash": "9a396bccf587bc323137296e885548470df4e2bfcb5f736601a5af44dac553b3",
+      "series_id": "ko_20261231_0012",
+      "episode_num": 4,
+      "publish_date_bdt": "2027-01-02",
+      "publish_at_utc": "2027-01-02T00:00:00+00:00",
+      "youtube_video_id": "bbFGU4VXAJ8",
+      "facebook_video_id": "1199183049150144",
+      "recorded_at": "2027-01-01T19:19:31.274858+00:00"
+    },
+    {
+      "language": "de",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 2,500-Year-Old Anomalous High-Frequency Resonance of the Ggantija Temples",
+      "normalized_title": "ggantija tempel antike frequenz technologie teil 3 5",
+      "title": "Ggantija-Tempel: Antike Frequenz-Technologie? Teil 3/5",
+      "description": "Was wäre, wenn antike Baumeister präzisere Akustik-Frequenzen nutzten als modernste Tonstudios? Die Megalithen der Ggantija-Tempel auf Malta erzeugen unerklärliche Resonanzen im Gigahertz-Bereich, die das menschliche Bewusstsein manipulieren konnten. Verborgene Hohlräume in den tonnenschweren Kalksteinblöcken wirken wie perfekte akustische Resonatoren.\n\nErlebe die ungelösten Rätsel der verbotenen Archäologie und entdecke die Spuren einer vergessenen Hochkultur. Diskutiere in den Kommentaren und verpasse nicht Teil 4/5.\n\n#Ggantija #VerboteneArchäologie #Megalithen #AntikeRätsel #Archäologie",
+      "description_signature": "391c02e9b0aa071b",
+      "hashtags": [
+        "#Ggantija",
+        "#VerboteneArchäologie",
+        "#Megalithen",
+        "#AntikeRätsel",
+        "#Archäologie"
+      ],
+      "script_hash": "3034d3c39149dc711a2d77d6080cde66ae2e405b737578c951ae467578b329ac",
+      "series_id": "de_20261231_1904",
+      "episode_num": 3,
+      "publish_date_bdt": "2027-01-02",
+      "publish_at_utc": "2027-01-02T08:00:00+00:00",
+      "youtube_video_id": "FQjEabQb2Cg",
+      "facebook_video_id": "1887130552309566",
+      "recorded_at": "2027-01-01T19:20:38.257401+00:00"
+    },
+    {
+      "language": "fr",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 2,500-Year-Old Anomalous High-Frequency Resonance of the Ggantija Temples",
+      "normalized_title": "ggantija nos labos acoustiques impuissants partie 5 5",
+      "title": "Ggantija : Nos labos acoustiques impuissants ? Partie 5/5",
+      "description": "À Malte, sur l'île de Gozo, les temples mégalithiques de Ggantija cachent une anomalie sonore vieille de 2 500 ans : certaines hautes fréquences y résonnent avec une précision que nos chambres acoustiques modernes peinent encore à reproduire.\n\nComment des bâtisseurs antiques ont-ils taillé et assemblé des blocs de calcaire de cinquante tonnes pour transformer ce sanctuaire en véritable amplificateur naturel ? Plongez dans ce dernier volet de la série avant de remonter à l'origine du mystère.\n\n#Ggantija #ArchéologieInterdite #MystèresDeMalte #RésonanceAntique #CivilisationsPerdues",
+      "description_signature": "4356b9a82727d04a",
+      "hashtags": [
+        "#Ggantija",
+        "#ArchéologieInterdite",
+        "#MystèresDeMalte",
+        "#RésonanceAntique",
+        "#CivilisationsPerdues"
+      ],
+      "script_hash": "e9659af99c26d2cee496ced4f793ae48face54862f5b20b9c3d2025f6f1f02eb",
+      "series_id": "fr_20261230_1905",
+      "episode_num": 5,
+      "publish_date_bdt": "2027-01-02",
+      "publish_at_utc": "2027-01-02T08:30:00+00:00",
+      "youtube_video_id": "IziO9E6jxIo",
+      "facebook_video_id": "2635922143548566",
+      "recorded_at": "2027-01-01T19:21:33.216111+00:00"
+    },
+    {
+      "language": "pt",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 2,500-Year-Old Anomalous High-Frequency Resonance of the Ggantija Temples",
+      "normalized_title": "templo de ggantija exige engenharia acústica atual parte 3 5",
+      "title": "Templo de Ggantija Exige Engenharia Acústica Atual? Parte 3/5",
+      "description": "Como estruturas megalíticas de 2.500 anos atrás conseguem amplificar frequências sonoras com uma precisão que desafia a engenharia acústica moderna? Mergulhe nos mistérios mais profundos da arqueologia proibida e descubra as anomalias esquecidas pelo tempo.\n\nDeixe sua opinião nos comentários e não perca a Parte 4 desta jornada fascinante pelos segredos do mundo antigo.\n\n#Ggantija #ArqueologiaProibida #MestresAntigos #Ressonancia #RelicArchive",
+      "description_signature": "563bdd0e0de173e3",
+      "hashtags": [
+        "#Ggantija",
+        "#ArqueologiaProibida",
+        "#MestresAntigos",
+        "#Ressonancia",
+        "#RelicArchive"
+      ],
+      "script_hash": "b1a3f6936d4365ce92f152cccd3ee2a6d8a2a06b95705b4f6dd66ab902efb29c",
+      "series_id": "pt_20261231_1907",
+      "episode_num": 3,
+      "publish_date_bdt": "2027-01-02",
+      "publish_at_utc": "2027-01-02T12:30:00+00:00",
+      "youtube_video_id": "UxAfMKwzs-Y",
+      "facebook_video_id": "1511447617854680",
+      "recorded_at": "2027-01-01T19:22:46.091421+00:00"
+    },
+    {
+      "language": "en",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 2,500-Year-Old Anomalous High-Frequency Resonance of the Ggantija Temples",
+      "normalized_title": "ggantija s sonic secrets ancient tech or ritual part 3 5",
+      "title": "Ggantija’s Sonic Secrets: Ancient Tech or Ritual? Part 3/5",
+      "description": "Could the megalithic stones of Ggantija be more than just ruins? We analyze the high-frequency resonance anomalies that baffle modern acoustic engineers and challenge our understanding of ancient architectural purpose. Are these chambers designed for sound manipulation?\n\nJoin us as we peel back the layers of this 2,500-year-old mystery. If these temples were built for precision resonance, what was the intended output? Share your theories in the comments and prepare for Part 4/5.\n\n#AncientTech #Ggantija #AcousticArchaeology #ForbiddenHistory #RelicArchive",
+      "description_signature": "3765fa7344660b20",
+      "hashtags": [
+        "#AncientTech",
+        "#Ggantija",
+        "#AcousticArchaeology",
+        "#ForbiddenHistory",
+        "#RelicArchive"
+      ],
+      "script_hash": "37f9bd2c25664aa80168a7071f59d505efbca3e2e44dfe93ed260f1cd971e538",
+      "series_id": "en_20261231_1904",
+      "episode_num": 3,
+      "publish_date_bdt": "2027-01-02",
+      "publish_at_utc": "2027-01-02T14:00:00+00:00",
+      "youtube_video_id": "FfGOPCJqIYg",
+      "facebook_video_id": "2299207730657087",
+      "recorded_at": "2027-01-01T19:23:51.018691+00:00"
+    },
+    {
+      "language": "es",
+      "slot_type": "short_1",
+      "format_type": "short",
+      "topic": "The 2,500-Year-Old Anomalous High-Frequency Resonance of the Ggantija Temples",
+      "normalized_title": "cámara sónica en malta el misterio de ggantija parte 4 5",
+      "title": "¿Cámara sónica en Malta? El misterio de Ggantija Parte 4/5",
+      "description": "Exploramos la inquietante ingeniería acústica de Ggantija. ¿Es posible que estas estructuras de 5,000 años fueran diseñadas para manipular frecuencias sonoras con una precisión que desafía nuestra arquitectura moderna? Analizamos los patrones de resonancia que la ciencia aún no logra explicar.\n\n¿Estamos ante una tecnología perdida que superaba nuestras capacidades actuales? Analizamos las cámaras y los ángulos imposibles que sugieren un conocimiento avanzado de la física del sonido en la antigüedad.\n\n#Ggantija #MisteriosArqueologicos #TecnologiaAntigua #Resonancia #RelicArchiveEspañol",
+      "description_signature": "d3de133c277bf045",
+      "hashtags": [
+        "#Ggantija",
+        "#MisteriosArqueologicos",
+        "#TecnologiaAntigua",
+        "#Resonancia",
+        "#RelicArchiveEspañol"
+      ],
+      "script_hash": "4c57cd3d807b8af4987392307558447c8de2b14e5277a81d6b1c391ab248654d",
+      "series_id": "es_20261231_0004",
+      "episode_num": 4,
+      "publish_date_bdt": "2027-01-02",
+      "publish_at_utc": "2027-01-02T14:30:00+00:00",
+      "youtube_video_id": "vjtl4-pHCkY",
+      "facebook_video_id": "1088693434272709",
+      "recorded_at": "2027-01-01T19:24:51.480585+00:00"
     }
   ],
   "series_state": {
     "fr": {
       "series_id": "fr_20261230_1905",
-      "episode": 4,
+      "episode": 5,
       "theme": "The 1,500-Year-Old Complex Acoustic Echo Chamber of Malta's Ħal Saflieni Hypogeum Oracle Room",
-      "updated_at": "2027-01-01T00:24:50.000054+00:00"
+      "updated_at": "2027-01-01T19:21:33.216121+00:00"
     },
     "es": {
       "series_id": "es_20261231_0004",
-      "episode": 3,
+      "episode": 4,
       "theme": "The 2,800-Year-Old Anomalous 'Magnetic' Gold-Inlaid Bronze of the Urartian Kingdom",
-      "updated_at": "2027-01-01T00:28:03.447100+00:00"
+      "updated_at": "2027-01-01T19:24:51.480595+00:00"
     },
     "pt": {
       "series_id": "pt_20261231_1907",
-      "episode": 2,
+      "episode": 3,
       "theme": "The 8,000-Year-Old Mirror-Polished Obsidian Mirrors of Çatalhöyük",
-      "updated_at": "2027-01-01T00:26:03.339564+00:00"
+      "updated_at": "2027-01-01T19:22:46.091430+00:00"
     },
     "en": {
       "series_id": "en_20261231_1904",
-      "episode": 2,
+      "episode": 3,
       "theme": "The 8,000-Year-Old Mirror-Polished Obsidian Mirrors of Çatalhöyük",
-      "updated_at": "2027-01-01T00:27:00.589468+00:00"
+      "updated_at": "2027-01-01T19:23:51.018699+00:00"
     },
     "ja": {
       "series_id": "ja_20261231_0009",
-      "episode": 3,
+      "episode": 4,
       "theme": "The 2,800-Year-Old Anomalous 'Magnetic' Gold-Inlaid Bronze of the Urartian Kingdom",
-      "updated_at": "2027-01-01T00:21:35.660081+00:00"
+      "updated_at": "2027-01-01T19:18:10.006632+00:00"
     },
     "ko": {
       "series_id": "ko_20261231_0012",
-      "episode": 3,
+      "episode": 4,
       "theme": "The 2,800-Year-Old Anomalous 'Magnetic' Gold-Inlaid Bronze of the Urartian Kingdom",
-      "updated_at": "2027-01-01T00:22:33.367435+00:00"
+      "updated_at": "2027-01-01T19:19:31.274868+00:00"
     },
     "de": {
       "series_id": "de_20261231_1904",
-      "episode": 2,
+      "episode": 3,
       "theme": "The 8,000-Year-Old Mirror-Polished Obsidian Mirrors of Çatalhöyük",
-      "updated_at": "2027-01-01T00:23:48.454511+00:00"
+      "updated_at": "2027-01-01T19:20:38.257412+00:00"
     }
   }
 }

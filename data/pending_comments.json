@@ -34,5 +34,68 @@
     "publish_at_utc": "2027-01-02T01:00:00+00:00",
     "comment_text": "¿Crees que el cristal de Nimrud era una lente lupa para artesanos o parte de un antiguo telescopio asirio para observar a Júpiter?",
     "retry_count": 0
+  },
+  {
+    "id": "e036f39e6794",
+    "platform": "facebook",
+    "lang": "ja",
+    "video_id": "1549387740584677",
+    "publish_at_utc": "2027-01-01T23:30:00+00:00",
+    "comment_text": "神殿の壁面構造が特定の音波を集中させる設計だとしたら、当時の人々はそこでどんな儀式、あるいは「通信」を行っていたのでしょうか？皆さんの推論をぜひ聞かせてください。",
+    "retry_count": 0
+  },
+  {
+    "id": "b6bcc49bf593",
+    "platform": "facebook",
+    "lang": "ko",
+    "video_id": "1199183049150144",
+    "publish_at_utc": "2027-01-02T00:00:00+00:00",
+    "comment_text": "간티야 신전의 돌들이 특정 주파수를 발생시키는 이유가 단순한 지질학적 특성일까요, 아니면 정교하게 계산된 건축적 설계의 산물일까요? 여러분의 의견을 들려주세요.",
+    "retry_count": 0
+  },
+  {
+    "id": "a061cdbbec04",
+    "platform": "facebook",
+    "lang": "de",
+    "video_id": "1887130552309566",
+    "publish_at_utc": "2027-01-02T08:00:00+00:00",
+    "comment_text": "Glaubst du, diese präzisen Resonanzkammern waren für rituelle Trancen oder antike Kommunikation gedacht?",
+    "retry_count": 0
+  },
+  {
+    "id": "35c9fbe4681c",
+    "platform": "facebook",
+    "lang": "fr",
+    "video_id": "2635922143548566",
+    "publish_at_utc": "2027-01-02T08:30:00+00:00",
+    "comment_text": "Selon vous, cette résonance à haute fréquence mesurée à Ggantija était-elle un hasard géologique ou une architecture acoustique voulue il y a 2 500 ans ?",
+    "retry_count": 0
+  },
+  {
+    "id": "65d1fae12d95",
+    "platform": "facebook",
+    "lang": "pt",
+    "video_id": "1511447617854680",
+    "publish_at_utc": "2027-01-02T12:30:00+00:00",
+    "comment_text": "Você acha que essa ressonância milenar era usada para rituais de transe ou para comunicação subterrânea? Conte para nós!",
+    "retry_count": 0
+  },
+  {
+    "id": "fdbc493261cb",
+    "platform": "facebook",
+    "lang": "en",
+    "video_id": "2299207730657087",
+    "publish_at_utc": "2027-01-02T14:00:00+00:00",
+    "comment_text": "Do you believe the specific limestone composition at Ggantija was chosen intentionally for its acoustic properties, or is this just a coincidental structural byproduct?",
+    "retry_count": 0
+  },
+  {
+    "id": "acb65e8c725b",
+    "platform": "facebook",
+    "lang": "es",
+    "video_id": "1088693434272709",
+    "publish_at_utc": "2027-01-02T14:30:00+00:00",
+    "comment_text": "¿Podría la disposición de los bloques de piedra en Ggantija actuar como una caja de resonancia diseñada intencionalmente? ¿Qué frecuencia crees que buscaban alcanzar?",
+    "retry_count": 0
   }
 ]
