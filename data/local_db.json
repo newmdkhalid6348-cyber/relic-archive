@@ -1195,6 +1195,13 @@
       "format_type": "short",
       "region": "auto",
       "created_at": "2026-12-31T19:04:48.897930+00:00"
+    },
+    {
+      "topic": "The 1,800-Year-Old Mysterious Optical Properties of Roman Mold-Blown Faceted Flasks",
+      "normalized_topic": "the 1 800 year old mysterious optical properties of roman mold blown faceted flasks",
+      "format_type": "short",
+      "region": "auto",
+      "created_at": "2027-01-01T00:03:45.960135+00:00"
     }
   ],
   "videos": [
@@ -7149,6 +7156,118 @@
       "facebook_video_id": "1515383380556716",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2027-01-01T14:30:00+00:00"
+    },
+    {
+      "id": "88c64e10-0e63-4193-a772-fd65c3ce36f9",
+      "created_at": "2027-01-01T00:21:35.667227+00:00",
+      "run_id": "20270101_0003_1d9779",
+      "topic": "The 1,800-Year-Old Mysterious Optical Properties of Roman Mold-Blown Faceted Flasks",
+      "language": "ja",
+      "format_type": "short",
+      "title": "もし現代の光学ガラスでも再現不能なら？1800年前のローマ多面体ガラス瓶の謎 第3話/全5回",
+      "duration_seconds": 49.73,
+      "youtube_video_id": "iDJnojGdOqY",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2027-01-01T04:30:00+00:00",
+      "facebook_video_id": "2491517001589240",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2027-01-01T04:30:00+00:00"
+    },
+    {
+      "id": "5f136f86-e519-4d53-93f7-394410482e6e",
+      "created_at": "2027-01-01T00:22:33.374626+00:00",
+      "run_id": "20270101_0003_1d9779",
+      "topic": "The 1,800-Year-Old Mysterious Optical Properties of Roman Mold-Blown Faceted Flasks",
+      "language": "ko",
+      "format_type": "short",
+      "title": "현대 광학 렌즈도 재현 못 하는 1,800년 전 로마 유리병의 비밀 3부/5부",
+      "duration_seconds": 30.41,
+      "youtube_video_id": "XOmaKzDbRMY",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2027-01-01T05:00:00+00:00",
+      "facebook_video_id": "1824512468851915",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2027-01-01T05:00:00+00:00"
+    },
+    {
+      "id": "8cdd4ced-562a-4c11-b234-1c9d954f370b",
+      "created_at": "2027-01-01T00:23:48.461429+00:00",
+      "run_id": "20270101_0003_1d9779",
+      "topic": "The 1,800-Year-Old Mysterious Optical Properties of Roman Mold-Blown Faceted Flasks",
+      "language": "de",
+      "format_type": "short",
+      "title": "Römische Optik-Wunder: Antike Lasertechnik? Teil 2/5",
+      "duration_seconds": 53.47,
+      "youtube_video_id": "jwVo0nwIiG0",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2027-01-01T13:00:00+00:00",
+      "facebook_video_id": "1201824959007619",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2027-01-01T13:00:00+00:00"
+    },
+    {
+      "id": "8be60d86-4aa1-4c9a-9b25-7cfc4ad79a2f",
+      "created_at": "2027-01-01T00:24:50.007033+00:00",
+      "run_id": "20270101_0003_1d9779",
+      "topic": "The 1,800-Year-Old Mysterious Optical Properties of Roman Mold-Blown Faceted Flasks",
+      "language": "fr",
+      "format_type": "short",
+      "title": "Verre romain : Une optique impossible ? Partie 4/5",
+      "duration_seconds": 77.9,
+      "youtube_video_id": "Xds44330vBw",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2027-01-01T13:30:00+00:00",
+      "facebook_video_id": "1685470693359702",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2027-01-01T13:30:00+00:00"
+    },
+    {
+      "id": "1d8500bc-a96d-4247-a136-0eb2a699f862",
+      "created_at": "2027-01-01T00:26:03.346728+00:00",
+      "run_id": "20270101_0003_1d9779",
+      "topic": "The 1,800-Year-Old Mysterious Optical Properties of Roman Mold-Blown Faceted Flasks",
+      "language": "pt",
+      "format_type": "short",
+      "title": "Ótica Romana Exige Tornos Modernos? Parte 2/5",
+      "duration_seconds": 59.45,
+      "youtube_video_id": "7ePrHiOxH_s",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2027-01-01T17:30:00+00:00",
+      "facebook_video_id": "1218490784195992",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2027-01-01T17:30:00+00:00"
+    },
+    {
+      "id": "99d379eb-eb58-46e5-8196-6aeef8cde188",
+      "created_at": "2027-01-01T00:27:00.596737+00:00",
+      "run_id": "20270101_0003_1d9779",
+      "topic": "The 1,800-Year-Old Mysterious Optical Properties of Roman Mold-Blown Faceted Flasks",
+      "language": "en",
+      "format_type": "short",
+      "title": "Roman Glass Defied Physics? Part 2/5",
+      "duration_seconds": 72.6,
+      "youtube_video_id": "1XDjb8YTbE0",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2027-01-01T19:00:00+00:00",
+      "facebook_video_id": "1767028124801513",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2027-01-01T19:00:00+00:00"
+    },
+    {
+      "id": "a9639f29-3e17-4a97-a9ec-4d9bdafc72a8",
+      "created_at": "2027-01-01T00:28:03.453990+00:00",
+      "run_id": "20270101_0003_1d9779",
+      "topic": "The 1,800-Year-Old Mysterious Optical Properties of Roman Mold-Blown Faceted Flasks",
+      "language": "es",
+      "format_type": "short",
+      "title": "¿Lentes de precisión en Roma? El misterio del vidrio Parte 3/5",
+      "duration_seconds": 46.18,
+      "youtube_video_id": "WfvrEsYR8qk",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2027-01-01T19:30:00+00:00",
+      "facebook_video_id": "1712393660678039",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2027-01-01T19:30:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -9760,7 +9879,11 @@
     "pixabay:52358",
     "pixabay:6203278",
     "pixabay:2116019",
-    "pixabay:5262477"
+    "pixabay:5262477",
+    "pixabay:8342939",
+    "pixabay:265490",
+    "pixabay:854766",
+    "pixabay:2743142"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -11147,6 +11270,14 @@
       "message": "Started 20261231_1902_7fcadb: The 8,000-Year-Old Mirror-Polished Obsidian Mirrors of Çatalhöyük (short_1/short/all)",
       "metadata": {},
       "created_at": "2026-12-31T19:04:48.902849+00:00"
+    },
+    {
+      "run_id": "20270101_0003_1d9779",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20270101_0003_1d9779: The 1,800-Year-Old Mysterious Optical Properties of Roman Mold-Blown Faceted Flasks (short_2/short/all)",
+      "metadata": {},
+      "created_at": "2027-01-01T00:03:45.966336+00:00"
     }
   ],
   "commented_videos": {
@@ -11383,6 +11514,6 @@
     "facebook:1860075942791196": "2026-12-31T19:32:51.045844+00:00",
     "facebook:1532972458776110": "2026-12-31T23:02:44.672437+00:00",
     "facebook:3795870474127376": "2026-12-31T23:32:44.740568+00:00",
-    "facebook:3272113479649985": "2027-01-01T00:02:45.894473+00:00"
+    "facebook:3272113479649985": "2027-01-01T00:03:02.821493+00:00"
   }
 }

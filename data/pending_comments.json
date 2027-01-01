@@ -61,5 +61,68 @@
     "publish_at_utc": "2027-01-01T14:30:00+00:00",
     "comment_text": "¿Crees que usaron un abrasivo secreto o que existió un torno mecánico en el Neolítico?",
     "retry_count": 0
+  },
+  {
+    "id": "7885edac1569",
+    "platform": "facebook",
+    "lang": "ja",
+    "video_id": "2491517001589240",
+    "publish_at_utc": "2027-01-01T04:30:00+00:00",
+    "comment_text": "現代の高度なレーザー計測でも完全に一致しないこのファセットの角度、あなたはこの精密さが偶然の産物だと思いますか？それとも失われた別の技術が存在したのでしょうか？",
+    "retry_count": 0
+  },
+  {
+    "id": "583ffeccc8b8",
+    "platform": "facebook",
+    "lang": "ko",
+    "video_id": "1824512468851915",
+    "publish_at_utc": "2027-01-01T05:00:00+00:00",
+    "comment_text": "현대 레이저 절단 기술 없이 1,800년 전 로마 장인들은 어떻게 이 완벽한 각면을 구현했을까요? 여러분의 생각을 들려주세요.",
+    "retry_count": 0
+  },
+  {
+    "id": "f654f7425cde",
+    "platform": "facebook",
+    "lang": "de",
+    "video_id": "1201824959007619",
+    "publish_at_utc": "2027-01-01T13:00:00+00:00",
+    "comment_text": "Glaubst du, die Römer hatten bereits vergessenes Wissen über Lichtbrechung, oder ist das perfekter Zufall?",
+    "retry_count": 0
+  },
+  {
+    "id": "9a4718186585",
+    "platform": "facebook",
+    "lang": "fr",
+    "video_id": "1685470693359702",
+    "publish_at_utc": "2027-01-01T13:30:00+00:00",
+    "comment_text": "Si les Romains utilisaient des tours de précision pour tailler ces facettes, pourquoi aucune trace de ces outils n'a été retrouvée ? Qu'en pensez-vous ?",
+    "retry_count": 0
+  },
+  {
+    "id": "a278b33f714a",
+    "platform": "facebook",
+    "lang": "pt",
+    "video_id": "1218490784195992",
+    "publish_at_utc": "2027-01-01T17:30:00+00:00",
+    "comment_text": "Você acredita que os romanos possuíam tornos de alta precisão ou era apenas um domínio manual que perdemos hoje? Comente sua teoria sobre esses moldes!",
+    "retry_count": 0
+  },
+  {
+    "id": "258dc5254864",
+    "platform": "facebook",
+    "lang": "en",
+    "video_id": "1767028124801513",
+    "publish_at_utc": "2027-01-01T19:00:00+00:00",
+    "comment_text": "How did Roman artisans achieve such uniform light refraction without computerized laser molds? Leave your theory below!",
+    "retry_count": 0
+  },
+  {
+    "id": "fb2000856af2",
+    "platform": "facebook",
+    "lang": "es",
+    "video_id": "1712393660678039",
+    "publish_at_utc": "2027-01-01T19:30:00+00:00",
+    "comment_text": "¿Cómo crees que lograron esa simetría perfecta en el vidrio hace 1800 años sin tornos computarizados? ¿Conocimiento perdido o tecnología avanzada?",
+    "retry_count": 0
   }
 ]

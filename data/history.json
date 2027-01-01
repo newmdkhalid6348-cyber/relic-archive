@@ -8950,50 +8950,225 @@
       "youtube_video_id": "v7G5AWwMqqE",
       "facebook_video_id": "1515383380556716",
       "recorded_at": "2026-12-31T19:20:03.449721+00:00"
+    },
+    {
+      "language": "ja",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The 1,800-Year-Old Mysterious Optical Properties of Roman Mold-Blown Faceted Flasks",
+      "normalized_title": "もし現代の光学ガラスでも再現不能なら 1800年前のローマ多面体ガラス瓶の謎 第3話 全5回",
+      "title": "もし現代の光学ガラスでも再現不能なら？1800年前のローマ多面体ガラス瓶の謎 第3話/全5回",
+      "description": "古代ローマ帝国の遺跡から出土した、現代の金型成形をも凌駕する多面体ガラス瓶。なぜ1800年も前の職人が、光を完全に屈折させる精密な幾何学模様を造り出せたのか。失われた超古代の光学技術の真相に迫ります。\n\n#レリックアーカイブ #古代ローマ #オーパーツ #失われた技術 #超古代文明",
+      "description_signature": "a355e6cf13ec8f65",
+      "hashtags": [
+        "#レリックアーカイブ",
+        "#古代ローマ",
+        "#オーパーツ",
+        "#失われた技術",
+        "#超古代文明"
+      ],
+      "script_hash": "b5b9b2815e7851355cb330596e76ac8b0e377d1fcbcb71110ea79a4cfbafbe18",
+      "series_id": "ja_20261231_0009",
+      "episode_num": 3,
+      "publish_date_bdt": "2027-01-01",
+      "publish_at_utc": "2027-01-01T04:30:00+00:00",
+      "youtube_video_id": "iDJnojGdOqY",
+      "facebook_video_id": "2491517001589240",
+      "recorded_at": "2027-01-01T00:21:35.660070+00:00"
+    },
+    {
+      "language": "ko",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The 1,800-Year-Old Mysterious Optical Properties of Roman Mold-Blown Faceted Flasks",
+      "normalized_title": "현대 광학 렌즈도 재현 못 하는 1 800년 전 로마 유리병의 비밀 3부 5부",
+      "title": "현대 광학 렌즈도 재현 못 하는 1,800년 전 로마 유리병의 비밀 3부/5부",
+      "description": "현대 정밀 공학으로도 완벽히 구현하기 힘든 1,800년 전 로마 몰드 성형 유리 플라스크의 놀라운 광학적 특성과 숨겨진 고대 기술의 진실을 파헤칩니다.\n\n유물 속에 숨겨진 고대 과학의 수수께끼를 추적하는 5부작 시리즈 중 제3부입니다. 다음 이야기가 궁금하시다면 댓글로 의견을 남겨주세요!\n\n#로마유리 #고대기술 #오수수께끼 #유물아카이브 #광학미스터리",
+      "description_signature": "710f60a6d2d28240",
+      "hashtags": [
+        "#로마유리",
+        "#고대기술",
+        "#오수수께끼",
+        "#유물아카이브",
+        "#광학미스터리"
+      ],
+      "script_hash": "a9bac9bd71610e5cf3cf32b19804f58f5540e1dfca4dd412b9ff8711fff71210",
+      "series_id": "ko_20261231_0012",
+      "episode_num": 3,
+      "publish_date_bdt": "2027-01-01",
+      "publish_at_utc": "2027-01-01T05:00:00+00:00",
+      "youtube_video_id": "XOmaKzDbRMY",
+      "facebook_video_id": "1824512468851915",
+      "recorded_at": "2027-01-01T00:22:33.367420+00:00"
+    },
+    {
+      "language": "de",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The 1,800-Year-Old Mysterious Optical Properties of Roman Mold-Blown Faceted Flasks",
+      "normalized_title": "römische optik wunder antike lasertechnik teil 2 5",
+      "title": "Römische Optik-Wunder: Antike Lasertechnik? Teil 2/5",
+      "description": "Wie schafften es Römische Glasbläser vor 1.800 Jahren, perfekte optische Linsen in facettierte Fläschchen zu schleifen, die moderne Laseroptik vor ein ungelöstes Rätsel stellen? Entdecke das verborgene Geheimnis verlorener Hochtechnologie in unserem exklusiven Archiv.\n\n#RömischesGlas #VerloreneTechnologie #AntikeGeheimnisse #ArchäologieRätsel #RelicArchive",
+      "description_signature": "ad055513d10bd3f9",
+      "hashtags": [
+        "#RömischesGlas",
+        "#VerloreneTechnologie",
+        "#AntikeGeheimnisse",
+        "#ArchäologieRätsel",
+        "#RelicArchive"
+      ],
+      "script_hash": "08b288ca2845705f2b5fde83ba25402016641eeecf8fe3c28e351bd1584131ff",
+      "series_id": "de_20261231_1904",
+      "episode_num": 2,
+      "publish_date_bdt": "2027-01-01",
+      "publish_at_utc": "2027-01-01T13:00:00+00:00",
+      "youtube_video_id": "jwVo0nwIiG0",
+      "facebook_video_id": "1201824959007619",
+      "recorded_at": "2027-01-01T00:23:48.454499+00:00"
+    },
+    {
+      "language": "fr",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The 1,800-Year-Old Mysterious Optical Properties of Roman Mold-Blown Faceted Flasks",
+      "normalized_title": "verre romain une optique impossible partie 4 5",
+      "title": "Verre romain : Une optique impossible ? Partie 4/5",
+      "description": "Comment des artisans romains ont-ils pu concevoir des flacons aux propriétés optiques si avancées il y a 1 800 ans ? Nous analysons ici la précision géométrique de ces facettes qui semblent défier les techniques de soufflage classiques de l'époque.\n\nCette analyse technique pose une question fascinante : nos outils modernes sont-ils réellement supérieurs à la maîtrise oubliée de cette civilisation antique ? Explorez avec nous les secrets de cette verrerie qui continue de stupéfier les archéologues contemporains.\n\n#ArchéologieInterdite #VerreRomain #TechnologieAntique #RelicArchive #MystèresHist",
+      "description_signature": "747647663c168059",
+      "hashtags": [
+        "#ArchéologieInterdite",
+        "#VerreRomain",
+        "#TechnologieAntique",
+        "#RelicArchive",
+        "#MystèresHistoriques"
+      ],
+      "script_hash": "cde5b9ace20c300ff41061b7baa12c626dca529475d7b2f5eab7301fc14ba9cd",
+      "series_id": "fr_20261230_1905",
+      "episode_num": 4,
+      "publish_date_bdt": "2027-01-01",
+      "publish_at_utc": "2027-01-01T13:30:00+00:00",
+      "youtube_video_id": "Xds44330vBw",
+      "facebook_video_id": "1685470693359702",
+      "recorded_at": "2027-01-01T00:24:50.000043+00:00"
+    },
+    {
+      "language": "pt",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The 1,800-Year-Old Mysterious Optical Properties of Roman Mold-Blown Faceted Flasks",
+      "normalized_title": "ótica romana exige tornos modernos parte 2 5",
+      "title": "Ótica Romana Exige Tornos Modernos? Parte 2/5",
+      "description": "Como os romanos criaram vidros com propriedades óticas que desafiam a física da época? Descubra o mistério dos frascos facetados que parecem lapidados por lasers modernos.\n\n#ArqueologiaProibida #TecnologiaAntiga #RomaAntiga #MistériosDaHistória #VidroRomano",
+      "description_signature": "5f0bafedf44caf2a",
+      "hashtags": [
+        "#ArqueologiaProibida",
+        "#TecnologiaAntiga",
+        "#RomaAntiga",
+        "#MistériosDaHistória",
+        "#VidroRomano"
+      ],
+      "script_hash": "55e04180f6b47ebb460e0eada47249ebf12bda7f1528e75aeb27617046358322",
+      "series_id": "pt_20261231_1907",
+      "episode_num": 2,
+      "publish_date_bdt": "2027-01-01",
+      "publish_at_utc": "2027-01-01T17:30:00+00:00",
+      "youtube_video_id": "7ePrHiOxH_s",
+      "facebook_video_id": "1218490784195992",
+      "recorded_at": "2027-01-01T00:26:03.339552+00:00"
+    },
+    {
+      "language": "en",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The 1,800-Year-Old Mysterious Optical Properties of Roman Mold-Blown Faceted Flasks",
+      "normalized_title": "roman glass defied physics part 2 5",
+      "title": "Roman Glass Defied Physics? Part 2/5",
+      "description": "Could ancient Roman glassblowers manipulate light better than modern fiber optics? Uncovering the baffling engineering secrets inside 1,800-year-old faceted glass flasks that distort images with impossible precision. Discover the forgotten optical tech buried in antiquity.\n\n#RomanGlass #ForbiddenHistory #AncientTechnology #LostCivilization #RelicArchive",
+      "description_signature": "3a508426fb88a23c",
+      "hashtags": [
+        "#RomanGlass",
+        "#ForbiddenHistory",
+        "#AncientTechnology",
+        "#LostCivilization",
+        "#RelicArchive"
+      ],
+      "script_hash": "22ab62c73eda9f4e73b8c26580032b86f1f373efd919db64fb540858a220c15e",
+      "series_id": "en_20261231_1904",
+      "episode_num": 2,
+      "publish_date_bdt": "2027-01-02",
+      "publish_at_utc": "2027-01-01T19:00:00+00:00",
+      "youtube_video_id": "1XDjb8YTbE0",
+      "facebook_video_id": "1767028124801513",
+      "recorded_at": "2027-01-01T00:27:00.589456+00:00"
+    },
+    {
+      "language": "es",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The 1,800-Year-Old Mysterious Optical Properties of Roman Mold-Blown Faceted Flasks",
+      "normalized_title": "lentes de precisión en roma el misterio del vidrio parte 3 5",
+      "title": "¿Lentes de precisión en Roma? El misterio del vidrio Parte 3/5",
+      "description": "Exploramos las propiedades ópticas inexplicables de las vasijas romanas talladas. ¿Cómo lograron tal precisión geométrica sin tecnología moderna? Analizamos la física detrás de este enigma arqueológico.\n\n¿Es posible que la tecnología romana fuera más avanzada de lo que los libros admiten? Únete a esta serie sobre artefactos que desafían la línea del tiempo oficial y descubre los secretos mejor guardados de la antigüedad.\n\n#ArqueologiaProhibida #MisteriosRomanos #TecnologiaAncestral #RelicArchive #HistoriaOculta",
+      "description_signature": "7cd55bf848580fe8",
+      "hashtags": [
+        "#ArqueologiaProhibida",
+        "#MisteriosRomanos",
+        "#TecnologiaAncestral",
+        "#RelicArchive",
+        "#HistoriaOculta"
+      ],
+      "script_hash": "12aab7fbfb6377925ba0b52ceb52cf3a691c04b84196f695b9487a0220701595",
+      "series_id": "es_20261231_0004",
+      "episode_num": 3,
+      "publish_date_bdt": "2027-01-02",
+      "publish_at_utc": "2027-01-01T19:30:00+00:00",
+      "youtube_video_id": "WfvrEsYR8qk",
+      "facebook_video_id": "1712393660678039",
+      "recorded_at": "2027-01-01T00:28:03.447088+00:00"
     }
   ],
   "series_state": {
     "fr": {
       "series_id": "fr_20261230_1905",
-      "episode": 3,
+      "episode": 4,
       "theme": "The 1,500-Year-Old Complex Acoustic Echo Chamber of Malta's Ħal Saflieni Hypogeum Oracle Room",
-      "updated_at": "2026-12-31T19:16:52.591222+00:00"
+      "updated_at": "2027-01-01T00:24:50.000054+00:00"
     },
     "es": {
       "series_id": "es_20261231_0004",
-      "episode": 2,
+      "episode": 3,
       "theme": "The 2,800-Year-Old Anomalous 'Magnetic' Gold-Inlaid Bronze of the Urartian Kingdom",
-      "updated_at": "2026-12-31T19:20:03.449729+00:00"
+      "updated_at": "2027-01-01T00:28:03.447100+00:00"
     },
     "pt": {
       "series_id": "pt_20261231_1907",
-      "episode": 1,
+      "episode": 2,
       "theme": "The 8,000-Year-Old Mirror-Polished Obsidian Mirrors of Çatalhöyük",
-      "updated_at": "2026-12-31T19:18:02.147454+00:00"
+      "updated_at": "2027-01-01T00:26:03.339564+00:00"
     },
     "en": {
       "series_id": "en_20261231_1904",
-      "episode": 1,
+      "episode": 2,
       "theme": "The 8,000-Year-Old Mirror-Polished Obsidian Mirrors of Çatalhöyük",
-      "updated_at": "2026-12-31T19:19:07.357191+00:00"
+      "updated_at": "2027-01-01T00:27:00.589468+00:00"
     },
     "ja": {
       "series_id": "ja_20261231_0009",
-      "episode": 2,
+      "episode": 3,
       "theme": "The 2,800-Year-Old Anomalous 'Magnetic' Gold-Inlaid Bronze of the Urartian Kingdom",
-      "updated_at": "2026-12-31T19:13:30.376320+00:00"
+      "updated_at": "2027-01-01T00:21:35.660081+00:00"
     },
     "ko": {
       "series_id": "ko_20261231_0012",
-      "episode": 2,
+      "episode": 3,
       "theme": "The 2,800-Year-Old Anomalous 'Magnetic' Gold-Inlaid Bronze of the Urartian Kingdom",
-      "updated_at": "2026-12-31T19:14:30.557716+00:00"
+      "updated_at": "2027-01-01T00:22:33.367435+00:00"
     },
     "de": {
       "series_id": "de_20261231_1904",
-      "episode": 1,
+      "episode": 2,
       "theme": "The 8,000-Year-Old Mirror-Polished Obsidian Mirrors of Çatalhöyük",
-      "updated_at": "2026-12-31T19:15:41.171960+00:00"
+      "updated_at": "2027-01-01T00:23:48.454511+00:00"
     }
   }
 }
