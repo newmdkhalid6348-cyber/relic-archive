@@ -1,54 +1,5 @@
 [
   {
-    "ts_utc": "2026-12-27T04:38:22.422139+00:00",
-    "language": "pt",
-    "theme": "obsidian_gold_center",
-    "bg_hash": "8c744449fac44b8d",
-    "hook_text": "NUNCA CRIOU FERRUGEM"
-  },
-  {
-    "ts_utc": "2026-12-27T04:38:42.094375+00:00",
-    "language": "ja",
-    "theme": "emerald_bronze_center",
-    "bg_hash": "d66dcecc9fee3bea",
-    "hook_text": "腐食なき鉄の謎"
-  },
-  {
-    "ts_utc": "2026-12-27T04:47:59.877115+00:00",
-    "language": "ko",
-    "theme": "cobalt_myth_center",
-    "bg_hash": "3cc36d36d753d906",
-    "hook_text": "단 한 점도 녹슬지"
-  },
-  {
-    "ts_utc": "2026-12-28T04:17:19.188315+00:00",
-    "language": "en",
-    "theme": "cobalt_myth_center",
-    "bg_hash": "cf833f7ae6cd961f",
-    "hook_text": "BEYOND MODERN SCIENCE"
-  },
-  {
-    "ts_utc": "2026-12-28T04:27:32.619636+00:00",
-    "language": "es",
-    "theme": "crimson_amber_center",
-    "bg_hash": "f52901a94d424c5a",
-    "hook_text": "CRISTAL IMPOSIBLE"
-  },
-  {
-    "ts_utc": "2026-12-28T04:56:40.163992+00:00",
-    "language": "de",
-    "theme": "crimson_amber_center",
-    "bg_hash": "f70e857ae8bb54ad",
-    "hook_text": "UNMÖGLICHES BIEGSAMES GLAS"
-  },
-  {
-    "ts_utc": "2026-12-28T05:05:43.485261+00:00",
-    "language": "fr",
-    "theme": "cobalt_myth_center",
-    "bg_hash": "da8e3d780af1f66c",
-    "hook_text": "VERRE DÉFORMABLE ?"
-  },
-  {
     "ts_utc": "2026-12-28T05:29:19.779081+00:00",
     "language": "pt",
     "theme": "crimson_amber_center",
@@ -208,5 +159,54 @@
     "theme": "cobalt_myth_center",
     "bg_hash": "a98dcd0191a11a98",
     "hook_text": "고대 핵융합의 흔적?"
+  },
+  {
+    "ts_utc": "2027-01-01T04:15:11.644481+00:00",
+    "language": "en",
+    "theme": "obsidian_gold_center",
+    "bg_hash": "6e51e092706e55f1",
+    "hook_text": "ANCIENT LASER PRECISION?"
+  },
+  {
+    "ts_utc": "2027-01-01T04:42:28.210688+00:00",
+    "language": "es",
+    "theme": "crimson_amber_center",
+    "bg_hash": "dd5dede64cdd3e98",
+    "hook_text": "¿PULIDO ÓPTICO ANCESTRAL?"
+  },
+  {
+    "ts_utc": "2027-01-01T05:12:10.313744+00:00",
+    "language": "de",
+    "theme": "cobalt_myth_center",
+    "bg_hash": "703f601f5a9dc780",
+    "hook_text": "OPTISCHES RÄTSEL"
+  },
+  {
+    "ts_utc": "2027-01-01T05:41:54.452562+00:00",
+    "language": "fr",
+    "theme": "emerald_bronze_center",
+    "bg_hash": "fc593878bd385f21",
+    "hook_text": "PRÉCISION NANOMÉTRIQUE"
+  },
+  {
+    "ts_utc": "2027-01-01T06:09:05.128586+00:00",
+    "language": "pt",
+    "theme": "obsidian_gold_center",
+    "bg_hash": "7112dd53eefcdad9",
+    "hook_text": "ÓTICA IMPOSSÍVEL"
+  },
+  {
+    "ts_utc": "2027-01-01T06:37:12.999053+00:00",
+    "language": "ja",
+    "theme": "crimson_amber_center",
+    "bg_hash": "1d98ccbf569918c3",
+    "hook_text": "計算された「禁断の焦点」"
+  },
+  {
+    "ts_utc": "2027-01-01T07:14:01.373172+00:00",
+    "language": "ko",
+    "theme": "emerald_bronze_center",
+    "bg_hash": "ed016203482f05f9",
+    "hook_text": "고대인의 초정밀 돋보기"
   }
 ]

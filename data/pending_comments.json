@@ -88,5 +88,68 @@
     "publish_at_utc": "2027-01-01T19:30:00+00:00",
     "comment_text": "¿Cómo crees que lograron esa simetría perfecta en el vidrio hace 1800 años sin tornos computarizados? ¿Conocimiento perdido o tecnología avanzada?",
     "retry_count": 0
+  },
+  {
+    "id": "109dffe5123e",
+    "platform": "facebook",
+    "lang": "ja",
+    "video_id": "2207805199819582",
+    "publish_at_utc": "2027-01-01T10:30:00+00:00",
+    "comment_text": "現代の非球面レンズ加工には高度な計算プログラムが必須ですが、2700年前にどのような道具を使ってこのカーブを削り出したと思いますか？当時の職人の技術レベルについて、皆さんの考察をぜひ聞かせてください。",
+    "retry_count": 0
+  },
+  {
+    "id": "94a7ddf334ff",
+    "platform": "facebook",
+    "lang": "ko",
+    "video_id": "1532773405396168",
+    "publish_at_utc": "2027-01-01T11:00:00+00:00",
+    "comment_text": "현대의 정밀 연마 기술이 없던 2,700년 전, 수정의 결정 구조를 정확히 파악하여 굴절률을 제어했다는 것은 어떤 의미일까요? 단순히 우연일지, 아니면 우리가 모르는 고도의 광학 지식이 있었던 것인지 여러분의 생각을 들려주세요.",
+    "retry_count": 0
+  },
+  {
+    "id": "5aaa340d72b5",
+    "platform": "facebook",
+    "lang": "de",
+    "video_id": "1165900936234283",
+    "publish_at_utc": "2027-01-01T18:30:00+00:00",
+    "comment_text": "Wenn die Linse von Nimrud tatsächlich Teil eines Teleskops war, wie würde das unser Verständnis der assyrischen Astronomie und ihrer Götter-Mythen verändern?",
+    "retry_count": 0
+  },
+  {
+    "id": "0c0a391bea39",
+    "platform": "facebook",
+    "lang": "fr",
+    "video_id": "2623509394791229",
+    "publish_at_utc": "2027-01-01T19:00:00+00:00",
+    "comment_text": "Selon vous, les artisans assyriens utilisaient-ils une méthode de polissage oubliée ou s'agit-il d'un simple hasard de taille géométrique ?",
+    "retry_count": 0
+  },
+  {
+    "id": "5259ca30c980",
+    "platform": "facebook",
+    "lang": "pt",
+    "video_id": "1496007895349927",
+    "publish_at_utc": "2027-01-01T23:00:00+00:00",
+    "comment_text": "Se a Lente de Nimrud foi polida sem tecnologia moderna, que métodos perdidos os assírios usaram para alcançar tal precisão?",
+    "retry_count": 0
+  },
+  {
+    "id": "73255cc840b9",
+    "platform": "facebook",
+    "lang": "en",
+    "video_id": "1382383347287770",
+    "publish_at_utc": "2027-01-02T00:30:00+00:00",
+    "comment_text": "If the Nimrud lens was truly used for magnification, what specific ancient craft or observation would have justified the immense labor required to hand-grind rock crystal to such a precise focal point?",
+    "retry_count": 0
+  },
+  {
+    "id": "01aa650ee122",
+    "platform": "facebook",
+    "lang": "es",
+    "video_id": "29759986213623159",
+    "publish_at_utc": "2027-01-02T01:00:00+00:00",
+    "comment_text": "¿Crees que el cristal de Nimrud era una lente lupa para artesanos o parte de un antiguo telescopio asirio para observar a Júpiter?",
+    "retry_count": 0
   }
 ]

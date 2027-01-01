@@ -1202,6 +1202,13 @@
       "format_type": "short",
       "region": "auto",
       "created_at": "2027-01-01T00:03:45.960135+00:00"
+    },
+    {
+      "topic": "The 2,700-Year-Old Optical Precision of the Assyrian Nimrud Lens",
+      "normalized_topic": "the 2 700 year old optical precision of the assyrian nimrud lens",
+      "format_type": "deep_dive",
+      "region": "auto",
+      "created_at": "2027-01-01T04:04:01.840616+00:00"
     }
   ],
   "videos": [
@@ -7268,6 +7275,118 @@
       "facebook_video_id": "1712393660678039",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2027-01-01T19:30:00+00:00"
+    },
+    {
+      "id": "e9e038f9-038c-48f0-8ad0-e7af20bf375d",
+      "created_at": "2027-01-01T07:39:55.428159+00:00",
+      "run_id": "20270101_0402_91bc4e",
+      "topic": "The 2,700-Year-Old Optical Precision of the Assyrian Nimrud Lens",
+      "language": "ja",
+      "format_type": "deep_dive",
+      "title": "現代の非球面レンズが敗北？2700年前のニムルド・レンズに潜む「不可能」な光学設計",
+      "duration_seconds": 2096.69,
+      "youtube_video_id": "N_pREBHru4M",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2027-01-01T10:30:00+00:00",
+      "facebook_video_id": "2207805199819582",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2027-01-01T10:30:00+00:00"
+    },
+    {
+      "id": "0c5427a4-20ec-4074-ac24-f5ae377d35ec",
+      "created_at": "2027-01-01T07:43:08.565799+00:00",
+      "run_id": "20270101_0402_91bc4e",
+      "topic": "The 2,700-Year-Old Optical Precision of the Assyrian Nimrud Lens",
+      "language": "ko",
+      "format_type": "deep_dive",
+      "title": "현대 광학 기술로도 설명 불가한 2,700년 전 아시리아 '님루드 렌즈'의 정체",
+      "duration_seconds": 2312.14,
+      "youtube_video_id": "AGrFh_4aG5M",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2027-01-01T11:00:00+00:00",
+      "facebook_video_id": "1532773405396168",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2027-01-01T11:00:00+00:00"
+    },
+    {
+      "id": "36a055de-b979-4543-be3f-972705bae8a1",
+      "created_at": "2027-01-01T07:45:58.987911+00:00",
+      "run_id": "20270101_0402_91bc4e",
+      "topic": "The 2,700-Year-Old Optical Precision of the Assyrian Nimrud Lens",
+      "language": "de",
+      "format_type": "deep_dive",
+      "title": "Unmögliche Optik: Vergaßen wir die Teleskope der Assyrer?",
+      "duration_seconds": 2136.0,
+      "youtube_video_id": "7aw8P3e9CTU",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2027-01-01T18:30:00+00:00",
+      "facebook_video_id": "1165900936234283",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2027-01-01T18:30:00+00:00"
+    },
+    {
+      "id": "d828467b-e0a0-4cf5-8dbe-1449887a8e65",
+      "created_at": "2027-01-01T07:48:48.648332+00:00",
+      "run_id": "20270101_0402_91bc4e",
+      "topic": "The 2,700-Year-Old Optical Precision of the Assyrian Nimrud Lens",
+      "language": "fr",
+      "format_type": "deep_dive",
+      "title": "Lentille de Nimrud : L'optique assyrienne qui ridiculise nos tours ?",
+      "duration_seconds": 2034.48,
+      "youtube_video_id": "bMmvbegwn_Q",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2027-01-01T19:00:00+00:00",
+      "facebook_video_id": "2623509394791229",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2027-01-01T19:00:00+00:00"
+    },
+    {
+      "id": "06e4ffd7-fbbe-4e24-b33e-9230cdf05a9a",
+      "created_at": "2027-01-01T07:52:10.279007+00:00",
+      "run_id": "20270101_0402_91bc4e",
+      "topic": "The 2,700-Year-Old Optical Precision of the Assyrian Nimrud Lens",
+      "language": "pt",
+      "format_type": "deep_dive",
+      "title": "Lente de Nimrud de 2.700 Anos Exige Politriz a Laser?",
+      "duration_seconds": 2016.48,
+      "youtube_video_id": "o2X8tyjD5pc",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2027-01-01T23:00:00+00:00",
+      "facebook_video_id": "1496007895349927",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2027-01-01T23:00:00+00:00"
+    },
+    {
+      "id": "bbf2e591-1de6-490d-906e-a649d34136fa",
+      "created_at": "2027-01-01T07:54:45.140186+00:00",
+      "run_id": "20270101_0402_91bc4e",
+      "topic": "The 2,700-Year-Old Optical Precision of the Assyrian Nimrud Lens",
+      "language": "en",
+      "format_type": "deep_dive",
+      "title": "Assyrian Nimrud Lens: 2,700 Years of Impossible Optics? Part 3/5",
+      "duration_seconds": 1950.72,
+      "youtube_video_id": "7Iukqisxtd8",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2027-01-02T00:30:00+00:00",
+      "facebook_video_id": "1382383347287770",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2027-01-02T00:30:00+00:00"
+    },
+    {
+      "id": "74dc29bc-5b2d-46da-b811-6d7afb53d781",
+      "created_at": "2027-01-01T07:57:47.573409+00:00",
+      "run_id": "20270101_0402_91bc4e",
+      "topic": "The 2,700-Year-Old Optical Precision of the Assyrian Nimrud Lens",
+      "language": "es",
+      "format_type": "deep_dive",
+      "title": "¿Torno óptico en Asiria? El misterio del cristal de Nimrud",
+      "duration_seconds": 2273.4,
+      "youtube_video_id": "oPsfNQpjR8U",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2027-01-02T01:00:00+00:00",
+      "facebook_video_id": "29759986213623159",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2027-01-02T01:00:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -9883,7 +10002,39 @@
     "pixabay:8342939",
     "pixabay:265490",
     "pixabay:854766",
-    "pixabay:2743142"
+    "pixabay:2743142",
+    "pixabay:1846284",
+    "pixabay:3190526",
+    "pixabay:4862455",
+    "pixabay:6760484",
+    "pixabay:28",
+    "pixabay:3328161",
+    "pixabay:4806599",
+    "pixabay:2945315",
+    "pixabay:2874887",
+    "pixabay:2982849",
+    "pixabay:4194408",
+    "pixabay:284144",
+    "pixabay:3740996",
+    "pixabay:1963036",
+    "pixabay:11009",
+    "pixabay:1653349",
+    "pixabay:7259923",
+    "pixabay:1864972",
+    "pixabay:7459840",
+    "pixabay:4862713",
+    "pixabay:2326750",
+    "pixabay:43387",
+    "pixabay:4982346",
+    "pixabay:3098815",
+    "pixabay:1089342",
+    "pixabay:2558276",
+    "pixabay:2067823",
+    "pixabay:4982348",
+    "pixabay:4917242",
+    "pixabay:2743089",
+    "pixabay:4415517",
+    "pixabay:52542"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -11278,6 +11429,14 @@
       "message": "Started 20270101_0003_1d9779: The 1,800-Year-Old Mysterious Optical Properties of Roman Mold-Blown Faceted Flasks (short_2/short/all)",
       "metadata": {},
       "created_at": "2027-01-01T00:03:45.966336+00:00"
+    },
+    {
+      "run_id": "20270101_0402_91bc4e",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20270101_0402_91bc4e: The 2,700-Year-Old Optical Precision of the Assyrian Nimrud Lens (long/deep_dive/all)",
+      "metadata": {},
+      "created_at": "2027-01-01T04:04:01.847651+00:00"
     }
   ],
   "commented_videos": {
@@ -11517,7 +11676,7 @@
     "facebook:3272113479649985": "2027-01-01T00:03:02.821493+00:00",
     "facebook:1545493330791180": "2027-01-01T00:32:47.137768+00:00",
     "facebook:998458579795144": "2027-01-01T01:02:50.007270+00:00",
-    "facebook:2491517001589240": "2027-01-01T04:32:42.759924+00:00",
-    "facebook:1824512468851915": "2027-01-01T05:02:45.198463+00:00"
+    "facebook:2491517001589240": "2027-01-01T07:57:51.893125+00:00",
+    "facebook:1824512468851915": "2027-01-01T07:57:52.247882+00:00"
   }
 }
