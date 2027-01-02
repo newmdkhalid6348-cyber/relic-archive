@@ -1,47 +1,5 @@
 [
   {
-    "ts_utc": "2026-12-28T05:29:19.779081+00:00",
-    "language": "pt",
-    "theme": "crimson_amber_center",
-    "bg_hash": "5419862366f9fc6d",
-    "hook_text": "RELÍQUIA IMPOSSÍVEL"
-  },
-  {
-    "ts_utc": "2026-12-28T05:37:51.876538+00:00",
-    "language": "ja",
-    "theme": "cobalt_myth_center",
-    "bg_hash": "addf34afa9af02d8",
-    "hook_text": "皇帝が恐れた弾力"
-  },
-  {
-    "ts_utc": "2026-12-28T06:02:05.334292+00:00",
-    "language": "ko",
-    "theme": "emerald_bronze_center",
-    "bg_hash": "d0584df0b7ef397a",
-    "hook_text": "망치에도 휘어진 유리"
-  },
-  {
-    "ts_utc": "2026-12-29T04:09:24.303646+00:00",
-    "language": "de",
-    "theme": "cobalt_myth_center",
-    "bg_hash": "b9cab25d8ab1cd34",
-    "hook_text": "2200 JAHRE ASTRONOMIE"
-  },
-  {
-    "ts_utc": "2026-12-29T04:19:02.126588+00:00",
-    "language": "es",
-    "theme": "cobalt_myth_center",
-    "bg_hash": "c648f2e613a6a06a",
-    "hook_text": "Tecnología estelar imposible"
-  },
-  {
-    "ts_utc": "2026-12-29T04:24:47.538777+00:00",
-    "language": "fr",
-    "theme": "emerald_bronze_center",
-    "bg_hash": "b43af482ed1da1f0",
-    "hook_text": "ORBITES DÉJÀ CALCULÉES ?"
-  },
-  {
     "ts_utc": "2026-12-29T04:29:00.673316+00:00",
     "language": "pt",
     "theme": "cobalt_myth_center",
@@ -208,5 +166,47 @@
     "theme": "emerald_bronze_center",
     "bg_hash": "ed016203482f05f9",
     "hook_text": "고대인의 초정밀 돋보기"
+  },
+  {
+    "ts_utc": "2027-01-02T04:09:11.339883+00:00",
+    "language": "en",
+    "theme": "emerald_bronze_center",
+    "bg_hash": "14f3e1ed6efd8cc3",
+    "hook_text": "1,500 YEARS EARLY"
+  },
+  {
+    "ts_utc": "2027-01-02T04:10:35.048570+00:00",
+    "language": "es",
+    "theme": "obsidian_gold_center",
+    "bg_hash": "e557794f0991eda4",
+    "hook_text": "FÍSICA IMPOSIBLE ROMANA"
+  },
+  {
+    "ts_utc": "2027-01-02T04:18:46.103414+00:00",
+    "language": "de",
+    "theme": "emerald_bronze_center",
+    "bg_hash": "fc4b6127b646714b",
+    "hook_text": "UNMÖGLICHE MECHANIK?"
+  },
+  {
+    "ts_utc": "2027-01-02T04:29:40.978761+00:00",
+    "language": "fr",
+    "theme": "obsidian_gold_center",
+    "bg_hash": "3dd304b2af626c32",
+    "hook_text": "GÉNIE MÉCANIQUE OUBLIÉ"
+  },
+  {
+    "ts_utc": "2027-01-02T04:33:55.608869+00:00",
+    "language": "pt",
+    "theme": "emerald_bronze_center",
+    "bg_hash": "194150423eeda3de",
+    "hook_text": "ROLA-MENTOS DE 2000 ANOS?"
+  },
+  {
+    "ts_utc": "2027-01-02T04:54:07.777771+00:00",
+    "language": "ko",
+    "theme": "obsidian_gold_center",
+    "bg_hash": "126bafe54da1d428",
+    "hook_text": "2천 년 전 볼베어링"
   }
 ]

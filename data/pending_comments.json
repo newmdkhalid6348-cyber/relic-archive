@@ -88,5 +88,68 @@
     "publish_at_utc": "2027-01-02T19:30:00+00:00",
     "comment_text": "¿Podría la disposición exacta de los orificios del dodecaedro indicar que se usaba para calibrar instrumentos de precisión en lugar de fines rituales?",
     "retry_count": 0
+  },
+  {
+    "id": "10030f12dcde",
+    "platform": "facebook",
+    "lang": "ja",
+    "video_id": "987545377622773",
+    "publish_at_utc": "2027-01-02T10:30:00+00:00",
+    "comment_text": "もしこの精密な回転機構が、船の構造体の一部ではなく、動力源や何らかの機械装置の一部だったとしたら、当時のローマ人は一体どのような動力で巨大な構造物を駆動させていたのでしょうか？あなたの推論をぜひ聞かせてください。",
+    "retry_count": 0
+  },
+  {
+    "id": "a72f89529f89",
+    "platform": "facebook",
+    "lang": "ko",
+    "video_id": "2326103411290357",
+    "publish_at_utc": "2027-01-02T11:00:00+00:00",
+    "comment_text": "2천 년 전 로마의 제련 기술로 과연 오차 없는 완벽한 구형의 볼베어링을 대량 생산하는 것이 물리적으로 가능했을까요? 여러분의 의견을 들려주세요.",
+    "retry_count": 0
+  },
+  {
+    "id": "501ddc5d1c22",
+    "platform": "facebook",
+    "lang": "de",
+    "video_id": "2369541273901815",
+    "publish_at_utc": "2027-01-02T18:30:00+00:00",
+    "comment_text": "Dienten diese Kugellager nur für drehbare Kultstatuen an Bord, oder besaßen die Römer noch komplexere Maschinen? Was meint ihr?",
+    "retry_count": 0
+  },
+  {
+    "id": "ff426ce592f4",
+    "platform": "facebook",
+    "lang": "fr",
+    "video_id": "30754207514166096",
+    "publish_at_utc": "2027-01-02T19:00:00+00:00",
+    "comment_text": "Si les Romains maîtrisaient déjà la réduction de friction par billes de bronze, pourquoi cette technologie a-t-elle disparu pendant 15 siècles avant de réapparaître ?",
+    "retry_count": 0
+  },
+  {
+    "id": "8b133dde8f0b",
+    "platform": "facebook",
+    "lang": "pt",
+    "video_id": "2106342203361192",
+    "publish_at_utc": "2027-01-02T23:00:00+00:00",
+    "comment_text": "Se a precisão desses rolamentos de Nemi exigia tolerâncias micrométricas, qual seria a real capacidade da indústria metalúrgica romana que os livros de história ocultam?",
+    "retry_count": 0
+  },
+  {
+    "id": "c5002ec4e4d4",
+    "platform": "facebook",
+    "lang": "en",
+    "video_id": "1005333935905077",
+    "publish_at_utc": "2027-01-03T00:30:00+00:00",
+    "comment_text": "If Roman engineers perfected low-friction ball bearings by 40 AD, why did this precise mechanical technology vanish from human history for 1,500 years?",
+    "retry_count": 0
+  },
+  {
+    "id": "405c95c1a280",
+    "platform": "facebook",
+    "lang": "es",
+    "video_id": "29907519412193645",
+    "publish_at_utc": "2027-01-03T01:00:00+00:00",
+    "comment_text": "¿Crees que los romanos usaron estos rodamientos de bronce solo para estatuas giratorias, o dominaban ya la maquinaria industrial pesada?",
+    "retry_count": 0
   }
 ]

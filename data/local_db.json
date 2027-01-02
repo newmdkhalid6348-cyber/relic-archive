@@ -1223,6 +1223,13 @@
       "format_type": "short",
       "region": "auto",
       "created_at": "2027-01-02T00:02:54.148894+00:00"
+    },
+    {
+      "topic": "The 2,000-Year-Old Advanced Ball-Bearing Mechanisms of the Roman Nemi Ships",
+      "normalized_topic": "the 2 000 year old advanced ball bearing mechanisms of the roman nemi ships",
+      "format_type": "medium",
+      "region": "auto",
+      "created_at": "2027-01-02T04:03:22.340708+00:00"
     }
   ],
   "videos": [
@@ -7625,6 +7632,118 @@
       "facebook_video_id": "1166575936223987",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2027-01-02T19:30:00+00:00"
+    },
+    {
+      "id": "d2b6741f-9e59-4ba8-b5ba-968e245109ba",
+      "created_at": "2027-01-02T05:14:46.015135+00:00",
+      "run_id": "20270102_0402_ab31f3",
+      "topic": "The 2,000-Year-Old Advanced Ball-Bearing Mechanisms of the Roman Nemi Ships",
+      "language": "ja",
+      "format_type": "medium",
+      "title": "現代のベアリング技術が敗北？2000年前のローマ巨大船に潜む「不可能」な回転機構",
+      "duration_seconds": 657.19,
+      "youtube_video_id": "Ms3uEz-IGSc",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2027-01-02T10:30:00+00:00",
+      "facebook_video_id": "987545377622773",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2027-01-02T10:30:00+00:00"
+    },
+    {
+      "id": "3f167c5f-ec21-4881-943d-d3c9d8ba6d37",
+      "created_at": "2027-01-02T05:16:21.261587+00:00",
+      "run_id": "20270102_0402_ab31f3",
+      "topic": "The 2,000-Year-Old Advanced Ball-Bearing Mechanisms of the Roman Nemi Ships",
+      "language": "ko",
+      "format_type": "medium",
+      "title": "현대 정밀 공학도 경악한 2,000년 전 로마 네미선의 볼베어링 비밀",
+      "duration_seconds": 758.35,
+      "youtube_video_id": "12KzjooKcRI",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2027-01-02T11:00:00+00:00",
+      "facebook_video_id": "2326103411290357",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2027-01-02T11:00:00+00:00"
+    },
+    {
+      "id": "14b280b7-4e2e-4a42-9f8a-fe1c0c157dd8",
+      "created_at": "2027-01-02T05:18:09.252952+00:00",
+      "run_id": "20270102_0402_ab31f3",
+      "topic": "The 2,000-Year-Old Advanced Ball-Bearing Mechanisms of the Roman Nemi Ships",
+      "language": "de",
+      "format_type": "medium",
+      "title": "Nemi-Schiffe: Römische Kugellager vor 2.000 Jahren?",
+      "duration_seconds": 784.37,
+      "youtube_video_id": "brIpi69aq84",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2027-01-02T18:30:00+00:00",
+      "facebook_video_id": "2369541273901815",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2027-01-02T18:30:00+00:00"
+    },
+    {
+      "id": "3a61c5bc-a946-4f02-abee-e58637126909",
+      "created_at": "2027-01-02T05:19:40.959556+00:00",
+      "run_id": "20270102_0402_ab31f3",
+      "topic": "The 2,000-Year-Old Advanced Ball-Bearing Mechanisms of the Roman Nemi Ships",
+      "language": "fr",
+      "format_type": "medium",
+      "title": "Navires de Nemi : Nos roulements modernes humiliés ? Partie 1/5",
+      "duration_seconds": 523.68,
+      "youtube_video_id": "RzKH6yk561M",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2027-01-02T19:00:00+00:00",
+      "facebook_video_id": "30754207514166096",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2027-01-02T19:00:00+00:00"
+    },
+    {
+      "id": "36521b9e-68b7-4755-8af2-2e86bb4c325c",
+      "created_at": "2027-01-02T05:21:20.259909+00:00",
+      "run_id": "20270102_0402_ab31f3",
+      "topic": "The 2,000-Year-Old Advanced Ball-Bearing Mechanisms of the Roman Nemi Ships",
+      "language": "pt",
+      "format_type": "medium",
+      "title": "Mecanismos das Naves de Nemi: Engenharia Romana à Frente do Tempo?",
+      "duration_seconds": 612.98,
+      "youtube_video_id": "duI0zvbUIg8",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2027-01-02T23:00:00+00:00",
+      "facebook_video_id": "2106342203361192",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2027-01-02T23:00:00+00:00"
+    },
+    {
+      "id": "5d03cb51-4dd9-443d-b665-2a3875203eed",
+      "created_at": "2027-01-02T05:22:47.299945+00:00",
+      "run_id": "20270102_0402_ab31f3",
+      "topic": "The 2,000-Year-Old Advanced Ball-Bearing Mechanisms of the Roman Nemi Ships",
+      "language": "en",
+      "format_type": "medium",
+      "title": "Did 2,000-Year-Old Roman Bearings Predict Modern Friction Tech?",
+      "duration_seconds": 572.02,
+      "youtube_video_id": "aUAMw_1bCr4",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2027-01-03T00:30:00+00:00",
+      "facebook_video_id": "1005333935905077",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2027-01-03T00:30:00+00:00"
+    },
+    {
+      "id": "0eeeec76-87cd-4817-a24d-8cb4451be017",
+      "created_at": "2027-01-02T05:24:06.760094+00:00",
+      "run_id": "20270102_0402_ab31f3",
+      "topic": "The 2,000-Year-Old Advanced Ball-Bearing Mechanisms of the Roman Nemi Ships",
+      "language": "es",
+      "format_type": "medium",
+      "title": "¿Física industrial en Roma? El rodamiento de los barcos de Nemi",
+      "duration_seconds": 611.35,
+      "youtube_video_id": "rjS7EA7EV4s",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2027-01-03T01:00:00+00:00",
+      "facebook_video_id": "29907519412193645",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2027-01-03T01:00:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -10303,7 +10422,29 @@
     "pixabay:8410994",
     "pixabay:2356303",
     "pixabay:1028107",
-    "pixabay:812416"
+    "pixabay:812416",
+    "pixabay:1555348",
+    "pixabay:2747070",
+    "pixabay:2715437",
+    "pixabay:7459834",
+    "pixabay:2998777",
+    "pixabay:5210417",
+    "pixabay:938998",
+    "pixabay:5793364",
+    "pixabay:7484974",
+    "pixabay:2403562",
+    "pixabay:5516857",
+    "pixabay:2580010",
+    "pixabay:443370",
+    "pixabay:2443551",
+    "pixabay:4372042",
+    "pixabay:2434049",
+    "pixabay:598977",
+    "pixabay:241965",
+    "pixabay:3431397",
+    "pixabay:5353573",
+    "pixabay:3402627",
+    "pixabay:60601"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -11722,6 +11863,14 @@
       "message": "Started 20270102_0002_39fab6: The 1,800-Year-Old Cryptic Geometric Roman Bronze Dodecahedrons (short_2/short/all)",
       "metadata": {},
       "created_at": "2027-01-02T00:02:54.155036+00:00"
+    },
+    {
+      "run_id": "20270102_0402_ab31f3",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20270102_0402_ab31f3: The 2,000-Year-Old Advanced Ball-Bearing Mechanisms of the Roman Nemi Ships (long/medium/all)",
+      "metadata": {},
+      "created_at": "2027-01-02T04:03:22.349115+00:00"
     }
   ],
   "commented_videos": {
@@ -11982,7 +12131,7 @@
     "facebook:1199183049150144": "2027-01-02T00:02:15.783778+00:00",
     "facebook:1382383347287770": "2027-01-02T00:32:52.293906+00:00",
     "facebook:29759986213623159": "2027-01-02T01:02:49.700788+00:00",
-    "facebook:1873234043826286": "2027-01-02T04:32:38.252673+00:00",
-    "facebook:1548906834002691": "2027-01-02T05:02:43.609116+00:00"
+    "facebook:1873234043826286": "2027-01-02T05:24:10.360622+00:00",
+    "facebook:1548906834002691": "2027-01-02T05:24:10.765031+00:00"
   }
 }
