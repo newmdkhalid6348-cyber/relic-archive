@@ -1281,6 +1281,44 @@ def test_artifact_cutout_filter_and_dynamic_scene_splitting() -> None:
     assert all(2.5 <= s <= 3.5 for s in segs_long)
 
 
+def test_colorbar_glitch_modern_ruin_block_and_subtitle_scene_clamp(tmp_path: Path) -> None:
+    from PIL import Image, ImageDraw
+    from engine.media_fetcher import is_valid_non_glitch_image
+    from engine.video_composer import _split_scene_durations
+
+    # 1. Synthetic SMPTE vertical color-bar frame must be rejected
+    cb_path = tmp_path / "colorbars.png"
+    cb = Image.new("RGB", (320, 180))
+    d = ImageDraw.Draw(cb)
+    bar_colors = [(255, 255, 0), (0, 255, 255), (0, 255, 0), (255, 0, 255), (255, 0, 0), (0, 0, 255)]
+    bw = 320 // len(bar_colors)
+    for i, col in enumerate(bar_colors):
+        d.rectangle((i * bw, 0, (i + 1) * bw, 180), fill=col)
+    cb.save(cb_path)
+    assert not is_valid_non_glitch_image(cb_path)
+
+    # 2. Modern ruins / glitch stock tags must be rejected
+    for bad in ("abandoned building modern ruins", "tv screen color bar test pattern", "urban decay graffiti concrete building"):
+        assert not is_clean_inanimate_hit({"tags": bad, "imageWidth": 1920, "imageHeight": 1080}), bad
+
+    # 3. Shorts (2.5-3.5s) and Long (3.5-5.5s) holds split cleanly
+    s_segs = _split_scene_durations(5.6, max_seg=3.5, target_seg=3.0)
+    assert len(s_segs) == 2 and all(2.5 <= x <= 3.5 for x in s_segs)
+    l_segs = _split_scene_durations(9.0, max_seg=5.5, target_seg=4.5)
+    assert len(l_segs) == 2 and all(3.5 <= x <= 5.5 for x in l_segs)
+
+    # 4. Subtitle end time never bleeds across scene cut (sc0 ends at 2.00s)
+    ass_path = tmp_path / "clamped.ass"
+    scenes = [
+        TimedScene(0, "Ancient iron pillar", "pillar", 0.0, 2.0),
+        TimedScene(1, "Defies rust completely", "temple", 2.0, 4.0),
+    ]
+    bounds = [(1.5, 1.2, "pillar"), (2.1, 0.5, "defies")]
+    _write_ass_subtitles(ass_path, bounds, scenes, 1080, 1920, "en")
+    ass_txt = ass_path.read_text(encoding="utf-8")
+    assert "0:00:01.98" in ass_txt
+
+
 
 
 

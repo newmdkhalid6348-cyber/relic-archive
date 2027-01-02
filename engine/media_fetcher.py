@@ -139,7 +139,43 @@ NEGATIVE_BROLL_SUFFIX = (
     "no modern vehicles, no laptops, no modern electronics, no off-topic stock imagery, "
     "no gibberish text, no broken letters, no synthetic words on artifacts, "
     "no random English letters on textures, no 2D cutouts, no flat clipart, "
-    "no pastel background, no bright white isolated background, no stickers, no infographic labels"
+    "no pastel background, no bright white isolated background, no stickers, no infographic labels, "
+    "no color bars, no TV test pattern, no glitch artifacts, no modern abandoned ruins, no graffiti"
+)
+
+HOOK_ARCHIVE_LOCK_SUFFIX = (
+    "archaeology museum archive shot, ancient monolithic relic focal point, "
+    "dramatic chiaroscuro museum lighting, strictly pre-modern antiquity, zero modern ruins"
+)
+
+MODERN_RUINS_AND_GLITCH_TERMS = {
+    "colorbar",
+    "colorbars",
+    "smpte",
+    "glitch",
+    "graffiti",
+    "demolition",
+    "rubble",
+    "warzone",
+    "bombing",
+    "chernobyl",
+    "factory",
+    "warehouse",
+}
+
+MODERN_RUINS_AND_GLITCH_PHRASES = (
+    "color bar",
+    "test pattern",
+    "tv screen",
+    "static noise",
+    "broken screen",
+    "modern ruin",
+    "modern ruins",
+    "abandoned building",
+    "abandoned factory",
+    "concrete building",
+    "war zone",
+    "urban decay",
 )
 
 ARTIFACT_AND_CUTOUT_TERMS = {
@@ -259,12 +295,75 @@ def is_clean_inanimate_hit(hit: Dict[str, Any]) -> bool:
         return False
     if any(phrase in combined for phrase in ARTIFACT_AND_CUTOUT_PHRASES):
         return False
+    if any(phrase in combined for phrase in MODERN_RUINS_AND_GLITCH_PHRASES):
+        return False
     tokens = set(re.findall(r"[a-z]+", combined))
     if tokens & HUMAN_BLOCKLIST:
         return False
     if tokens & OFF_TOPIC_STOCK_BLOCKLIST:
         return False
     if tokens & ARTIFACT_AND_CUTOUT_TERMS:
+        return False
+    if tokens & MODERN_RUINS_AND_GLITCH_TERMS:
+        return False
+    return True
+
+
+def is_valid_non_glitch_image(img_path: Path) -> bool:
+    """
+    Reject corrupted/unreadable images, solid blank frames, and synthetic TV color-bar
+    test patterns (vertical high-saturation uniform stripes with near-zero vertical texture).
+    """
+    if not img_path.exists() or img_path.stat().st_size < 1024:
+        return False
+    try:
+        with Image.open(img_path) as im:
+            rgb = im.convert("RGB").resize((64, 36))
+            px = list(rgb.getdata())
+    except Exception:
+        return False
+
+    w, h = 64, 36
+    # 1. Global luminance variance check (reject flat solid/blank corrupted frames)
+    lums = [0.299 * r + 0.587 * g + 0.114 * b for r, g, b in px]
+    mean_l = sum(lums) / len(lums)
+    var_l = sum((v - mean_l) ** 2 for v in lums) / len(lums)
+    if var_l < 18.0:
+        return False
+
+    # 2. Vertical color-bar / SMPTE stripe check across upper half
+    vert_diffs = []
+    high_sat_cols = 0
+    col_rgbs = []
+    for x in range(w):
+        col = [px[y * w + x] for y in range(2, h // 2)]
+        avg_r = sum(c[0] for c in col) / len(col)
+        avg_g = sum(c[1] for c in col) / len(col)
+        avg_b = sum(c[2] for c in col) / len(col)
+        col_rgbs.append((avg_r, avg_g, avg_b))
+        c_max = max(avg_r, avg_g, avg_b)
+        c_min = min(avg_r, avg_g, avg_b)
+        if c_max > 140 and (c_max - c_min) > 110:
+            high_sat_cols += 1
+        for i in range(len(col) - 1):
+            dr = abs(col[i][0] - col[i + 1][0])
+            dg = abs(col[i][1] - col[i + 1][1])
+            db = abs(col[i][2] - col[i + 1][2])
+            vert_diffs.append(dr + dg + db)
+
+    avg_vert_diff = sum(vert_diffs) / max(1, len(vert_diffs))
+    # Count sharp vertical color transitions between adjacent columns
+    sharp_jumps = 0
+    for x in range(w - 1):
+        jump = (
+            abs(col_rgbs[x][0] - col_rgbs[x + 1][0])
+            + abs(col_rgbs[x][1] - col_rgbs[x + 1][1])
+            + abs(col_rgbs[x][2] - col_rgbs[x + 1][2])
+        )
+        if jump > 160:
+            sharp_jumps += 1
+
+    if avg_vert_diff < 12.0 and high_sat_cols >= int(w * 0.45) and sharp_jumps >= 3:
         return False
     return True
 
@@ -316,20 +415,24 @@ class MediaFetcher:
         height: int,
         language: str = "en",
         exclude_ids: Optional[set[str]] = None,
+        is_hook: bool = False,
     ) -> Path:
         out_path.parent.mkdir(parents=True, exist_ok=True)
-        safe_prompt = sanitize_flux_prompt(prompt)
+        effective_prompt = f"{prompt}, {HOOK_ARCHIVE_LOCK_SUFFIX}" if is_hook else prompt
+        safe_prompt = sanitize_flux_prompt(effective_prompt)
 
         # 1. Primary: Cloudflare Workers AI Flux-1-Schnell
         if not self.flux_exhausted and self.cf_account and self.cf_token:
             if self._try_cloudflare_flux(safe_prompt, out_path, width, height):
-                return out_path
+                if is_valid_non_glitch_image(out_path):
+                    return out_path
+                out_path.unlink(missing_ok=True)
 
         # 2. Secondary: Pixabay HD still photos (never video/audio, never repeated within a video)
         if self.pixabay_key:
             orientation = "vertical" if height > width else "horizontal"
             if self._try_pixabay_photo(
-                prompt,
+                effective_prompt,
                 out_path,
                 width,
                 height,
@@ -337,7 +440,9 @@ class MediaFetcher:
                 language,
                 exclude_ids=exclude_ids,
             ):
-                return out_path
+                if is_valid_non_glitch_image(out_path):
+                    return out_path
+                out_path.unlink(missing_ok=True)
 
         # 3. Emergency atmospheric Obsidian & Gold fallback plate
         return self._generate_fallback_plate(out_path, width, height)

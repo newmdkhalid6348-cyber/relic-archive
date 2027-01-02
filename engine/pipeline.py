@@ -248,6 +248,7 @@ def _process_single_language(
                         width=spec.width,
                         height=spec.height,
                         language=lang,
+                        is_hook=(idx == 0),
                     )
             shutil.copy2(shared_img, img_path)
         else:
@@ -257,6 +258,7 @@ def _process_single_language(
                 width=spec.width,
                 height=spec.height,
                 language=lang,
+                is_hook=(idx == 0),
             )
         scene_images.append(img_path)
 

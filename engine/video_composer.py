@@ -128,8 +128,8 @@ def compose_video(
     clip_paths: List[Path] = []
 
     is_short_fmt = format_type == "short"
-    max_seg = 4.0 if is_short_fmt else 12.0
-    target_seg = 3.0 if is_short_fmt else 8.0
+    max_seg = 3.5 if is_short_fmt else 5.5
+    target_seg = 3.0 if is_short_fmt else 4.5
     sub_counter = 0
 
     for idx, (img_path, sc) in enumerate(zip(scene_images, timed_scenes)):

@@ -478,9 +478,20 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
             f"Dialogue: 0,{_format_ass_time(s_t)},{_format_ass_time(e_t)},Default,,0,0,0,,{prefix}{styled}\n"
         )
 
+    def _clamp_to_scene_window(s_t: float, e_t: float) -> Tuple[float, float]:
+        """Prevent subtitle lines from bleeding/rolling across visual scene transitions."""
+        if not timed_scenes:
+            return s_t, e_t
+        for sc in timed_scenes:
+            if sc.start_sec <= s_t < sc.end_sec:
+                capped_end = min(e_t, max(s_t + 0.12, sc.end_sec - 0.02))
+                return s_t, capped_end
+        return s_t, e_t
+
     if boundaries:
         for start, end, txt in _group_boundaries(boundaries, is_portrait, language):
-            _emit_dialogue(start, end, txt)
+            cs, ce = _clamp_to_scene_window(start, end)
+            _emit_dialogue(cs, ce, txt)
     else:
         max_words = 5 if is_portrait else 8
         max_cjk = 16 if is_portrait else 24
@@ -496,7 +507,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
             step = max(0.3, (sc.end_sec - sc.start_sec) / len(slices))
             for idx, txt in enumerate(slices):
                 s_t = sc.start_sec + idx * step
-                e_t = sc.end_sec if idx == len(slices) - 1 else s_t + step
-                _emit_dialogue(s_t, e_t, txt)
+                e_t = sc.end_sec - 0.02 if idx == len(slices) - 1 else min(sc.end_sec - 0.02, s_t + step)
+                _emit_dialogue(s_t, max(s_t + 0.12, e_t), txt)
 
     ass_path.write_text("".join(lines), encoding="utf-8")
