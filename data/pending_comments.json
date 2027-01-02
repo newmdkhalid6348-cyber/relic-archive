@@ -61,5 +61,68 @@
     "publish_at_utc": "2027-01-02T14:30:00+00:00",
     "comment_text": "¿Podría la disposición de los bloques de piedra en Ggantija actuar como una caja de resonancia diseñada intencionalmente? ¿Qué frecuencia crees que buscaban alcanzar?",
     "retry_count": 0
+  },
+  {
+    "id": "d4e07a846676",
+    "platform": "facebook",
+    "lang": "ja",
+    "video_id": "1873234043826286",
+    "publish_at_utc": "2027-01-02T04:30:00+00:00",
+    "comment_text": "この多面体の突起の配置には、特定の天体観測や、当時の数学的知識が隠されているという説があります。皆さんはこの形状から、どのような高度な機能を想像しますか？",
+    "retry_count": 0
+  },
+  {
+    "id": "8c8704a6f5d0",
+    "platform": "facebook",
+    "lang": "ko",
+    "video_id": "1548906834002691",
+    "publish_at_utc": "2027-01-02T05:00:00+00:00",
+    "comment_text": "현대 정밀 주조 기술로도 완벽히 재현하기 힘든 이 십면체의 진짜 용도가 무엇이었을지 여러분의 의견을 들려주세요!",
+    "retry_count": 0
+  },
+  {
+    "id": "512f9d4ea838",
+    "platform": "facebook",
+    "lang": "de",
+    "video_id": "1762469105309351",
+    "publish_at_utc": "2027-01-02T13:00:00+00:00",
+    "comment_text": "Glaubst du, die Römer nutzten verlorene Gießverfahren oder gab es hochentwickelte Werkzeuge? Schreib es in die Kommentare!",
+    "retry_count": 0
+  },
+  {
+    "id": "0106de04dcfd",
+    "platform": "facebook",
+    "lang": "fr",
+    "video_id": "1944199183602906",
+    "publish_at_utc": "2027-01-02T13:30:00+00:00",
+    "comment_text": "Quel était selon vous le véritable usage de ces mystérieux dodécaèdres géométriques en bronze ?",
+    "retry_count": 0
+  },
+  {
+    "id": "6abf4f57af0e",
+    "platform": "facebook",
+    "lang": "pt",
+    "video_id": "3452989841555381",
+    "publish_at_utc": "2027-01-02T17:30:00+00:00",
+    "comment_text": "Se a fundição de bronze do século II não permitia tamanha precisão, qual ferramenta você acha que foi usada para criar ângulos tão perfeitos no dodecaedro?",
+    "retry_count": 0
+  },
+  {
+    "id": "d8d64884e263",
+    "platform": "facebook",
+    "lang": "en",
+    "video_id": "4960784237478793",
+    "publish_at_utc": "2027-01-02T19:00:00+00:00",
+    "comment_text": "Could these complex geometric bronze dodecahedrons have been precision calibration tools for Roman surveying equipment?",
+    "retry_count": 0
+  },
+  {
+    "id": "df2acd594bbf",
+    "platform": "facebook",
+    "lang": "es",
+    "video_id": "1166575936223987",
+    "publish_at_utc": "2027-01-02T19:30:00+00:00",
+    "comment_text": "¿Podría la disposición exacta de los orificios del dodecaedro indicar que se usaba para calibrar instrumentos de precisión en lugar de fines rituales?",
+    "retry_count": 0
   }
 ]

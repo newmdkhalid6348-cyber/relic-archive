@@ -1216,6 +1216,13 @@
       "format_type": "short",
       "region": "auto",
       "created_at": "2027-01-01T19:02:27.181426+00:00"
+    },
+    {
+      "topic": "The 1,800-Year-Old Cryptic Geometric Roman Bronze Dodecahedrons",
+      "normalized_topic": "the 1 800 year old cryptic geometric roman bronze dodecahedrons",
+      "format_type": "short",
+      "region": "auto",
+      "created_at": "2027-01-02T00:02:54.148894+00:00"
     }
   ],
   "videos": [
@@ -7506,6 +7513,118 @@
       "facebook_video_id": "1088693434272709",
       "facebook_status": "scheduled",
       "facebook_publish_at": "2027-01-02T14:30:00+00:00"
+    },
+    {
+      "id": "ac4bb7e9-d26a-46f4-89e8-08623e271c51",
+      "created_at": "2027-01-02T00:18:33.588668+00:00",
+      "run_id": "20270102_0002_39fab6",
+      "topic": "The 1,800-Year-Old Cryptic Geometric Roman Bronze Dodecahedrons",
+      "language": "ja",
+      "format_type": "short",
+      "title": "現代の旋盤技術が敗北？1800年前のローマ多面体の不可解な用途 第5話/全5回",
+      "duration_seconds": 51.38,
+      "youtube_video_id": "wVJvcYCQ_xo",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2027-01-02T04:30:00+00:00",
+      "facebook_video_id": "1873234043826286",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2027-01-02T04:30:00+00:00"
+    },
+    {
+      "id": "ef78fdf6-d94a-4335-bb8f-3f8118bc81c4",
+      "created_at": "2027-01-02T00:19:42.885184+00:00",
+      "run_id": "20270102_0002_39fab6",
+      "topic": "The 1,800-Year-Old Cryptic Geometric Roman Bronze Dodecahedrons",
+      "language": "ko",
+      "format_type": "short",
+      "title": "현대 3D 프린터도 조립 못 하는 1,800년 전 로마 십면체의 비밀 5부/5부",
+      "duration_seconds": 53.95,
+      "youtube_video_id": "nhS2l8uonsA",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2027-01-02T05:00:00+00:00",
+      "facebook_video_id": "1548906834002691",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2027-01-02T05:00:00+00:00"
+    },
+    {
+      "id": "03f44988-3fbe-40d2-bbe3-5f65528df82b",
+      "created_at": "2027-01-02T00:20:45.202875+00:00",
+      "run_id": "20270102_0002_39fab6",
+      "topic": "The 1,800-Year-Old Cryptic Geometric Roman Bronze Dodecahedrons",
+      "language": "de",
+      "format_type": "short",
+      "title": "Römische Bronze-Dodekaeder: CNC-Präzision vor 1.800 Jahren? Teil 4/5",
+      "duration_seconds": 67.37,
+      "youtube_video_id": "nIHMP4v7si4",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2027-01-02T13:00:00+00:00",
+      "facebook_video_id": "1762469105309351",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2027-01-02T13:00:00+00:00"
+    },
+    {
+      "id": "b24e9f91-d77c-401b-92da-9909ae995b1e",
+      "created_at": "2027-01-02T00:22:06.165469+00:00",
+      "run_id": "20270102_0002_39fab6",
+      "topic": "The 1,800-Year-Old Cryptic Geometric Roman Bronze Dodecahedrons",
+      "language": "fr",
+      "format_type": "short",
+      "title": "Dodécaèdres romains : Nos fraises CNC battues ? Partie 1/5",
+      "duration_seconds": 69.62,
+      "youtube_video_id": "HYfvp383f_U",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2027-01-02T13:30:00+00:00",
+      "facebook_video_id": "1944199183602906",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2027-01-02T13:30:00+00:00"
+    },
+    {
+      "id": "856c69ad-7eef-43db-bf56-66d70528ecdc",
+      "created_at": "2027-01-02T00:23:07.321697+00:00",
+      "run_id": "20270102_0002_39fab6",
+      "topic": "The 1,800-Year-Old Cryptic Geometric Roman Bronze Dodecahedrons",
+      "language": "pt",
+      "format_type": "short",
+      "title": "Dodecaedro Romano: Engenharia de Precisão Impossível? Parte 4/5",
+      "duration_seconds": 79.56,
+      "youtube_video_id": "Ajjg7yU38zI",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2027-01-02T17:30:00+00:00",
+      "facebook_video_id": "3452989841555381",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2027-01-02T17:30:00+00:00"
+    },
+    {
+      "id": "956377d0-94ac-40b2-9924-71f6c4756933",
+      "created_at": "2027-01-02T00:24:10.620413+00:00",
+      "run_id": "20270102_0002_39fab6",
+      "topic": "The 1,800-Year-Old Cryptic Geometric Roman Bronze Dodecahedrons",
+      "language": "en",
+      "format_type": "short",
+      "title": "Could Modern CNC Machines Forge Roman Dodecahedrons? Part 4/5",
+      "duration_seconds": 45.6,
+      "youtube_video_id": "bIK6fMDYWe0",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2027-01-02T19:00:00+00:00",
+      "facebook_video_id": "4960784237478793",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2027-01-02T19:00:00+00:00"
+    },
+    {
+      "id": "eb4f88ae-8e67-4d87-b759-cdd8505411e1",
+      "created_at": "2027-01-02T00:25:20.890051+00:00",
+      "run_id": "20270102_0002_39fab6",
+      "topic": "The 1,800-Year-Old Cryptic Geometric Roman Bronze Dodecahedrons",
+      "language": "es",
+      "format_type": "short",
+      "title": "¿Geometría imposible hace 1800 años? El dodecaedro romano Parte 5/5",
+      "duration_seconds": 74.71,
+      "youtube_video_id": "9uLpJp4jGhA",
+      "youtube_status": "scheduled",
+      "youtube_publish_at": "2027-01-02T19:30:00+00:00",
+      "facebook_video_id": "1166575936223987",
+      "facebook_status": "scheduled",
+      "facebook_publish_at": "2027-01-02T19:30:00+00:00"
     }
   ],
   "used_media_ids": [
@@ -10168,7 +10287,23 @@
     "pixabay:55586",
     "pixabay:5002482",
     "pixabay:2463188",
-    "pixabay:2051467"
+    "pixabay:2051467",
+    "pixabay:202047",
+    "pixabay:4873242",
+    "pixabay:3434119",
+    "pixabay:13466",
+    "pixabay:3082537",
+    "pixabay:1926811",
+    "pixabay:7427866",
+    "pixabay:2742256",
+    "pixabay:5125196",
+    "pixabay:3823089",
+    "pixabay:768",
+    "pixabay:2455227",
+    "pixabay:8410994",
+    "pixabay:2356303",
+    "pixabay:1028107",
+    "pixabay:812416"
   ],
   "job_locks": {},
   "activity_logs": [
@@ -11579,6 +11714,14 @@
       "message": "Started 20270101_1902_740e76: The 2,500-Year-Old Anomalous High-Frequency Resonance of the Ggantija Temples (short_1/short/all)",
       "metadata": {},
       "created_at": "2027-01-01T19:02:27.189487+00:00"
+    },
+    {
+      "run_id": "20270102_0002_39fab6",
+      "level": "INFO",
+      "component": "pipeline",
+      "message": "Started 20270102_0002_39fab6: The 1,800-Year-Old Cryptic Geometric Roman Bronze Dodecahedrons (short_2/short/all)",
+      "metadata": {},
+      "created_at": "2027-01-02T00:02:54.155036+00:00"
     }
   ],
   "commented_videos": {
@@ -11836,6 +11979,6 @@
     "facebook:1712393660678039": "2027-01-01T19:32:46.790859+00:00",
     "facebook:1496007895349927": "2027-01-01T23:02:38.660916+00:00",
     "facebook:1549387740584677": "2027-01-01T23:32:40.079677+00:00",
-    "facebook:1199183049150144": "2027-01-02T00:02:44.206689+00:00"
+    "facebook:1199183049150144": "2027-01-02T00:02:15.783778+00:00"
   }
 }

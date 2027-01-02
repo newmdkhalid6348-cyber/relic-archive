@@ -9475,50 +9475,225 @@
       "youtube_video_id": "vjtl4-pHCkY",
       "facebook_video_id": "1088693434272709",
       "recorded_at": "2027-01-01T19:24:51.480585+00:00"
+    },
+    {
+      "language": "ja",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The 1,800-Year-Old Cryptic Geometric Roman Bronze Dodecahedrons",
+      "normalized_title": "現代の旋盤技術が敗北 1800年前のローマ多面体の不可解な用途 第5話 全5回",
+      "title": "現代の旋盤技術が敗北？1800年前のローマ多面体の不可解な用途 第5話/全5回",
+      "description": "1800年前に作られた謎の青銅製多面体。現代の工作機械でも再現が困難な精密さと、用途不明の突起物。かつてローマ帝国全土で見つかったこの遺物は、ただの装飾品か、それとも高度な計測器か。\n\n失われた古代技術の断片を紐解く最終回。この形状が持つ真の目的は何だったのか。皆さんは何に使われていたと思いますか？コメント欄で考察を教えてください。\n\n#オーパーツ #古代技術 #ローマ帝国 #考古学ミステリー #未解決事件",
+      "description_signature": "723a5c2a5f74357c",
+      "hashtags": [
+        "#オーパーツ",
+        "#古代技術",
+        "#ローマ帝国",
+        "#考古学ミステリー",
+        "#未解決事件"
+      ],
+      "script_hash": "0213500023da04e193a7dddbb80763a0c059e9f11a55a5facf031127a358d321",
+      "series_id": "ja_20261231_0009",
+      "episode_num": 5,
+      "publish_date_bdt": "2027-01-02",
+      "publish_at_utc": "2027-01-02T04:30:00+00:00",
+      "youtube_video_id": "wVJvcYCQ_xo",
+      "facebook_video_id": "1873234043826286",
+      "recorded_at": "2027-01-02T00:18:33.580036+00:00"
+    },
+    {
+      "language": "ko",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The 1,800-Year-Old Cryptic Geometric Roman Bronze Dodecahedrons",
+      "normalized_title": "현대 3d 프린터도 조립 못 하는 1 800년 전 로마 십면체의 비밀 5부 5부",
+      "title": "현대 3D 프린터도 조립 못 하는 1,800년 전 로마 십면체의 비밀 5부/5부",
+      "description": "현대 정밀 공학의 한계를 가볍게 뛰어넘는 1,800년 전 로마 청동 십면체의 미스터리를 파헤칩니다. 고대 로마인들은 어떻게 이 완벽한 기하학적 구조를 구현했을까요?\n\n이 고대 유물의 진짜 용도에 대한 여러분의 생각을 댓글로 남겨주세요. 다음 미스터리로 이어집니다.\n\n#로마십면체 #고대유물 #미스터리 #오버테크놀로지 #유물발굴",
+      "description_signature": "4382a65efd7cdf89",
+      "hashtags": [
+        "#로마십면체",
+        "#고대유물",
+        "#미스터리",
+        "#오버테크놀로지",
+        "#유물발굴"
+      ],
+      "script_hash": "d8cfecae1cd2e5adfb42a5ddf6c40adb1c2cfa16fc8c6bb843bd4715b42af071",
+      "series_id": "ko_20261231_0012",
+      "episode_num": 5,
+      "publish_date_bdt": "2027-01-02",
+      "publish_at_utc": "2027-01-02T05:00:00+00:00",
+      "youtube_video_id": "nhS2l8uonsA",
+      "facebook_video_id": "1548906834002691",
+      "recorded_at": "2027-01-02T00:19:42.878205+00:00"
+    },
+    {
+      "language": "de",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The 1,800-Year-Old Cryptic Geometric Roman Bronze Dodecahedrons",
+      "normalized_title": "römische bronze dodekaeder cnc präzision vor 1 800 jahren teil 4 5",
+      "title": "Römische Bronze-Dodekaeder: CNC-Präzision vor 1.800 Jahren? Teil 4/5",
+      "description": "Wie konnte antike Metallurgie komplexe geometrische Dodekaeder mit perfekter Symmetrie erschaffen, die selbst moderne CNC-Fräsen vor Rätsel stellen? Tauche ein in die verbotene Archäologie und entdecke das Geheimnis dieser mysteriösen Artefakte aus dem Römischen Reich.\n\nErlebe faszinierende historische Analysen und verblüffende Details, die unser Verständnis antiker Hochtechnologie revolutionieren. Verpasse nicht Teil 5/5!\n\n#Dodekaeder #AntikeTechnologie #RömischesReich #VerboteneArchäologie #RelicArchive",
+      "description_signature": "8b1cab2527e0bb52",
+      "hashtags": [
+        "#Dodekaeder",
+        "#AntikeTechnologie",
+        "#RömischesReich",
+        "#VerboteneArchäologie",
+        "#RelicArchive"
+      ],
+      "script_hash": "f37dcaa091d846f7565e6e14a698ac65a0b849e67a845adb8af875fcbe14a930",
+      "series_id": "de_20261231_1904",
+      "episode_num": 4,
+      "publish_date_bdt": "2027-01-02",
+      "publish_at_utc": "2027-01-02T13:00:00+00:00",
+      "youtube_video_id": "nIHMP4v7si4",
+      "facebook_video_id": "1762469105309351",
+      "recorded_at": "2027-01-02T00:20:45.196196+00:00"
+    },
+    {
+      "language": "fr",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The 1,800-Year-Old Cryptic Geometric Roman Bronze Dodecahedrons",
+      "normalized_title": "dodécaèdres romains nos fraises cnc battues partie 1 5",
+      "title": "Dodécaèdres romains : Nos fraises CNC battues ? Partie 1/5",
+      "description": "Et si nos machines modernes incapables de reproduire ces bronzes vieux de dix-huit siècles cachaient une technique perdue ? Plongeons dans l'énigme géométrique des dodécaèdres romains retrouvés en Europe.\n\n#RelicArchive #MystereRomain #ArcheologieInterdite #BronzeAncien #EnigmeHistorique",
+      "description_signature": "a87ccfb3bec455a4",
+      "hashtags": [
+        "#RelicArchive",
+        "#MystereRomain",
+        "#ArcheologieInterdite",
+        "#BronzeAncien",
+        "#EnigmeHistorique"
+      ],
+      "script_hash": "b26b38e621095bf58a9ead542580965b429e424172e7f8adf0569797195617c7",
+      "series_id": "fr_20270102_0009",
+      "episode_num": 1,
+      "publish_date_bdt": "2027-01-02",
+      "publish_at_utc": "2027-01-02T13:30:00+00:00",
+      "youtube_video_id": "HYfvp383f_U",
+      "facebook_video_id": "1944199183602906",
+      "recorded_at": "2027-01-02T00:22:06.158482+00:00"
+    },
+    {
+      "language": "pt",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The 1,800-Year-Old Cryptic Geometric Roman Bronze Dodecahedrons",
+      "normalized_title": "dodecaedro romano engenharia de precisão impossível parte 4 5",
+      "title": "Dodecaedro Romano: Engenharia de Precisão Impossível? Parte 4/5",
+      "description": "Como uma civilização com ferramentas rudimentares criou o Dodecaedro Romano com tal precisão geométrica? Investigamos se o design complexo exigiria tecnologia de fresagem moderna. Analisamos a metalurgia e a ausência de registros históricos para este artefato enigmático que desafia a cronologia oficial da arqueologia clássica.\n\nSerá que os romanos possuíam segredos de fabricação perdidos ou estamos diante de uma evidência de tecnologia fora do seu tempo? Aprofundamos nos detalhes técnicos que intrigam engenheiros até hoje. Prepare-se para a conclusão desta série em breve.\n\n#ArqueologiaProibida",
+      "description_signature": "cec2d7c82a82a663",
+      "hashtags": [
+        "#ArqueologiaProibida",
+        "#DodecaedroRomano",
+        "#MistériosAntigos",
+        "#EngenhariaAntiga",
+        "#RelicArchive"
+      ],
+      "script_hash": "c82e3f10b93e7b910fc9ad28cd5c80d0c16732fdc3f46bc78994e6d0cdee2483",
+      "series_id": "pt_20261231_1907",
+      "episode_num": 4,
+      "publish_date_bdt": "2027-01-02",
+      "publish_at_utc": "2027-01-02T17:30:00+00:00",
+      "youtube_video_id": "Ajjg7yU38zI",
+      "facebook_video_id": "3452989841555381",
+      "recorded_at": "2027-01-02T00:23:07.314127+00:00"
+    },
+    {
+      "language": "en",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The 1,800-Year-Old Cryptic Geometric Roman Bronze Dodecahedrons",
+      "normalized_title": "could modern cnc machines forge roman dodecahedrons part 4 5",
+      "title": "Could Modern CNC Machines Forge Roman Dodecahedrons? Part 4/5",
+      "description": "What if modern aerospace metallurgy and advanced CNC lathes could finally unlock the 1,800-year-old geometric anomaly of Roman bronze dodecahedrons? We investigate the baffling symmetry and unknown ancient manufacturing secrets buried in antiquity. \n\nJoin us as we explore forbidden archaeology and unexplainable historical artifacts in this serialized investigation.\n\n#RomanDodecahedron #AncientTech #ForbiddenArchaeology #RomanArtifacts #AncientMysteries",
+      "description_signature": "4d9018fcddc7f374",
+      "hashtags": [
+        "#RomanDodecahedron",
+        "#AncientTech",
+        "#ForbiddenArchaeology",
+        "#RomanArtifacts",
+        "#AncientMysteries"
+      ],
+      "script_hash": "2e3ad44fa49dbaf5742d9d4460a715166d513d58741bf57958ccdfa4009b9d47",
+      "series_id": "en_20261231_1904",
+      "episode_num": 4,
+      "publish_date_bdt": "2027-01-03",
+      "publish_at_utc": "2027-01-02T19:00:00+00:00",
+      "youtube_video_id": "bIK6fMDYWe0",
+      "facebook_video_id": "4960784237478793",
+      "recorded_at": "2027-01-02T00:24:10.612891+00:00"
+    },
+    {
+      "language": "es",
+      "slot_type": "short_2",
+      "format_type": "short",
+      "topic": "The 1,800-Year-Old Cryptic Geometric Roman Bronze Dodecahedrons",
+      "normalized_title": "geometría imposible hace 1800 años el dodecaedro romano parte 5 5",
+      "title": "¿Geometría imposible hace 1800 años? El dodecaedro romano Parte 5/5",
+      "description": "Exploramos el objeto más desconcertante del Imperio Romano. ¿Fue este dodecaedro de bronce una herramienta de ingeniería de precisión o un dispositivo de medición perdido en el tiempo? Analizamos su complejidad estructural que desafía nuestra comprensión de la metalurgia antigua.\n\n¿Qué propósito secreto esconden sus doce caras geométricas y sus esferas en las esquinas? Comparte tu teoría sobre su origen y no olvides revisar la Parte 1/5 de esta serie para entender el panorama completo de este hallazgo arqueológico.\n\n#DodecaedroRomano #ArqueologiaProhibida #MisteriosHistoricos #RelicArchive #Te",
+      "description_signature": "9a5c3cdee07a91d1",
+      "hashtags": [
+        "#DodecaedroRomano",
+        "#ArqueologiaProhibida",
+        "#MisteriosHistoricos",
+        "#RelicArchive",
+        "#TecnologiaAntigua"
+      ],
+      "script_hash": "cca8250a61d5a0471172f71619c0e6add869fe3b2459335bff45f81c71f3003e",
+      "series_id": "es_20261231_0004",
+      "episode_num": 5,
+      "publish_date_bdt": "2027-01-03",
+      "publish_at_utc": "2027-01-02T19:30:00+00:00",
+      "youtube_video_id": "9uLpJp4jGhA",
+      "facebook_video_id": "1166575936223987",
+      "recorded_at": "2027-01-02T00:25:20.882773+00:00"
     }
   ],
   "series_state": {
     "fr": {
-      "series_id": "fr_20261230_1905",
-      "episode": 5,
-      "theme": "The 1,500-Year-Old Complex Acoustic Echo Chamber of Malta's Ħal Saflieni Hypogeum Oracle Room",
-      "updated_at": "2027-01-01T19:21:33.216121+00:00"
+      "series_id": "fr_20270102_0009",
+      "episode": 1,
+      "theme": "The 1,800-Year-Old Cryptic Geometric Roman Bronze Dodecahedrons",
+      "updated_at": "2027-01-02T00:22:06.158493+00:00"
     },
     "es": {
       "series_id": "es_20261231_0004",
-      "episode": 4,
+      "episode": 5,
       "theme": "The 2,800-Year-Old Anomalous 'Magnetic' Gold-Inlaid Bronze of the Urartian Kingdom",
-      "updated_at": "2027-01-01T19:24:51.480595+00:00"
+      "updated_at": "2027-01-02T00:25:20.882785+00:00"
     },
     "pt": {
       "series_id": "pt_20261231_1907",
-      "episode": 3,
+      "episode": 4,
       "theme": "The 8,000-Year-Old Mirror-Polished Obsidian Mirrors of Çatalhöyük",
-      "updated_at": "2027-01-01T19:22:46.091430+00:00"
+      "updated_at": "2027-01-02T00:23:07.314142+00:00"
     },
     "en": {
       "series_id": "en_20261231_1904",
-      "episode": 3,
+      "episode": 4,
       "theme": "The 8,000-Year-Old Mirror-Polished Obsidian Mirrors of Çatalhöyük",
-      "updated_at": "2027-01-01T19:23:51.018699+00:00"
+      "updated_at": "2027-01-02T00:24:10.612902+00:00"
     },
     "ja": {
       "series_id": "ja_20261231_0009",
-      "episode": 4,
+      "episode": 5,
       "theme": "The 2,800-Year-Old Anomalous 'Magnetic' Gold-Inlaid Bronze of the Urartian Kingdom",
-      "updated_at": "2027-01-01T19:18:10.006632+00:00"
+      "updated_at": "2027-01-02T00:18:33.580049+00:00"
     },
     "ko": {
       "series_id": "ko_20261231_0012",
-      "episode": 4,
+      "episode": 5,
       "theme": "The 2,800-Year-Old Anomalous 'Magnetic' Gold-Inlaid Bronze of the Urartian Kingdom",
-      "updated_at": "2027-01-01T19:19:31.274868+00:00"
+      "updated_at": "2027-01-02T00:19:42.878216+00:00"
     },
     "de": {
       "series_id": "de_20261231_1904",
-      "episode": 3,
+      "episode": 4,
       "theme": "The 8,000-Year-Old Mirror-Polished Obsidian Mirrors of Çatalhöyük",
-      "updated_at": "2027-01-01T19:20:38.257412+00:00"
+      "updated_at": "2027-01-02T00:20:45.196206+00:00"
     }
   }
 }
